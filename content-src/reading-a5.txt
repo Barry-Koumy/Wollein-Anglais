@@ -1,0 +1,231 @@
+@file A/r06
+
+@reading A-the-bakery | The bakery on the corner | La boulangerie du coin
+Mr and Mrs Dubois have a small bakery on the corner of my street. They open at six o’clock every morning, but they start work at three! Mr Dubois makes the bread and Mrs Dubois makes the cakes.
+
+Every morning, there is a long queue outside the shop. People come from other parts of the town to buy their bread. The most popular things are the croissants and the long baguettes.
+
+On Saturdays, Mrs Dubois makes a special apple tart. It’s always finished by ten o’clock, so you have to arrive early!
+
+I go to the bakery every day after school. I usually buy a chocolate roll. Mrs Dubois always asks me about school and my family. She knows everybody in the street.
+
+Next year, Mr and Mrs Dubois want to stop working. Everyone hopes that their son will open the bakery after them.
+= bakery => boulangerie
+= corner => coin
+= queue => file d’attente
+= popular => populaire
+= apple tart => tarte aux pommes
+= chocolate roll => pain au chocolat
+= to stop working => prendre sa retraite
+? What time do they start work? => At six | *At three | At five
+? Who makes the cakes? => Mr Dubois | *Mrs Dubois | Their son
+? When does Mrs Dubois make the apple tart? => Every day | *On Saturdays | On Sundays
+? What does the writer usually buy? => A croissant | *A chocolate roll | A baguette
+? What does everyone hope? => The shop will get bigger | *Their son will open the bakery | The prices will go down
+
+@reading A-a-holiday-job | A summer job | Un job d’été
+Last summer, Felix worked in an ice cream shop by the sea. He was seventeen and it was his first job. He worked five days a week, from twelve o’clock to eight o’clock in the evening.
+
+The shop sold thirty different flavours of ice cream. At first, Felix couldn’t remember all the names, but after a few days he knew them all. The most popular flavours were vanilla, strawberry and chocolate. The strangest one was cheese and honey!
+
+On hot days, the queue was very long and Felix had to work very fast. His arm hurt at the end of the day. On rainy days, there were almost no customers, and he cleaned the shop.
+
+Felix earned eight euros an hour. At the end of the summer, he had enough money to buy a second-hand motorbike.
+
+He also ate a lot of ice cream — maybe too much!
+= summer job => job d’été
+= flavour => parfum
+= strawberry => fraise
+= strange => étrange, bizarre
+= to hurt => faire mal
+= to earn => gagner (de l’argent)
+= second-hand => d’occasion
+? How old was Felix? => Sixteen | *Seventeen | Eighteen
+? How many flavours did the shop sell? => Thirteen | *Thirty | Three hundred
+? What was the strangest flavour? => Chilli | *Cheese and honey | Banana and salt
+? What did Felix do on rainy days? => He went home | *He cleaned the shop | He sold coffee
+? What did he buy with his money? => A car | *A second-hand motorbike | A new phone
+
+@reading A-my-favourite-season | My favourite season | Ma saison préférée
+Everybody in my family has a different favourite season. My sister loves summer because she can go to the beach. My father prefers winter because he likes skiing. But my favourite season is autumn.
+
+In autumn, the leaves on the trees change colour. They become red, orange, yellow and brown. I love walking in the park and listening to the sound of the leaves under my feet.
+
+The weather is not too hot and not too cold. It sometimes rains, but I don’t mind. I like staying inside with a book and a cup of hot chocolate when it rains.
+
+There are also lots of good things to eat in autumn: apples, pumpkins, mushrooms and chestnuts. My grandmother makes a wonderful pumpkin soup.
+
+And of course, there’s Halloween at the end of October. I always make my own costume. This year I want to be a vampire.
+= season => saison
+= leaf (leaves) => feuille(s)
+= to mind => déranger
+= pumpkin => citrouille
+= mushroom => champignon
+= chestnut => châtaigne
+= costume => déguisement
+? Why does the writer’s father like winter? => He likes snow | *He likes skiing | He likes Christmas
+? What happens to the leaves in autumn? => They grow | *They change colour | They stay green
+? What does the writer do when it rains? => Goes for a walk | *Reads with hot chocolate | Watches TV
+? What does the grandmother make? => Apple pie | *Pumpkin soup | Mushroom pizza
+? What costume does the writer want this year? => A witch | *A vampire | A ghost
+
+@reading A-a-day-without-electricity | A day without electricity | Une journée sans électricité
+On Saturday, there was no electricity in our town for the whole day. There was a problem with the power station after a big storm.
+
+When I woke up, I couldn’t turn on the light. The fridge was silent and the TV didn’t work. My phone had only twenty per cent battery, so I turned it off to save it.
+
+We couldn’t cook, so for breakfast we had bread, cheese and fruit. My dad wanted coffee, but there was no way to make it. He was very grumpy!
+
+In the afternoon, we played cards and board games. My mum read a book by the window. My little brother drew pictures. It was quiet and actually quite nice.
+
+In the evening, we lit candles and ate cold pizza. At ten o’clock, the lights suddenly came on again. Everybody cheered. But I think it was a good day.
+= electricity => électricité
+= power station => centrale électrique
+= storm => tempête
+= silent => silencieux
+= to save => économiser
+= grumpy => grognon
+= to light (lit) a candle => allumer une bougie
+? Why was there no electricity? => Workers were on strike | *A storm caused a problem | Somebody forgot to pay
+? Why did the writer turn off the phone? => It was broken | *To save the battery | Mum said so
+? Why was Dad grumpy? => He was hungry | *He couldn’t have coffee | He lost at cards
+? What did Mum do in the afternoon? => She played cards | *She read a book | She cooked
+? When did the electricity come back? => At six o’clock | *At ten o’clock | The next day
+
+@reading A-the-old-photo | The old photo | La vieille photo
+Last week, Clara was looking for her passport in a box in the attic. She didn’t find her passport, but she found an old black and white photo.
+
+In the photo, there was a young woman standing in front of a small shop. She was wearing a long dress and a hat, and she was smiling. On the back of the photo, someone wrote: “Rosa, 1952”.
+
+Clara took the photo to her grandmother. Her grandmother looked at it for a long time. Then she said, “That’s my mother, your great-grandmother. She had a hat shop in the village.”
+
+Her grandmother told her many stories about Rosa. She was a very strong woman. She opened the shop alone when she was only twenty years old.
+
+Clara put the photo in a frame. Now it’s on the wall in her living room.
+= attic => grenier
+= black and white => en noir et blanc
+= in front of => devant
+= back (of a photo) => dos, verso
+= great-grandmother => arrière-grand-mère
+= strong => fort
+= frame => cadre
+? What was Clara looking for? => A photo | *Her passport | Her keys
+? Where did she find the photo? => In a drawer | *In the attic | In a book
+? What is written on the back? => A phone number | *A name and a date | Nothing
+? Who is Rosa? => Clara’s aunt | *Clara’s great-grandmother | Clara’s teacher
+? What did Rosa sell in her shop? => Bread | *Hats | Shoes
+
+@reading A-at-the-airport | At the airport | À l’aéroport
+Tim and Sara are going on holiday to Portugal. Their flight is at ten o’clock, so they arrive at the airport at eight.
+
+First, they go to the check-in desk. The woman checks their passports and takes their big suitcase. “Your flight leaves from gate 23,” she says. “Boarding starts at half past nine.”
+
+Then they go through security. Tim has to take off his belt and his shoes. Sara has a bottle of water in her bag, and she has to throw it away.
+
+They have some time before boarding, so they have a coffee and buy a magazine. At quarter past nine, they look at the screen. Oh no! The flight is delayed by one hour.
+
+They wait at the gate. Finally, at half past ten, they get on the plane. Sara has the window seat. Two hours later, they land in Lisbon. The sun is shining!
+= flight => vol
+= check-in desk => comptoir d’enregistrement
+= suitcase => valise
+= gate => porte (d’embarquement)
+= boarding => embarquement
+= security => contrôle de sécurité
+= delayed => retardé
+? Where are Tim and Sara going? => Spain | *Portugal | Italy
+? What time do they arrive at the airport? => At seven | *At eight | At ten
+? What does Sara have to throw away? => Her belt | *A bottle of water | A magazine
+? What is the problem with the flight? => It is cancelled | *It is delayed | It is full
+? Where do they land? => In Porto | *In Lisbon | In Faro
+
+@reading A-a-house-by-the-lake | A house by the lake | Une maison au bord du lac
+My uncle Peter has a small wooden house by a lake in the north of Sweden. Every year in July, our family spends two weeks there.
+
+The house is very simple. There are two bedrooms, a kitchen and a living room with a big fireplace. There is no TV, and the internet is very slow.
+
+In the morning, we go fishing with my uncle. He has a small boat. Last year I caught a big fish and we cooked it for dinner. In the afternoon, we swim in the lake. The water is very cold, but it’s refreshing.
+
+In summer in the north of Sweden, the sun doesn’t go down until very late. At eleven o’clock at night, it’s still light! It’s difficult to sleep, but it’s magical.
+
+When I’m older, I want to buy a house like this one.
+= wooden => en bois
+= lake => lac
+= fireplace => cheminée
+= to go fishing => aller à la pêche
+= to catch (caught) => attraper
+= refreshing => rafraîchissant
+= to go down (sun) => se coucher
+? Where is the house? => In Norway | *In Sweden | In Finland
+? What is missing in the house? => A kitchen | *A TV | A fireplace
+? What did the writer catch last year? => A cold | *A big fish | A bird
+? What is the water in the lake like? => Warm | *Very cold | Dirty
+? Why is it difficult to sleep? => It’s noisy | *It’s light very late | The beds are small
+
+@reading A-the-talent-show | The school talent show | Le spectacle de talents de l’école
+Every year in June, our school has a talent show. Students can sing, dance, play music, tell jokes or do magic. This year, twelve students took part.
+
+The first act was a group of four girls. They danced to a pop song and everybody clapped. Then a boy called Sam played the violin. He was only eight, but he played beautifully.
+
+The funniest act was Mr Hughes, the maths teacher. He did magic tricks, but they all went wrong! The rabbit didn’t come out of the hat, and the cards fell on the floor. Everybody laughed, and Mr Hughes laughed too.
+
+The winner was a girl called Precious. She sang a song she wrote herself, and she played the piano at the same time. Her voice was amazing. The prize was a trip to a recording studio.
+
+I want to take part next year. Maybe I will tell jokes.
+= talent show => spectacle de talents
+= to take part => participer
+= act => numéro
+= to clap => applaudir
+= trick => tour (de magie)
+= to go wrong => mal tourner
+= prize => prix
+? How many students took part? => Eight | *Twelve | Twenty
+? What instrument did Sam play? => The piano | *The violin | The guitar
+? Why was Mr Hughes’s act funny? => He told jokes | *His magic tricks went wrong | He danced
+? What was special about Precious’s song? => It was very old | *She wrote it herself | It was in French
+? What was the prize? => Money | *A trip to a recording studio | A new piano
+
+@reading A-a-walk-in-the-mountains | A walk in the mountains | Une randonnée en montagne
+On Sunday, Lucia and her brother Marco went for a walk in the mountains. They started at a small village at nine o’clock. The path went up through a forest of tall trees.
+
+After two hours, they came out of the forest. The view was beautiful: green hills, a blue lake and white mountains in the distance. They stopped and ate some chocolate.
+
+They continued up to the top. It was steep and hard, and Marco was tired. “Come on, only thirty minutes more!” said Lucia. At the top, there was a small hut where they had lunch.
+
+On the way down, the weather changed. Big grey clouds came and it started to rain. They put on their raincoats and walked carefully because the path was slippery.
+
+They arrived back in the village at five o’clock. They were wet and their legs hurt, but they were proud.
+= path => sentier
+= forest => forêt
+= view => vue
+= steep => raide, escarpé
+= hut => refuge
+= raincoat => imperméable
+= slippery => glissant
+? What time did they start? => At seven | *At nine | At eleven
+? What did they eat after two hours? => Sandwiches | *Chocolate | Apples
+? Who was tired? => Lucia | *Marco | Both
+? What happened on the way down? => They got lost | *It started to rain | Marco fell
+? Why did they walk carefully? => It was dark | *The path was slippery | They were tired
+
+@reading A-my-first-day-at-university | My first day at university | Mon premier jour à l’université
+Yesterday was my first day at university. I’m studying history in Edinburgh, in Scotland. I’m from a small town, so the city seemed very big to me.
+
+In the morning, I got lost three times! The university has many old buildings, and they all look the same. Finally, a student with red hair helped me find my classroom. Her name is Isla and she studies history too.
+
+The first lecture was about ancient Rome. There were about two hundred students in a very big room. The professor spoke very fast, and I couldn’t write everything down.
+
+At lunchtime, Isla and I ate in the student café. We met two other students, Raj and Tom. We talked about our home towns and our favourite books.
+
+In the evening, I called my parents. I told them I was tired but happy. I think I’m going to like it here.
+= university => université
+= to get lost => se perdre
+= building => bâtiment
+= lecture => cours magistral
+= ancient => antique
+= professor => professeur (d’université)
+= home town => ville natale
+? What does the writer study? => English | *History | Science
+? Where is the university? => In London | *In Edinburgh | In Dublin
+? How many times did the writer get lost? => Once | *Three times | Never
+? What was the first lecture about? => Scotland | *Ancient Rome | Modern history
+? How does the writer feel at the end? => Sad and lonely | *Tired but happy | Angry

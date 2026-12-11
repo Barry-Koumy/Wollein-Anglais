@@ -1,0 +1,379 @@
+@unit B 92
+@summary Use relative clauses with who, that and which to say which person or thing you mean.
+## Who and that for people
+A relative clause tells us which person or thing the speaker means. For people we use who or that. The relative pronoun is the subject of the clause.
+E: The woman who lives next door is a doctor.
+E: The man that answered the phone was very polite.
+E: Do you know anyone who speaks Greek?
+## Which and that for things
+For things we use which or that. We don’t repeat the subject with a pronoun inside the relative clause.
+T: Right | Wrong
+T: The bus that goes to the airport is number 7. | The bus that it goes to the airport…
+T: I lost the keys which were in my bag. | I lost the keys which they were in my bag.
+E: Where is the cheese that was in the fridge?
+E: We use what (not that) to mean “the thing that”: I didn’t understand what he said.
+E: After all, everything, nothing, something, only we usually use that: Everything that happened was my fault.
+
+### gap: Complete with who or which.
+The girl ___ sits next to me is from Japan. => who | that
+I’ve lost the book ___ you lent me. => which | that
+That’s the man ___ stole my bag! => who | that
+The film ___ we saw last night was brilliant. => which | that
+A dentist is a person ___ looks after your teeth. => who | that
+Where are the photos ___ were on the table? => which | that
+Do you know the people ___ live upstairs? => who | that
+This is the car ___ broke down yesterday. => which | that
+The students ___ passed the test got a certificate. => who | that
+It’s a machine ___ makes ice. => which | that
+
+### choice: Choose the correct option.
+The man ___ called you is waiting outside. => which | *who | what | whose
+This is the bike ___ I bought last year. => who | *that | what | whom
+I didn’t understand ___ she said. => that | *what | which | who
+A vegetarian is someone ___ doesn’t eat meat. => which | *who | what | where
+The road ___ goes to the beach is closed. => who | *which | what | it
+Everything ___ he told us was true. => what | *that | who | whose
+
+### correct: Correct the mistake in each sentence.
+The man who he lives next door is very old. => The man who lives next door is very old.
+The book which it is on the table is mine. => The book which is on the table is mine.
+I liked the people which I met. => I liked the people who I met. | I liked the people that I met. | I liked the people I met.
+Thank you for everything what you did. => Thank you for everything that you did. | Thank you for everything you did.
+The woman which works here is kind. => The woman who works here is kind. | The woman that works here is kind.
+
+### transform: Join the sentences with who or which.
+A man phoned. He didn’t give his name. => A man who phoned didn’t give his name. | The man who phoned didn’t give his name.
+A building was destroyed. It is being rebuilt now. => The building which was destroyed is being rebuilt now. | The building that was destroyed is being rebuilt now.
+I met a woman. She works for the UN. => I met a woman who works for the UN. | I met a woman that works for the UN.
+We stayed at a hotel. It had a lovely pool. => We stayed at a hotel which had a lovely pool. | We stayed at a hotel that had a lovely pool.
+
+### order: Put the words in the correct order.
+The / woman / who / lives / here / is a nurse.
+Is / this / the / bus / that / goes to town?
+I / know / someone / who / can help.
+The / cake / which / you / made / was delicious.
+
+### match: Match the definitions.
+A chef is a person => who cooks in a restaurant.
+A fridge is a machine => which keeps food cold.
+An orphan is a child => whose parents are dead.
+A dictionary is a book => which gives the meaning of words.
+A librarian is someone => who works in a library.
+
+@unit B 93
+@summary Leave out who/that/which when it is the object of the relative clause; keep it when it is the subject.
+## Object of the clause: you can leave it out
+When who/that/which is the object of the verb in the relative clause, we can leave it out. When it is the subject, we must keep it.
+T: Subject (keep it) | Object (can leave it out)
+T: The woman who lives next door… | The woman (who) I met yesterday…
+T: The film that won the prize… | The film (that) we watched…
+E: Did you find the keys (that) you lost?
+E: The man (who) I wanted to see was out.
+E: The man who wanted to see me was out. (who is the subject — keep it)
+## Prepositions at the end
+In relative clauses we often put the preposition at the end, and usually leave out the pronoun. In formal English the preposition can go before which/whom.
+E: The man (who) I was talking to is my boss.
+E: This is the house (that) I grew up in.
+E: Formal: the subject about which we spoke.
+E: Note: what = the thing that: What you need is a holiday. (not that you need)
+
+### gap: Complete with who/that/which if necessary; if not necessary, type – or 0.
+The man ___ I met yesterday is a pilot. => – | - | 0 | x | who | that
+The man ___ lives next door is a pilot. => who | that
+The cake ___ you made was delicious. => – | - | 0 | x | which | that
+I can’t find the shoes ___ were in the hall. => which | that
+The people ___ we visited were very kind. => – | - | 0 | x | who | that
+The bus ___ stops here goes to the zoo. => which | that
+Is this the book ___ you were looking for? => – | - | 0 | x | which | that
+The girl ___ won the race is only twelve. => who | that
+Everything ___ she said was true. => – | - | 0 | x | that
+The song ___ we listened to was beautiful. => – | - | 0 | x | which | that
+
+### choice: Choose the correct sentence.
+Which sentence is correct? => The man I spoke to him was rude. | *The man I spoke to was rude. | The man to I spoke was rude. | The man spoke to me was rude.
+Which sentence is correct? => The bag you were looking for it is here. | *The bag you were looking for is here. | The bag which you looking for is here. | The bag was looking for is here.
+Which sentence is correct? => The person phoned you was Tom. | *The person who phoned you was Tom. | The person phoned was you Tom. | The person whom phoned you was Tom.
+Which sentence is correct? => That’s the house I was born in it. | *That’s the house I was born in. | That’s the house which I born in. | That’s the house was I born.
+Which sentence is correct? => I didn’t like that she said. | *I didn’t like what she said. | I didn’t like which she said. | I didn’t like who she said.
+Which sentence is correct? => The film we saw it was great. | *The film we saw was great. | The film saw we was great. | The film what we saw was great.
+
+### correct: Correct the mistake in each sentence.
+The song that we listened to it was lovely. => The song that we listened to was lovely. | The song we listened to was lovely.
+The woman I talked was very helpful. => The woman I talked to was very helpful. | The woman who I talked to was very helpful.
+The car crashed was mine. => The car that crashed was mine. | The car which crashed was mine.
+That you need is a good rest. => What you need is a good rest.
+The people with who I work are friendly. => The people with whom I work are friendly. | The people I work with are friendly.
+
+### transform: Join the sentences without who/that/which.
+I bought a phone. It doesn’t work. (The phone…) => The phone I bought doesn’t work.
+We met some people. They were from Chile. (The people…) => The people we met were from Chile.
+You recommended a restaurant. It was closed. (The restaurant…) => The restaurant you recommended was closed.
+I was waiting for a bus. It was late. (The bus…) => The bus I was waiting for was late.
+
+### order: Put the words in the correct order.
+The / film / we / saw / was / boring.
+Is / this / the / key / you / lost?
+The / man / I / work / with / is French.
+What / I / need / is / a coffee.
+
+### match: Match the sentence halves.
+The hotel we stayed at => was right on the beach.
+The person you should talk to => is the manager.
+What I don’t understand => is why she left.
+The present you gave me => is perfect.
+The friends I went with => had a great time.
+
+@unit B 94
+@summary Use whose for possession, whom as a formal object pronoun, and where / when / why in relative clauses.
+## Whose
+We use whose in relative clauses instead of his/her/their. It shows possession and is followed by a noun.
+E: I met a man whose wife is a famous singer. (= his wife)
+E: The children whose parents work late go to an after-school club.
+E: It’s the company whose products are sold everywhere.
+## Whom
+Whom is possible instead of who when it is the object of the clause, especially after a preposition. It is formal; in everyday speech we use who or leave it out.
+E: The woman whom I wanted to see was on holiday. (formal)
+E: The woman I wanted to see was on holiday. (informal)
+E: The people with whom I work are very friendly. (formal)
+## Where, when, why
+Where = in/at which (place). When = the time/day/year in which. Why = the reason for which.
+T: Word | Example
+T: where | The hotel where we stayed was cheap.
+T: when | Do you remember the day when we met?
+T: why | The reason why I’m calling is to apologise.
+E: We can leave out when and why: the day (when) we met / the reason (why) I came.
+
+### gap: Complete with whose, whom, where, when or why.
+That’s the boy ___ dog bit me. => whose
+This is the town ___ I was born. => where
+I’ll never forget the day ___ I passed my driving test. => when | that
+The reason ___ I’m late is the traffic. => why | that
+The woman to ___ I spoke was very helpful. => whom
+Do you know anyone ___ car I could borrow? => whose
+The restaurant ___ we had lunch was excellent. => where
+1990 was the year ___ my sister was born. => when | that
+A widow is a woman ___ husband has died. => whose
+I don’t know the reason ___ he left. => why | that
+
+### choice: Choose the correct option.
+I know a girl ___ brother is a pilot. => who | *whose | who’s | whom
+This is the café ___ we first met. => which | *where | when | whose
+The day ___ we arrived, it rained. => where | *when | which | whose
+The man ___ car was stolen called the police. => who | *whose | whom | which
+The students, most of ___ were tired, went home. => who | *whom | whose | which
+That’s the reason ___ I can’t come. => where | *why | when | which
+
+### correct: Correct the mistake in each sentence.
+I have a friend who his father is an actor. => I have a friend whose father is an actor.
+The house which I grew up is now a museum. => The house where I grew up is now a museum. | The house which I grew up in is now a museum.
+The man who’s wallet I found gave me a reward. => The man whose wallet I found gave me a reward.
+The person to who I sent the letter didn’t reply. => The person to whom I sent the letter didn’t reply.
+That’s the hotel when we stayed last year. => That’s the hotel where we stayed last year.
+
+### transform: Join the sentences using whose or where.
+I met a woman. Her son is a famous footballer. => I met a woman whose son is a famous footballer.
+This is the shop. I bought my bike there. => This is the shop where I bought my bike.
+We saw a house. Its windows were all broken. => We saw a house whose windows were all broken.
+That’s the beach. We had a picnic there. => That’s the beach where we had a picnic.
+
+### order: Put the words in the correct order.
+That’s / the / man / whose / house / burned down.
+I / remember / the / day / when / we met.
+This / is / the / park / where / I run.
+The / reason / why / I / called / is simple.
+
+### match: Match the sentence halves.
+A hospital is a place => where sick people are treated.
+An orphan is a child => whose parents have died.
+Summer is the season => when many people go on holiday.
+I don’t understand the reason => why she is angry.
+The manager, to whom => I complained, was very apologetic.
+
+@unit B 95
+@summary Use non-defining relative clauses (with commas) to add extra information about a person or thing already identified.
+## Two types of relative clause
+A defining clause tells us which person or thing we mean. A non-defining (extra information) clause gives more information about someone or something already identified. It is separated by commas.
+T: Defining (no commas) | Non-defining (commas)
+T: The woman who lives next door is a doctor. (which woman?) | My sister, who lives in Leeds, is a doctor. (I have one sister — extra information)
+T: The book that I’m reading is good. | This book, which I bought in Paris, is very good.
+E: Paul, who you met last week, is getting married.
+E: We stayed at the Grand Hotel, which was recommended by a friend.
+## Rules for non-defining clauses
+In extra information clauses we use who for people and which for things; we cannot use that, and we cannot leave out the pronoun.
+E: My brother, who lives in Rome, is an architect. (not that lives)
+E: Our flat, which we bought last year, is near the river. (not Our flat, we bought…)
+E: The clause can go in the middle or at the end of the sentence.
+
+### gap: Complete with who or which, and decide where the commas go if you write the full sentence.
+My father, ___ is 70, still plays tennis. => who
+The Eiffel Tower, ___ was built in 1889, is in Paris. => which
+Ms Patel, ___ teaches us maths, is very strict. => who
+I gave her a necklace, ___ she loved. => which
+Our neighbours, ___ have three dogs, are very noisy. => who
+The Amazon, ___ flows through Brazil, is a huge river. => which
+My car, ___ is twenty years old, still runs well. => which
+Mozart, ___ was born in Salzburg, died young. => who
+Tokyo, ___ is the capital of Japan, is a huge city. => which
+Lucy, ___ sister you know, is coming to dinner. => whose
+
+### choice: Choose the correct option.
+My mother, ___ is a nurse, works nights. => that | *who | which | –
+The Nile, ___ is in Africa, is very long. => that | *which | who | –
+Peter, ___ I’ve known for years, is moving away. => that | *who | which | –
+I lost my phone, ___ was very annoying. => that | *which | who | what
+Rome, ___ I visited last year, is beautiful. => that | *which | where | –
+Her husband, ___ car was stolen, called the police. => who | *whose | which | that
+
+### correct: Correct the mistake in each sentence.
+My brother, that lives in London, is a lawyer. => My brother, who lives in London, is a lawyer.
+Barcelona, I visited last summer, is a great city. => Barcelona, which I visited last summer, is a great city.
+My grandmother, which is 90, lives alone. => My grandmother, who is 90, lives alone.
+The Thames, that flows through London, is quite short. => The Thames, which flows through London, is quite short.
+Our teacher, who her name is Mrs Brown, is very kind. => Our teacher, whose name is Mrs Brown, is very kind.
+
+### transform: Join the sentences with an extra information clause.
+My sister is a teacher. She lives in Rome. => My sister, who lives in Rome, is a teacher.
+The museum is free. It opened last year. => The museum, which opened last year, is free.
+Mr Lee is retiring. He has worked here for 30 years. => Mr Lee, who has worked here for 30 years, is retiring.
+My laptop is very slow. I bought it in 2015. => My laptop, which I bought in 2015, is very slow.
+
+### order: Put the words in the correct order.
+My / boss, / who / is / Italian, / is very funny.
+We / went / to / Prague, / which / was beautiful.
+Anna, / whose / father / is a doctor, / wants to study medicine.
+The / hotel, / which / was / cheap, / was very clean.
+
+### match: Match the sentence halves.
+My grandfather, who was a sailor, => told amazing stories.
+The Louvre, which is in Paris, => is the world’s most visited museum.
+Our dog, which is very old, => sleeps most of the day.
+Sara, whose son is in my class, => is a dentist.
+Mount Fuji, which is in Japan, => is an active volcano.
+
+@unit B 96
+@summary Use prepositions with whom/which in extra information clauses, all of / most of whom, and which referring to a whole clause.
+## Preposition + whom / which
+In extra information clauses, a preposition can go before whom (people) or which (things), especially in formal English. In informal English the preposition goes at the end.
+E: Mr Ward, to whom I spoke on the phone, was very helpful. (formal)
+E: Mr Ward, who I spoke to on the phone, was very helpful. (informal)
+E: The house, for which they paid a fortune, is falling down.
+## All of whom, most of which…
+We can use all of / most of / none of / some of / neither of / many of + whom/which.
+T: Example | Meaning
+T: I have two brothers, both of whom are doctors. | Both of them are doctors.
+T: She wrote ten books, most of which were bestsellers. | Most of them were bestsellers.
+T: We were given three options, none of which were good. | None of them were good.
+## Which referring to a whole clause
+Which can refer to the whole previous clause, not just one noun. We cannot use what in this way.
+E: It rained all day, which was a shame.
+E: She didn’t call me, which made me angry. (not what made me angry)
+E: He passed his test, which surprised everyone.
+
+### gap: Complete with whom or which.
+Mrs Kay, with ___ I worked for years, has retired. => whom
+He has two sons, both of ___ live abroad. => whom
+She bought three dresses, none of ___ fitted her. => which
+The train was late, ___ meant we missed the start. => which
+The firm, for ___ she has worked for ten years, is closing. => which
+The students, most of ___ were tired, went to bed early. => whom
+He offered to pay, ___ was very kind of him. => which
+I have lots of books, many of ___ I’ve never read. => which
+The man to ___ I was talking is my uncle. => whom
+She didn’t remember my name, ___ was embarrassing. => which
+
+### choice: Choose the correct option.
+He failed the exam, ___ upset his parents. => what | *which | that | who
+I have three cousins, all of ___ live in Spain. => them | *whom | who | which
+The guests, most of ___ were from abroad, loved the party. => who | *whom | which | them
+We visited four castles, two of ___ were in ruins. => them | *which | whom | what
+The boss, ___ I report every week, is very busy. => to who | *to whom | whom to | which to
+They gave me a free upgrade, ___ was a nice surprise. => what | *which | that | it
+
+### correct: Correct the mistake in each sentence.
+She lost her job, what was a big shock. => She lost her job, which was a big shock.
+I have two sisters, both of them are married. => I have two sisters, both of whom are married.
+The players, most of who were young, played well. => The players, most of whom were young, played well.
+He arrived late, that annoyed everyone. => He arrived late, which annoyed everyone.
+The company, for that she works, is very big. => The company, for which she works, is very big. | The company, which she works for, is very big.
+
+### transform: Join the sentences using the words in brackets.
+I have many friends. Most of them live in Paris. (most of whom) => I have many friends, most of whom live in Paris.
+She has two cars. Neither of them works. (neither of which) => She has two cars, neither of which works.
+He told me the truth. This surprised me. (which) => He told me the truth, which surprised me.
+I met ten people. None of them spoke English. (none of whom) => I met ten people, none of whom spoke English.
+
+### order: Put the words in the correct order.
+She / has / three / kids, / all / of / whom / are teenagers.
+The / weather / was / great, / which / was lucky.
+The / man / to / whom / I / spoke / was rude.
+He / wrote / six / novels, / two / of / which / became films.
+
+### match: Match the sentence halves.
+The meeting finished early, => which meant we could go home.
+I invited twenty people, => most of whom came.
+We saw three flats, => none of which we liked.
+The doctor, to whom I explained my problem, => was very patient.
+She passed all her exams, => which made her parents proud.
+
+@unit B 97
+@summary Use -ing clauses (the woman talking to Tom) and -ed clauses (the boy injured in the accident) to give information about a noun.
+## -ing clauses
+An -ing clause can follow a noun to say what someone or something is doing or does. It replaces who/which + active verb.
+E: The woman talking to Tom is my aunt. (= who is talking)
+E: Passengers travelling to Rome should go to gate 5. (= who are travelling)
+E: I live in a street leading to the station. (= which leads)
+## -ed clauses (past participle)
+A past participle clause has a passive meaning. It replaces who/which + passive verb.
+T: Full relative clause | Participle clause
+T: The boy who was injured in the accident… | The boy injured in the accident…
+T: Most of the goods which are made here… | Most of the goods made here…
+T: The car that was stolen last night… | The car stolen last night…
+E: The paintings shown in this room are by Monet.
+E: We often use left after there is / there are: There’s some cake left.
+E: Irregular verbs use their past participle: the money stolen, a book written in 1850.
+
+### gap: Complete with the -ing or past participle form of the verb in brackets.
+The girl ___ (sit) by the window is my sister. => sitting
+The car ___ (park) outside is mine. => parked
+Anyone ___ (want) a ticket should queue here. => wanting
+The man ___ (arrest) yesterday has been released. => arrested
+There are three biscuits ___ (leave). => left
+I got a letter ___ (invite) me to an interview. => inviting
+The bridge ___ (build) in 1900 is still in use. => built
+Who is the man ___ (wear) a red jacket? => wearing
+Most of the people ___ (invite) to the party came. => invited
+The road ___ (join) the two villages is very narrow. => joining
+
+### choice: Choose the correct option.
+The children ___ in the garden are my nephews. => played | *playing | play | plays
+The book ___ by her father became a bestseller. => writing | *written | wrote | writes
+Is there any coffee ___? => leaving | *left | leave | to left
+Most of the clothes ___ here are made in Asia. => selling | *sold | sell | sells
+A man ___ a big dog walked past. => carried | *carrying | carry | to carry
+The people ___ in the crash were taken to hospital. => injuring | *injured | injure | injures
+
+### correct: Correct the mistake in each sentence.
+The woman worked in the shop is very friendly. => The woman working in the shop is very friendly. | The woman who works in the shop is very friendly.
+The money stealing from the bank was never found. => The money stolen from the bank was never found.
+The man drove the bus was very careful. => The man driving the bus was very careful.
+There is no milk leaving. => There is no milk left.
+The letters writing by Napoleon are in a museum. => The letters written by Napoleon are in a museum.
+
+### transform: Rewrite using an -ing or -ed clause.
+The man who is standing at the door is my boss. => The man standing at the door is my boss.
+The bike that was found in the river belonged to Tom. => The bike found in the river belonged to Tom.
+People who live in cities often feel stressed. => People living in cities often feel stressed.
+The cake that was made by my grandmother was delicious. => The cake made by my grandmother was delicious.
+
+### order: Put the words in the correct order.
+The / man / sitting / next to me / snored.
+The / photos / taken / on holiday / are great.
+Is / there / any / soup / left?
+Anyone / needing / help / should call this number.
+
+### match: Match the sentence halves.
+The woman talking to the manager => is a famous actress.
+The cars made in this factory => are sold worldwide.
+The man injured in the accident => is now in hospital.
+Students wishing to apply => should fill in this form.
+The trees damaged by the storm => will be removed.

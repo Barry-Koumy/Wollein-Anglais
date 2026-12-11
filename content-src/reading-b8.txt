@@ -1,0 +1,159 @@
+@file B/r09
+
+@reading B-the-night-sky | Losing the night sky
+If you were born in a big city, you may never have seen the Milky Way — the band of billions of stars that stretches across a truly dark sky. Scientists estimate that around eighty per cent of people in Europe and North America live under skies so polluted by artificial light that the Milky Way is invisible.
+
+Light pollution is caused by street lamps, illuminated buildings, advertising screens and car headlights. Much of this light is wasted: it shines upwards or sideways instead of down onto the ground where it is needed. The result is a glowing orange or white haze above cities that can be seen from hundreds of kilometres away.
+
+The problem is not only that we can no longer see the stars. Artificial light at night affects wildlife in serious ways. Many birds migrate at night and use the stars to navigate; bright lights confuse them, and millions die each year after flying into illuminated buildings. Newly hatched sea turtles find the ocean by moving towards the brightest horizon, which used to be the moonlit sea. Now many crawl towards beach hotels and roads instead.
+
+Humans are affected too. Our bodies produce a hormone called melatonin in darkness, which helps us sleep. Exposure to bright light at night can disrupt this process, and some studies have linked it to sleep problems and other health issues.
+
+The good news is that light pollution is one of the easiest forms of pollution to reduce. Using shielded lamps that point downwards, switching off unnecessary lights and choosing warmer, dimmer bulbs can make a big difference. Some places have been certified as “dark sky reserves”, where lighting is carefully controlled. Visitors travel there just to see the stars.
+
+As one astronomer said, “We are the first generation in human history who can’t see the universe from our own back gardens.”
+? What percentage of people in Europe and North America cannot see the Milky Way? => Twenty per cent | *Around eighty per cent | Half | Almost none
+? Why is much artificial light wasted? => It is too weak | *It shines upwards or sideways instead of down | It is switched off | It is coloured
+? How does light affect migrating birds? => It helps them navigate | *It confuses them, and many fly into buildings | It makes them sleep | It has no effect
+? Why do baby sea turtles move towards hotels? => They are hungry | *They move towards the brightest horizon | They follow people | They are lost in the dark
+? What is melatonin? => A type of light | *A hormone produced in darkness that helps us sleep | A star | A bird
+? Why is light pollution described as easy to reduce? => It disappears by itself | *Simple changes to lamps and bulbs can make a big difference | It is only in cities | Nobody uses lights
+? What is a “dark sky reserve”? => A place with no electricity | *A place where lighting is carefully controlled | A planetarium | A forest
+
+@reading B-the-surprise-party | The surprise party that went wrong
+For weeks, Anna had been planning a surprise party for her husband Matt’s fortieth birthday. She had secretly contacted his friends from school, booked the back room of their favourite Italian restaurant and ordered a cake shaped like a guitar, because Matt had played in a band when he was younger.
+
+The plan was simple. Anna would tell Matt they were going out for a quiet dinner, just the two of them. When they walked into the restaurant, everyone would jump out and shout “Surprise!”
+
+Everything went wrong from the start. On the morning of the party, Matt’s boss asked him to stay late for an urgent meeting. Anna panicked. She couldn’t explain why he needed to leave on time without ruining the surprise. In the end, she called his boss secretly and told him the truth. Fortunately, the boss agreed to keep the secret and ended the meeting early.
+
+Then, in the taxi, Matt said he wasn’t feeling well and suggested they stay at home. Anna had to persuade him that some fresh air would help. When they finally arrived at the restaurant, twenty minutes late, the waiter accidentally said, “Ah, your guests are waiting for you in the back.”
+
+Matt looked confused. Anna wanted to disappear. But when he opened the door and saw thirty smiling faces — including two school friends he hadn’t seen for fifteen years — his face lit up.
+
+Later that evening, he made a short speech. “Anna has been acting very strangely all week,” he said. “I thought she was planning to leave me.” Everyone laughed. “Instead, she gave me the best night of my life.”
+
+The guitar cake, by the way, arrived with only five strings.
+? Why was the cake shaped like a guitar? => Matt was a guitar teacher | *Matt had played in a band when he was younger | Anna liked guitars | It was the cheapest cake
+? What was the first problem on the day? => The restaurant was closed | *Matt’s boss asked him to stay late | The cake was wrong | Guests were late
+? How did Anna solve the first problem? => She lied to Matt | *She secretly told his boss the truth | She cancelled the party | She went to his office
+? What did the waiter accidentally say? => Happy birthday | *That their guests were waiting in the back | That the restaurant was full | That the cake had arrived
+? Who were some of the guests Matt was especially happy to see? => His parents | *Two school friends he hadn’t seen for fifteen years | His boss | His old band
+? What had Matt suspected about Anna’s behaviour? => She was ill | *She was planning to leave him | She was planning a party | She had lost her job
+? What was wrong with the guitar cake? => It was too small | *It had only five strings | It was the wrong colour | It fell on the floor
+
+@reading B-the-four-day-school-week | A shorter school week?
+In parts of the United States, hundreds of school districts have moved to a four-day school week. Children attend school from Monday to Thursday, with slightly longer days, and have Fridays off. The trend began mainly in rural areas, and it is now spreading.
+
+The main reason is money. Schools save on transport, heating, electricity and cleaning when buildings are closed one day a week. In many rural areas, children travel long distances by bus, so the savings can be significant. However, studies have found that the actual savings are often smaller than expected — usually only a few per cent of the budget.
+
+A second reason is recruitment. Many rural schools struggle to attract teachers, because salaries are low. A four-day week has become an attractive benefit: teachers have time to rest, plan lessons and deal with personal matters. Some districts report that they receive more job applications since making the change.
+
+What about the students? Results are mixed. Some studies have found little difference in test scores, while others have found small negative effects, particularly in reading and maths. Students often say they enjoy the long weekend and feel less tired, and attendance sometimes improves because families schedule medical appointments on Fridays instead of school days.
+
+But there are concerns. Working parents have to find childcare on Fridays, which can be expensive or difficult. Children from poorer families may lose access to free school meals on the extra day off. Some districts offer optional Friday activities to address these problems.
+
+Researchers say it is too early to know the long-term effects. For now, the four-day school week remains an experiment — one that families and educators are watching closely.
+? Where did the four-day school week begin? => In big cities | *Mainly in rural areas | In private schools | In Europe
+? What is the main reason for the change? => Students asked for it | *To save money | To improve test scores | Government law
+? What have studies found about the savings? => They are huge | *They are often smaller than expected | There are none | They double the budget
+? Why does the four-day week help recruitment? => Salaries increase | *It is an attractive benefit for teachers | Schools become bigger | Teachers work fewer hours
+? What have studies found about test scores? => Large improvements | *Mixed results, sometimes small negative effects | Huge drops | No studies exist
+? Which concern is mentioned? => Teachers get bored | *Parents need childcare on Fridays and some children lose free meals | Buildings become dirty | Students sleep too much
+? How do researchers describe the long-term effects? => Clearly positive | *Too early to know | Clearly negative | Not important
+
+@reading B-the-friendly-robot | Robots that care
+In a care home in Japan, an elderly woman is stroking a small white seal. It opens its eyes, moves its head and makes a soft crying sound. But this is not a real animal. It is PARO, a therapeutic robot designed to comfort people with dementia.
+
+Japan has one of the oldest populations in the world. Nearly thirty per cent of its people are over sixty-five, and there are not enough carers to look after them. As a result, Japan has become a leader in developing robots for elderly care. Some robots help lift patients out of bed, protecting carers from back injuries. Others lead exercise classes, remind people to take their medicine or simply chat with them.
+
+Supporters say these robots can make a real difference. Studies of PARO have suggested that it can reduce stress and anxiety in patients with dementia and encourage them to communicate more. Lifting robots reduce injuries among staff, who can then spend more time talking to residents. In countries with shrinking workforces, robots may be part of the solution to a growing problem.
+
+But critics raise important questions. Is it ethical to give a lonely person a machine instead of human company? Some worry that robots could become an excuse for governments and companies to spend less on human carers. Others are concerned about privacy, since some robots use cameras and microphones to monitor residents.
+
+Many experts argue that robots should support carers, not replace them. “A robot can lift a patient,” says one nurse. “But it can’t hold their hand and understand why they are crying.”
+
+As populations age around the world, these questions will become increasingly important — not only in Japan, but everywhere.
+? What is PARO? => A real seal | *A therapeutic robot shaped like a seal | A care home | A Japanese doctor
+? Why has Japan become a leader in care robots? => It has many engineers only | *It has an old population and not enough carers | Robots are cheap there | Elderly people prefer robots
+? How do lifting robots help? => They replace all carers | *They protect carers from back injuries | They entertain patients | They give medicine
+? What have studies of PARO suggested? => It increases stress | *It can reduce stress and encourage communication | It has no effect | It is dangerous
+? What is one ethical concern? => Robots are too slow | *Robots could replace human company | Robots are too expensive | Robots break easily
+? What concern is raised about privacy? => Robots share medicines | *Some robots use cameras and microphones | Robots read letters | Robots talk too much
+? What do many experts argue? => Robots should replace carers | *Robots should support carers, not replace them | Robots should be banned | Only Japan should use robots
+
+@reading B-a-day-in-the-life-of-a-translator | Lost and found in translation
+When people find out that Clara Hoffmann is a translator, they often ask the same question: “Won’t computers do your job soon?” Clara, who translates novels from Spanish and Portuguese into German, has a ready answer. “Computers can translate words,” she says. “I translate meaning.”
+
+Her working day begins at eight. She usually translates around three to four pages of a novel a day — sometimes fewer if the text is difficult. A typical novel takes her about six months. Much of her time is not spent typing but thinking: searching for the right word, checking how a phrase sounds, or reading a paragraph aloud to hear its rhythm.
+
+Some problems have no perfect solution. Jokes based on wordplay, regional dialects and cultural references are particularly challenging. In one Brazilian novel, a character spoke in a strong accent from the north-east of the country. “There’s no exact equivalent in German,” Clara explains. “If I used a German dialect from Bavaria, readers would imagine the character in the Alps. So I had to invent a slightly unusual way of speaking that suggested the right social background without pointing to a specific region.”
+
+She often contacts the authors with questions. Most are happy to help, and some have become friends. One author told her that a phrase she had asked about was actually a mistake in the original.
+
+Clara does use technology. Online dictionaries and databases save her hours. She has also experimented with machine translation, which is useful for technical texts. But for literature, she says, the results are usually flat. “A machine doesn’t know why a sentence is beautiful.”
+
+Her greatest satisfaction? “When a German reader tells me they laughed or cried at a book — and they don’t even think about the fact that it was translated.”
+? What does Clara translate? => Legal documents | *Novels from Spanish and Portuguese into German | Films | Technical manuals
+? How long does a typical novel take her? => Two weeks | *About six months | Two years | One month
+? How does Clara spend much of her time? => Typing fast | *Thinking about words, sound and rhythm | Talking to publishers | Travelling
+? Why didn’t she use a Bavarian dialect for the Brazilian character? => It was too difficult | *Readers would imagine the character in the Alps | The author refused | Her editor said no
+? What did one author tell her? => Her translation was wrong | *A phrase she asked about was a mistake in the original | He wanted a different translator | He spoke German
+? What does Clara think of machine translation for literature? => It is excellent | *The results are usually flat | It is illegal | She has never tried it
+? What gives Clara the greatest satisfaction? => High pay | *Readers reacting to a book without thinking about the translation | Meeting famous authors | Finishing quickly
+
+@reading B-the-tiny-house | Living small
+When Hannah and Leo bought their first home, it was smaller than many people’s living rooms. Their “tiny house” measures just twenty-two square metres, sits on a trailer, and is parked on a corner of a friend’s farm in the Netherlands.
+
+Tiny houses have become popular in many countries over the past decade. They are usually between ten and forty square metres, and many are built on wheels so they can be moved. Owners are attracted by a mix of financial, environmental and personal reasons.
+
+For Hannah and Leo, money was the starting point. “We were paying almost half our salaries in rent,” Hannah says. “We knew we would never save enough for a normal house.” They built their tiny house themselves over eighteen months, with help from YouTube videos and friends. It cost about forty thousand euros. They now have no mortgage, and their bills are very low.
+
+Living small has also changed their habits. They own far fewer things — every object has to earn its place. They use a composting toilet, collect rainwater and have solar panels on the roof. “We’ve become much more aware of what we consume,” Leo says.
+
+It isn’t always easy. In winter, the space can feel cramped, especially when it rains for days. Inviting friends for dinner requires creativity, and there is no room for a bath. Finding legal places to park tiny houses is also a major challenge, as many local authorities have strict rules about where people can live.
+
+Critics point out that tiny houses are not a solution to housing shortages in crowded cities, where land is the real problem. But for Hannah and Leo, the trade-off is worth it. “We have less space,” Hannah says, “but much more freedom.”
+? How big is Hannah and Leo’s tiny house? => Twelve square metres | *Twenty-two square metres | Forty square metres | Two hundred square metres
+? Where is the house parked? => In a city centre | *On a friend’s farm | On a beach | In a campsite
+? What was the starting point for their decision? => Environmental concerns | *Money | Wanting to travel | Their parents’ advice
+? How did they build the house? => They hired a company | *Themselves, with videos and friends | They bought it ready-made | The farmer built it
+? Which is NOT mentioned as a feature of the house? => Composting toilet | Rainwater collection | Solar panels | *A swimming pool
+? What is a major challenge for tiny-house owners? => The cost of building | *Finding legal places to park | Finding furniture | Making friends
+? What does Hannah mean by her final comment? => She wants a bigger house | *Living small has given them freedom | She regrets the decision | She will move to the city
+
+@reading B-sport-and-national-pride | When sport unites a nation
+On 24 June 1995, South Africa’s rugby team won the Rugby World Cup in Johannesburg. As the team captain, François Pienaar, lifted the trophy, he was handed it by Nelson Mandela, who was wearing the team’s green shirt with Pienaar’s number on the back. For many South Africans, it was one of the most emotional moments in the country’s history.
+
+To understand why, you have to know the background. Just a year earlier, South Africa had held its first democratic elections, ending decades of apartheid — a system that had separated people by race and denied Black South Africans basic rights. Rugby had long been seen as the sport of the white minority, and many Black South Africans supported the opposing team whenever the national side played.
+
+Mandela, who had spent twenty-seven years in prison, understood the power of symbols. Instead of abolishing the team’s name and colours, as many in his party wanted, he chose to embrace them. He met the players, encouraged them to learn the new national anthem and publicly supported the team. His message was that the new South Africa belonged to everyone.
+
+The victory did not solve the country’s problems. Inequality, poverty and racial tensions remained, and still exist today. Some critics argue that the story has been romanticised, particularly after it was made into a Hollywood film. But many South Africans who lived through that day say it gave them a feeling of shared hope.
+
+Sport has played a similar role elsewhere. Football has brought together divided communities, and international competitions often create moments of national unity. Of course, sport can also divide people, as rival fans sometimes show. But at its best, it can remind people of what they share.
+? Who handed the trophy to the captain in 1995? => The team coach | *Nelson Mandela | The Queen | A former player
+? What had happened in South Africa a year earlier? => A war | *The first democratic elections | A previous World Cup win | Mandela went to prison
+? How was rugby seen before 1995? => As a sport for everyone | *As the sport of the white minority | As a new sport | As unimportant
+? What did many in Mandela’s party want to do? => Build new stadiums | *Abolish the team’s name and colours | Ban all sport | Host the Olympics
+? What was Mandela’s message? => Rugby is the best sport | *The new South Africa belonged to everyone | Politics and sport should be separate | The team should change
+? What do some critics say about the story? => It never happened | *It has been romanticised | It was very negative | It is unknown
+? What is the writer’s view of sport in general? => It always unites people | *It can divide people, but at its best it reminds people of what they share | It is unimportant | It only causes problems
+
+@reading B-memory-champions | How to remember everything
+At the World Memory Championships, competitors attempt extraordinary feats. Some memorise the order of a shuffled deck of fifty-two playing cards in under twenty seconds. Others remember hundreds of random numbers or the names and faces of dozens of strangers. You might assume these people have unusual brains. In fact, most of them say their memories were completely ordinary before they started training.
+
+Their secret is a technique more than two thousand years old, known as the “memory palace” or “method of loci”. According to legend, it was invented by a Greek poet called Simonides. He was the only survivor when the roof of a banqueting hall collapsed, and he was able to identify the victims by remembering where each person had been sitting.
+
+The technique works by using our excellent spatial memory. You imagine a place you know well — your home, for example — and mentally “place” the things you want to remember at specific points along a route through it. To remember a shopping list, you might imagine a giant egg sitting on your doormat, milk pouring down the stairs and a loaf of bread sleeping in your bed. The stranger and more vivid the images, the easier they are to recall. When you need the information, you simply walk through your palace in your mind.
+
+Brain scans have shown that memory champions use parts of the brain associated with spatial navigation more than ordinary people when memorising. And in one study, people who trained in the technique for six weeks significantly improved their memory — with effects that lasted for months.
+
+Of course, most of us don’t need to memorise packs of cards. But the method can help with practical tasks, from remembering a speech to learning vocabulary in a foreign language.
+? What do most memory champions say about their memories? => They were born with special memories | *Their memories were ordinary before training | They have never forgotten anything | They use computers
+? How old is the “memory palace” technique? => About two hundred years | *More than two thousand years | Ten years | Five hundred years
+? How did Simonides identify the victims? => By their clothes | *By remembering where each person had been sitting | By their names | By asking survivors
+? What kind of memory does the technique use? => Musical memory | *Spatial memory | Emotional memory | Short-term memory
+? What makes images easier to recall, according to the text? => Being realistic | *Being strange and vivid | Being small | Being written down
+? What did a study find about people who trained for six weeks? => No change | *Their memory improved, with lasting effects | They forgot more | They became champions
+? Which practical use is mentioned? => Playing cards | *Learning vocabulary in a foreign language | Driving | Cooking

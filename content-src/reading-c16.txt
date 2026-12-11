@@ -1,0 +1,161 @@
+@file C/r17
+
+@reading C-the-lighthouse-of-alexandria | Wonders that vanished
+Of the Seven Wonders of the Ancient World, only one still stands: the Great Pyramid of Giza, already more than two thousand years old when Greek writers compiled their lists of must-see marvels. The others — the Hanging Gardens of Babylon, the Temple of Artemis at Ephesus, the Statue of Zeus at Olympia, the Mausoleum at Halicarnassus, the Colossus of Rhodes and the Lighthouse of Alexandria — have been destroyed by earthquakes, fires and human hands, surviving only in descriptions, fragments and imagination.
+
+The Lighthouse, or Pharos, of Alexandria is in some ways the most remarkable. Built in the third century BCE on the island of Pharos at the entrance to the harbour of Alexandria, it may have stood well over a hundred metres tall, making it one of the tallest human-made structures in the world for many centuries. At its summit, a fire burned at night, and according to some accounts, mirrors reflected sunlight by day, guiding ships through the treacherous waters. Its fame was such that the word “pharos” became the root of the word for lighthouse in several languages, including French “phare” and Italian “faro”.
+
+The lighthouse survived for well over a thousand years before a series of earthquakes in the fourteenth century reduced it to ruins. In 1480, the Mamluk sultan Qaitbay used some of its stones to build a fortress on the same site, which still stands today.
+
+The story might have ended there. But in 1994, a team of underwater archaeologists led by Jean-Yves Empereur began exploring the waters of Alexandria’s eastern harbour. They found thousands of architectural fragments scattered on the seabed: columns, sphinxes, statues and enormous granite blocks, some weighing over fifty tonnes, which many believe once formed part of the lighthouse. Divers have since mapped and documented many of these remains, and some have been raised and exhibited.
+
+Other wonders have proved more elusive. The Hanging Gardens of Babylon, supposedly built by King Nebuchadnezzar II for his homesick wife, are described by several ancient authors, yet no archaeological evidence for them has been found at Babylon, and Babylonian texts make no mention of them. The scholar Stephanie Dalley has argued that the gardens may actually have been located at Nineveh, built by the Assyrian king Sennacherib, and that ancient writers confused the two cities. Others suspect that the gardens were partly or wholly legendary.
+
+The enduring fascination with these lost monuments reveals something about how we relate to the past. They have become symbols of human ambition and ingenuity — and of the impermanence of even the greatest achievements. In 2007, a privately organised global poll selected “New Seven Wonders of the World”, including the Great Wall of China, Petra and Machu Picchu, demonstrating that the impulse to celebrate extraordinary human creations persists.
+
+Yet the original list also prompts a sobering reflection: if even the wonders of the ancient world could vanish so completely, what of our own monuments will remain to be marvelled at, or searched for beneath the sea, in another two thousand years?
+? Which of the Seven Wonders still stands? => The Lighthouse of Alexandria | *The Great Pyramid of Giza | The Colossus of Rhodes | The Hanging Gardens
+? What linguistic legacy did the Pharos leave? => The word “pyramid” | *“Pharos” became the root of the word for lighthouse in several languages | The word “Alexandria” | The word “harbour”
+? What destroyed the lighthouse? => A war | *Earthquakes in the fourteenth century | A fire | It was dismantled for a museum
+? What did Qaitbay do with some of its stones? => Built a new lighthouse | *Built a fortress on the same site | Threw them into the sea | Sold them
+? What did underwater archaeologists find in 1994? => Nothing | *Thousands of architectural fragments, possibly from the lighthouse | A sunken ship | The Hanging Gardens
+? What has Stephanie Dalley argued about the Hanging Gardens? => They were in Alexandria | *They may have been at Nineveh, built by Sennacherib | They never existed | They were found at Babylon
+? What sobering reflection does the conclusion offer? => Ancient people were more skilled | *Our own monuments may also vanish | New wonders are better | Archaeology is pointless
+
+@reading C-the-cost-of-convenience | The tyranny of convenience
+Few values are as dominant in contemporary life, yet as rarely examined, as convenience. We order food, transport and entertainment at the touch of a screen; we unlock our phones with a glance; we expect deliveries within hours. In an influential essay, the legal scholar Tim Wu argued that convenience has become “the most underestimated and least understood force in the world today” — one that shapes our choices more decisively than many of the ideals we profess to hold.
+
+Convenience has undeniably transformed life for the better. The labour-saving devices of the twentieth century — washing machines, refrigerators, vacuum cleaners — liberated millions of people, particularly women, from hours of exhausting domestic drudgery each week. Historians have linked the spread of such appliances to the increased participation of women in paid employment. More recent technologies have made information, communication and services accessible to people who might otherwise have been excluded, including those with disabilities.
+
+Yet Wu and other critics argue that convenience has a darker side. Because people overwhelmingly choose the easiest option, the companies that offer the most convenient products tend to dominate their markets. Once established, their position becomes difficult to challenge, since switching to an alternative, even a better one, involves effort. Convenience thus contributes to the concentration of economic power in a small number of technology platforms.
+
+Convenience also shapes behaviour in subtler ways. When a choice is made effortless — automatic renewal of subscriptions, one-click purchasing, endless streaming of the next episode — we may end up doing things we would not have chosen with greater reflection. The ease of a choice can substitute for its desirability.
+
+Perhaps the deepest critique concerns what convenience displaces. Wu suggests that many of the activities that give life meaning are, by their nature, inconvenient: learning an instrument, cooking a meal from scratch, climbing a mountain, maintaining a friendship across distance, raising a child. Their value lies partly in the effort and struggle they involve. A culture that prizes convenience above all may lead people to avoid precisely the challenges through which they develop skills, character and a sense of accomplishment. Wu describes this as a choice between “easy” and “struggle”, observing that the effort involved in a task is often part of what makes it rewarding.
+
+There are environmental costs too. Single-use packaging, rapid delivery and disposable products are often justified by convenience, generating waste and emissions that are borne by others or by future generations.
+
+None of this implies a rejection of convenience in general. Few would choose to return to washing clothes by hand. The question is one of balance and awareness: recognising when convenience genuinely liberates us, and when it quietly narrows our lives. As Wu puts it, the task is “to occasionally choose inconvenience” — to embrace effort where it matters, rather than allowing ease to decide for us.
+? What did Tim Wu call convenience? => The most important human right | *The most underestimated and least understood force in the world | A modern invention | A minor issue
+? What benefit of labour-saving devices is mentioned? => They increased household chores | *They freed many women from domestic drudgery | They reduced employment | They were expensive
+? How does convenience contribute to concentrated economic power? => By lowering prices | *Switching requires effort, so convenient companies dominate | By creating competition | By regulating markets
+? What subtle effect of effortless choices is described? => People become more reflective | *Ease of a choice can substitute for its desirability | People choose less | People save money
+? What does Wu suggest about meaningful activities? => They should be made easier | *Their value lies partly in the effort they involve | They are outdated | They are always convenient
+? Which environmental cost of convenience is mentioned? => Deforestation only | *Single-use packaging and delivery emissions | Noise pollution | Light pollution
+? What does Wu recommend? => Rejecting all convenience | *Occasionally choosing inconvenience where it matters | Using more technology | Avoiding effort
+
+@reading C-the-weight-of-silence | The weight of silence
+For eleven years, my grandmother did not speak to her sister. Nobody in the family knew exactly why. There were theories, passed around in lowered voices at Christmas and funerals: a disputed inheritance, an insult at a wedding, a man. Each time someone attempted to raise the subject, my grandmother would look at them with an expression of such polite incomprehension that the question died in the air, as though it had been asked in a foreign language.
+
+The two sisters lived eleven kilometres apart, in neighbouring villages, and had been, by every account, inseparable as girls. There were photographs to prove it: two thin, serious children in identical dresses, holding hands on the steps of a church; two young women laughing on a bicycle built for two, my grandmother pedalling at the back. After the silence began, the photographs were not removed from the walls. They simply became part of the furniture, like the clock that had stopped years before and that no one thought to repair.
+
+When I was sixteen, I decided, with the arrogance of adolescence, that I would solve the mystery. I cycled to my great-aunt’s village one Saturday afternoon without telling anyone. She received me in a kitchen that smelled of coffee and bleach, gave me a slice of cake and asked about school. When I finally summoned the courage to ask what had happened between her and my grandmother, she was silent for a long time. Then she said something I did not understand until many years later.
+
+“The quarrel was about nothing,” she said. “It lasted a week. The silence is about the quarrel lasting a week. And then about it lasting a year. And then ten. After a while, you are not silent about the thing. You are silent about the silence.”
+
+I cycled home and said nothing. It seemed to me, at sixteen, a coward’s answer. I understand now that it was the truest thing anyone told me that year.
+
+My grandmother fell ill the following winter. In the hospital, during one of my visits, she asked me — abruptly, looking out of the window — whether I had been to see her sister. I admitted that I had. She nodded slowly, as though confirming something she had long suspected.
+
+“Is she well?” she asked.
+
+“She asked after you,” I lied.
+
+My grandmother closed her eyes. I thought she had fallen asleep. Then, without opening them, she said: “Tell her to come on Thursday. Tell her I’ll be here.”
+
+My great-aunt came on Thursday. I was not in the room; nobody was. They spent two hours together behind a closed door. When my great-aunt emerged, her eyes were red, and she was holding a photograph I recognised from my grandmother’s wall: the two young women on the bicycle, laughing.
+
+My grandmother lived for another three weeks. Her sister visited every day.
+? How long did the sisters not speak? => One week | *Eleven years | Ten months | Their whole lives
+? How did the grandmother respond when the subject was raised? => With anger | *With polite incomprehension | By crying | By leaving the room
+? What happened to the photographs of the sisters? => They were destroyed | *They stayed on the walls, becoming part of the furniture | They were given away | They were hidden
+? What did the great-aunt say the silence was about? => A man | *The silence itself, after the quarrel lasted so long | An inheritance | A wedding insult
+? How did the narrator feel about the great-aunt’s answer at sixteen? => Moved | *It seemed a coward’s answer | Confused but satisfied | Angry with the grandmother
+? What “lie” did the narrator tell? => That they had not visited | *That the great-aunt had asked after the grandmother | That the grandmother was well | That the photograph was lost
+? What does the ending suggest? => The sisters never reconciled | *The sisters reconciled in the grandmother’s final weeks | The great-aunt refused to visit | The narrator revealed the secret
+
+@reading C-the-margins-of-the-map | Terra incognita
+On medieval and early modern maps, the edges of the known world were often filled with fantastical creatures: sea serpents coiling through uncharted oceans, monstrous races with heads in their chests, lands populated by griffins and dragons. The phrase “here be dragons” is popularly associated with such maps, although, in fact, it appears in Latin on only one or two known artefacts, most famously a globe from the early sixteenth century. More commonly, cartographers simply labelled unknown regions “terra incognita” — unknown land.
+
+These blank spaces and imaginary beasts tell us much about how people understood the limits of their knowledge. For medieval European mapmakers, maps were not merely navigational tools but expressions of a worldview. The famous Hereford Mappa Mundi, created around 1300, places Jerusalem at its centre and depicts the Garden of Eden at the top, alongside biblical scenes, classical legends and accounts of exotic peoples drawn from ancient authors. Geographic accuracy was less important than conveying a moral and spiritual order.
+
+As European voyages of exploration expanded in the fifteenth and sixteenth centuries, maps increasingly aimed at precision, serving the needs of navigation, trade and empire. Yet even scientific cartography involved choices that reflected particular perspectives. The Mercator projection, devised in 1569 to aid navigation by representing lines of constant compass bearing as straight lines, distorts the relative sizes of landmasses, exaggerating regions far from the equator. On a Mercator map, Greenland appears roughly the size of Africa, although Africa is in fact about fourteen times larger. Critics have argued that the projection’s widespread use in classrooms subtly reinforced a Eurocentric view of the world, inflating the apparent size of Europe and North America.
+
+Maps have also served as instruments of power. Colonial powers drew borders across Africa and the Middle East with little regard for existing ethnic, linguistic or political boundaries, with consequences that persist to this day. Indigenous place names were frequently erased and replaced. In recent decades, “counter-mapping” projects have sought to reclaim such knowledge, with Indigenous communities creating maps that record traditional territories, sacred sites and land use, sometimes as evidence in legal claims.
+
+Today, digital mapping services offer unprecedented detail and convenience, yet they too reflect decisions about what to show and what to omit. Commercial priorities may determine which businesses appear prominently; some regions are mapped in far greater detail than others; and disputed borders may be displayed differently depending on the country from which a map is viewed.
+
+The blank spaces may have largely disappeared from our maps, but the lesson of terra incognita endures. Every map is a selection, an interpretation and an argument about the world — and recognising what lies at its margins is as important as reading what it shows.
+? How common is the phrase “here be dragons” on historical maps? => Very common | *It appears on only one or two known artefacts | It appears on all medieval maps | It was invented recently
+? What was the main purpose of the Hereford Mappa Mundi? => Navigation | *Conveying a moral and spiritual order | Trade | Military planning
+? Why was the Mercator projection devised? => To show true sizes | *To aid navigation with straight lines of constant bearing | To promote Europe | For classrooms
+? How does the Mercator projection distort Greenland and Africa? => Africa appears larger than it is | *Greenland appears roughly the size of Africa, though Africa is much larger | Both are accurate | Greenland disappears
+? How did colonial powers use maps? => To protect Indigenous names | *To draw borders with little regard for existing boundaries | To promote local cultures | Only for navigation
+? What is “counter-mapping”? => Making maps smaller | *Indigenous communities reclaiming knowledge through their own maps | Correcting spelling on maps | Digital mapping
+? What lesson does the conclusion draw? => Modern maps are neutral | *Every map is a selection, interpretation and argument | Maps are useless | Blank spaces should be filled with dragons
+
+@reading C-the-endurance-of-handwriting | Does handwriting still matter?
+In many schools around the world, the teaching of handwriting, and especially of joined-up cursive script, has been in decline. Keyboards and touchscreens have become the primary tools of writing for many children and adults, and some education authorities have reduced or removed cursive from their curricula, reasoning that the time could be better spent on other skills. Yet a growing body of research suggests that writing by hand may offer cognitive benefits that typing does not.
+
+One frequently cited line of evidence concerns note-taking. In a widely discussed 2014 study, the psychologists Pam Mueller and Daniel Oppenheimer found that students who took lecture notes on laptops tended to transcribe the lecturer’s words verbatim, whereas those who wrote by hand, being unable to keep up, were forced to summarise and rephrase. On conceptual questions answered afterwards, the handwriting group performed better. The researchers suggested that the slower pace of handwriting promoted deeper processing. Subsequent attempts to replicate the study, however, have produced more mixed results, with some finding little or no difference.
+
+Research on young children offers further intriguing findings. Studies using brain imaging have suggested that when children practise writing letters by hand, regions of the brain associated with reading become more active than when they type or trace letters. The act of forming each letter, with its distinctive strokes, may help children learn to recognise letters more effectively. A study published in 2024 by Norwegian researchers, using high-density electrodes, reported more widespread patterns of brain connectivity in young adults when writing by hand than when typing, which the authors associated with memory and learning, though critics noted that greater activity does not necessarily mean better learning.
+
+Handwriting may also matter for reasons beyond cognition. Personal letters, diaries and signatures carry an individuality that typed text lacks. Historians note that handwritten documents preserve traces of their writers — hesitations, corrections, emphasis — which can be lost in digital texts. Some worry that a generation unable to read cursive will struggle to engage directly with historical archives.
+
+Advocates of digital tools respond that typing offers clear advantages: speed, ease of editing, accessibility for people with motor difficulties, and the ability to share and search texts. For many children with conditions such as dysgraphia, keyboards can be liberating. And there is little evidence that the decline of cursive specifically, as opposed to handwriting in general, has harmful effects.
+
+Many researchers therefore advocate not an either-or approach but a balanced one: continuing to teach handwriting, particularly in the early years when children are learning to read and write, while also developing keyboarding skills. Some suggest that students might benefit from choosing the tool according to the task — writing by hand to think and remember, typing to draft and share.
+
+The pen, it seems, is not yet obsolete. But its future may depend on understanding more precisely what it offers that the keyboard cannot.
+? What trend is described in many schools? => More handwriting lessons | *A decline in handwriting and cursive teaching | Banning keyboards | Teaching calligraphy
+? What did Mueller and Oppenheimer find? => Laptop users remembered more | *Handwriting students performed better on conceptual questions | There was no difference | Students preferred laptops
+? Why might handwriting promote deeper processing? => It is more fun | *Its slower pace forces summarising and rephrasing | It uses more paper | Teachers prefer it
+? What did brain imaging studies with young children suggest? => Typing activates reading regions more | *Writing letters by hand activates reading-related regions more | Tracing is best | No differences exist
+? What did critics note about the 2024 Norwegian study? => It was too small | *Greater brain activity does not necessarily mean better learning | It used children | It was not published
+? Which advantage of typing is mentioned? => It improves memory | *Accessibility for people with motor difficulties | It is slower | It is more personal
+? What do many researchers advocate? => Abolishing handwriting | *A balanced approach teaching both handwriting and keyboarding | Only cursive | Only typing
+
+@reading C-the-sound-of-a-city | Listening to the city
+Close your eyes on a busy street corner and listen. The rumble of buses, fragments of conversation, the beeping of a pedestrian crossing, a distant siren, birdsong somewhere above the traffic, the clatter of a café terrace. Every place has its distinctive acoustic character, which the Canadian composer R. Murray Schafer, writing in the 1970s, called its “soundscape”.
+
+Schafer was among the first to argue that the sonic environment deserved the same careful attention as the visual. He founded the World Soundscape Project, which recorded and analysed the sounds of communities, and he introduced a vocabulary for describing them. “Keynote sounds” form the background against which others are heard, such as the hum of traffic or the sound of the sea, often unnoticed. “Sound signals” are foreground sounds that attract attention, such as bells, horns and alarms. “Soundmarks”, by analogy with landmarks, are sounds that are unique to a place and valued by its community: the chimes of a particular clock tower, the foghorn of a harbour, the call of a street vendor.
+
+Schafer was concerned that modern industrial and urban soundscapes had become what he called “lo-fi”: so crowded with overlapping noise that individual sounds could no longer be clearly distinguished. In a “hi-fi” soundscape, such as a quiet rural setting, sounds can be heard distinctly and at a distance. He worried that people living amid constant noise were losing the capacity to listen attentively, and he advocated “acoustic design” to create healthier and more meaningful sonic environments.
+
+His ideas have influenced urban planners, architects and researchers. Rather than focusing solely on reducing noise levels, the field of soundscape studies emphasises how people perceive and evaluate sounds in context. The same decibel level may be experienced as pleasant or annoying depending on its source: the sound of a fountain or children playing may be welcomed, while traffic noise of similar volume is not. Some cities have introduced water features in public spaces partly to mask traffic noise with more pleasant sounds.
+
+Soundscapes also carry cultural memory. Some sounds disappear as technologies and ways of life change — the clatter of typewriters, the ring of old telephones, the cries of traditional street traders — and with them, aspects of a community’s identity. Projects in several cities have set out to record and archive such sounds before they vanish, and sound maps allow people to explore the acoustic heritage of places online.
+
+The COVID-19 lockdowns of 2020 offered a remarkable glimpse of altered urban soundscapes. With traffic sharply reduced, many city dwellers reported noticing birdsong as if for the first time. Researchers studying sparrows in San Francisco found that the birds sang more softly during the lockdown, as they no longer needed to compete with traffic noise.
+
+Learning to listen to our cities, Schafer believed, is the first step towards shaping them more thoughtfully. What we hear, after all, is part of where we live.
+? What did Schafer call a place’s acoustic character? => Its noise level | *Its soundscape | Its music | Its keynote
+? What are “soundmarks”? => Loud alarms | *Sounds unique to a place and valued by its community | Background traffic noise | Recorded music
+? What did Schafer mean by a “lo-fi” soundscape? => A quiet countryside | *One so crowded with noise that individual sounds can’t be distinguished | Poor-quality recordings | Music played quietly
+? How does soundscape studies differ from noise reduction? => It ignores noise | *It emphasises how people perceive and evaluate sounds in context | It focuses only on decibels | It bans traffic
+? Why have some cities introduced water features? => For drinking water | *To mask traffic noise with more pleasant sounds | To cool the air only | For tourists
+? What happened to sparrows in San Francisco during lockdown? => They stopped singing | *They sang more softly | They sang louder | They left the city
+? What did Schafer believe about listening? => It is unimportant | *It is the first step towards shaping cities more thoughtfully | Only musicians should listen | Cities should be silent
+
+@reading C-the-value-of-boredom-in-childhood | The case for unstructured play
+A generation ago, children in many Western countries spent much of their free time outdoors, unsupervised, inventing games with whoever happened to be around. Today, their counterparts are more likely to spend leisure hours in organised activities — music lessons, sports clubs, tutoring — or in front of screens. Surveys in several countries suggest that the distance children are permitted to roam independently from home has shrunk dramatically over a few decades, and that time spent in free, unstructured play has declined substantially.
+
+The reasons are numerous. Parents worry about traffic, strangers and accidents, even though, in many places, the statistical risks to children have not increased and in some cases have fallen. Competitive pressures in education encourage parents to fill children’s time with enriching activities that might confer an advantage. Urban design has prioritised cars over play spaces. And digital entertainment offers an always-available alternative to boredom.
+
+Developmental psychologists have become increasingly concerned about what may be lost. The psychologist Peter Gray, a prominent advocate of free play, argues that it is through self-directed play that children learn to solve problems, negotiate rules, manage conflicts and regulate their emotions. In organised activities, adults set the rules, resolve disputes and decide what counts as success. In free play, children must do these things for themselves. Gray has suggested that the decline of free play may be connected to rising levels of anxiety and depression among young people, although establishing a causal link is difficult.
+
+Risky play — climbing trees, exploring, playing rough-and-tumble games — has attracted particular attention. Researchers in Norway, notably Ellen Sandseter, have proposed that such play allows children to experience fear in manageable doses, helping them develop confidence and coping skills. Overprotection, by contrast, may deprive children of the opportunity to learn how to assess and handle risk. Some playground designers have responded by introducing “adventure playgrounds” with loose materials, such as planks, tyres and ropes, which children can rearrange as they wish.
+
+Boredom, too, may have a role. Some researchers argue that when children are not constantly entertained, they are pushed to generate their own ideas and activities, fostering creativity and self-reliance.
+
+None of this suggests that organised activities are harmful; they offer valuable skills, friendships and experiences. Nor does it imply that children should be left without supervision in genuinely dangerous circumstances. The argument is about balance. Several initiatives have sought to restore it: “play streets”, in which roads are temporarily closed to traffic so children can play outside, and campaigns encouraging parents to let children walk to school or play outdoors independently.
+
+Perhaps the most valuable gift adults can give children is not another scheduled activity, but time — unstructured, unsupervised and, occasionally, boring.
+? What change in children’s free time is described? => More outdoor unsupervised play | *Less unstructured play and more organised activities or screens | More time with grandparents | Longer school days
+? What do surveys suggest about children’s independent roaming? => It has increased | *The permitted distance has shrunk dramatically | It is unchanged | It is illegal
+? What does the text say about statistical risks to children? => They have increased sharply | *In many places they have not increased and some have fallen | They are unknown | They are higher outdoors
+? What does Peter Gray argue children learn through free play? => Academic subjects | *Problem-solving, negotiating rules and regulating emotions | Obedience | Sports skills
+? What did Ellen Sandseter propose about risky play? => It should be banned | *It lets children experience fear in manageable doses, building confidence | It causes anxiety | It is only for older children
+? What are “adventure playgrounds”? => Theme parks | *Playgrounds with loose materials children can rearrange | Indoor gyms | Digital games
+? What is the main argument of the text? => Organised activities are harmful | *Children need a better balance, including unstructured time | Children should never be supervised | Screens are educational

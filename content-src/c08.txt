@@ -1,0 +1,445 @@
+@unit C 53
+@summary Choose relative pronouns (who, which, that, whom, zero) in defining and non-defining clauses, and know when they can be omitted.
+## Defining and non-defining clauses
+Defining clauses identify which person or thing we mean; they have no commas, and we can use who, which or that. Non-defining clauses add extra information; they have commas, and we use who, whom or which, never that.
+T: Defining | Non-defining
+T: The woman who/that lives next door is a vet. | My sister, who lives in Oslo, is a vet.
+T: The car which/that I bought is red. | My car, which I bought last year, is red.
+E: That is preferred after all, everything, nothing, something, only, and superlatives: It’s the best film that I’ve ever seen.
+E: In non-defining clauses, which can refer to the whole previous clause: He was late again, which annoyed everyone.
+## Leaving out the pronoun
+In defining clauses, we can omit the pronoun when it is the object of the clause. We cannot omit it when it is the subject, or in non-defining clauses.
+T: Object (can omit) | Subject (cannot omit)
+T: The book (that) I read was long. | The book that won the prize was long.
+T: The man (who) we met was kind. | The man who met us was kind.
+E: Not: My father, I love very much, is ill. (non-defining — pronoun needed: whom / who)
+E: Whom is formal and used as an object: the people with whom she works. In informal English: the people (who) she works with.
+
+### gap: Complete with who, whom, which, that or – (no pronoun needed: type – or 0).
+The man ___ fixed my car was very honest. => who | that
+The book ___ you lent me is excellent. => – | - | 0 | x | which | that
+My grandmother, ___ is 95, still lives alone. => who
+The people with ___ I work are very friendly. => whom
+He failed the exam, ___ surprised everyone. => which
+Everything ___ she said was true. => – | - | 0 | x | that
+This is the hotel ___ was recommended to us. => which | that
+Mr Jones, ___ I met at the conference, is a lawyer. => whom | who
+It’s the best meal ___ I’ve ever had. => – | - | 0 | x | that
+The bus ___ goes to the airport leaves from here. => which | that
+
+### choice: Choose the correct option.
+My brother, ___ lives in Canada, is visiting next week. => that | *who | which | –
+The film ___ we watched was terrible. => what | *we watched | who | whom
+The house, ___ was built in 1900, is for sale. => that | *which | who | what
+She’s the person ___ I trust most. => which | *– | whose | what
+The company ___ he works for is in Paris. => who | *that | what | whom
+He lost his job, ___ was a shock to everyone. => that | *which | what | who
+
+### correct: Correct the mistake in each sentence.
+My mother, that is a teacher, loves books. => My mother, who is a teacher, loves books.
+The man lives next door is a doctor. => The man who lives next door is a doctor. | The man that lives next door is a doctor.
+She didn’t call me, what made me angry. => She didn’t call me, which made me angry.
+The people with who I live are students. => The people with whom I live are students. | The people I live with are students.
+Paris, I visited last year, is beautiful. => Paris, which I visited last year, is beautiful.
+
+### transform: Join the sentences using a relative clause.
+The woman is my aunt. You saw her at the shop. => The woman you saw at the shop is my aunt. | The woman who you saw at the shop is my aunt.
+My car broke down. It is only two years old. (non-defining) => My car, which is only two years old, broke down.
+The train was cancelled. This meant we had to take a taxi. => The train was cancelled, which meant we had to take a taxi.
+I spoke to a man. He was very helpful. => The man I spoke to was very helpful. | I spoke to a man who was very helpful.
+
+### order: Put the words in the correct order.
+The / film / we / saw / was great.
+My / boss, / who / is / French, / speaks five languages.
+He / arrived / late, / which / annoyed me.
+It’s / the / only / thing / that matters.
+
+### match: Match the sentence halves.
+The people who live upstairs => are very noisy.
+My father, who is a pilot, => travels all over the world.
+She passed all her exams, => which was a great achievement.
+The keys I lost => were in my coat pocket.
+The person to whom this letter is addressed => has moved away.
+
+@unit C 54
+@summary Use other relative words: whose (also for things), when, where, why, whereby, wherein and what in relative clauses.
+## Whose
+Whose shows possession and can refer to people, animals, things, organisations and places. With things, of which is a formal alternative.
+E: The writer whose novel won the prize is only 25.
+E: It’s a city whose history goes back 2,000 years.
+E: a house whose roof needs repairing / a house the roof of which needs repairing (formal)
+## When, where, why
+When refers to times, where to places and why to reasons (usually after the reason). They can be replaced by preposition + which, and when and why can often be omitted or replaced by that.
+T: Relative adverb | Alternative
+T: the day when we met | the day (that) we met / the day on which we met
+T: the town where I grew up | the town in which I grew up / the town (that) I grew up in
+T: the reason why he left | the reason (that) he left
+## Whereby, wherein, what
+Whereby (= by which) is formal and used in legal and official contexts. Wherein (= in which) is very formal. What = the thing(s) that; it is not used after a noun.
+E: a system whereby employees can share profits
+E: What I need is a holiday. (not The thing what I need)
+E: I don’t understand what you mean.
+
+### gap: Complete with whose, when, where, why, whereby or what.
+That’s the house ___ I was born. => where
+Do you remember the year ___ we went to Greece? => when | that
+I met a woman ___ son is a famous singer. => whose
+I don’t understand ___ he wants. => what
+The reason ___ I’m calling is to invite you. => why | that
+It’s a company ___ products are sold worldwide. => whose
+There’s a new scheme ___ customers can pay in instalments. => whereby
+___ surprised me most was his calm reaction. => What
+Summer is the time ___ most people take holidays. => when
+This is the café ___ we first met. => where
+
+### choice: Choose the correct option.
+He’s the man ___ car was stolen. => who | *whose | which | that
+This is the shop ___ I bought my jacket. => which | *where | when | whose
+Tell me ___ you need. => that | *what | which | whose
+I’ll never forget the moment ___ I saw her. => where | *when | whose | what
+They introduced a system ___ workers could choose their hours. => whose | *whereby | when | what
+The building, ___ roof was damaged, will be repaired. => which | *whose | where | that its
+
+### correct: Correct the mistake in each sentence.
+That’s the man who his wife is a judge. => That’s the man whose wife is a judge.
+The thing what I like most is the music. => The thing that I like most is the music. | What I like most is the music.
+This is the village which I grew up. => This is the village where I grew up. | This is the village which I grew up in. | This is the village in which I grew up.
+I can’t remember the day where we met. => I can’t remember the day when we met. | I can’t remember the day we met.
+The reason because he left is unclear. => The reason why he left is unclear. | The reason he left is unclear.
+
+### transform: Join the sentences using whose, where or when.
+I know a girl. Her father is a famous chef. => I know a girl whose father is a famous chef.
+This is the room. We hold our meetings here. => This is the room where we hold our meetings.
+2010 was the year. I started my business then. => 2010 was the year when I started my business. | 2010 was the year I started my business.
+The country has a long history. Its capital is very old. => The country, whose capital is very old, has a long history.
+
+### order: Put the words in the correct order.
+What / I / need / is / some rest.
+That’s / the / girl / whose / dog bit me.
+This / is / where / I / work.
+I / remember / the / day / we met.
+
+### match: Match the sentence halves.
+A library is a place => where you can borrow books.
+An orphan is a child => whose parents have died.
+Midnight is the time => when the clock strikes twelve.
+I can’t understand => what she sees in him.
+They have an agreement => whereby they share the costs.
+
+@unit C 55
+@summary Place prepositions in relative clauses: formal (to whom, in which) and informal (who… to, which… in) styles, and phrasal verbs.
+## Formal and informal styles
+In formal English, a preposition comes before whom or which. In informal English, it comes at the end of the clause, and the pronoun is often left out. We cannot use that or who directly after a preposition.
+T: Formal | Informal
+T: the man to whom I spoke | the man (who) I spoke to
+T: the house in which they live | the house (that) they live in
+T: the job for which she applied | the job (that) she applied for
+E: Not: the man to who I spoke / the house in that they live
+E: Some prepositions are not usually moved to the end because they belong to the noun phrase: during which, beyond which, outside which.
+## Phrasal verbs and quantifiers
+With phrasal verbs, the particle stays with the verb. With quantity expressions, we use of whom / of which in non-defining clauses.
+E: The problem (that) we came across was serious. (not across which we came)
+E: She has three brothers, two of whom live abroad.
+E: I bought ten apples, half of which were rotten.
+E: We visited several museums, the best of which was the Prado.
+
+### gap: Complete the relative clauses with the missing word(s).
+The man to ___ I was introduced is a famous writer. => whom
+The flat ___ which they live is very small. => in
+Is this the book you were looking ___? => for
+She has two sisters, both of ___ are teachers. => whom
+The company for ___ he works is based in Berlin. => which
+The friend I went on holiday ___ is very funny. => with
+I bought six eggs, three of ___ were broken. => which
+The topic ___ which we talked was politics. => about
+He’s the person I can rely ___. => on
+The meeting, during ___ nothing was decided, lasted three hours. => which
+
+### choice: Choose the correct option.
+The woman ___ I spoke was very helpful. => to who | *to whom | to that | whom to
+The town ___ she grew up is in Wales. => in that | *in which | in who | which in it
+The people I work ___ are friendly. => – | *with | with them | with whom
+She has five cousins, ___ live in Spain. => most of them | *most of whom | most of who | most whom
+The chair ___ was broken. => which on I sat | *I sat on | on that I sat | I sat on it
+This is the problem ___. => which we came across it | *that we came across | across which we came | we came across it
+
+### correct: Correct the mistake in each sentence.
+The person to who I sent the email didn’t reply. => The person to whom I sent the email didn’t reply. | The person I sent the email to didn’t reply.
+The hotel in that we stayed was lovely. => The hotel in which we stayed was lovely. | The hotel we stayed in was lovely.
+This is the house which I was born in it. => This is the house which I was born in. | This is the house I was born in.
+I have two brothers, both of them are older than me. => I have two brothers, both of whom are older than me.
+The music which we listened was great. => The music which we listened to was great. | The music we listened to was great.
+
+### transform: Rewrite in a formal style with preposition + whom/which.
+The man I was talking to is my boss. => The man to whom I was talking is my boss.
+The house we lived in has been sold. => The house in which we lived has been sold.
+The course I applied for is full. => The course for which I applied is full.
+The people she works with are very kind. => The people with whom she works are very kind.
+
+### order: Put the words in the correct order.
+The / man / to / whom / I spoke / was rude.
+This / is / the / bed / I slept in.
+He / has / ten / books, / most / of which / are novels.
+The / city / in / which / she lives / is huge.
+
+### match: Match the sentence halves.
+The issue to which I am referring => is the cost of housing.
+The firm I used to work for => went bankrupt.
+We interviewed twenty candidates, => none of whom was suitable.
+The town where I grew up => has changed a lot.
+The problem we ran into => was the lack of money.
+
+@unit C 56
+@summary Add information to noun phrases with apposition: a noun phrase next to another that describes it (Paris, the capital of France).
+## Apposition
+Apposition means placing a noun phrase next to another noun phrase that refers to the same person or thing. The second phrase gives extra information, like a non-defining relative clause without who/which + be.
+E: Marie Curie, the Polish-French scientist, won two Nobel Prizes. (= who was the Polish-French scientist)
+E: Our neighbour, a retired doctor, gave us some advice.
+E: The capital of Norway, Oslo, is surrounded by forests.
+E: In news reports, the appositive often comes first, without the: Award-winning novelist Jane Smith has died. / Former Prime Minister Tom Brown…
+## Restrictive and non-restrictive apposition
+Non-restrictive apposition uses commas (or dashes, colons, brackets). Restrictive apposition (no commas) identifies which one we mean.
+T: Non-restrictive (extra info) | Restrictive (identifies)
+T: My brother, Tom, lives in Leeds. (I have one brother.) | My brother Tom lives in Leeds. (I have more than one brother.)
+T: The poet, Keats, died young. | The poet Keats died young.
+E: We can introduce apposition with namely, that is (to say), in other words, such as, including: Two players, namely Silva and Ruiz, were injured.
+E: Dashes and colons give emphasis: There is one thing he loves — money.
+
+### gap: Complete with a suitable noun phrase in apposition (the, a or no article as needed).
+Mount Everest, ___ highest mountain in the world, is in Nepal. => the
+My best friend, ___ talented musician, plays in a band. => a
+Lisbon, ___ capital of Portugal, is a beautiful city. => the
+___ award-winning actor Ben Fox has announced his retirement. (news style, no article) => – | - | 0 | x
+Two countries, ___ Spain and Portugal, share the Iberian Peninsula. => namely
+Our teacher, ___ former professional footballer, is very fit. => a
+She has one passion in life: ___. (music) => music
+Charles Dickens, ___ author of “Oliver Twist”, was born in 1812. => the
+My cousin ___ lives in Rome. (I have several cousins; it’s Maria) => Maria
+The meeting will be held on Monday, ___ 3 May. => – | - | 0 | x | on
+
+### choice: Choose the correct option.
+Sydney, ___ largest city in Australia, is not the capital. => a | *the | – | one
+Tim Cook, ___ CEO of Apple, gave a speech. => a | *the | – | an
+My uncle, ___ engineer, helped me fix it. => the | *an | – | a
+___ famous chef Anna Rossi has opened a new restaurant. => A | *– | An | One
+Three students — ___ Ali, Ben and Clara — won prizes. => that | *namely | such | as
+My sister ___ is the oldest. (I have three sisters; Kate) => , Kate, | *Kate | the Kate | Kate is
+
+### correct: Correct the mistake in each sentence.
+Shakespeare, a author of Hamlet, was born in Stratford. => Shakespeare, the author of Hamlet, was born in Stratford.
+Rome capital of Italy is very old. => Rome, the capital of Italy, is very old.
+My only brother Paul is a nurse. (I have one brother) => My only brother, Paul, is a nurse.
+The scientist, who a Nobel winner, gave a lecture. => The scientist, a Nobel winner, gave a lecture.
+She plays two instruments, namely, the piano and violin are her favourites. => She plays two instruments, namely the piano and the violin.
+
+### transform: Rewrite using apposition instead of a relative clause.
+Our neighbour, who is a retired pilot, has a small plane. => Our neighbour, a retired pilot, has a small plane.
+Venice, which is a city built on water, attracts millions of tourists. => Venice, a city built on water, attracts millions of tourists.
+Mr Brown, who is the head teacher, made a speech. => Mr Brown, the head teacher, made a speech.
+Lake Baikal, which is the deepest lake in the world, is in Russia. => Lake Baikal, the deepest lake in the world, is in Russia.
+
+### order: Put the words in the correct order.
+Madrid, / the / capital / of Spain, / is lively.
+My / friend, / a / doctor, / helped me.
+Famous / singer / Lola / Diaz / has died.
+There’s / one / thing / I hate: / lies.
+
+### match: Match the sentence halves.
+Neil Armstrong, => the first man on the Moon, was born in Ohio.
+Our new manager, => a woman with twenty years’ experience, starts on Monday.
+The Amazon, => the largest rainforest on Earth, is under threat.
+Two members, => namely Kim and Raj, voted against.
+There’s only one thing I want => — a good night’s sleep.
+
+@unit C 57
+@summary Add information after nouns with prepositional phrases (a man with a beard) and to-infinitives (the first person to arrive, a place to stay).
+## Prepositional phrases after nouns
+A prepositional phrase after a noun can replace a relative clause and gives information about the noun. Common prepositions are with, in, on, of, from, about, near, without.
+E: The girl with long hair is my sister. (= who has long hair)
+E: The house on the corner is for sale. (= which is on the corner)
+E: A book about the war won the prize.
+E: People from all over the world came.
+E: Children without parents need special care.
+## To-infinitive after nouns
+A to-infinitive clause can follow a noun. It is common after first, second, last, next, only, and superlatives, and after nouns to express purpose or what can/should be done.
+T: Use | Example
+T: after first / last / only | She was the first woman to fly solo across the Atlantic.
+T: purpose / possibility | We need somewhere to stay. / Is there anything to eat?
+T: passive meaning | There are lots of things to be done.
+T: with for + subject | It’s time for us to leave.
+E: The last person to leave must turn off the lights. (= the last person who leaves)
+E: Nouns like attempt, decision, desire, plan, refusal, wish take a to-infinitive: their decision to sell the house.
+
+### gap: Complete with a suitable preposition or to-infinitive.
+The man ___ the red hat is my uncle. => in | with | wearing
+She was the first person ___ (arrive). => to arrive
+I need something ___ (read) on the train. => to read
+The house ___ the end of the street is empty. => at
+Neil Armstrong was the first man ___ (walk) on the Moon. => to walk
+Is there anywhere ___ (park) near here? => to park
+A woman ___ a dog came into the café. => with
+It’s time ___ us to go home. => for
+He was the only one ___ (offer) to help. => to offer
+I read an article ___ climate change. => about | on
+
+### choice: Choose the correct option.
+She was the youngest athlete ___ a gold medal. => who winning | *to win | winning that | for win
+We’re looking for a place ___ the night. => staying | *to stay | for stay | stay
+The boy ___ glasses is very clever. => in | *with | of | on
+Their decision ___ the factory shocked everyone. => of closing | *to close | closing | for close
+I have a lot of work ___. => doing | *to do | for doing | done
+The last person ___ the room must lock the door. => leaves | *to leave | leaving it | left
+
+### correct: Correct the mistake in each sentence.
+She was the first woman who to climb the mountain. => She was the first woman to climb the mountain.
+I need something for read. => I need something to read.
+The man has a beard is my teacher. => The man with a beard is my teacher.
+It’s time to we go. => It’s time for us to go. | It’s time to go.
+Their refusal of paying the bill caused problems. => Their refusal to pay the bill caused problems.
+
+### transform: Rewrite using a prepositional phrase or to-infinitive.
+The woman who is wearing a green coat is a doctor. => The woman in the green coat is a doctor. | The woman in a green coat is a doctor.
+He was the last person who left the office. => He was the last person to leave the office.
+We need a place where we can sleep. => We need a place to sleep. | We need somewhere to sleep.
+The house that has the blue door is ours. => The house with the blue door is ours.
+
+### order: Put the words in the correct order.
+He / was / the / first / to leave.
+Is / there / anything / to / eat?
+The / girl / with / red / hair / is Irish.
+It’s / time / for / us / to go.
+
+### match: Match the sentence halves.
+She was the first woman => to become prime minister.
+We need someone => to look after the children.
+The building on the hill => used to be a castle.
+He made an attempt => to climb the wall.
+There’s nothing => to worry about.
+
+@unit C 58
+@summary Use participle clauses with an adverbial meaning (time, reason, result, condition): Walking home, I met Tom. / Not knowing what to do, she called me.
+## -ing clauses as adverbials
+An -ing (present participle) clause can replace an adverbial clause of time, reason or result. The subject of the participle clause must normally be the same as the subject of the main clause.
+T: Full clause | Participle clause
+T: While I was walking home, I met Tom. | Walking home, I met Tom.
+T: Because she didn’t know what to do, she called me. | Not knowing what to do, she called me.
+T: He fell, and broke his arm. | He fell, breaking his arm. (result)
+E: Conjunctions can be kept for clarity: After finishing work, she went home. / While waiting, I read a book.
+E: Being + adjective/noun gives a reason: Being a doctor, she knew what to do.
+## Avoiding dangling participles
+If the subject of the participle is not the same as the main subject, the sentence is wrong or unintentionally funny.
+E: Wrong: Walking down the street, a car hit me. (The car wasn’t walking.)
+E: Right: Walking down the street, I was hit by a car.
+E: Some fixed expressions are exceptions: Generally speaking, considering…, judging by…, assuming…: Judging by his accent, he’s Scottish.
+
+### gap: Complete with the -ing form of the verb in brackets (add not if needed).
+___ (feel) tired, I went to bed early. => Feeling
+___ (not / have) a car, we took the bus. => Not having
+She ran out of the room, ___ (slam) the door behind her. => slamming
+___ (look) out of the window, I saw a strange light. => Looking
+After ___ (finish) the report, he went home. => finishing
+___ (be) a vegetarian, she didn’t eat the steak. => Being
+While ___ (wait) for the bus, I read the newspaper. => waiting
+___ (know) the area well, he offered to guide us. => Knowing
+___ (judge) by the clouds, it will rain soon. => Judging
+He fell off his bike, ___ (break) his wrist. => breaking
+
+### choice: Choose the correct sentence.
+Which sentence is correct? => Walking to school, it started to rain on me. | *Walking to school, I got caught in the rain. | Walking to school, the rain started. | Walking to school, rain fell on me.
+Which sentence is correct? => Not wanting to be late, a taxi was taken. | *Not wanting to be late, we took a taxi. | Not wanting to be late, the taxi came. | We not wanting to be late took a taxi.
+Which sentence is correct? => Being cold, the heating was turned on. | *Being cold, I turned on the heating. | Being cold, it turned on the heating. | Cold being, I turned on the heating.
+Which sentence is correct? => Opening the door, a cat ran in. | *Opening the door, I saw a cat run in. | Opening the door, the cat ran in. | Opened the door, a cat ran in.
+Which sentence is correct? => Having no money, the trip was cancelled. | *Having no money, we cancelled the trip. | Having no money, it was cancelled. | No having money, we cancelled the trip.
+Which sentence is correct? => Before leave, check the windows. | *Before leaving, check the windows. | Before to leave, check the windows. | Before left, check the windows.
+
+### correct: Correct the mistake in each sentence.
+Driving home, a deer jumped in front of my car. => Driving home, I saw a deer jump in front of my car. | While I was driving home, a deer jumped in front of my car.
+Not know the answer, she stayed silent. => Not knowing the answer, she stayed silent.
+After finish dinner, we watched a film. => After finishing dinner, we watched a film.
+Knowing not what to say, he left. => Not knowing what to say, he left.
+Being sunny, we went to the beach. => It being sunny, we went to the beach. | As it was sunny, we went to the beach.
+
+### transform: Rewrite using a participle clause.
+As I didn’t want to wake anyone, I crept upstairs. => Not wanting to wake anyone, I crept upstairs.
+While she was cooking, she cut her finger. => While cooking, she cut her finger. | Cooking, she cut her finger.
+Because he is a lawyer, he understands contracts. => Being a lawyer, he understands contracts.
+The storm hit the coast and destroyed many houses. => The storm hit the coast, destroying many houses.
+
+### order: Put the words in the correct order.
+Not / knowing / the way, / we / got lost.
+Hearing / the / news, / she / burst into tears.
+After / finishing / work, / he / went running.
+She / left, / closing / the door / quietly.
+
+### match: Match the sentence halves.
+Feeling hungry, => I made myself a sandwich.
+Not having a key, => he had to wait outside.
+Judging by her smile, => she must have passed.
+The earthquake struck at night, => killing hundreds of people.
+While travelling in Asia, => she learned to cook Thai food.
+
+@unit C 59
+@summary Use perfect participle clauses (having done), passive participle clauses (built in 1900, having been told) and participles with their own subject.
+## Perfect participle: having + past participle
+Having + past participle shows that one action was completed before another. It emphasises sequence or gives a reason based on a previous action.
+E: Having finished her homework, she went out. (= after she had finished)
+E: Having lived in Spain for years, he speaks fluent Spanish.
+E: Not having seen the film, I couldn’t comment.
+E: When the order is obvious, the simple -ing form is often enough: Opening the letter, she started to read.
+## Passive participle clauses
+A past participle (-ed) clause has a passive meaning. Having been + past participle is the perfect passive form.
+T: Full clause | Participle clause
+T: Because it was written in a hurry, the letter had mistakes. | Written in a hurry, the letter had mistakes.
+T: If it is stored correctly, the wine will last for years. | Stored correctly, the wine will last for years.
+T: After he had been warned twice, he was fired. | Having been warned twice, he was fired.
+## Participle with its own subject
+In formal or literary English, a participle clause can have its own subject (an absolute clause). With often introduces this structure in informal style.
+E: The weather being fine, we went for a walk.
+E: All things considered, it was a successful trip.
+E: With prices rising, many families are struggling.
+
+### gap: Complete with having + past participle, a past participle, or having been + past participle.
+___ (finish) the report, she sent it to her boss. => Having finished
+___ (build) in 1650, the church is the oldest in town. => Built
+___ (warn) about the danger, we decided not to go. => Having been warned
+___ (not / receive) a reply, I phoned again. => Not having received
+___ (store) in a cool place, this cheese keeps for weeks. => Stored
+___ (lose) all his money, he had to borrow from friends. => Having lost
+___ (invite) to the party, I felt I had to go. => Having been invited | Invited
+___ (write) by a teenager, the novel became a bestseller. => Written
+The work ___ (do), we went home. => done | having been done
+___ (spend) ten years abroad, she found it hard to settle back home. => Having spent
+
+### choice: Choose the correct option.
+___ the film before, I knew the ending. => Seeing | *Having seen | Seen | Having been seen
+___ by the news, she sat down. => Shocking | *Shocked | Having shocked | Shock
+___ twice, the man was finally arrested. => Having warned | *Having been warned | Warning | Being warning
+___ in the 19th century, the bridge needs repairs. => Building | *Built | Having built | Being built
+___ my keys, I couldn’t get in. => Lost | *Having lost | Having been lost | Losing been
+With prices ___, people are buying less. => rise | *rising | risen | to rise
+
+### correct: Correct the mistake in each sentence.
+Having finish the exam, he left the room. => Having finished the exam, he left the room.
+Writing in 1850, the book is still popular. => Written in 1850, the book is still popular.
+Having told about the delay, we waited patiently. (we received the information) => Having been told about the delay, we waited patiently.
+Not having see the email, I missed the meeting. => Not having seen the email, I missed the meeting.
+Having been lived abroad, she speaks three languages. => Having lived abroad, she speaks three languages.
+
+### transform: Rewrite using a participle clause.
+After he had cleaned the house, he relaxed. => Having cleaned the house, he relaxed.
+The painting was damaged in the fire, so it was sent for restoration. => Damaged in the fire, the painting was sent for restoration.
+After she had been promoted, she moved to London. => Having been promoted, she moved to London.
+Because I hadn’t read the book, I didn’t understand the film. => Not having read the book, I didn’t understand the film.
+
+### order: Put the words in the correct order.
+Having / eaten, / we / went / for a walk.
+Built / in / 1900, / the house / is very old.
+Having / been / told / the truth, / she cried.
+With / the / children / asleep, / we relaxed.
+
+### match: Match the sentence halves.
+Having lived in Paris for years, => she knew the city well.
+Made from recycled plastic, => the bags are very strong.
+Having been rejected three times, => he finally got the job.
+All things considered, => the trip was a success.
+With the deadline approaching, => everyone worked late.

@@ -1,0 +1,238 @@
+@file A/r04
+
+@reading A-a-new-job | A new job | Un nouveau travail
+Last Monday was Hannah’s first day at her new job. She is a receptionist at a hotel in the city centre. She was very nervous in the morning and she didn’t eat breakfast.
+
+She arrived at the hotel at quarter to eight. The manager, Mr Silva, showed her the reception desk, the computer and the telephone. He also introduced her to the other staff: two cleaners, a cook and another receptionist called Ben.
+
+Hannah’s job is to welcome the guests, give them their keys and answer their questions. In the first hour, a family from Canada arrived. They asked about restaurants and museums, and Hannah helped them.
+
+At lunchtime, Ben took her to a sandwich shop near the hotel. In the afternoon, it was quieter.
+
+At the end of the day, Mr Silva said, “Well done, Hannah!” She went home tired but very proud.
+= receptionist => réceptionniste
+= nervous => nerveux, anxieux
+= manager => directeur, gérant
+= staff => personnel
+= to welcome => accueillir
+= guest => client (d’hôtel)
+= proud => fier
+? What is Hannah’s new job? => A cook | *A receptionist | A cleaner
+? Why didn’t she eat breakfast? => She was late | *She was nervous | She wasn’t hungry
+? Who is Ben? => The manager | *Another receptionist | A guest
+? Where were the first guests from? => Australia | *Canada | Spain
+? What did Mr Silva say at the end of the day? => See you tomorrow | *Well done | You’re late
+
+@reading A-a-rainy-sunday | A rainy Sunday | Un dimanche pluvieux
+On Sunday it rained all day, so Kenji and his little sister Aiko stayed at home. At first, they were bored. There was nothing good on TV and they couldn’t go to the park.
+
+Then their mother had an idea. “Let’s make a cake!” she said. They made a chocolate cake together. Aiko broke the eggs and Kenji mixed the flour and the sugar. The kitchen was very messy, but the cake smelled wonderful.
+
+While the cake was in the oven, they played a board game. Kenji won twice and Aiko won once.
+
+In the afternoon, they built a tent in the living room with chairs and blankets. They took their torches and read stories inside the tent.
+
+In the evening, their father came home and they all ate the cake. It was the best rainy Sunday ever!
+= to rain => pleuvoir
+= bored => qui s’ennuie
+= flour => farine
+= oven => four
+= board game => jeu de société
+= blanket => couverture
+= torch => lampe de poche
+? Why did the children stay at home? => They were ill | *It rained | It was cold
+? What did they make with their mother? => Biscuits | *A chocolate cake | Pizza
+? Who broke the eggs? => Kenji | *Aiko | Their mother
+? How many times did Kenji win the board game? => Once | *Twice | Three times
+? What did they build in the living room? => A castle | *A tent | A boat
+
+@reading A-the-bike-ride | The bike ride | La balade à vélo
+On Saturday, Ella and her dad went for a long bike ride in the countryside. They started early in the morning when it was still cool.
+
+They cycled along a quiet road next to a river. There were fields of yellow flowers and they saw some horses and a family of ducks. After ten kilometres, they stopped at a small village and had a drink at a café.
+
+On the way back, they had a problem. Ella’s back tyre was flat! Luckily, her dad had a pump and a repair kit in his bag. It took twenty minutes to repair the tyre.
+
+Then they cycled up a big hill. It was very hard and Ella wanted to stop, but she didn’t. At the top, the view was beautiful.
+
+They got home at two o’clock. In total, they cycled twenty-five kilometres. Ella was very proud of herself.
+= bike ride => balade à vélo
+= cool => frais
+= to cycle => faire du vélo
+= tyre => pneu
+= flat (tyre) => crevé, à plat
+= pump => pompe
+= hill => colline
+? When did they start the ride? => At lunchtime | *Early in the morning | In the evening
+? What animals did they see? => Cows and sheep | *Horses and ducks | Dogs and cats
+? What was the problem? => Ella fell off | *A tyre was flat | They got lost
+? How long did the repair take? => Ten minutes | *Twenty minutes | An hour
+? How far did they cycle in total? => Ten kilometres | *Twenty-five kilometres | Fifty kilometres
+
+@reading A-a-letter-to-a-pen-friend | A letter to a pen friend | Une lettre à un correspondant
+Hi Ben,
+
+Thank you for your letter! I loved the photos of your dog. My name is Inés and I’m from Seville, in the south of Spain. I’m thirteen years old.
+
+I have one brother and two sisters. My brother, Javier, is the oldest — he’s eighteen. My sisters are twins! They are nine. Our house is always very noisy.
+
+At school, I study English, French, maths, science, history and PE. My favourite subject is English, of course! I want to be a translator one day.
+
+In my free time, I dance flamenco. I have lessons twice a week. I also like taking photos and going to the cinema with my friends.
+
+What about you? What do you do at the weekend? What’s your town like? Please write soon and tell me about your family.
+
+Best wishes,
+Inés
+= pen friend => correspondant(e)
+= twins => jumeaux / jumelles
+= noisy => bruyant
+= PE (physical education) => EPS, sport
+= translator => traducteur / traductrice
+= free time => temps libre
+= best wishes => amitiés
+? Where is Inés from? => Madrid | *Seville | Barcelona
+? How old are her sisters? => Eighteen | *Nine | Thirteen
+? What does she want to be? => A dancer | *A translator | A photographer
+? How often does she have flamenco lessons? => Once a week | *Twice a week | Every day
+? What does Inés ask Ben about? => His dog | *His weekend and his town | His school
+
+@reading A-shopping-for-clothes | Shopping for clothes | Acheter des vêtements
+Nina needed a new jacket for the winter, so on Saturday she went to the shopping centre with her friend Lea.
+
+In the first shop, Nina tried on a black jacket. It was nice, but it was too small. The shop assistant didn’t have a bigger size. In the second shop, the jackets were very expensive — two hundred euros!
+
+They had lunch in a café and then went to a third shop. There, Nina found a beautiful red jacket. It was warm, it had big pockets and it was only sixty euros. She tried it on and it was perfect.
+
+“Can I pay by card?” she asked. “Of course,” said the shop assistant.
+
+Lea bought a pair of jeans and a scarf. Then they took the bus home. Nina wore her new jacket on the bus because it was cold outside.
+= shopping centre => centre commercial
+= to try on => essayer (un vêtement)
+= shop assistant => vendeur / vendeuse
+= size => taille
+= pocket => poche
+= to pay by card => payer par carte
+= scarf => écharpe
+? Why didn’t Nina buy the black jacket? => It was expensive | *It was too small | She didn’t like the colour
+? How much were the jackets in the second shop? => Sixty euros | *Two hundred euros | One hundred euros
+? What colour was the jacket she bought? => Black | *Red | Blue
+? How did she pay? => In cash | *By card | Lea paid
+? What did Lea buy? => A jacket | *Jeans and a scarf | Shoes
+
+@reading A-my-grandparents-farm | My grandparents’ farm | La ferme de mes grands-parents
+Every summer, I spend two weeks at my grandparents’ farm in the mountains. It’s very different from my life in the city.
+
+My grandparents get up at five o’clock every morning. My grandfather milks the cows and my grandmother feeds the chickens. I help them, but I get up a bit later, at seven!
+
+There’s no internet at the farm, and at first I didn’t like that. But now I love it. I read books, play cards with my grandfather and go for long walks in the forest. Sometimes we pick wild berries and my grandmother makes jam.
+
+In the evening, we eat dinner outside. The food is simple but delicious: vegetables from the garden, fresh eggs and homemade bread. After dinner, we look at the stars. In the city you can’t see them because of the lights.
+
+I always feel sad when it’s time to go home.
+= farm => ferme
+= to milk => traire
+= to feed => nourrir
+= to play cards => jouer aux cartes
+= wild berries => baies sauvages
+= homemade => fait maison
+= star => étoile
+? How long does the writer stay at the farm? => One week | *Two weeks | All summer
+? What does the grandmother do in the morning? => She milks the cows | *She feeds the chickens | She makes bread
+? What time does the writer get up? => At five | *At seven | At nine
+? What is missing at the farm? => Electricity | *The internet | Water
+? Why can’t you see the stars in the city? => It’s always cloudy | *Because of the lights | The buildings are tall
+
+@reading A-a-visit-to-the-zoo | A visit to the zoo | Une visite au zoo
+Last Sunday, Ryan took his two children, Lily and Sam, to the zoo. It was a sunny day and there were a lot of families there.
+
+First, they went to see the elephants. There was a baby elephant with its mother. It was only three months old. The children thought it was very cute.
+
+Then they visited the monkeys. One monkey took a man’s hat and ran away with it! Everybody laughed, except the man.
+
+At midday, they watched the penguins have their lunch. A zookeeper threw fish into the water and the penguins swam very fast to catch them.
+
+After lunch, they saw the lions, but the lions were asleep in the sun. Sam was disappointed. He wanted to hear them roar.
+
+Before they left, the children bought a toy giraffe in the gift shop.
+= zoo => zoo
+= cute => mignon
+= monkey => singe
+= to run away => s’enfuir
+= zookeeper => soigneur
+= disappointed => déçu
+= to roar => rugir
+? How old was the baby elephant? => One month | *Three months | One year
+? What did the monkey take? => A banana | *A man’s hat | A camera
+? What did the penguins eat? => Bread | *Fish | Fruit
+? Why was Sam disappointed? => The zoo was closed | *The lions were asleep | He was hungry
+? What did the children buy? => A toy elephant | *A toy giraffe | An ice cream
+
+@reading A-moving-to-a-new-country | Moving to a new country | S’installer dans un nouveau pays
+Six months ago, Ahmed moved from Egypt to Canada with his wife and their baby daughter. He got a job as an engineer in Toronto.
+
+At first, life was difficult. The weather was a big surprise. In January, the temperature was minus twenty degrees! Ahmed bought a very warm coat, a hat and gloves.
+
+The language was also a problem. Ahmed speaks English, but people in Toronto speak very fast. Sometimes he didn’t understand them. Now it’s much easier.
+
+His colleagues are very kind. They invited him to play ice hockey, but he fell over a lot! He prefers watching it on TV.
+
+His wife is learning French at evening classes. Their daughter goes to a nursery and she is already learning English words.
+
+Ahmed misses his family in Egypt, but he calls them every Sunday. He thinks they made a good decision.
+= to move => déménager
+= engineer => ingénieur
+= gloves => gants
+= colleague => collègue
+= to fall over => tomber
+= nursery => crèche
+= to miss => manquer (à quelqu’un)
+? Why did Ahmed move to Canada? => To study | *For a job | To be near his family
+? What surprised him first? => The food | *The weather | The prices
+? What was the problem with the language? => He doesn’t speak English | *People speak very fast | People speak only French
+? What happened when he played ice hockey? => He won | *He fell over a lot | He got injured
+? When does he call his family? => Every day | *Every Sunday | Once a month
+
+@reading A-the-concert | The concert | Le concert
+Last night, Zoe went to her first big concert. Her favourite singer, Luna Ray, played at the stadium in her city. Zoe went with her cousin Maya.
+
+The concert started at eight o’clock, but they arrived at six because they wanted to be near the stage. There were thousands of people. Some of them had posters and T-shirts with Luna’s face on them.
+
+When Luna came on stage, everybody screamed. She wore a long silver dress. She sang all her famous songs, and Zoe knew all the words. In the middle of the concert, Luna sang a slow song with only a guitar. The stadium was quiet and everybody held up their phones like little lights.
+
+The concert finished at eleven. Zoe’s mother picked them up by car. Zoe couldn’t sleep because she was so excited. Her ears were still ringing in the morning!
+= stadium => stade
+= stage => scène
+= to scream => crier, hurler
+= silver => argenté
+= to hold up => lever, brandir
+= to pick up => venir chercher
+= ringing => qui bourdonne
+? Who did Zoe go with? => Her mother | *Her cousin | Her best friend
+? Why did they arrive early? => The tickets said so | *They wanted to be near the stage | They had to queue for food
+? What did Luna wear? => A red dress | *A silver dress | Jeans and a T-shirt
+? What did people do during the slow song? => They danced | *They held up their phones | They left
+? How did Zoe get home? => By bus | *Her mother drove her | They walked
+
+@reading A-the-first-snow | The first snow | La première neige
+When Carlos woke up on Tuesday morning, everything was white. It was the first snow of the winter! He ran to the window. The garden, the trees and the cars were all covered in snow.
+
+On the radio, they said, “Schools are closed today because of the snow.” Carlos was very happy. He put on his warm clothes, his boots and his gloves, and went outside.
+
+His friends from the street were already there. First, they had a snowball fight. Then they made a big snowman with a carrot for a nose and two stones for eyes. Carlos gave it his old scarf.
+
+After two hours, his hands and feet were very cold. He went inside and his mother made him a hot chocolate.
+
+In the afternoon, the sun came out and the snowman started to melt. Carlos took a photo of it to remember the day.
+= snow => neige
+= covered in => recouvert de
+= boots => bottes
+= snowball fight => bataille de boules de neige
+= snowman => bonhomme de neige
+= stone => pierre
+= to melt => fondre
+? What did Carlos see when he woke up? => Rain | *Snow | Sunshine
+? Why were schools closed? => It was a holiday | *Because of the snow | The teachers were ill
+? What did they use for the snowman’s nose? => A stone | *A carrot | A stick
+? What did Carlos give the snowman? => His hat | *His old scarf | His gloves
+? Why did Carlos take a photo? => To send to his teacher | *To remember the day | For a competition

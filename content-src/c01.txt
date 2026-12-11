@@ -1,0 +1,526 @@
+@unit C 1
+@summary Go beyond the basics of present simple and continuous: state verbs used dynamically, always + continuous, and the continuous for temporary or changing situations.
+## Permanent vs temporary, general vs in progress
+The present simple describes permanent situations, habits and general truths. The present continuous describes situations in progress, temporary situations and gradual change.
+T: Present simple | Present continuous
+T: She works for a bank. (permanent) | She’s working from home this month. (temporary)
+T: Prices rise when demand grows. (general) | Prices are rising sharply. (change in progress)
+T: I live in Lyon. | I’m living with my parents until I find a flat.
+E: The climate is getting warmer every decade.
+E: More and more people are choosing to work remotely.
+## State verbs with a dynamic meaning
+Verbs that usually describe states (think, have, see, be, appear, feel, look, measure, weigh, taste) can be used in the continuous when they describe an action or a temporary behaviour.
+T: State (simple) | Action / temporary (continuous)
+T: I think it’s a good idea. (opinion) | I’m thinking about changing jobs. (mental activity)
+T: She has two cars. (possession) | She’s having lunch. (activity)
+T: He is very selfish. (character) | He’s being very selfish today. (behaviour now)
+T: The parcel weighs 3 kilos. | They’re weighing the luggage.
+E: I see what you mean. / I’m seeing the dentist on Friday. (meeting)
+## Always + continuous; I’m hoping / I was wondering
+Always / constantly / forever + present continuous describes a repeated action that the speaker finds annoying or surprising. The continuous of hope, wonder, want can make a request more tentative and polite.
+E: He’s always leaving his dirty cups on my desk!
+E: She’s constantly checking her phone.
+E: I’m hoping you can help me with something.
+E: I was wondering if you could lend me your car.
+
+### gap: Complete with the present simple or present continuous of the verb in brackets.
+Water ___ (boil) at 100°C at sea level. => boils
+I ___ (stay) at a hotel until my flat is ready. => ’m staying | am staying
+You ___ (be) very quiet today. Is anything wrong? => ’re being | are being
+This soup ___ (taste) wonderful. => tastes
+She ___ (always / borrow) my things without asking! => ’s always borrowing | is always borrowing
+I ___ (think) of moving to Canada next year. => ’m thinking | am thinking
+The population of the city ___ (grow) rapidly. => is growing | ’s growing
+He ___ (own) three restaurants in the city centre. => owns
+We ___ (have) a party on Saturday. Can you come? => ’re having | are having
+I ___ (hope) you can give me some advice. => ’m hoping | am hoping
+
+### choice: Choose the more appropriate option.
+I ___ what you mean, but I don’t agree. => ’m seeing | *see | am see | seeing
+The doctor ___ a patient at the moment. Can you wait? => sees | *is seeing | has seen | see
+My brother ___ in Berlin, but he’s from Rome. => is living | *lives | is live | living
+Why ___ so rude to our guests tonight? => are you | *are you being | do you be | have you been
+You ___ for ages. Hurry up! => take | *are taking | taking | have take
+Sorry, I ___ a word you’re saying. => am not understanding | *don’t understand | am understand not | not understand
+
+### correct: Correct the mistake in each sentence.
+I am knowing the answer to this question. => I know the answer to this question.
+She is belonging to a tennis club. => She belongs to a tennis club.
+Look! It snows. => Look! It’s snowing. | Look! It is snowing.
+He always is complaining about his job. => He is always complaining about his job. | He’s always complaining about his job.
+These days I work from home while the office is redecorated. => These days I’m working from home while the office is being redecorated.
+
+### transform: Rewrite using the word in brackets.
+It annoys me that he interrupts me all the time. (always) => He’s always interrupting me. | He is always interrupting me.
+Could you possibly help me? (I was wondering) => I was wondering if you could help me.
+Is he behaving in a silly way on purpose? (being) => Is he being silly on purpose?
+The number of tourists increases each year. (more and more) => More and more tourists are coming each year. | More and more tourists come each year.
+
+### order: Put the words in the correct order.
+She’s / always / losing / her / keys.
+I’m / thinking / of / taking / a gap year.
+The / weather / is / getting / worse.
+This / bag / weighs / about / ten kilos.
+
+### match: Match the sentence halves.
+I’m seeing the manager => at three this afternoon.
+Unemployment is falling => for the third month in a row.
+You’re being => unusually generous today.
+I’m having => a few problems with my laptop.
+My sister has => a very good memory.
+
+@unit C 2
+@summary Use present tenses to tell stories and jokes, give live commentaries, summarise plots and give instructions, and with verbs like hear and say for news.
+## Stories, jokes and plot summaries
+In informal storytelling and jokes, speakers often use the present simple for the main events and the present continuous for the background. Reviews and plot summaries also use present tenses.
+E: So I’m standing at the bus stop, and this man comes up to me and says…
+E: A man walks into a café. He’s carrying a huge box…
+E: In the film, a young doctor moves to a remote village where she discovers a secret.
+E: In chapter three, the hero finally meets his father.
+## Commentaries and instructions
+Live sports commentaries use the present simple for quick actions and the continuous for longer ones. Instructions and demonstrations often use the present simple.
+T: Use | Example
+T: commentary | Silva passes to Martin, Martin shoots — and it’s a goal!
+T: demonstration | First you heat the oil, then you add the onions.
+T: directions | You take the second left and the station is on your right.
+E: Note: in commentaries, the continuous describes background: The crowd is cheering as the players come back.
+## Present simple with hear, say, tell, gather
+With verbs like hear, gather, see (in the paper), tell, say, we can use the present simple to report news that we received recently.
+E: I hear you’re getting married. Congratulations!
+E: I gather the meeting has been cancelled.
+E: The paper says there’ll be a strike next week.
+E: Tom tells me you’re moving to Spain.
+
+### gap: Complete with the present simple or continuous of the verb in brackets.
+So, last week I’m sitting in a café and suddenly a famous actor ___ (walk) in. => walks
+In the novel, the heroine ___ (leave) home at sixteen and ___ (move) to Paris. => leaves ; moves
+Ramos ___ (pass) to Lopez, who ___ (shoot)… and it’s in! => passes ; shoots
+First you ___ (mix) the flour and the eggs. => mix
+I ___ (hear) you’ve found a new job. => hear
+The fans ___ (sing) loudly as the teams come out. => are singing | ’re singing
+My neighbour ___ (tell) me you’re thinking of selling your house. => tells
+In the last scene, the two brothers finally ___ (forgive) each other. => forgive
+You ___ (go) straight on until you reach the bridge. => go
+I ___ (gather) you didn’t enjoy the conference. => gather
+
+### choice: Choose the more appropriate option.
+A woman ___ into a pet shop and asks for a talking parrot. => walked in | *walks | is walk | has walk
+In the play, Hamlet ___ his uncle killed his father. => is discovering | *discovers | discover | discovered it
+I ___ you’ve been promoted. Well done! => am hearing | *hear | heard of | have hear
+And the runners ___ the final bend now. => approach it | *are approaching | approaches | approached
+You ___ the lid, then you press the red button. => are opening | *open | opened | opening
+The newspaper ___ that taxes will rise. => is saying it | *says | say | is say
+
+### correct: Correct the mistake in each sentence.
+I am hearing you’ve bought a new house. => I hear you’ve bought a new house. | I hear you have bought a new house.
+In the book, the detective is solving the case in the last chapter. => In the book, the detective solves the case in the last chapter.
+First, you are cutting the bread into slices. => First, you cut the bread into slices.
+The crowd cheer loudly as the players are coming out right now. => The crowd is cheering loudly as the players come out. | The crowd are cheering loudly as the players come out.
+Jones is kicking the ball, and it goes into the net! => Jones kicks the ball, and it goes into the net!
+
+### transform: Rewrite in the present tense, as a story or summary.
+In the film, a boy found a magic key. => In the film, a boy finds a magic key.
+People have told me that you’re learning Chinese. (I hear) => I hear you’re learning Chinese. | I hear that you’re learning Chinese.
+I understand from what people say that the shop is closing. (I gather) => I gather the shop is closing. | I gather that the shop is closing.
+Then a man came up to me and asked for directions. => Then a man comes up to me and asks for directions.
+
+### order: Put the words in the correct order.
+I / hear / you’re / moving / abroad.
+So / this / guy / walks / into a bar.
+The / story / takes / place / in Venice.
+You / turn / left / at / the lights.
+
+### match: Match the sentence halves.
+I gather => you’ve had some bad news.
+In the final chapter, => the hero returns home.
+Garcia takes the ball, => runs down the wing and crosses.
+To make the sauce, => you melt the butter first.
+So there I am in the lift, => and suddenly the lights go out.
+
+@unit C 3
+@summary Choose between the past simple and the present perfect according to time reference, relevance to now, and news.
+## Finished time vs time up to now
+The past simple refers to a finished time or a specific past event. The present perfect links the past to the present: it refers to a period up to now, or to a past event with present relevance.
+T: Past simple (finished time) | Present perfect (up to now)
+T: I saw her last week. | I’ve seen her three times this week.
+T: He wrote two novels in the 1990s. | He has written ten novels so far.
+T: Did you go to the gym this morning? (it’s now afternoon) | Have you been to the gym this morning? (it’s still morning)
+E: Shakespeare wrote 39 plays. (He is dead — finished period.)
+E: Ian McEwan has written many novels. (He is alive and still writing.)
+## News and recent events
+We often introduce news with the present perfect, then give details in the past simple.
+E: A major earthquake has hit the region. It struck at 6 a.m. and destroyed hundreds of homes.
+E: I’ve cut my finger. I did it while I was chopping onions.
+E: We use the present perfect with just, already, yet, ever, never, so far, recently, since.
+## It’s the first time…; This is the best…
+After It’s / This is the first (second, etc.) time… and after superlatives referring to experience up to now, we use the present perfect. With It was the first time…, we use the past perfect.
+E: It’s the first time I’ve flown business class.
+E: This is the best meal I’ve had for years.
+E: It was the first time she had seen snow.
+
+### gap: Complete with the past simple or present perfect of the verb in brackets.
+I ___ (live) here since 2015. => ’ve lived | have lived
+We ___ (meet) at a conference in 2018. => met
+Picasso ___ (produce) thousands of works. => produced
+___ you ___ (finish) the report yet? => Have ; finished
+The Prime Minister ___ (resign). She made the announcement this morning. => has resigned | ’s resigned
+This is the first time I ___ (try) sushi. => ’ve tried | have tried
+When ___ you ___ (start) learning English? => did ; start
+I ___ (not / see) Paul since his wedding. => haven’t seen | have not seen
+She ___ (break) her leg skiing last winter. => broke
+How many cups of coffee ___ you ___ (have) today? => have ; had
+
+### choice: Choose the more appropriate option.
+I ___ him at the party last night. => have met | *met | have been meeting | had met
+Look! Somebody ___ my bike. => stole | *has stolen | was stealing | steals
+My grandfather ___ in a factory all his life. (He died last year.) => has worked | *worked | has been working | works
+She ___ three books so far this year. => wrote | *has written | writes | had written
+___ you ever ___ to Australia? => Did / go | *Have / been | Were / going | Had / gone
+It’s the second time he ___ his keys this week. => lost | *has lost | had lost | loses
+
+### correct: Correct the mistake in each sentence.
+I have visited Paris in 2019. => I visited Paris in 2019.
+Did you ever eat snails? => Have you ever eaten snails?
+I know her since we were children. => I have known her since we were children. | I’ve known her since we were children.
+It’s the first time I see this film. => It’s the first time I’ve seen this film. | It’s the first time I have seen this film.
+When have you arrived? => When did you arrive?
+
+### transform: Rewrite using the words in brackets.
+I started working here three years ago. (for) => I’ve worked here for three years. | I have worked here for three years. | I’ve been working here for three years.
+I’ve never eaten such a good pizza. (the best) => This is the best pizza I’ve ever eaten. | It’s the best pizza I’ve ever eaten.
+I haven’t been to the theatre for a year. (The last time) => The last time I went to the theatre was a year ago.
+She has never driven a car before. (It’s the first time) => It’s the first time she has driven a car. | It’s the first time she’s driven a car.
+
+### order: Put the words in the correct order.
+Have / you / seen / my / glasses?
+I / bought / this / coat / last year.
+It’s / the / first / time / I’ve been here.
+She / has / just / left / the office.
+
+### match: Match the sentence halves.
+I lost my phone => on the train yesterday.
+I’ve lost my phone, => so I can’t call anyone.
+Mozart composed => more than 600 pieces.
+She has published => two novels so far.
+A volcano has erupted in Iceland. => It began early this morning.
+
+@unit C 4
+@summary Use the past continuous for background and unfinished actions, and the past simple for main events; know special uses with wonder and was going to.
+## Background and events
+In narratives, the past continuous sets the scene and describes actions in progress at a time in the past; the past simple describes the main events, often in sequence.
+E: The sun was shining and the birds were singing. Suddenly, a shot rang out.
+E: I was cooking dinner when the lights went out.
+E: While I was waiting for the bus, I saw an old friend.
+E: When the guests arrived, she opened a bottle of wine. (= after they arrived — sequence)
+E: When the guests arrived, she was opening a bottle of wine. (= already in progress)
+## Repeated actions and two long actions
+We use the past simple for repeated past actions and completed actions. Two actions in progress at the same time can both be in the past continuous.
+T: Past simple | Past continuous
+T: I phoned her five times yesterday. | I was phoning her all evening. (emphasis on duration)
+T: She lived in Rome for six years. (finished) | At that time, she was living in Rome. (temporary situation)
+E: While I was studying, my brother was playing loud music.
+## Polite past continuous
+The past continuous can make requests and suggestions sound less direct, especially with wonder, think, hope.
+E: I was wondering whether you’d like to join us.
+E: We were thinking we might leave early.
+E: I was hoping to talk to you about my salary.
+
+### gap: Complete with the past simple or past continuous of the verb in brackets.
+It ___ (rain) heavily when we left the cinema. => was raining
+I ___ (read) in bed when I heard a strange noise. => was reading
+She ___ (fall) and hurt her ankle while she was jogging. => fell
+At 10 p.m. last night we ___ (watch) a documentary. => were watching
+When the phone rang, I ___ (answer) it immediately. => answered
+While my parents ___ (talk), I fell asleep. => were talking
+I ___ (wonder) if you could give me a lift. => was wondering
+He ___ (visit) his grandmother every Sunday when he was a child. => visited
+They ___ (play) tennis when it started to rain. => were playing
+The train ___ (leave) just as I arrived at the platform. => left
+
+### choice: Choose the more appropriate option.
+I ___ my wallet while I was shopping. => was losing | *lost | lose | have lost
+What ___ at 8 o’clock last night? => did you do | *were you doing | have you done | you were doing
+She ___ to me when I was in hospital. => was writing every day | *wrote every day | writes every day | has written every day
+When I opened the door, the children ___ on the sofa. => jumped | *were jumping | jump | have jumped
+While I ___ in the garden, it started to snow. => worked | *was working | have worked | work
+We ___ if you’d like to come to dinner on Friday. => wondered | *were wondering | are wondering it | have wondered
+
+### correct: Correct the mistake in each sentence.
+I was seeing an accident on my way to work. => I saw an accident on my way to work.
+While she cooked, the phone was ringing. => While she was cooking, the phone rang.
+When I arrived, they had dinner, so I waited in the living room. => When I arrived, they were having dinner, so I waited in the living room.
+He was falling off his bike and broke his arm. => He fell off his bike and broke his arm.
+What did you do when I called you? You sounded busy. => What were you doing when I called you? You sounded busy.
+
+### transform: Join the sentences using when or while.
+I was having a shower. The doorbell rang. (while) => While I was having a shower, the doorbell rang. | The doorbell rang while I was having a shower.
+We were driving home. We saw a fox. (when) => We were driving home when we saw a fox. | When we were driving home, we saw a fox.
+She was sleeping. Someone broke into the house. (while) => Someone broke into the house while she was sleeping. | While she was sleeping, someone broke into the house.
+I was walking in the park. I found a wallet. (when) => I was walking in the park when I found a wallet.
+
+### order: Put the words in the correct order.
+It / was / snowing / when / we woke up.
+I / was / hoping / to / speak to you.
+What / were / you / doing / at midnight?
+She / broke / her / arm / while skiing.
+
+### match: Match the sentence halves.
+The sun was setting => as we reached the top of the hill.
+I was making a cake => when I realised I had no eggs.
+While the others were sleeping, => he crept out of the house.
+I was wondering => if I could leave early today.
+When the alarm rang, => everyone left the building.
+
+@unit C 5
+@summary Use the past perfect to show that one past event happened before another, and know when the past simple is enough.
+## Earlier past
+We use the past perfect (had + past participle) when we are already talking about the past and want to refer back to an earlier time.
+E: When I arrived at the party, Jane had gone home. (She left before I arrived.)
+E: When I arrived at the party, Jane went home. (She left after I arrived.)
+E: I didn’t recognise him. He had changed so much.
+E: She told me she had never been to Asia.
+## When the past simple is enough
+If the order of events is clear from the context or from words like after, before, as soon as, we often use the past simple for both events. The past perfect is needed when the order is not clear or when we want to emphasise it.
+T: Past simple + past simple | Past perfect for emphasis
+T: After she finished university, she went abroad. | After she had finished university, she went abroad.
+T: I locked the door and went to bed. | (sequence clear: no past perfect needed)
+E: We use the past perfect with already, just, never, by the time: By the time we got there, the film had started.
+## Hopes, intentions and wishes not realised
+The past perfect of hope, expect, mean, intend, want, think is used for things that did not happen as planned.
+E: I had hoped to finish by Friday, but there was too much work.
+E: We had intended to stay longer, but it rained.
+E: I had thought he was French, but he’s Belgian.
+
+### gap: Complete with the past simple or past perfect of the verb in brackets.
+When we got to the cinema, the film ___ (already / start). => had already started
+She ___ (feel) much better after she had taken the medicine. => felt
+I ___ (never / see) such a beautiful beach before that holiday. => had never seen | ’d never seen
+By the time the police arrived, the thieves ___ (escape). => had escaped | ’d escaped
+He ___ (lose) his keys, so he couldn’t get in. => had lost | ’d lost
+We ___ (hope) to buy the house, but somebody else got it. => had hoped | ’d hoped
+As soon as she ___ (hear) the news, she called her mother. => heard | had heard
+I recognised her because I ___ (meet) her once before. => had met | ’d met
+The match ___ (finish) by the time I turned on the TV. => had finished | ’d finished
+They ___ (live) in Spain for ten years before they moved here. => had lived | ’d lived
+
+### choice: Choose the more appropriate option.
+When I got home, I found that someone ___ into the house. => broke | *had broken | has broken | was breaking
+I ___ the book before I saw the film, so I knew the ending. => have read | *had read | was reading | read already
+She ___ to call you, but she forgot. => has meant | *had meant | means | was mean
+We ___ dinner and then went for a walk. => had had | *had | have had | were having
+He was nervous because he ___ on a plane before. => didn’t fly | *had never flown | hasn’t flown | never flies
+By the time I was 18, I ___ in five different countries. => lived | *had lived | have lived | was living
+
+### correct: Correct the mistake in each sentence.
+When I arrived, the meeting already started. => When I arrived, the meeting had already started.
+I had seen him yesterday. => I saw him yesterday.
+She said she has never been to London before. => She said she had never been to London before.
+We were hungry because we didn’t eat all day. => We were hungry because we hadn’t eaten all day.
+They left before I have arrived. => They left before I arrived. | They had left before I arrived.
+
+### transform: Rewrite using the past perfect.
+First the train left. Then I arrived at the station. (When I…) => When I arrived at the station, the train had left. | When I arrived at the station, the train had already left.
+I wanted to call you, but I didn’t have time. (I had hoped) => I had hoped to call you, but I didn’t have time.
+She finished her homework and then went out. (After she…) => After she had finished her homework, she went out.
+It was my first time in a helicopter. (I had never…) => I had never been in a helicopter before.
+
+### order: Put the words in the correct order.
+I / had / never / met / him before.
+The / plane / had / already / landed.
+We / had / intended / to / stay longer.
+By / the / time / I / arrived, / she had left.
+
+### match: Match the sentence halves.
+I couldn’t pay for the meal => because I had left my wallet at home.
+The garden looked beautiful => because it had rained the night before.
+She had hoped to become a doctor, => but she failed the entrance exam.
+By the time the ambulance came, => the man had recovered.
+I didn’t want to see the film => because I had already seen it.
+
+@unit C 6
+@summary Choose between the present perfect continuous (focus on the activity and duration) and the present perfect simple (focus on the result or number).
+## Activity vs result
+The present perfect continuous focuses on the activity itself and on its duration. The present perfect simple focuses on the completed result or how much / how many.
+T: Continuous (activity) | Simple (result)
+T: I’ve been painting the kitchen. (That’s why I’m covered in paint.) | I’ve painted the kitchen. (It’s finished.)
+T: She’s been writing emails all morning. | She’s written fifteen emails this morning.
+T: How long have you been learning Japanese? | How many words have you learned?
+E: Your eyes are red. Have you been crying?
+E: I’ve read three chapters. (not I’ve been reading three chapters)
+## Permanent vs temporary; state verbs
+With live, work, teach, study, both forms are often possible. The continuous may suggest something temporary; the simple, something more permanent. State verbs (know, believe, own, be) are normally used in the simple form.
+E: I’ve been living with friends since I moved here. (temporary)
+E: My parents have lived in this house for thirty years. (permanent)
+E: I’ve known her for ages. (not I’ve been knowing)
+E: We often use the continuous for repeated actions up to now: I’ve been getting a lot of headaches recently.
+
+### gap: Complete with the present perfect simple or continuous of the verb in brackets.
+I’m exhausted. I ___ (work) in the garden all day. => ’ve been working | have been working
+She ___ (write) three novels so far. => has written | ’s written
+How long ___ you ___ (wait)? => have ; been waiting
+We ___ (know) each other since primary school. => ’ve known | have known
+Someone ___ (eat) my chocolate! There’s none left. => has eaten | ’s eaten
+It ___ (rain) all week. The ground is very wet. => has been raining | ’s been raining
+I ___ (read) your report. It’s excellent. => ’ve read | have read
+He ___ (feel) ill a lot recently. => has been feeling | ’s been feeling
+How many countries ___ you ___ (visit)? => have ; visited
+They ___ (own) this restaurant for twenty years. => have owned | ’ve owned
+
+### choice: Choose the more appropriate option.
+You look hot. ___ running? => Have you run | *Have you been running | Did you run | Are you running
+I ___ this book twice. => have been reading | *have read | was reading | had been reading
+She ___ the same car since 2010. => has been having | *has had | is having | had been having
+I ___ to call you all morning! Where were you? => have tried | *have been trying | tried | am trying
+We ___ five kilometres so far. => have been walking | *have walked | walked | had been walking
+My hands are dirty because I ___ the car. => repaired | *have been repairing | have repaired it | was repair
+
+### correct: Correct the mistake in each sentence.
+I have been knowing Sarah for ten years. => I have known Sarah for ten years. | I’ve known Sarah for ten years.
+She has been drinking four cups of coffee today. => She has drunk four cups of coffee today. | She’s drunk four cups of coffee today.
+How long are you learning English? => How long have you been learning English?
+I’ve been losing my keys. Can you help me find them? => I’ve lost my keys. Can you help me find them?
+They have been being married for 30 years. => They have been married for 30 years.
+
+### transform: Rewrite using the present perfect continuous or simple.
+I started reading this book two hours ago and I’m still reading it. (for) => I’ve been reading this book for two hours. | I have been reading this book for two hours.
+She has made phone calls all morning. She made 20 of them. (She’s made…) => She’s made 20 phone calls this morning. | She has made 20 phone calls this morning.
+He began working here in 2020. (since) => He’s been working here since 2020. | He has worked here since 2020. | He’s worked here since 2020.
+Why are you so tired? What activity have you done? (What have you…) => What have you been doing?
+
+### order: Put the words in the correct order.
+I’ve / been / waiting / for / an hour.
+She / has / written / three / letters.
+How / long / have / you / known him?
+They’ve / been / arguing / all / evening.
+
+### match: Match the sentence halves.
+I’ve been cleaning the house, => so I’m very tired.
+I’ve cleaned the house, => so we can invite people round.
+She’s been crying — => her eyes are red.
+He’s scored twenty goals => this season.
+We’ve been living in a rented flat => while our house is being built.
+
+@unit C 7
+@summary Distinguish the past perfect continuous (duration up to a past time), the past perfect simple (completed result) and the past continuous (in progress at a past time).
+## Past perfect continuous
+The past perfect continuous (had been + -ing) describes an activity that continued up to a point in the past, or which had just stopped and whose effects were visible then.
+E: When I arrived, she had been waiting for an hour.
+E: His clothes were dirty because he had been working in the garage.
+E: We had been driving for six hours when the car broke down.
+## Comparing three past forms
+These three forms all look at the past, but each one has a different focus.
+T: Form | Focus | Example
+T: past continuous | in progress at that moment | At 9 she was studying.
+T: past perfect continuous | duration up to then | By 9 she had been studying for three hours.
+T: past perfect simple | completed result before then | By 9 she had finished the chapter.
+E: Note: we use the past perfect simple, not continuous, with state verbs and with numbers/quantities: I had known him for years. / She had written six letters.
+E: The past perfect continuous is the past equivalent of the present perfect continuous: I’m tired; I’ve been running. → I was tired; I had been running.
+
+### gap: Complete with the past continuous, past perfect or past perfect continuous of the verb in brackets.
+The road was wet because it ___ (rain) all night. => had been raining | ’d been raining
+When I phoned her, she ___ (have) dinner. => was having
+By the time we got there, they ___ (eat) everything. => had eaten | ’d eaten
+She ___ (work) at the company for ten years when she was promoted. => had been working | had worked | ’d been working
+I ___ (know) him for years before I discovered his secret. => had known | ’d known
+He was out of breath because he ___ (run). => had been running | ’d been running
+At midnight, we ___ (still / talk). => were still talking
+They ___ (look) for the dog for hours before they found it. => had been looking | ’d been looking
+I ___ (drive) home when I saw the accident. => was driving
+By Friday she ___ (finish) all her exams. => had finished | ’d finished
+
+### choice: Choose the more appropriate option.
+Her eyes were red. She ___. => was crying | *had been crying | had cried it | cried already
+I ___ for twenty minutes when the bus finally came. => was waiting | *had been waiting | have waited | am waiting
+By 2010, he ___ four novels. => had been writing | *had written | was writing | has written
+When I came in, they ___ about me — they stopped suddenly. => talked | *had been talking | have talked | are talking
+At 6 p.m. yesterday, I ___ the train home. => had been taking | *was taking | had taken | have taken
+She ___ the job for long when she realised she hated it. => wasn’t doing | *hadn’t been doing | didn’t do | hasn’t done
+
+### correct: Correct the mistake in each sentence.
+I had been knowing her for ten years when we got married. => I had known her for ten years when we got married.
+When I arrived, he had been writing three emails. => When I arrived, he had written three emails.
+She was tired because she was working all day. => She was tired because she had been working all day.
+They have been playing for an hour when it started to rain. => They had been playing for an hour when it started to rain.
+At 9 p.m. I had been having dinner with friends. => At 9 p.m. I was having dinner with friends.
+
+### transform: Rewrite using the past perfect continuous.
+I was tired. I had studied all night. (been) => I was tired because I had been studying all night.
+We started waiting at 2. The doctor saw us at 4. (We had…) => We had been waiting for two hours when the doctor saw us.
+He began playing the piano at 5. By 20, he was a professional. (He had…) => He had been playing the piano for fifteen years when he became a professional.
+The ground was wet. It rained earlier. (It had…) => It had been raining.
+
+### order: Put the words in the correct order.
+We / had / been / walking / for hours.
+She / was / reading / when / I called.
+He / had / been / working / too hard.
+I / had / already / eaten / when they arrived.
+
+### match: Match the sentence halves.
+He was covered in flour => because he had been baking.
+They had been travelling for days => before they reached the border.
+At midnight, I was still => trying to finish my essay.
+By the end of the day, she had sold => all her paintings.
+We had been dating for three years => when he proposed.
+
+@unit C 8
+@summary Review and contrast present and past tenses in context, including the choice of tense in longer texts.
+## Choosing the right tense
+In real texts, we move between tenses according to time and the speaker’s point of view. Ask: is the time finished or connected to now? Is the focus on an activity or a result? Is something background or a main event?
+T: Question | Tense
+T: Is it a general fact or habit? | present simple
+T: Is it happening now / temporary? | present continuous
+T: Is it past with a link to now? | present perfect (simple/continuous)
+T: Is it a finished past event? | past simple
+T: Was it in progress at a past time? | past continuous
+T: Did it happen before another past event? | past perfect (simple/continuous)
+## Typical text patterns
+News stories often begin with the present perfect and continue in the past simple. Personal stories usually use the past simple for events and the past continuous for background. Biographies of living people mix past simple and present perfect.
+E: Police have arrested a man after a robbery in the city centre. The man was seen running from the bank at 3 p.m.
+E: She was born in Glasgow in 1985. She has lived in London since 2010 and has published four books.
+E: I was walking home when I realised I had left my bag at the office.
+
+### gap: Complete with the correct tense of the verb in brackets.
+Scientists ___ (discover) a new species of frog. It was found in the Amazon last month. => have discovered | ’ve discovered
+She ___ (grow up) in Mexico, but she has lived in Canada for twenty years. => grew up
+Every morning he ___ (go) jogging before work. => goes
+This week I ___ (stay) with my cousin while my flat is being painted. => ’m staying | am staying
+When I got to the office, I realised I ___ (forget) my laptop. => had forgotten | ’d forgotten
+I ___ (try) to get through to you all day. Is your phone off? => ’ve been trying | have been trying
+At 7 o’clock yesterday morning, I ___ (sleep). => was sleeping
+He ___ (write) twelve books, and he’s working on the thirteenth. => has written | ’s written
+We ___ (drive) for an hour when we realised we were lost. => had been driving | ’d been driving
+Look! The sun ___ (come) out. => is coming | ’s coming
+
+### choice: Choose the more appropriate option.
+The company ___ its profits every year since 2015. => increased | *has increased | increases | had increased
+I ___ him for the first time in 2012. => have met | *met | had met | was meeting
+Water ___ at 0°C. => is freezing | *freezes | has frozen | froze
+She ___ very hard recently. She looks tired. => has worked | *has been working | worked | works
+When we arrived, the party ___ already. => has finished | *had finished | finished | was finishing
+I ___ to work by bus this month because my car is in the garage. => go | *’m going | went | had gone
+
+### correct: Correct the mistake in each sentence.
+I live in this town since 2015. => I have lived in this town since 2015. | I’ve lived in this town since 2015. | I’ve been living in this town since 2015.
+Yesterday I have seen a very good film. => Yesterday I saw a very good film.
+When I came home, my parents already went to bed. => When I came home, my parents had already gone to bed.
+She is working here for ten years. => She has worked here for ten years. | She has been working here for ten years. | She’s been working here for ten years.
+While I watched TV, the lights were going out. => While I was watching TV, the lights went out.
+
+### transform: Rewrite using the tense indicated.
+She started teaching at this school in 2018. (present perfect + since) => She has taught at this school since 2018. | She’s taught at this school since 2018. | She has been teaching at this school since 2018.
+I finished the essay, then I went to bed. (past perfect + after) => After I had finished the essay, I went to bed.
+He’s a smoker. (present simple) => He smokes.
+The phone rang during my shower. (past continuous + while) => The phone rang while I was having a shower.
+
+### order: Put the words in the correct order.
+I / have / never / been / to Asia.
+She / was / working / when / I arrived.
+They / had / already / left / by ten.
+He / usually / walks / to / work.
+
+### match: Match the sentence halves.
+The government has announced a new law. => It was approved by parliament yesterday.
+I was reading the newspaper => when I saw my own name.
+Prices are rising => faster than wages.
+She had studied French for years, => so the exam was easy.
+I’ve been learning to drive => for the past six months.

@@ -1,0 +1,386 @@
+@unit C 15
+@summary Distinguish can, could, be able to and be allowed to for ability, possibility and permission, including single past achievements.
+## Ability
+Can / could express general ability. Be able to is used where can has no form (infinitive, perfect, future) and for a specific achievement in the past. Managed to and succeeded in also describe specific past achievements.
+T: General ability | Specific achievement (one occasion)
+T: She could swim when she was four. | The water was cold, but she was able to swim to the shore.
+T: I could read before I went to school. | After hours of searching, we managed to find the key.
+E: In negative sentences, couldn’t is fine for both: I couldn’t find the key.
+E: With verbs of perception (see, hear, smell) and understanding, could is used for specific occasions too: I could hear voices.
+E: I’d love to be able to play the guitar. / I haven’t been able to sleep.
+## Possibility and permission
+Can expresses general or theoretical possibility. Could expresses a particular possibility. For permission, can is informal, may is formal, and be allowed to is used for rules and in other tenses.
+E: Snakes can be dangerous. (general)
+E: The road could be closed because of the snow. (a particular possibility)
+E: You can borrow my bike. / You may leave when you have finished. (formal)
+E: We weren’t allowed to use calculators in the exam.
+E: For a specific past permission, use was allowed to, not could: I was allowed to see her yesterday.
+
+### gap: Complete with can, could, be able to, managed to or be allowed to in the correct form.
+I’ve never ___ understand physics. => been able to
+When I was young, I ___ run very fast. => could | was able to
+Despite the fog, the pilot ___ land the plane safely. => was able to | managed to
+You ___ smoke in here. It’s against the rules. => aren’t allowed to | are not allowed to | can’t | cannot
+I’d like to ___ speak Chinese fluently. => be able to
+It was dark, but I ___ see a light in the distance. => could | was able to
+Visitors ___ take photos in the museum, but not with flash. => are allowed to | can | may
+Will you ___ come to the meeting tomorrow? => be able to
+Yesterday the prisoner ___ see his lawyer. => was allowed to
+Take a coat. It ___ get cold later. => could | can | may | might
+
+### choice: Choose the more appropriate option.
+After three attempts, she ___ pass her driving test. => could | *was able to | can | was allowed
+I ___ hear someone shouting outside. => was able to hearing | *could | managed | have been able
+Sorry, I ___ come to your party. I’ll be away. => couldn’t | *won’t be able to | can’t to | haven’t been able
+Children under 12 ___ enter without an adult. => can’t to | *aren’t allowed to | don’t allowed to | aren’t able
+He ___ walk until he was two years old. => wasn’t able | *couldn’t | can’t | hasn’t been able
+I haven’t ___ reach him all morning. => could | *been able to | can | allowed to
+
+### correct: Correct the mistake in each sentence.
+I could pass the exam yesterday. It was hard, but I did it. => I was able to pass the exam yesterday. It was hard, but I did it. | I managed to pass the exam yesterday. It was hard, but I did it.
+I’d love to can play the piano. => I’d love to be able to play the piano.
+She will can help you tomorrow. => She will be able to help you tomorrow.
+We couldn’t to find a taxi. => We couldn’t find a taxi.
+Yesterday I could see the doctor at last after waiting three hours. => Yesterday I was allowed to see the doctor at last after waiting three hours. | Yesterday I was able to see the doctor at last after waiting three hours.
+
+### transform: Rewrite using the words in brackets.
+She succeeded in finishing the marathon. (managed) => She managed to finish the marathon.
+It’s not permitted to park here. (allowed) => You aren’t allowed to park here. | You are not allowed to park here.
+I can’t speak French, but I’d like to. (be able to) => I’d like to be able to speak French.
+It’s possible that the train will be late. (could) => The train could be late.
+
+### order: Put the words in the correct order.
+I / managed / to / fix / the car.
+We / weren’t / allowed / to / talk.
+She / has / never / been able / to swim.
+You / may / leave / the room / now.
+
+### match: Match the sentence halves.
+After a long search, the police were able => to find the missing child.
+When I was a child, I could => climb any tree.
+You’re not allowed => to use your phone during the flight.
+I’ve always wanted to be able => to paint.
+Lightning can => strike the same place twice.
+
+@unit C 16
+@summary Use will, would and used to for habits and typical behaviour in the present and past, and stressed will/would for criticism.
+## Will and would for habits
+Will describes present habits and typical behaviour. Would describes past habits and typical behaviour. Would is not used for past states.
+T: Present habit | Past habit
+T: She’ll sit for hours reading a book. | When I was a child, my grandmother would tell me stories.
+T: Every evening he’ll go for a walk. | Every summer we would go to the seaside.
+E: Past state: I used to have long hair. (not I would have long hair)
+E: Would usually needs a clear past time context: As students, we would study in the library until midnight.
+## Used to
+Used to + infinitive describes past habits and states that are no longer true. It has no present form. The negative is didn’t use to; the question is Did you use to…?
+E: I used to live in London, but now I live in Leeds.
+E: Did you use to play football at school?
+E: She didn’t use to like coffee.
+E: Do not confuse with be used to + -ing (= be accustomed to): I’m used to getting up early.
+## Criticism with stressed will / would
+When will or would is stressed in speech, it expresses irritation at a typical behaviour. The full form is used, not ’ll / ’d.
+E: He WILL leave his socks on the floor! It drives me mad.
+E: “She forgot my birthday.” “Well, she WOULD — she’s always so disorganised.”
+
+### gap: Complete with will, would or used to.
+When we were young, our father ___ read to us every night. => would | used to
+I ___ have a cat, but it died last year. => used to
+My dog ___ sit at the door for hours waiting for me. => will
+There ___ be a cinema in this street. => used to
+Did you ___ live in Paris? => use to
+She ___ always leave the lights on! It’s so annoying. => will
+Every Sunday we ___ visit our grandparents. => would | used to
+I didn’t ___ like vegetables, but now I love them. => use to
+He ___ go for a run every morning, rain or shine. => will
+I ___ know her well, but we lost touch. => used to
+
+### choice: Choose the more appropriate option.
+When I was a student, I ___ a small flat in the city centre. => would have | *used to have | will have | was having
+I ___ wake up at 5 every day when I worked on the farm. => will | *would | use to | am used to
+In those days, people ___ believe the Earth was flat. => would to | *used to | are used to | will
+She ___ talk on the phone for hours if you let her. => used | *will | would to | is used
+I ___ driving on the left now. => used to | *’m used to | would | will
+Where ___ go on holiday when you were a child? => would you used to | *did you use to | did you used to | were you used to
+
+### correct: Correct the mistake in each sentence.
+I would have a dog when I was a child. => I used to have a dog when I was a child.
+Did you used to work here? => Did you use to work here?
+I use to play tennis every week. => I play tennis every week. | I used to play tennis every week.
+I didn’t used to like jazz. => I didn’t use to like jazz.
+I’m not used to get up so early. => I’m not used to getting up so early.
+
+### transform: Rewrite using the words in brackets.
+I had long hair when I was a teenager. (used to) => I used to have long hair when I was a teenager.
+As a child, I regularly went fishing with my uncle. (would) => As a child, I would go fishing with my uncle.
+It annoys me that he always interrupts me. (WILL) => He will interrupt me. | He WILL interrupt me.
+Was smoking a habit of yours in the past? (use to) => Did you use to smoke?
+
+### order: Put the words in the correct order.
+We / would / play / outside / until dark.
+I / used / to / be / very shy.
+She’ll / sit / there / for / hours.
+Did / you / use / to / have a beard?
+
+### match: Match the sentence halves.
+When I was little, my mother would => sing to me every night.
+This building used to => be a hospital.
+My cat will => sleep anywhere warm.
+I didn’t use to => enjoy reading, but now I love it.
+He WILL keep talking => during the film!
+
+@unit C 17
+@summary Use may and might for present and future possibility, for concession (may… but), and may for formal permission.
+## Possibility
+May, might and could express possibility about the present or future. Might is slightly less certain than may. May not and might not mean “perhaps not”; can’t / couldn’t mean “impossible”.
+E: She may be at home now. (perhaps she is)
+E: It might rain later.
+E: He may not know about the meeting. (perhaps he doesn’t)
+E: He can’t know about it. I told nobody! (impossible)
+E: May/might + have + past participle = past possibility: She might have missed the train.
+## Concession
+May… but and might… but can be used to accept that something is true before introducing a contrasting point.
+E: He may be rich, but he isn’t happy.
+E: The hotel might be expensive, but it’s worth it.
+E: You may think this is easy, but it isn’t.
+## Permission and wishes
+May is used for formal permission and requests. Might is very formal for requests. May is also used in formal wishes and hopes.
+T: Use | Example
+T: formal request | May I come in?
+T: formal permission | You may now open your exam papers.
+T: wish / hope | May you both be very happy.
+E: Might as well / may as well = there is no better option: There’s nothing on TV. We might as well go to bed.
+
+### gap: Complete with may, might, may not or can’t.
+Take an umbrella. It ___ rain. => may | might | could
+___ I use your phone, please? => May | Can | Could
+She ___ be at work. She never works on Sundays. => can’t | cannot
+He ___ be clever, but he’s very lazy. => may | might
+I ___ go to the party. I haven’t decided yet. => may | might
+The shop is closed. We ___ as well go home. => might | may
+They ___ have got lost. They should be here by now. => may | might | could
+I ___ not finish today, but I’ll try. => may | might
+Candidates ___ use a dictionary in this exam. => may | can
+It ___ be true! I don’t believe it. => can’t | cannot
+
+### choice: Choose the more appropriate option.
+The test ___ be difficult, but you’ll pass. => can’t | *may | must | should
+“Where’s Tom?” “He ___ be in the garden.” => may to | *might | can | mights
+It ___ be him. He’s in Australia now. => may | *can’t | might | may not
+___ I ask you a personal question? => Might I to | *May | Must | Should
+There’s no bus for an hour. We ___ as well walk. => can | *might | must | should
+He ___ have forgotten about the meeting. He’s not here yet. => can | *may | must to | mays
+
+### correct: Correct the mistake in each sentence.
+She mays come later. => She may come later.
+It might to rain this afternoon. => It might rain this afternoon.
+May be she’s right. => Maybe she’s right. | She may be right.
+He may be young, and he is very experienced. => He may be young, but he is very experienced.
+I may not to have time tomorrow. => I may not have time tomorrow.
+
+### transform: Rewrite using may or might.
+Perhaps she is ill. => She may be ill. | She might be ill.
+It’s possible that they didn’t receive the email. => They may not have received the email. | They might not have received the email.
+I accept the job pays well, but it’s very stressful. (may… but) => The job may pay well, but it’s very stressful.
+There’s nothing else to do, so let’s go home. (might as well) => We might as well go home.
+
+### order: Put the words in the correct order.
+It / might / snow / tonight.
+May / I / sit / here?
+He / may / not / be / at home.
+We / might / as well / start / now.
+
+### match: Match the sentence halves.
+She may be tired, => but she’ll finish the job.
+May I => see your passport, please?
+The road might be icy, => so drive carefully.
+Since the train has gone, => we may as well take a taxi.
+May you both => have a long and happy life together.
+
+@unit C 18
+@summary Distinguish must (speaker’s obligation, deduction) and have (got) to (external obligation), and their negatives mustn’t and don’t have to.
+## Obligation
+Must often expresses the speaker’s own feeling of obligation or an order. Have to expresses obligation from outside (rules, laws, other people). In written rules, must is common. Have got to is informal.
+T: must (internal / speaker) | have to (external)
+T: I must call my mother — I haven’t spoken to her for weeks. | I have to wear a uniform at work.
+T: You must try this cake! | Drivers have to stop at red lights.
+E: Must has no past or future form: I had to work late yesterday. / You’ll have to wait.
+## Mustn’t vs don’t have to
+Mustn’t means “it is forbidden” or “it is important not to”. Don’t have to means “it isn’t necessary”.
+T: mustn’t (prohibition) | don’t have to (no obligation)
+T: You mustn’t tell anyone. It’s a secret. | You don’t have to come if you don’t want to.
+T: Passengers mustn’t smoke. | We don’t have to get up early tomorrow — it’s Sunday.
+## Deduction
+Must is also used for logical deduction (= I’m sure it’s true). The opposite is can’t.
+E: You’ve been travelling all day. You must be tired.
+E: She must have left already. Her coat has gone.
+E: That can’t be Ana. She’s in Brazil.
+
+### gap: Complete with must, mustn’t, have to, has to, had to or don’t have to.
+You ___ park here. It’s a fire exit. => mustn’t | must not
+I ___ leave early yesterday because I had a doctor’s appointment. => had to
+We ___ hurry. We have plenty of time. => don’t have to | do not have to
+She ___ wear glasses for reading. => has to
+I really ___ go on a diet. My clothes don’t fit any more. => must | have to
+He’s been working for 12 hours. He ___ be exhausted. => must
+In many countries, you ___ carry an ID card. => have to | must
+You ___ come to the meeting if you’re busy. It’s optional. => don’t have to
+You ___ forget to lock the door. => mustn’t | must not
+Will we ___ show our passports at the border? => have to
+
+### choice: Choose the more appropriate option.
+You ___ pay for the drinks. They’re free. => mustn’t | *don’t have to | must | have to
+Children ___ play near the river. It’s dangerous. => don’t have to | *mustn’t | needn’t to | haven’t to
+She ___ work on Saturdays. It’s part of her contract. => must to | *has to | have to | must have
+The lights are off. They ___ be out. => have to | *must | mustn’t | don’t have to
+I ___ get a visa when I went to China. => must | *had to | have to | must have
+“Is that Kate?” “No, it ___ be. She’s abroad.” => mustn’t | *can’t | doesn’t have to | must
+
+### correct: Correct the mistake in each sentence.
+You don’t have to cheat in exams. It’s against the rules. => You mustn’t cheat in exams. It’s against the rules.
+I must to finish this today. => I must finish this today.
+Yesterday I must work late. => Yesterday I had to work late.
+You mustn’t bring food. We’ll have plenty. => You don’t have to bring food. We’ll have plenty.
+She musts be very rich. => She must be very rich.
+
+### transform: Rewrite using must, mustn’t or don’t have to.
+It isn’t necessary to wear a tie. => You don’t have to wear a tie.
+It is forbidden to take photos here. => You mustn’t take photos here.
+I’m sure he is at home. The lights are on. => He must be at home.
+It isn’t necessary for us to book a table. => We don’t have to book a table.
+
+### order: Put the words in the correct order.
+You / mustn’t / touch / the / paintings.
+We / don’t / have / to / leave yet.
+I / had / to / wait / for an hour.
+She / must / be / very / happy.
+
+### match: Match the sentence halves.
+You mustn’t drive => without a licence.
+You don’t have to tip => in this restaurant — service is included.
+She must be cold — => she isn’t wearing a coat.
+We had to cancel the trip => because of the strike.
+All visitors must => sign in at reception.
+
+@unit C 19
+@summary Distinguish needn’t, don’t need to and don’t have to, and know the difference between didn’t need to and needn’t have.
+## Absence of obligation
+Needn’t, don’t need to and don’t have to all mean that something isn’t necessary. Needn’t is often used when the speaker gives permission not to do something; don’t have to is more common for general or external situations.
+E: You needn’t come tomorrow. I can manage. (the speaker decides)
+E: You don’t have to be a member to use the pool. (a rule)
+E: You don’t need to bring anything.
+E: Need as a modal (needn’t) is mainly used in negatives and in questions in formal style: Need I say more?
+## Didn’t need to vs needn’t have
+Didn’t need to = it wasn’t necessary, so we probably didn’t do it (or we don’t know). Needn’t have + past participle = we did something, but it was unnecessary.
+T: didn’t need to | needn’t have
+T: I didn’t need to take a taxi — Tom gave me a lift. | I needn’t have taken a taxi. The station was only five minutes away. (I did take one.)
+T: We didn’t need to buy food. | We needn’t have bought so much food. Half of it was wasted.
+E: Didn’t need to + infinitive can also be used when the action happened: I didn’t need to go, but I went anyway.
+
+### gap: Complete with needn’t, don’t need to, didn’t need to or needn’t have.
+You ___ hurry. We have lots of time. => needn’t | don’t need to | don’t have to
+I ___ worried. The exam was really easy. => needn’t have
+We ___ buy tickets because a friend gave us some. => didn’t need to
+You ___ wear a suit to the interview. Smart casual is fine. => don’t need to | needn’t | don’t have to
+I ___ cooked so much. Nobody was hungry. => needn’t have
+She ___ go to work yesterday because it was a holiday. => didn’t need to | didn’t have to
+You ___ come if you don’t want to. => needn’t | don’t need to | don’t have to
+I ___ brought my umbrella — it didn’t rain. => needn’t have
+They ___ take a map because they knew the way. => didn’t need to | didn’t have to
+___ I remind you that smoking is not allowed? => Need
+
+### choice: Choose the more appropriate option.
+I ___ paid for the book. It was free online. => didn’t need to | *needn’t have | mustn’t have | don’t need
+You ___ wait for me. I’ll be late. => mustn’t | *needn’t | don’t need | needn’t to
+We ___ take a taxi because the hotel was near. => needn’t have | *didn’t need to | needn’t | mustn’t
+She ___ have phoned. I already knew. => didn’t need | *needn’t | doesn’t need | mustn’t
+You ___ to show your ID at the door. => needn’t | *don’t need | mustn’t | needn’t have
+I ___ studied so hard. The test was cancelled. => didn’t need to | *needn’t have | needn’t | don’t need to
+
+### correct: Correct the mistake in each sentence.
+You needn’t to bring anything. => You needn’t bring anything. | You don’t need to bring anything.
+I didn’t need to buy flowers — she already had lots. I bought them and they were wasted. => I needn’t have bought flowers — she already had lots.
+He doesn’t needs to come. => He doesn’t need to come. | He needn’t come.
+We needn’t have go to the bank. => We needn’t have gone to the bank.
+You don’t need come early. => You don’t need to come early. | You needn’t come early.
+
+### transform: Rewrite using needn’t have.
+I took a coat, but it was warm. => I needn’t have taken a coat.
+We booked a table, but the restaurant was empty. => We needn’t have booked a table.
+She cooked dinner, but we had already eaten. => She needn’t have cooked dinner.
+I worried about the interview, but it went well. => I needn’t have worried about the interview.
+
+### order: Put the words in the correct order.
+You / needn’t / come / with / me.
+I / needn’t / have / bought / so much.
+We / didn’t / need / to / wait long.
+You / don’t / need / to / apologise.
+
+### match: Match the sentence halves.
+You needn’t have washed up — => we have a dishwasher.
+We didn’t need to buy tickets — => our friends had spare ones.
+You needn’t worry — => I’ll take care of everything.
+You don’t need to => be an expert to use this software.
+I needn’t have rushed — => the meeting started late.
+
+@unit C 20
+@summary Use should, ought to and had better for advice, expectation and warnings, and should have for criticism of the past.
+## Should and ought to
+Should and ought to are used to give advice, to say what is right, and to say what we expect to happen. Ought to is less common, especially in questions and negatives.
+E: You should see a doctor about that cough.
+E: You ought to apologise to her.
+E: The train should arrive soon. (expectation)
+E: There shouldn’t be any problems.
+E: Should / ought to + have + past participle = criticism or regret about the past: You should have told me. / I ought to have left earlier.
+## Had better
+Had better (’d better) + infinitive gives strong advice about a specific situation, often with a warning or threat. It refers to the present or future, not the past. The negative is had better not.
+T: should | had better
+T: You should eat more fruit. (general advice) | You’d better hurry or you’ll miss the train. (specific, urgent)
+T: People shouldn’t drive too fast. | We’d better not be late. The boss is furious already.
+E: Note: had better is followed by the infinitive without to: You’d better go. (not to go)
+E: In formal style, should can replace if: Should you need help, call this number.
+
+### gap: Complete with should, shouldn’t, ought to, had better or had better not.
+You look tired. You ___ go to bed early. => should | ought to
+It’s going to rain. We ___ take an umbrella. => ’d better | had better | should
+You ___ have told me the truth. Now it’s too late. => should | ought to
+You ___ eat so much sugar. It’s bad for you. => shouldn’t | should not
+I ___ be late again, or I’ll lose my job. => ’d better not | had better not
+The parcel ___ arrive tomorrow. It was sent on Monday. => should | ought to
+He ___ to see a lawyer about it. => ought
+We ___ not make too much noise. The baby is asleep. => ’d better | had better
+___ you require further information, please contact us. => Should
+I ___ have spent all my money. Now I can’t pay the rent. => shouldn’t | should not | ought not to
+
+### choice: Choose the more appropriate option.
+You ___ to call your mother more often. => should | *ought | had better | must
+The film ___ be good. It got great reviews. => had better | *should | ought | must to
+We’d better ___ now or we’ll miss the bus. => to leave | *leave | leaving | left
+You ___ have said that. It was very rude. => had better not | *shouldn’t | ought | needn’t
+You’d better ___ tell Dad about the car. => don’t | *not | no | not to
+___ you have any questions, ask the staff. => Had | *Should | Ought | Would
+
+### correct: Correct the mistake in each sentence.
+You had better to see a doctor. => You had better see a doctor. | You’d better see a doctor.
+You should told me earlier. => You should have told me earlier.
+We ought not leaving yet. => We ought not to leave yet. | We shouldn’t leave yet.
+You’d not better tell anyone. => You’d better not tell anyone. | You had better not tell anyone.
+She should to rest. => She should rest.
+
+### transform: Rewrite using the words in brackets.
+It was a mistake to sell the house. (shouldn’t have) => We shouldn’t have sold the house. | You shouldn’t have sold the house. | I shouldn’t have sold the house.
+I strongly advise you to hurry or you’ll be late. (had better) => You’d better hurry or you’ll be late. | You had better hurry or you’ll be late.
+I expect the meeting to finish by five. (should) => The meeting should finish by five.
+If you need any help, call me. (Should) => Should you need any help, call me.
+
+### order: Put the words in the correct order.
+You / should / have / asked / me.
+We’d / better / not / be / late.
+You / ought / to / see / this film.
+Should / you / need / anything, / just ask.
+
+### match: Match the sentence halves.
+You should have listened to me — => now look what’s happened!
+You’d better take a jacket — => it’s freezing outside.
+The repairs should be finished => by the end of the week.
+You ought to => apologise to your sister.
+Should you wish to cancel, => please give 24 hours’ notice.

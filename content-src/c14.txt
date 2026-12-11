@@ -1,0 +1,394 @@
+@unit C 95
+@summary Use there is / there are to introduce new information, with modals and other verbs (there seems to be), and agreement rules.
+## Introducing new information
+We use there + be to introduce new information, especially when the subject is indefinite (a, some, no, any, numbers). The verb agrees with the noun that follows.
+E: There’s a problem with the printer.
+E: There were hundreds of people at the airport.
+E: There has been an accident on the motorway.
+E: There will be a meeting at 3 p.m.
+E: Informal speech often uses there’s with plural nouns, but this is avoided in writing: There are two letters for you.
+## There with modals and other verbs
+There can be used with modal verbs and with seem, appear, tend, happen, be likely, be bound, be supposed + to be. In formal and literary English, there can also be used with verbs like exist, remain, arise, come, live.
+T: Pattern | Example
+T: modal + be | There must be a mistake. / There could have been an accident.
+T: seem / appear + to be | There seems to be a misunderstanding.
+T: be likely / bound + to be | There’s bound to be a delay.
+T: formal verbs | There remain several questions. / There once lived a king.
+E: There is no + -ing = it’s impossible: There’s no denying it. / There’s no knowing what he’ll do.
+
+### gap: Complete with the correct form of there + be (or there + verb).
+___ a lot of people at the concert last night. => There were
+___ any milk left? => Is there
+___ been a big increase in prices this year. => There has
+___ must be a better way to do this. => There
+___ seems to be a problem with your account. => There
+___ will be a party at Anna’s on Saturday. => There
+___ bound to be traffic at this time of day. => There’s | There is
+I think ___ might be a storm tonight. => there
+___ no point in waiting any longer. => There’s | There is
+___ remain several unanswered questions. (formal) => There
+
+### choice: Choose the correct option.
+___ two new students in our class. => There’s | *There are | It is | They are
+___ appears to be a fault in the system. => It | *There | This | That
+___ been many changes since you left. => There has | *There have | It has | They have
+___ no knowing what will happen. => It’s | *There’s | That’s | This is
+___ could have been an accident. => It | *There | That | They
+___ is a man at the door who wants to see you. => It | *There | He | That
+
+### correct: Correct the mistake in each sentence.
+It is a big problem with this car. => There is a big problem with this car. | There’s a big problem with this car.
+There seems be a mistake. => There seems to be a mistake.
+There is many people waiting. => There are many people waiting.
+Is it any sugar in the cupboard? => Is there any sugar in the cupboard?
+There will being a meeting tomorrow. => There will be a meeting tomorrow.
+
+### transform: Rewrite beginning with There.
+A mistake seems to have been made. => There seems to have been a mistake.
+Several reasons exist for this decision. => There are several reasons for this decision. | There exist several reasons for this decision.
+It is impossible to know what she’s thinking. (no knowing) => There’s no knowing what she’s thinking. | There is no knowing what she’s thinking.
+I’m sure the train will be late. (bound to) => There’s bound to be a delay. | The train is bound to be late.
+
+### order: Put the words in the correct order.
+There / seems / to / be / a problem.
+There / must / be / a / mistake.
+There’s / no / point / in / arguing.
+There / have / been / many changes.
+
+### match: Match the sentence halves.
+There’s bound to be => a lot of traffic on Friday evening.
+There seems to have been => a misunderstanding.
+There’s no denying => that she’s very talented.
+Once upon a time there lived => a poor farmer and his wife.
+There are likely to be => more storms this winter.
+
+@unit C 96
+@summary Use anticipatory it as subject with to-infinitive, -ing and that-clauses (It’s important to…, It’s no use…), and with seem / appear / happen.
+## It + adjective / noun + clause
+When the subject is a long clause (to-infinitive, that-clause, -ing clause), we often put it at the end and use it as a “preparatory” subject.
+T: Long subject at the start (less natural) | Anticipatory it
+T: To learn a language takes time. | It takes time to learn a language.
+T: That he resigned surprised everyone. | It surprised everyone that he resigned.
+T: Talking to you was nice. | It was nice talking to you.
+E: It’s important to stay calm.
+E: It’s a pity (that) you can’t come.
+E: It’s no use / no good + -ing: It’s no use complaining. / It’s no good crying.
+E: It’s worth + -ing: It’s worth visiting the castle.
+## It + seem, appear, happen, look, turn out
+These verbs can be used with it + that-clause (or as if). The same idea can often be expressed with the person as subject + to-infinitive.
+E: It seems (that) she’s already left. / She seems to have left.
+E: It appears that nobody saw the accident.
+E: It happened that I was there at the time. / I happened to be there.
+E: It turned out that he was a spy.
+E: It looks as if it’s going to rain.
+
+### gap: Complete with it and the correct form of the word in brackets.
+___ (be) difficult to understand his accent. => It’s | It is
+___ (seem) that they’ve gone on holiday. => It seems
+___ no use ___ (cry) over spilt milk. => It’s | It is ; crying
+___ worth ___ (visit) the old town. => It’s | It is ; visiting
+___ (surprise) me that she passed. => It surprised
+___ (turn out) that the money had been stolen. => It turned out
+___ (look) as if it’s going to snow. => It looks
+___ a shame that you missed the party. => It’s | It is
+___ (take) me two hours to get home yesterday. => It took
+___ (appear) that nobody was hurt. => It appears
+
+### choice: Choose the correct option.
+___ is important to drink plenty of water. => There | *It | This | That
+It’s no good ___ to him. He never listens. => to talk | *talking | talk | talked
+It ___ that the shop had already closed. => turned | *turned out | turns | turning out
+___ was nice meeting you. => There | *It | That | This
+It took ___ three years to write the book. => to her | *her | she | for her
+It’s worth ___ the museum. => to see | *seeing | see | seen
+
+### correct: Correct the mistake in each sentence.
+Is important to be on time. => It is important to be on time. | It’s important to be on time.
+It’s no use to complain. => It’s no use complaining.
+It’s worth to visit Rome. => It’s worth visiting Rome.
+There seems that he forgot. => It seems that he forgot. | It seems he forgot.
+That he lied it surprised me. => It surprised me that he lied.
+
+### transform: Rewrite beginning with It.
+To get a visa is difficult. => It is difficult to get a visa. | It’s difficult to get a visa.
+That you didn’t call me is strange. => It is strange that you didn’t call me. | It’s strange that you didn’t call me.
+She seems to be ill. => It seems that she is ill. | It seems that she’s ill.
+I happened to see him yesterday. => It happened that I saw him yesterday.
+
+### order: Put the words in the correct order.
+It’s / no / use / worrying / about it.
+It / took / us / an / hour.
+It / seems / that / they’ve / left.
+It’s / worth / reading / this book.
+
+### match: Match the sentence halves.
+It’s no use => trying to change his mind.
+It turned out => that we had met before.
+It’s a pity => that you can’t stay longer.
+It took them years => to build the cathedral.
+It looks as if => we’re going to miss the train.
+
+@unit C 97
+@summary Use it as an object (I find it hard to…, I’d appreciate it if…), and in expressions like I hate it when, I take it that, make it.
+## It as a preparatory object
+After verbs such as find, make, consider, think, feel + adjective/noun, we use it as a preparatory object when the real object is a to-infinitive or that-clause.
+T: Pattern | Example
+T: find it + adj + to | I find it difficult to concentrate.
+T: make it + adj + to/that | The noise made it impossible to sleep.
+T: consider it + adj/noun + to | We consider it our duty to help.
+T: think it + adj + that | I think it strange that she didn’t call.
+E: Not: I find difficult to concentrate.
+## Like it / hate it / appreciate it when / if…
+With verbs of liking and disliking, and with appreciate, we use it before when or if clauses.
+E: I hate it when people are late.
+E: I like it when you sing.
+E: I’d appreciate it if you could reply soon.
+E: I love it here. (= I love being here)
+## Other expressions with it
+It is also part of many fixed everyday expressions.
+E: I take it (that) you’re not coming. (= I assume)
+E: We made it! (= we succeeded / arrived in time)
+E: Leave it to me. (= I’ll deal with it)
+E: Take it easy. / I can’t help it. / That’s it! (= that’s all)
+
+### gap: Complete with it where necessary, or – (no word: type – or 0).
+I find ___ hard to wake up early. => it
+I’d appreciate ___ if you could help. => it
+The fog made ___ impossible to drive. => it
+I hate ___ when my phone battery dies. => it
+I take ___ you won’t be coming to the party. => it
+We ran and just made ___ in time for the train. => it
+She considers ___ rude to arrive late. => it
+I love ___ living by the sea. => it | – | - | 0
+Leave ___ to me — I’ll fix it. => it
+I find ___ this book interesting. => – | - | 0 | x
+
+### choice: Choose the correct option.
+I find ___ to relax on holiday. => easy | *it easy | easily | it easily to
+I’d appreciate ___ you didn’t smoke here. => if | *it if | it when | that if
+I hate ___ people talk during films. => when | *it when | it that | if it
+The rain made ___ difficult to see. => – | *it | that | there
+I ___ you’ve heard the news. => take it that it | *take it | take | took it
+Don’t worry. ___ to me. => Leave that it | *Leave it | Leave | Leave it it
+
+### correct: Correct the mistake in each sentence.
+I find difficult to understand him. => I find it difficult to understand him.
+I would appreciate if you replied quickly. => I would appreciate it if you replied quickly.
+I hate when people shout. => I hate it when people shout.
+The noise made impossible to sleep. => The noise made it impossible to sleep.
+I consider my duty to help them. => I consider it my duty to help them.
+
+### transform: Rewrite using it.
+Understanding the instructions was hard for me. (I found…) => I found it hard to understand the instructions.
+Please reply quickly. I’d be grateful. (I’d appreciate…) => I’d appreciate it if you replied quickly. | I’d appreciate it if you could reply quickly.
+People are rude, and I don’t like that. (I hate…) => I hate it when people are rude.
+I assume you agree. (I take…) => I take it you agree. | I take it that you agree.
+
+### order: Put the words in the correct order.
+I / find / it / hard / to say no.
+I’d / appreciate / it / if / you helped.
+I / hate / it / when / it rains.
+We / made / it / just / in time.
+
+### match: Match the sentence halves.
+I find it strange => that he never calls his mother.
+I’d really appreciate it => if you could keep this secret.
+I can’t stand it when => people talk with their mouths full.
+The fog made it => impossible to land the plane.
+I take it => you’ve already eaten.
+
+@unit C 98
+@summary Use cleft sentences with it is/was… that/who and what-clauses to focus on particular information.
+## It-cleft sentences
+It is/was + focus + that/who + rest of the sentence puts emphasis on one part of the sentence, often to correct or contrast.
+T: Neutral | It-cleft (focus)
+T: Tom broke the window. | It was Tom who broke the window. (not Anna)
+T: I met her in Paris. | It was in Paris that I met her. (not in Rome)
+T: I need help now. | It’s now that I need help.
+E: It was only when I got home that I realised my phone was missing.
+E: It’s not the money that worries me, it’s the time.
+## What-cleft sentences
+What + clause + be + focus puts emphasis on the information at the end. All and the thing that are similar. With an action, we use do: What I did was (to) call the police.
+T: Neutral | What-cleft
+T: I need a holiday. | What I need is a holiday.
+T: The price surprised me. | What surprised me was the price.
+T: He left the door open. | What he did was leave the door open.
+E: All I want is some peace and quiet. (= the only thing)
+E: The reason (why)… is that… / The place where… is… / The person who… is…
+E: Reversed: A holiday is what I need.
+
+### gap: Complete the cleft sentences.
+It was my sister ___ found the money. => who | that
+It was in 2010 ___ we moved to Berlin. => that
+___ I really need is a good night’s sleep. => What
+___ I want is a cup of tea. (= the only thing) => All | What
+What she did ___ phone the police. => was
+It wasn’t the noise ___ annoyed me, it was the smell. => that | which
+What surprised me ___ his reaction. => was
+It was only when I got home ___ I noticed the mistake. => that
+The reason ___ I left is that I was bored. => why | that
+___ was the manager who made the decision. => It
+
+### choice: Choose the correct option.
+It was John ___ told me. => which | *who | what | where
+___ I like about her is her honesty. => That | *What | It | Which
+What he did ___ resign. => is | *was | did | has
+It was in Spain ___ they met. => where | *that | which | who
+___ we need is more time. => That | *What | It | Which
+It ___ my brother who called, not me. => is being | *was | were | did
+
+### correct: Correct the mistake in each sentence.
+It was Anna which broke the vase. => It was Anna who broke the vase. | It was Anna that broke the vase.
+That I need is a holiday. => What I need is a holiday.
+What she did was she called a taxi. => What she did was call a taxi. | What she did was to call a taxi.
+It was in Rome where we got married. => It was in Rome that we got married.
+The thing what annoys me is his attitude. => The thing that annoys me is his attitude. | What annoys me is his attitude.
+
+### transform: Rewrite as a cleft sentence beginning with the words in brackets.
+Maria won the prize. (It was…) => It was Maria who won the prize. | It was Maria that won the prize.
+I want some peace and quiet. (What…) => What I want is some peace and quiet.
+His rudeness annoyed me. (What…) => What annoyed me was his rudeness.
+We met in a café. (It was…) => It was in a café that we met.
+
+### order: Put the words in the correct order.
+What / I / need / is / a coffee.
+It / was / Tom / who / told me.
+All / I / want / is / to sleep.
+It / was / then / that / I understood.
+
+### match: Match the sentence halves.
+It was the cat => that knocked over the vase.
+What I love about this city => is its architecture.
+All you need => is love.
+It was only later => that I realised my mistake.
+What we should do => is ask for help.
+
+@unit C 99
+@summary Use inversion after negative and restrictive adverbials at the start of a sentence: Never have I…, Not only… but also, Hardly had…, Only then did….
+## Negative adverbials + inversion
+When a negative or restrictive adverbial comes at the beginning of a sentence for emphasis, the subject and auxiliary are inverted (as in a question). This is formal or literary.
+T: Adverbial | Example
+T: Never (before) | Never have I seen such a beautiful sunset.
+T: Rarely / Seldom | Rarely do we eat out these days.
+T: Not only… but also | Not only did she win, but she also broke the record.
+T: Hardly / Scarcely… when | Hardly had I sat down when the phone rang.
+T: No sooner… than | No sooner had we arrived than it started to rain.
+T: At no time / Under no circumstances | Under no circumstances should you open this door.
+E: If there is no auxiliary, use do/does/did: Little did he know what was waiting for him.
+## Only + inversion
+After only + time expression, only when, only if, only by, only after at the start, the inversion comes in the main clause.
+E: Only then did I realise my mistake.
+E: Only when you’ve finished can you go home.
+E: Only by working hard will you succeed.
+E: Not until later did she understand.
+E: No inversion when only refers to the subject: Only Tom knew the answer.
+
+### gap: Complete with the correct auxiliary and subject.
+Never ___ ___ seen such a terrible film. (I) => have | had ; I
+Rarely ___ ___ go to the cinema these days. (we) => do ; we
+Not only ___ ___ late, but he also forgot the tickets. (he) => was ; he
+Hardly ___ ___ left when it started to rain. (we) => had ; we
+Under no circumstances ___ ___ leave the building. (you) => should | must ; you
+Only then ___ ___ understand what had happened. (I) => did ; I
+No sooner ___ ___ arrived than the meeting started. (she) => had ; she
+Little ___ ___ know that he was being watched. (he) => did ; he
+Only when the rain stopped ___ ___ go outside. (we) => could | did ; we
+Seldom ___ ___ seen such talent. (I) => have | had ; I
+
+### choice: Choose the correct option.
+Never ___ so embarrassed in my life. => I have been | *have I been | I been have | been I have
+Not only ___ the exam, but she got the highest mark. => she passed | *did she pass | passed she | she did pass
+Hardly ___ the house when it began to snow. => I had left | *had I left | I left | left I
+Only by practising every day ___ improve. => you will | *will you | you can will | can will you
+Little ___ that she would become famous. => she knew | *did she know | knew she | she did know
+Under no circumstances ___ the door. => you should open | *should you open | open you should | you open
+
+### correct: Correct the mistake in each sentence.
+Never I have seen such a mess. => Never have I seen such a mess.
+Not only she is clever, but she is also kind. => Not only is she clever, but she is also kind.
+Hardly I had arrived when he called. => Hardly had I arrived when he called.
+Only then I realised the truth. => Only then did I realise the truth.
+Rarely he goes out at night. => Rarely does he go out at night.
+
+### transform: Rewrite beginning with the word(s) in brackets.
+I have never heard such nonsense. (Never) => Never have I heard such nonsense.
+She sings well and she also dances well. (Not only) => Not only does she sing well, but she also dances well.
+As soon as I got home, the phone rang. (No sooner) => No sooner had I got home than the phone rang.
+You must not tell anyone under any circumstances. (Under no circumstances) => Under no circumstances must you tell anyone. | Under no circumstances should you tell anyone.
+
+### order: Put the words in the correct order.
+Never / have / I / felt / so happy.
+Rarely / do / we / see / him now.
+Only / then / did / she / understand.
+Little / did / they / know / the truth.
+
+### match: Match the sentence halves.
+No sooner had the film started => than the power went off.
+Not only did he lose his job, => but his wife also left him.
+Under no circumstances => should you give your password to anyone.
+Only when I saw her face => did I understand how upset she was.
+Seldom have I met => such a generous person.
+
+@unit C 100
+@summary Use inversion in conditionals (Had I known…, Were I to…, Should you…), after so/such at the start, and after as and than in formal comparisons.
+## Inverted conditionals
+In formal English, we can leave out if and invert the subject and auxiliary with had, were and should. Negative forms do not contract.
+T: With if | Inverted (formal)
+T: If I had known, I would have helped. | Had I known, I would have helped.
+T: If she were to resign, the company would suffer. | Were she to resign, the company would suffer.
+T: If you should need anything, call me. | Should you need anything, call me.
+T: If I hadn’t seen it, I wouldn’t have believed it. | Had I not seen it, I wouldn’t have believed it.
+E: Not: Hadn’t I seen it…
+## So, such, as and than
+After so + adjective / such + be at the start of a sentence, the subject and verb are inverted. After as and than in formal comparisons, inversion is possible with auxiliaries.
+E: So beautiful was the view that we stayed for hours.
+E: Such was the noise that we couldn’t hear each other.
+E: She was very religious, as was her mother.
+E: City people spend more than do people in the countryside. (formal)
+E: Neither/nor and so + auxiliary: I didn’t like it, and neither did she. / I’m tired, and so is he.
+
+### gap: Complete with the correct inverted form.
+___ I known about the problem, I would have helped. => Had
+___ you require assistance, please ask at reception. => Should
+___ he to win the election, it would be a surprise. => Were
+___ I not seen it myself, I wouldn’t have believed it. => Had
+So strong ___ the wind that trees were blown down. => was
+___ was her anger that she couldn’t speak. => Such
+He was a keen gardener, as ___ his father. => was
+I don’t eat meat, and neither ___ my wife. => does
+___ the weather be bad, the event will be cancelled. => Should
+___ it not for your help, we would have failed. => Were
+
+### choice: Choose the correct option.
+___ you change your mind, let me know. => Would | *Should | Had | Were
+___ I been there, I would have stopped him. => Were | *Had | Should | Would
+___ the government to raise taxes, there would be protests. => Had | *Were | Should | Would
+___ the noise that nobody could sleep. => So was | *Such was | So did | Such did
+So difficult ___ the test that most students failed. => were | *was | did | had
+She enjoys hiking, as ___ her husband. => is | *does | has | did
+
+### correct: Correct the mistake in each sentence.
+Hadn’t I seen him, I would have crashed. => Had I not seen him, I would have crashed.
+Should you will need help, call me. => Should you need help, call me.
+Were I knew the answer, I would tell you. => If I knew the answer, I would tell you. | Were I to know the answer, I would tell you.
+Such the storm was that the roads were closed. => Such was the storm that the roads were closed.
+So tired I was that I fell asleep. => So tired was I that I fell asleep.
+
+### transform: Rewrite using inversion, beginning with the word in brackets.
+If I had known the truth, I would have left. (Had) => Had I known the truth, I would have left.
+If you need more information, contact us. (Should) => Should you need more information, contact us.
+If she were to leave, we would miss her. (Were) => Were she to leave, we would miss her.
+The music was so loud that we couldn’t talk. (So) => So loud was the music that we couldn’t talk.
+
+### order: Put the words in the correct order.
+Had / I / known, / I’d / have come.
+Should / you / have / any questions, / ask me.
+Were / he / to / apologise, / I’d forgive him.
+Such / was / the / demand / that tickets sold out.
+
+### match: Match the sentence halves.
+Had we left earlier, => we would have caught the train.
+Should the problem continue, => please contact customer service.
+Were I in your position, => I would accept the offer.
+So great was the demand => that the shop ran out of stock.
+She was a talented musician, => as was her brother.

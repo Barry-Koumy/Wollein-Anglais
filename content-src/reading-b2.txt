@@ -1,0 +1,159 @@
+@file B/r03
+
+@reading B-the-library-of-things | The library of things
+Most people own a drill, but the average drill is used for only about thirteen minutes in its entire life. The same is true of many other objects: tents that come out once a year, ladders used twice, sewing machines that sit in cupboards for decades. A growing number of communities have found a solution — libraries where you borrow things instead of books.
+
+The first “library of things” in the UK opened in a London neighbourhood in 2014. For a small fee, members can borrow anything from a carpet cleaner to a pasta maker, a projector or a set of camping chairs. Items are kept in a converted shipping container, and volunteers check that everything is clean and working before it goes out again.
+
+The benefits are both financial and environmental. A family that needs a pressure washer for one afternoon can pay a few pounds instead of spending a hundred. Fewer products need to be manufactured, which saves energy and raw materials. And people no longer have to find space in their homes for objects they rarely use.
+
+There are also social benefits that the founders did not expect. Because volunteers explain how to use each item, people often stay and chat. Neighbours who had lived on the same street for years without speaking have met there for the first time. Some libraries now run workshops on basic repairs and DIY.
+
+Of course, the system depends on trust. Things are occasionally returned dirty or broken, and a few are never returned at all. But according to the organisers, this happens far less often than people expect. “When you share something with your community,” one volunteer says, “most people treat it with respect.”
+
+The idea is spreading quickly. Similar libraries now exist in Germany, Canada, Australia and the United States.
+? How long is the average drill used in its life? => Thirteen hours | *About thirteen minutes | Three years | Once a week
+? Where are the items kept in the London library? => In a church | *In a converted shipping container | In a school | In people’s homes
+? Which is a financial benefit mentioned? => Members are paid | *People pay a little instead of buying expensive items | Items are cheaper in shops | Volunteers get free things
+? What unexpected benefit did the founders notice? => More money | *Neighbours meeting each other | Less traffic | Faster repairs
+? What does the system depend on? => Government money | *Trust | Expensive insurance | Large shops
+? According to organisers, how often are things not returned? => Very often | *Less often than people expect | Never | Every week
+? What is the main idea of the text? => Drills are useless | *Sharing objects saves money and builds community | Libraries should stop lending books | People should repair their own things
+
+@reading B-a-language-lost-and-found | A language brought back to life
+For most of the twentieth century, the Hebrew language existed mainly in religious texts and prayers. Hardly anyone spoke it at home. Today it is the everyday language of more than nine million people. The story of how this happened is one of the most remarkable in the history of languages.
+
+Much of the credit is usually given to Eliezer Ben-Yehuda, who moved to Jerusalem in 1881. He made an extraordinary decision: he and his wife would speak only Hebrew at home, and their son would grow up hearing no other language. At the time, there were no Hebrew words for many modern objects, so Ben-Yehuda invented them, often based on ancient roots. He spent decades writing a huge dictionary.
+
+However, historians point out that one family could not revive a language alone. The real change happened in schools. Teachers in new communities insisted on teaching all subjects in Hebrew, and children began to use it with each other in the playground. Once a generation of children spoke it as their first language, it was no longer a revival — it was simply a living language.
+
+Other communities around the world have tried to follow this example. In Wales, the number of young Welsh speakers has grown thanks to Welsh-language schools. In New Zealand, “language nests” were created where Māori elders look after small children and speak to them only in Māori. In Hawaii, similar programmes have brought the Hawaiian language back into homes.
+
+Linguists estimate that around half of the world’s seven thousand languages could disappear by the end of this century. Each one contains a unique way of seeing the world. The Hebrew example shows that, with enough determination, decline is not always permanent.
+? How was Hebrew mainly used before its revival? => In newspapers | *In religious texts and prayers | In schools | In business
+? What did Ben-Yehuda decide to do? => Write novels | *Speak only Hebrew at home | Open a school | Translate the Bible
+? Why did he invent new words? => For fun | *There were no Hebrew words for modern objects | His son asked him | To confuse people
+? According to historians, where did the real change happen? => In government | *In schools | In newspapers | In churches
+? What are “language nests” in New Zealand? => Online courses | *Places where elders speak Māori to small children | Dictionaries | University classes
+? How many of the world’s languages could disappear this century? => A tenth | *About half | All of them | Very few
+? What is the main message of the last paragraph? => Languages always die | *Language decline can sometimes be reversed | Hebrew is the oldest language | Linguists are pessimistic
+
+@reading B-the-commute | The longest commute
+Every weekday, Mariana Costa wakes up at 4.45 a.m. in a small town outside São Paulo. She catches a bus at 5.30, changes to a train, then takes the metro and finally walks for fifteen minutes. If everything goes well, she arrives at the office where she works as a receptionist at 7.45. In the evening, she does the same journey in reverse. Altogether, she spends about five hours a day travelling.
+
+Mariana’s situation is extreme, but long commutes are increasingly common around the world. In many big cities, housing near the centre has become so expensive that workers are pushed further and further out. Studies show that the average commute in some cities now exceeds an hour each way.
+
+Researchers have found that long commutes have a surprisingly large effect on happiness. One study concluded that a person who commutes for an hour each way would need to earn about forty per cent more to be as satisfied with life as someone who walks to work. People with long commutes tend to exercise less, sleep less and spend less time with friends and family.
+
+Mariana tries to make the most of the time. She reads on the train, listens to podcasts to improve her English, and sometimes simply sleeps. “I know every bump on that bus route,” she jokes. But she admits it is exhausting. She rarely sees her children awake on weekdays.
+
+Some employers have started to respond. Since the pandemic, many companies allow staff to work from home some days a week, and Mariana’s employer now lets her work remotely on Fridays. “That one day changes everything,” she says. “I can have breakfast with my kids.”
+
+City planners argue that the long-term solution is more affordable housing close to where people work, as well as faster public transport.
+? What is Mariana’s job? => A teacher | *A receptionist | A bus driver | A nurse
+? How long does she spend travelling each day? => Two hours | *About five hours | One hour | Eight hours
+? Why are workers pushed further out of cities? => They prefer the countryside | *Housing near the centre is too expensive | Public transport is better there | Offices moved
+? What did one study conclude? => Commuting is relaxing | *A one-hour commuter needs about 40% more pay to be equally satisfied | Walking to work is dangerous | Long commutes improve health
+? How does Mariana use her travel time? => She works on her laptop | *She reads, listens to podcasts and sleeps | She talks to other passengers | She studies maths
+? What has her employer changed? => Her salary | *She can work from home on Fridays | Her working hours | Her office location
+? What do city planners suggest? => Building more roads | *Affordable housing near workplaces and faster transport | Moving companies to the countryside | Banning cars
+
+@reading B-volunteer-firefighters | The volunteer firefighters
+In many countries, people assume that all firefighters are full-time professionals. In fact, in places such as Germany, Australia and much of rural Europe, the majority are volunteers. They have ordinary jobs — as farmers, teachers, mechanics and shop assistants — but when the alarm goes off, they drop everything and run to the fire station.
+
+Tom Becker, a 34-year-old carpenter, has been a volunteer firefighter in his Bavarian village for sixteen years. He carries a pager wherever he goes. “It can go off in the middle of dinner, during a wedding or at three in the morning,” he says. “You have about five minutes to get to the station.” His employer allows him to leave work when there is an emergency.
+
+Volunteers receive the same basic training as professionals, which takes several months, and they practise every week. Their work is not limited to fires. In fact, most call-outs are for road accidents, floods, fallen trees and people trapped in lifts. Last year, Tom’s unit was called out ninety-two times.
+
+The job can be emotionally difficult. In a small village, the person you are rescuing may be a neighbour or a friend. Tom remembers a car accident in which a former classmate was injured. “That stays with you,” he says quietly. The service now offers counselling to volunteers after difficult incidents.
+
+Recruiting new members has become harder. Young people often move to cities for work or study, and many employers are less willing to let staff leave suddenly. Some villages are trying to attract volunteers by offering free training courses or discounts in local shops.
+
+Despite the challenges, Tom cannot imagine giving it up. “Our village needs us,” he says. “If we don’t do it, nobody will.”
+? What is surprising about firefighters in rural Germany? => They are very old | *Most are volunteers | They don’t need training | They are paid very well
+? What is Tom’s regular job? => Mechanic | *Carpenter | Teacher | Farmer
+? How long do volunteers have to get to the station? => About fifteen minutes | *About five minutes | One hour | Thirty seconds
+? What are most call-outs for? => House fires | *Road accidents, floods and similar incidents | Forest fires | Animals
+? Why can the job be emotionally difficult in a village? => The pay is low | *Victims may be people they know | They work at night | They must travel far
+? Why is recruiting harder now? => Training is too long | *Young people move to cities and employers are less flexible | The equipment is old | Fires are rare
+? What does Tom’s last quotation show? => He wants to stop | *He feels a strong sense of duty | He wants more money | He is tired
+
+@reading B-the-honest-restaurant | The restaurant with no prices
+When customers sit down at a small restaurant in the centre of Lisbon, the waiter brings them a menu with one surprising feature: there are no prices. At the end of the meal, there is no bill either. Instead, diners are asked to pay whatever they think the meal was worth.
+
+The owner, Rui Fonseca, had the idea after losing his job during an economic crisis. “I saw people who used to eat out every week suddenly unable to afford a sandwich,” he says. “I wanted to create a place where everyone was welcome, whatever they earned.”
+
+Friends told him he was crazy and that people would take advantage. And some do. Rui estimates that about one in ten customers pays very little or nothing at all. But others pay much more than the meal would normally cost, sometimes leaving an extra note saying “for someone who can’t pay today.” On average, the restaurant earns slightly more per customer than a traditional restaurant of the same type.
+
+Economists who have studied “pay what you want” businesses say they work best under certain conditions. The owner must be visible and personal, so customers feel a relationship rather than dealing with a faceless company. The purpose should be clear, and customers should be able to see that others are paying fairly. When people feel watched — or simply trusted — most of them behave generously.
+
+The model doesn’t work everywhere. A few cafés and online shops that tried it closed after a short time because too many people paid too little. Rui admits there have been difficult months. But eight years later, his restaurant is still open, and there is often a queue outside.
+
+“People think this is about money,” he says. “It’s really about trust. And most people, given the chance, deserve it.”
+? What is unusual about the restaurant? => It is free for students | *Customers decide how much to pay | It has no waiters | It is only open at night
+? Why did Rui open the restaurant? => He was a famous chef | *He wanted a place where everyone was welcome | His friends asked him to | He won some money
+? About how many customers pay very little or nothing? => Half | *One in ten | None | Most
+? How does the restaurant’s average income compare to a normal one? => Much lower | *Slightly higher | Exactly the same | We don’t know
+? According to economists, when do these businesses work best? => When prices are hidden online | *When the owner is visible and personal | When customers are rich | When they are in tourist areas
+? What happened to some other businesses that tried this model? => They became famous | *They closed because people paid too little | They opened more branches | They became charities
+? What is Rui’s main point at the end? => Money is everything | *The restaurant is about trust | Customers are dishonest | He wants to retire
+
+@reading B-plastic-in-the-ocean | A young inventor and the ocean
+At the age of sixteen, while diving on holiday in Greece, Boyan Slat noticed that there were more plastic bags in the water than fish. The experience stayed with him. Two years later, he gave a talk proposing an ambitious plan: to clean up the huge areas of plastic floating in the world’s oceans.
+
+The best known of these areas is the Great Pacific Garbage Patch, located between California and Hawaii. It is not a solid island of rubbish, as people often imagine. Instead, it is a vast area — about three times the size of France — where ocean currents gather plastic, much of it broken into small pieces.
+
+Slat’s idea was to use the ocean currents themselves. Rather than chasing the plastic with boats, a long floating barrier would collect it as the water moved. His talk went viral online, and he raised millions of dollars from donations. He left university and founded an organisation called The Ocean Cleanup.
+
+The project faced many problems. The first system, launched in 2018, broke apart after a few months in rough seas. Critics argued that the technology could harm sea life and that the money would be better spent stopping plastic from entering the oceans in the first place. Some scientists doubted that it could ever make a real difference.
+
+Slat listened to some of these criticisms. Later versions of the system were redesigned, and the organisation also began placing barriers in polluted rivers, since most ocean plastic arrives through a relatively small number of rivers. By 2024, the organisation had removed millions of kilograms of rubbish.
+
+Whatever its long-term success, the project has drawn worldwide attention to a problem that many people had never thought about. As Slat puts it, “The best way to solve a problem is to stop it from happening. But we also have to clean up the mess we’ve already made.”
+? What did Boyan Slat notice while diving? => Beautiful fish | *More plastic bags than fish | A shipwreck | Coral reefs
+? What is the Great Pacific Garbage Patch actually like? => A solid island of rubbish | *A vast area where currents gather plastic | A small beach | A frozen area
+? What was special about Slat’s idea? => It used many boats | *It used ocean currents to collect plastic | It burned the plastic | It used divers
+? What happened to the first system in 2018? => It was very successful | *It broke apart in rough seas | It was never launched | It was sold
+? What was one criticism of the project? => It was too cheap | *Money should be spent stopping plastic entering the ocean | It was too small | It used too many people
+? Why did the organisation start working in rivers? => Rivers are easier to reach | *Most ocean plastic arrives through a small number of rivers | The government asked them | The ocean was clean
+? What does Slat’s final quotation suggest? => Cleaning is useless | *Both prevention and cleaning are needed | Only prevention matters | The problem is solved
+
+@reading B-the-first-job-interview | Advice for a first job interview
+For many young people, a first job interview is a frightening experience. You may have perfect qualifications, but if you don’t perform well in those thirty minutes, someone else will get the job. The good news is that interview skills can be learned. Here is some advice from recruiters who interview hundreds of candidates every year.
+
+First, do your research. Find out what the company does, who its customers are and what its values are. “The most common mistake is not knowing anything about us,” says one recruiter. “If you can’t be bothered to read our website, why should we hire you?”
+
+Second, prepare stories, not just answers. Interviewers often ask questions such as “Tell me about a time you solved a problem” or “Describe a situation where you worked in a team.” Instead of giving general statements like “I’m a good team player,” describe a real example: what the situation was, what you did and what the result was.
+
+Third, think about your body language. Make eye contact, sit up straight and don’t cross your arms. If you are nervous, it’s fine to say so — interviewers are human too. Many recruiters say they are more impressed by honesty than by an over-confident performance.
+
+Fourth, ask questions at the end. When the interviewer says, “Do you have any questions for us?”, never answer “No.” Ask about training, the team, or what a typical day looks like. It shows that you are genuinely interested. However, avoid asking about holidays and salary in a first interview.
+
+Finally, follow up. A short, polite email thanking the interviewer for their time can make you stand out. And if you don’t get the job, ask for feedback. Every interview, successful or not, is practice for the next one.
+? According to one recruiter, what is the most common mistake? => Arriving late | *Not knowing anything about the company | Wearing the wrong clothes | Talking too much
+? What does the text suggest instead of general statements? => Using long words | *Describing real examples | Saying nothing | Talking about your hobbies
+? What does the text say about being nervous? => Hide it at all costs | *It’s fine to admit it | Leave the interview | Take medicine
+? What should you never answer when asked if you have questions? => Yes | *No | Maybe later | I don’t know the answer
+? Which topic should you avoid in a first interview? => Training | *Holidays and salary | The team | A typical day
+? What should you do if you don’t get the job? => Complain | *Ask for feedback | Apply again immediately | Forget about it
+? Who is the text mainly for? => Recruiters | *Young people preparing for interviews | Company owners | Teachers
+
+@reading B-the-art-forger | The man who fooled the experts
+In 1945, shortly after the end of the Second World War, Dutch police arrested a painter called Han van Meegeren. He was accused of a serious crime: selling a valuable national treasure — a painting by the seventeenth-century master Johannes Vermeer — to the Nazi leader Hermann Göring. The punishment for collaborating with the enemy could be death.
+
+Van Meegeren’s defence was astonishing. He claimed that the painting was not by Vermeer at all. He had painted it himself. In fact, he said, he had painted several “Vermeers” that were now hanging in museums and private collections, and the experts had never noticed.
+
+At first, nobody believed him. So, under police supervision, he painted another “Vermeer” to prove his skill. The result convinced the investigators. Van Meegeren had used old canvases, mixed his own paints with materials available in the seventeenth century and baked the finished paintings in an oven so that the paint would crack, making them look centuries old.
+
+Why had he done it? Van Meegeren had been a talented but unsuccessful painter. Critics had dismissed his work as old-fashioned, and he wanted revenge. By fooling the experts who had rejected him, he proved — at least to himself — that they knew nothing.
+
+Ironically, his confession turned him into a national hero. Instead of a traitor who had sold Dutch art to the Nazis, he was now the clever man who had tricked Göring. He was found guilty of forgery, a much less serious crime, and sentenced to one year in prison. However, he died of a heart attack before he could serve his sentence.
+
+His story raises an uncomfortable question that still troubles the art world today: if experts cannot tell the difference, what exactly makes an original painting more valuable than a perfect copy?
+? Why was van Meegeren arrested? => For stealing a painting | *For selling a national treasure to Göring | For painting badly | For not paying taxes
+? What was his surprising defence? => He had never met Göring | *He had painted the “Vermeer” himself | The painting was stolen | He was forced to sell it
+? How did he prove his claim? => He showed old letters | *He painted another “Vermeer” under supervision | He called witnesses | He destroyed the painting
+? Why did he bake the paintings in an oven? => To dry them faster | *To make the paint crack and look old | To change the colours | To kill insects
+? What was his motivation? => He needed money for his family | *He wanted revenge on critics who rejected him | He loved Vermeer | The Nazis forced him
+? How did the public see him after his confession? => As a traitor | *As a national hero | As a criminal | As a madman
+? What question does the story raise? => How to paint like Vermeer | *What makes an original more valuable than a perfect copy | Why Göring liked art | Where Vermeer lived

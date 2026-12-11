@@ -1,0 +1,513 @@
+@unit B 61
+@summary Use be used to doing (= be familiar with) and get used to doing (= become familiar with); don’t confuse them with used to do.
+## Be used to / get used to
+I’m used to something = it is not new or strange for me. I’m getting used to something = it is becoming less strange. In both, to is a preposition, so it is followed by a noun or -ing.
+T: Form | Meaning | Example
+T: be used to + -ing / noun | familiar with | I’m used to driving on the left.
+T: get used to + -ing / noun | become familiar with | It took me a year to get used to the climate.
+T: used to + base verb | past habit | I used to live in Dublin.
+E: She’s a nurse, so she’s used to working at night.
+E: At first I wasn’t used to the noise, but I got used to it.
+E: You’ll soon get used to living here.
+## Compare carefully
+I used to work at night = I worked at night in the past, but I don’t now. I’m used to working at night = working at night is normal for me now. Be/get used to can be in any tense.
+E: When we moved to Canada, we weren’t used to the cold.
+E: He has never got used to getting up early.
+E: Will you ever get used to it?
+
+### gap: Complete with be used to, get used to or used to in the correct form.
+I’ve lived here for years, so I ___ the noise. => am used to | ’m used to | 'm used to
+I ___ play football, but I stopped years ago. => used to
+Don’t worry, you’ll soon ___ the new system. => get used to
+She ___ (not) working at weekends, so she finds it hard. => isn’t used to | is not used to | isn't used to
+It took him months to ___ living alone. => get used to
+When I first came here, I ___ (not) the food. => wasn’t used to | was not used to | wasn't used to
+We ___ live in a small flat, but now we have a house. => used to
+He’s a farmer, so he ___ getting up early. => is used to | ’s used to
+I’m slowly ___ my new job. => getting used to
+Have you ___ driving on the right yet? => got used to | gotten used to
+
+### choice: Choose the correct option.
+I’m used to ___ in noisy places. => work | *working | worked | to work
+I ___ smoke, but I gave up. => am used to | *used to | get used to | was used to
+It’s hard to ___ a new language at first. => used to | *get used to | be use to | using to
+She isn’t used to ___ so many people. => meet | *meeting | met | to meet
+They ___ live in Paris, didn’t they? => are used to | *used to | got used to | use to
+You’ll ___ it after a few weeks. => be used | *get used to | used to | use to
+
+### correct: Correct the mistake in each sentence.
+I’m used to get up early. => I’m used to getting up early. | I am used to getting up early.
+She used to working nights. Now she works days. => She used to work nights. Now she works days.
+I can’t get used to live here. => I can’t get used to living here.
+He is used to drive on the left. => He is used to driving on the left. | He’s used to driving on the left.
+We didn’t used to eat spicy food. => We didn’t use to eat spicy food.
+
+### transform: Rewrite using the words in brackets.
+Working at night isn’t strange for me. (be used to) => I’m used to working at night. | I am used to working at night.
+Living in a city was strange for him at first, but not now. (got used to) => He got used to living in a city. | He has got used to living in a city.
+In the past I drank a lot of coffee. (used to) => I used to drink a lot of coffee.
+Cold weather is new for her. (isn’t used to) => She isn’t used to cold weather. | She is not used to cold weather.
+
+### order: Put the words in the correct order.
+I’m / not / used / to / this heat.
+You’ll / get / used / to / it.
+She / used / to / live / in Spain.
+He’s / getting / used / to / his new school.
+
+### match: Match the sentence halves.
+I used to => have long hair.
+I’m used to => working long hours.
+I can’t get used to => the food here.
+I’m getting used to => my new glasses.
+When I lived in Norway, I got used to => the long winters.
+
+@unit B 62
+@summary Many verbs are followed by a preposition + -ing: succeed in, insist on, think of, apologise for, accuse… of, prevent… from.
+## Verb + preposition + -ing
+When a verb is followed by a preposition and then another verb, the second verb is in the -ing form.
+T: Verb + preposition | Example
+T: succeed in | She succeeded in finding a job.
+T: insist on | He insisted on paying.
+T: think of / about | I’m thinking of changing my car.
+T: apologise for | I apologised for being late.
+T: look forward to | I’m looking forward to meeting you.
+T: feel like | I don’t feel like going out.
+E: They talked about moving abroad.
+## Verb + object + preposition + -ing
+Some verbs have an object before the preposition: accuse somebody of, congratulate somebody on, prevent/stop somebody from, thank somebody for, suspect somebody of, blame somebody for, warn somebody against.
+E: They accused him of lying.
+E: I congratulated her on winning the prize.
+E: The rain prevented us from playing.
+E: Thank you for helping me.
+
+### gap: Complete with the correct preposition and the -ing form of the verb in brackets.
+He insisted ___ ___ (drive) me home. => on ; driving
+She succeeded ___ ___ (pass) her driving test. => in ; passing
+I apologised ___ ___ (forget) her birthday. => for ; forgetting
+We’re thinking ___ ___ (buy) a house. => of | about ; buying
+The police accused him ___ ___ (steal) a car. => of ; stealing
+They congratulated me ___ ___ (get) the job. => on ; getting
+The noise prevented me ___ ___ (sleep). => from ; sleeping
+I don’t feel ___ ___ (cook) tonight. => like ; cooking
+Thank you ___ ___ (come). => for ; coming
+She blamed me ___ ___ (lose) the keys. => for ; losing
+
+### choice: Choose the correct option.
+He apologised ___ the mistake. => about | *for | of | on
+I don’t feel like ___ out tonight. => go | *going | to go | went
+She was accused ___ lying. => for | *of | about | from
+Nothing will stop me ___ trying. => of | *from | for | to
+We congratulated them ___ their wedding. => for | *on | of | about
+They succeeded ___ the mountain. => to climb | *in climbing | climbing | on climbing
+
+### correct: Correct the mistake in each sentence.
+She insisted to pay for the meal. => She insisted on paying for the meal.
+He was accused for cheating. => He was accused of cheating.
+I’m thinking to change jobs. => I’m thinking of changing jobs. | I’m thinking about changing jobs.
+They prevented us to enter. => They prevented us from entering.
+I apologise for be late. => I apologise for being late. | I apologize for being late.
+
+### transform: Rewrite using the verb in brackets.
+“Sorry I shouted,” he said. (apologise) => He apologised for shouting. | He apologized for shouting.
+“You broke the vase!” she said to me. (accuse) => She accused me of breaking the vase.
+“Well done for passing your exam!” I said to Ann. (congratulate) => I congratulated Ann on passing her exam.
+“I really must pay,” said Tom. (insist) => Tom insisted on paying.
+
+### order: Put the words in the correct order.
+I / don’t / feel / like / working.
+She / thanked / me / for / helping her.
+He / is / thinking / about / leaving.
+The fog / prevented / the plane / from / landing.
+
+### match: Match the sentence halves.
+She was arrested => for driving too fast.
+He was warned => against swimming there.
+They talked => about opening a café.
+I’m looking forward => to seeing you soon.
+We succeeded => in finding a solution.
+
+@unit B 63
+@summary Learn expressions followed by -ing: there’s no point in, it’s (not) worth, have difficulty, spend time, a waste of time, go swimming.
+## Expressions + -ing
+T: Expression | Example
+T: There’s no point in… | There’s no point in waiting. The bus has gone.
+T: It’s (not) worth… | The museum is worth visiting. / It’s not worth repairing.
+T: It’s no use / no good… | It’s no use complaining.
+T: have difficulty / trouble / problems (in)… | I had difficulty finding the hotel.
+T: a waste of time / money… | It’s a waste of time arguing.
+T: spend / waste (time)… | He spends hours playing games.
+These expressions describe whether an action is useful, difficult or worth doing; the action is in the -ing form.
+## Be busy, go + -ing
+We use -ing after be busy and in expressions with go for activities: go swimming, go shopping, go skiing, go fishing, go dancing.
+E: She’s busy preparing for the exam.
+E: Let’s go cycling this weekend.
+E: Did you go shopping yesterday?
+
+### gap: Complete with the -ing form of the verb in brackets.
+There’s no point in ___ (argue) about it. => arguing
+This book is really worth ___ (read). => reading
+I had trouble ___ (find) a parking space. => finding
+She spends most evenings ___ (study). => studying
+It’s no use ___ (cry). It won’t help. => crying
+It’s a waste of money ___ (buy) cheap shoes. => buying
+I’m busy ___ (pack) for my trip. => packing
+We went ___ (ski) in the Alps. => skiing
+He had difficulty ___ (understand) the accent. => understanding
+It isn’t worth ___ (fix) that old TV. => fixing
+
+### choice: Choose the correct option.
+There’s no point ___ him. He never answers. => to call | *in calling | calling to | of calling
+The film is worth ___. => to see | *seeing | see | seen
+I spent the whole day ___ the garden. => to tidy | *tidying | tidy | tidied
+Let’s go ___ on Saturday. => to swim | *swimming | swim | for swimming
+I have difficulty ___ early. => get up | *getting up | to get up | got up
+It’s no good ___ to persuade her. => to try | *trying | try | tried
+
+### correct: Correct the mistake in each sentence.
+There’s no point to wait any longer. => There’s no point in waiting any longer. | There is no point in waiting any longer.
+It’s worth to visit the old town. => It’s worth visiting the old town.
+I had problems to find a job. => I had problems finding a job.
+She spent two hours to do her homework. => She spent two hours doing her homework.
+Let’s go to shopping. => Let’s go shopping.
+
+### transform: Rewrite using the words in brackets.
+Waiting is useless. (There’s no point in) => There’s no point in waiting. | There is no point in waiting.
+It was difficult for me to sleep. (I had difficulty) => I had difficulty sleeping.
+You should visit the castle. It’s good. (worth) => The castle is worth visiting. | It’s worth visiting the castle.
+He watches TV for hours every day. (spends) => He spends hours watching TV every day.
+
+### order: Put the words in the correct order.
+It’s / not / worth / waiting / for him.
+I / had / trouble / opening / the door.
+We / went / fishing / last weekend.
+There’s / no / point / in / worrying.
+
+### match: Match the sentence halves.
+The shop is closed, so => there’s no point in going now.
+The view from the top => is worth climbing up for.
+She’s busy => doing her homework.
+I had difficulty => understanding the instructions.
+It’s a waste of time => talking to him.
+
+@unit B 64
+@summary Express purpose with to-infinitive, in order to, so as to, for + noun / -ing, and so that + clause.
+## To… and in order to…
+We use to + infinitive to say why someone does something. In order to and so as to are more formal; they are useful in the negative.
+E: I went out to buy some milk.
+E: She’s saving money to buy a car.
+E: We left early in order to avoid the traffic.
+E: I spoke quietly so as not to wake the baby. (not to not wake)
+## For…
+We use for + noun to say why (go out for a walk). For + -ing describes the general purpose of a thing. We do not use for + -ing to say why somebody does something.
+T: Right | Wrong
+T: I went to the shop to buy bread. | I went to the shop for buying bread.
+T: This knife is for cutting bread. | (general purpose — correct)
+T: Let’s go out for a coffee. | (for + noun — correct)
+## So that…
+We use so that + clause, especially when the purpose is negative or when there is a different subject. So that is often followed by can/could/will/would.
+E: I’ll write it down so that I don’t forget.
+E: She spoke slowly so that everyone could understand.
+E: Leave early so that you won’t miss the train.
+
+### gap: Complete with to, for or so that.
+I went to the bank ___ get some money. => to
+We stopped ___ a coffee. => for
+Turn up the volume ___ we can hear. => so that
+I’m learning Spanish ___ talk to my neighbours. => to
+This tool is ___ opening tins. => for
+I’ll leave the light on ___ you can see. => so that
+She went to the doctor ___ a check-up. => for
+They whispered ___ not to disturb anyone. => so as
+He works hard ___ that his children can go to university. => so
+We got up early in order ___ catch the first train. => to
+
+### choice: Choose the correct option.
+I came here ___ you. => for see | *to see | for seeing | so that see
+What’s this button ___? => to | *for | so that | in order
+Let’s take a taxi ___ we aren’t late. => to | *so that | for | in order
+She went out ___ some fresh air. => to | *for | so that | in order to
+I wrote the number down ___ forget it. => so that not | *so as not to | to not | for not
+He saved money ___ buy a house. => for | *to | so that | for to
+
+### correct: Correct the mistake in each sentence.
+I went to the shop for buy some bread. => I went to the shop to buy some bread.
+She studies hard for passing her exams. => She studies hard to pass her exams. | She studies hard in order to pass her exams.
+I left early for not missing the bus. => I left early so as not to miss the bus. | I left early so that I didn’t miss the bus. | I left early in order not to miss the bus.
+We went out to a walk. => We went out for a walk.
+Speak clearly so everybody hear you. => Speak clearly so that everybody can hear you. | Speak clearly so everybody can hear you.
+
+### transform: Join the sentences using the words in brackets.
+I went to the post office. I wanted to send a parcel. (to) => I went to the post office to send a parcel.
+She closed the window. She didn’t want to get cold. (so that) => She closed the window so that she didn’t get cold. | She closed the window so that she wouldn’t get cold.
+I’ll give you my number. You can call me. (so that) => I’ll give you my number so that you can call me.
+He took a taxi. He didn’t want to be late. (so as not to) => He took a taxi so as not to be late.
+
+### order: Put the words in the correct order.
+I / phoned / to / ask / about the job.
+We / went / out / for / a meal.
+She / left / early / so that / she / could / rest.
+This machine / is / for / making coffee.
+
+### match: Match the sentence halves.
+I set two alarms => so that I wouldn’t oversleep.
+We went to the station => to meet my aunt.
+This app is => for learning vocabulary.
+She went to Paris => for a conference.
+Speak slowly => so that they can understand you.
+
+@unit B 65
+@summary Use adjective + to-infinitive: easy to do, nice to meet, the first to arrive, and it’s kind of you to….
+## It’s easy to… / He’s difficult to…
+After many adjectives we use to-infinitive: easy, difficult, hard, impossible, safe, dangerous, nice, interesting. We can say It is easy to understand him or He is easy to understand.
+T: Structure | Example
+T: It + be + adjective + to… | It’s difficult to read his writing.
+T: Subject + be + adjective + to… | His writing is difficult to read. (not to read it)
+E: This question is impossible to answer.
+E: Is the water safe to drink?
+## Nice of you to…; the first to…
+We say It’s kind/nice/silly/stupid of somebody to do something. We also use to after the first, the last, the next, the only, the best.
+E: It was kind of you to help me.
+E: It was careless of me to lose it.
+E: She was the first to arrive.
+E: He was the only one to notice.
+## Adjectives of feeling + to
+We use to after adjectives of feeling to give the reason: glad, pleased, sorry, surprised, sad, disappointed, relieved. Sure / certain / likely / bound + to means “probably/definitely will”.
+E: I was surprised to see her there.
+E: Nice to meet you.
+E: It’s likely to rain later. / She’s bound to be late.
+
+### gap: Complete with the to-infinitive of the verb in brackets.
+This book is easy ___ (understand). => to understand
+It was nice of you ___ (call). => to call
+I was surprised ___ (hear) the news. => to hear
+She was the last person ___ (leave) the office. => to leave
+His handwriting is impossible ___ (read). => to read
+It’s dangerous ___ (swim) here. => to swim
+We were relieved ___ (get) home safely. => to get
+He’s sure ___ (win). He’s the best player. => to win
+It was stupid of me ___ (forget) my passport. => to forget
+Is this water safe ___ (drink)? => to drink
+
+### choice: Choose the correct option.
+Her accent is difficult ___. => to understand it | *to understand | understanding | understand
+It was very kind ___ you to help. => for | *of | to | with
+I was sorry ___ that you were ill. => hearing | *to hear | hear | for hearing
+He was the first ___ the answer. => who find | *to find | finding | found
+This chair isn’t comfortable ___ on. => sitting | *to sit | sit | to sit it
+They’re likely ___ late. => being | *to be | be | been
+
+### correct: Correct the mistake in each sentence.
+This exercise is easy to do it. => This exercise is easy to do.
+It was nice for you to come. => It was nice of you to come.
+I was happy seeing you. => I was happy to see you.
+She was the only to pass the test. => She was the only one to pass the test.
+It’s hard understand him. => It’s hard to understand him. | It is hard to understand him.
+
+### transform: Rewrite beginning with the words given.
+It is easy to use this machine. — This machine… => This machine is easy to use.
+It’s hard to find a good plumber. — A good plumber… => A good plumber is hard to find.
+You helped me. That was kind. — It was kind… => It was kind of you to help me.
+She arrived before everyone else. — She was the first… => She was the first to arrive.
+
+### order: Put the words in the correct order.
+It’s / nice / to / meet / you.
+The question / was / hard / to / answer.
+It / was / silly / of / me / to forget.
+She / was / the / last / to leave.
+
+### match: Match the sentence halves.
+I was delighted => to receive your letter.
+It was careless of him => to leave the door open.
+This fish is difficult => to cook well.
+He’s bound => to be late — he always is.
+She was the youngest person => to win the prize.
+
+@unit B 66
+@summary Distinguish afraid to do / afraid of doing, sorry to / sorry for, interested to / interested in, and sure to / sure of.
+## Afraid to do and afraid of doing
+Afraid to do = you don’t want to do something because it is dangerous or the result could be bad. Afraid of doing = you are worried that something bad might happen (often accidentally).
+E: I was afraid to go out alone at night. (So I didn’t go.)
+E: I’m afraid of falling on the ice. (It might happen.)
+E: She was afraid to tell him the truth.
+E: We were afraid of missing the plane.
+## Interested, sorry and other pairs
+Several adjectives can be followed by a to-infinitive or by a preposition + -ing, with a difference in meaning.
+T: to-infinitive | preposition + -ing
+T: interested to hear / know / read (react to information) | interested in learning (want to know more about)
+T: sorry to say / hear (sorry for the news now) | sorry for doing (apologise for something done)
+T: sure / certain to (it will definitely happen) | sure / certain of (the person feels sure)
+E: I was interested to hear that you are moving.
+E: I’m interested in starting my own business.
+E: Sorry to interrupt, but… / I’m sorry for shouting at you.
+E: She’s sure to win. / She’s sure of winning. (She feels confident.)
+
+### gap: Complete with to + infinitive or preposition + -ing.
+I was afraid ___ (touch) the dog in case it bit me. => to touch
+She’s afraid ___ ___ (lose) her job. => of ; losing
+I’m interested ___ ___ (learn) more about history. => in ; learning
+We were interested ___ (read) your article. => to read
+I’m sorry ___ (hear) about your accident. => to hear
+I’m sorry ___ ___ (be) rude yesterday. => for ; being
+He’s sure ___ (call) you tonight. => to call
+He was afraid ___ (jump) into the cold water. => to jump
+I’m afraid ___ ___ (forget) my lines on stage. => of ; forgetting
+She’s certain ___ (pass). She’s worked so hard. => to pass
+
+### choice: Choose the correct option.
+I was afraid ___ him what had happened. => of telling | *to tell | telling | for telling
+Be careful! You’re afraid ___ the vase, aren’t you? => to break | *of breaking | breaking | break
+I’m interested ___ for that job. => to apply | *in applying | applying | to applying
+We were sorry ___ that you’re leaving. => for hearing | *to hear | hearing | of hearing
+I’m sorry ___ you. => for disturbing at | *to disturb | disturbed | of disturbing
+I’m sorry ___ your birthday last week. => to forget | *for forgetting | forget | forgetting
+
+### correct: Correct the mistake in each sentence.
+I’m interested to learn Japanese next year. (want to study it) => I’m interested in learning Japanese next year.
+She’s afraid of to fly. => She’s afraid of flying. | She’s afraid to fly.
+Sorry for interrupt you. => Sorry for interrupting you. | Sorry to interrupt you.
+I was sorry for hear the bad news. => I was sorry to hear the bad news.
+He’s sure of win the match. => He’s sure to win the match. | He’s sure of winning the match.
+
+### transform: Rewrite with the words in brackets.
+I didn’t go into the water because I was scared. (afraid to) => I was afraid to go into the water.
+I worry that I might get lost. (afraid of) => I’m afraid of getting lost. | I am afraid of getting lost.
+I apologise because I was late. (sorry for) => I’m sorry for being late. | I am sorry for being late.
+It will definitely rain this afternoon. (sure to) => It’s sure to rain this afternoon. | It is sure to rain this afternoon.
+
+### order: Put the words in the correct order.
+I’m / afraid / of / losing / my keys.
+She / was / afraid / to / say anything.
+I’m / sorry / for / shouting / at you.
+We’re / interested / in / buying / a house.
+
+### match: Match the sentence halves.
+I was sorry to hear => that you’ve been ill.
+I’m sorry for => breaking your glass.
+I’m interested in => photography.
+He was afraid to => ask for help.
+She’s afraid of => spiders.
+
+@unit B 67
+@summary After see, hear, watch, feel, notice we use object + base verb (the complete action) or object + -ing (part of the action).
+## See somebody do / see somebody doing
+After verbs of perception (see, hear, watch, feel, notice, smell, listen to) we use object + base verb when we see the whole action from beginning to end, and object + -ing when we see part of it, in progress.
+T: Whole action | Part of the action
+T: I saw her cross the road. (She crossed; I saw all of it.) | I saw her crossing the road. (She was crossing.)
+T: I heard him close the door. | I heard him playing the piano.
+T: We watched them land. | I felt something crawling up my leg.
+E: Did you see the accident happen?
+E: I could smell something burning.
+## Notes
+For short actions, both forms are often possible: I heard a dog bark / barking. For long actions in progress, -ing is more natural. In the passive, see/hear + to-infinitive is used: He was seen to leave.
+E: I heard someone shout. (one shout)
+E: I heard people shouting all night. (continuing)
+E: I noticed a man standing by the door.
+
+### gap: Complete with the base verb or the -ing form of the verb in brackets.
+I saw him ___ (get) into a taxi and drive away. => get
+We watched the children ___ (play) in the park for a while. => playing
+Did you hear the phone ___ (ring)? It rang twice. => ring
+I could smell something ___ (burn) in the kitchen. => burning
+She felt the ground ___ (shake) under her feet. => shake | shaking
+I noticed a man ___ (look) at me. => looking
+We heard the bomb ___ (explode). => explode
+I heard someone ___ (sing) in the next room. => singing
+Did you see her ___ (fall)? => fall
+I watched the sun ___ (set) over the sea. => set | setting
+
+### choice: Choose the correct option.
+I saw the thief ___ out of the window — he climbed out and disappeared. => to climb | *climb | climbed | climbs
+I heard two people ___ outside. They talked for hours. => to argue | *arguing | argue at | argued
+She felt someone ___ her arm. => to touch | *touch | touched | touches
+We could hear the rain ___ on the roof. => to fall | *falling | fell | falls
+He was seen ___ the building at 10 p.m. => leave | *to leave | leaving to | left
+Did you notice anyone ___ near the car? => to stand | *standing | stood | stands
+
+### correct: Correct the mistake in each sentence.
+I saw him to leave the house. => I saw him leave the house. | I saw him leaving the house.
+I heard her sings in the shower. => I heard her singing in the shower. | I heard her sing in the shower.
+We watched the plane to land. => We watched the plane land. | We watched the plane landing.
+I could smell something burnt in the oven right now. => I could smell something burning in the oven right now.
+She noticed a man stood near the door. => She noticed a man standing near the door.
+
+### transform: Join the sentences with the verb in the correct form.
+Tom went out. I saw him. (I saw…) => I saw Tom go out. | I saw Tom going out.
+A dog was barking. I heard it. (I heard…) => I heard a dog barking.
+Something was crawling on my neck. I felt it. (I felt…) => I felt something crawling on my neck.
+The car crashed into the wall. We saw it. (We saw…) => We saw the car crash into the wall.
+
+### order: Put the words in the correct order.
+I / heard / someone / knocking / at the door.
+We / saw / him / score / the goal.
+She / felt / the baby / move.
+I / watched / them / playing / tennis.
+
+### match: Match the sentence halves.
+I heard the glass => break.
+I saw a woman => waiting at the bus stop.
+We could smell coffee => brewing in the kitchen.
+I felt my phone => vibrate in my pocket.
+They watched the team => win the final.
+
+@unit B 68
+@summary Use -ing clauses to describe actions happening at the same time, one after another, or to give a reason.
+## Actions at the same time or one after another
+An -ing clause can describe two things the same person does at the same time, or an action that happens during a longer action. Having done shows a completed action before another.
+E: She walked out of the room smiling.
+E: He hurt his knee playing football. (while he was playing)
+E: Be careful when crossing the road.
+E: Having finished her work, she went home.
+E: Taking a key from her pocket, she opened the door. (one after the other)
+## -ing clauses for reasons
+An -ing clause can explain why something happens, like because or as. Not comes before the -ing form.
+T: Full clause | -ing clause
+T: Because I felt tired, I went to bed early. | Feeling tired, I went to bed early.
+T: As she didn’t know anyone, she felt lonely. | Not knowing anyone, she felt lonely.
+T: Because he had seen the film before, he didn’t want to go. | Having seen the film before, he didn’t want to go.
+E: The subject of the -ing clause and the main clause must be the same.
+
+### gap: Complete with the -ing form (or having + past participle) of the verb in brackets.
+She cut her finger ___ (prepare) dinner. => preparing
+___ (feel) hungry, I made myself a sandwich. => Feeling
+___ (not / know) what to do, he called his father. => Not knowing
+___ (finish) the book, she lent it to me. => Having finished | Finishing
+He ran out of the house ___ (shout) for help. => shouting
+Be careful when ___ (use) a sharp knife. => using
+___ (be) a nurse, she knew what to do. => Being
+I fell asleep ___ (watch) a film. => watching
+___ (spend) all his money, he had to walk home. => Having spent
+She stood at the window ___ (wait) for the postman. => waiting
+
+### choice: Choose the correct option.
+___ the door, she went into the house. => Opened | *Opening | To open | Opens
+___ what to say, I stayed silent. => Not knew | *Not knowing | Knowing not | Didn’t know
+He broke his arm ___ off a ladder. => fell | *falling | to fall | fallen
+___ the report, he sent it to his boss. => To have written | *Having written | Wrote | Have written
+She left the room ___ the door behind her. => slammed | *slamming | to slam | slams
+___ very tired, we went straight to bed. => Been | *Being | Be | To be
+
+### correct: Correct the mistake in each sentence.
+Not feel well, she stayed at home. => Not feeling well, she stayed at home.
+He hurt his back lift the box. => He hurt his back lifting the box.
+Having eat lunch, we went for a walk. => Having eaten lunch, we went for a walk.
+Be careful when you crossing the road. => Be careful when you cross the road. | Be careful when crossing the road.
+Knowing not the answer, he guessed. => Not knowing the answer, he guessed.
+
+### transform: Rewrite using an -ing clause.
+Because I was tired, I went home early. => Being tired, I went home early. | Feeling tired, I went home early.
+She was reading a book and she fell asleep. => She fell asleep reading a book.
+After he had locked the door, he left. => Having locked the door, he left.
+As he didn’t have any money, he couldn’t buy a ticket. => Not having any money, he couldn’t buy a ticket.
+
+### order: Put the words in the correct order.
+She / hurt / her ankle / running / for the bus.
+Having / finished / dinner, / we / watched TV.
+Not / wanting / to wake / anyone, / he / whispered.
+He / walked / away / laughing.
+
+### match: Match the sentence halves.
+Feeling cold, => she put on a jumper.
+He injured himself => playing rugby.
+Having missed the bus, => I took a taxi.
+Not wanting to be late, => we left early.
+She sat by the fire => reading a novel.

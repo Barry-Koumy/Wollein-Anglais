@@ -1,0 +1,137 @@
+@file A/r11
+
+@reading A-the-street-musician | The street musician | Le musicien de rue
+Every afternoon, an old man plays the violin in front of the train station. His name is Viktor and he comes from Ukraine. He is seventy years old and he has white hair and a long grey coat.
+
+Viktor plays classical music, but sometimes he plays popular songs too. People stop to listen. Some of them put coins in his violin case. Children often dance in front of him.
+
+When he was young, Viktor played in a big orchestra in Kyiv. He travelled to many countries and played in famous concert halls. Now he is retired, but he still loves playing for people.
+
+“Music is for everyone,” he says. “Not only for people with expensive tickets.”
+
+Last month, a journalist wrote an article about Viktor in the local newspaper. Now even more people come to listen to him. A music school asked him to teach children on Saturdays, and he said yes.
+= street musician => musicien de rue
+= violin => violon
+= coin => pièce
+= case => étui
+= orchestra => orchestre
+= concert hall => salle de concert
+= journalist => journaliste
+? Where does Viktor play? => In a park | *In front of the train station | In a café
+? Where is Viktor from? => Russia | *Ukraine | Poland
+? What did he do when he was young? => He was a teacher | *He played in an orchestra | He was a journalist
+? What does Viktor say about music? => It is difficult | *It is for everyone | It is expensive
+? What will Viktor do on Saturdays? => Play in a concert hall | *Teach children | Write articles
+
+@reading A-a-cheap-holiday | A holiday at home | Des vacances à la maison
+This summer, the Jensen family didn’t have enough money for a holiday abroad. The children, Mia and Oscar, were disappointed. So their parents had an idea: a holiday at home!
+
+Every day, they did something different in their own city. On Monday, they visited a museum they never went to before. On Tuesday, they had a picnic by the river and went swimming in the lake. On Wednesday, they took bikes and cycled to a castle twenty kilometres away.
+
+On Thursday, they stayed at home and had a “pizza day”. Everybody made their own pizza. Oscar put chocolate on his!
+
+On Friday, they slept in a tent in the garden. They looked at the stars and told stories.
+
+At the end of the week, Mia said, “This was the best holiday ever!” And it only cost one hundred euros.
+= abroad => à l’étranger
+= disappointed => déçu
+= own => propre (à soi)
+= picnic => pique-nique
+= castle => château
+= tent => tente
+= to cost => coûter
+? Why didn’t the family go abroad? => The parents had to work | *They didn’t have enough money | The children were ill
+? What did they do on Tuesday? => They visited a museum | *They had a picnic and swam | They cycled to a castle
+? How far was the castle? => Two kilometres | *Twenty kilometres | Two hundred kilometres
+? What did Oscar put on his pizza? => Fish | *Chocolate | Bananas
+? How much did the holiday cost? => Nothing | *One hundred euros | One thousand euros
+
+@reading A-my-neighbourhood-cafe | The café in my street | Le café de ma rue
+There is a small café at the end of my street called The Blue Cup. It opened two years ago and now it’s my favourite place in the neighbourhood.
+
+The owners are a young couple, Sam and Leila. Sam makes the coffee and Leila makes the cakes. Her lemon cake is famous. People come from other parts of the city just to eat it.
+
+The café is not very big. There are eight tables, a big sofa and lots of plants. There are also shelves with books. You can take a book, read it and bring it back later.
+
+In the morning, the café is busy with people going to work. In the afternoon, it’s quieter. Students come to study and old people meet their friends.
+
+I go there every Saturday morning. I sit in the corner, drink a cappuccino and read the newspaper. Sam always knows what I want.
+= neighbourhood => quartier
+= owner => propriétaire
+= couple => couple
+= lemon cake => gâteau au citron
+= shelf (shelves) => étagère(s)
+= busy => animé, plein de monde
+= corner => coin
+? What is the café called? => The Red Cup | *The Blue Cup | Leila’s Café
+? What is Leila famous for? => Her coffee | *Her lemon cake | Her bread
+? How many tables are there? => Five | *Eight | Twelve
+? Who comes to the café in the afternoon? => Workers | *Students and old people | Tourists
+? What does the writer drink? => Tea | *A cappuccino | Orange juice
+
+@reading A-the-time-capsule | The time capsule | La capsule temporelle
+In 2005, when Hana was ten, her class made a time capsule. Every student put something special into a metal box. Then they buried the box in the school garden. The teacher said, “We will open it in twenty years.”
+
+Hana put in a letter to herself, a photo of her family and her favourite pencil. Her best friend Yuto put in a toy car and a drawing of a spaceship.
+
+Twenty years later, in 2025, the school invited all the old students back. Hana was thirty now. She was a doctor and she lived in another city. She saw Yuto again for the first time in many years. He was an engineer — and he really worked on spaceships!
+
+They opened the box together. Hana read her letter. It said: “I hope you are happy and I hope you have a dog.” Hana laughed. She has two dogs!
+= time capsule => capsule temporelle
+= metal => métal
+= to bury => enterrer
+= pencil => crayon
+= drawing => dessin
+= engineer => ingénieur
+= to laugh => rire
+? How old was Hana in 2005? => Five | *Ten | Twenty
+? Where did they bury the box? => In a park | *In the school garden | Under a tree at home
+? What did Yuto put in the box? => A letter | *A toy car and a drawing | A photo
+? What is Yuto’s job now? => A doctor | *An engineer | A teacher
+? How many dogs does Hana have? => None | *Two | One
+
+@reading A-the-lost-tourist | Helping a tourist | Aider un touriste
+Last Saturday, I was waiting for the bus when a young man came to me with a map. He looked lost. “Excuse me, do you speak English?” he asked. “Yes, a little,” I said.
+
+His name was Tom and he was from Australia. He wanted to go to the old castle, but he couldn’t find it. The map was very confusing.
+
+I explained the way: “Go straight on to the end of this street. Then turn left at the bank. Walk for five minutes, cross the bridge and you will see the castle on your right.”
+
+Tom thanked me, but he still looked confused. So I decided to walk with him. My bus could wait! On the way, we talked about Australia and my city. He told me about kangaroos and the beaches in Sydney.
+
+At the castle, he gave me a small koala keyring. I put it on my bag, and I think of him every time I see it.
+= lost => perdu
+= map => plan, carte
+= confusing => déroutant
+= to go straight on => aller tout droit
+= to turn left => tourner à gauche
+= to cross => traverser
+= keyring => porte-clés
+? Where was Tom from? => America | *Australia | England
+? Where did Tom want to go? => The station | *The old castle | The beach
+? Where should Tom turn left? => At the church | *At the bank | At the bridge
+? Why did the writer walk with Tom? => He was going there too | *Tom still looked confused | Tom asked him to
+? What did Tom give the writer? => Some money | *A koala keyring | A map
+
+@reading A-the-snowstorm | Stuck in the snow | Bloqués par la neige
+In February, Lena and her husband Max drove to the mountains for a skiing weekend. On Sunday afternoon, they started the drive home. Then it began to snow very heavily.
+
+After an hour, they couldn’t see the road. The cars in front of them stopped. A police officer walked along the road and said, “The road is closed. You can’t continue tonight.”
+
+Luckily, there was a small village two kilometres away. Lena and Max drove there very slowly. There was a little hotel, but it was full. The owner, an old woman called Greta, said, “Don’t worry, you can sleep in my living room.”
+
+Greta made them a hot soup and gave them blankets. In the evening, other travellers came too. Everyone sat by the fire and told stories.
+
+The next morning, the road opened again. Lena and Max said it was the most beautiful night of their holiday.
+= skiing => ski
+= heavily => fortement
+= to continue => continuer
+= luckily => heureusement
+= full => complet
+= blanket => couverture
+= traveller => voyageur
+? Why did Lena and Max go to the mountains? => To visit family | *For a skiing weekend | For work
+? What did the police officer say? => Drive slowly | *The road is closed | Go back
+? How far was the village? => Twenty kilometres | *Two kilometres | Two hundred metres
+? Where did they sleep? => In the car | *In Greta’s living room | In a hotel room
+? What did Greta give them? => A room | *Soup and blankets | A map

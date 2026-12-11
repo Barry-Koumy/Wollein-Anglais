@@ -1,0 +1,389 @@
+@unit C 9
+@summary Choose between will and be going to for predictions, decisions, and formal or conditional contexts.
+## Predictions
+Both will and be going to are used for predictions. Be going to is preferred when there is present evidence that something is about to happen. Will is common for predictions based on opinion or experience, often with think, expect, probably.
+T: be going to (evidence now) | will (opinion / belief)
+T: Look at those clouds — it’s going to rain. | I think it’ll rain later.
+T: She’s going to faint! Catch her! | You’ll love the film — it’s brilliant.
+E: The economy is going to grow this year — the figures are already strong.
+E: Prices will probably go up again next year.
+## Decisions and intentions
+We use will for a decision made at the moment of speaking, offers, promises and threats. We use be going to for a decision already made before speaking.
+E: “The phone’s ringing.” “I’ll get it.” (instant decision)
+E: I’m going to apply for that job. I decided last night. (plan)
+E: I’ll help you with that box. (offer)
+E: I won’t tell anyone, I promise.
+## Formal contexts and conditionals
+In formal announcements we usually use will. In the main clause of a conditional, we normally use will; be going to is possible when the result is a firm intention or certain consequence.
+E: The meeting will begin at 10 a.m.
+E: If you press that button, the alarm will go off.
+E: If he says that again, I’m going to leave. (intention)
+
+### gap: Complete with will or be going to and the verb in brackets.
+Look out! That ladder ___ (fall)! => is going to fall | ’s going to fall
+“I’m cold.” “I ___ (close) the window.” => ’ll close | will close
+We ___ (move) house in June. We’ve already found a buyer. => are going to move | ’re going to move | are moving
+I promise I ___ (pay) you back tomorrow. => ’ll pay | will pay
+The next train ___ (depart) from platform 4. => will depart
+I think Brazil ___ (win) the next World Cup. => will win | ’ll win
+She’s pregnant. She ___ (have) a baby in May. => ’s going to have | is going to have | ’s having | is having
+“What are your plans for the summer?” “I ___ (work) in a hotel.” => ’m going to work | am going to work | ’m working
+Don’t worry. I ___ (not / tell) anyone. => won’t tell | will not tell
+If you don’t hurry, you ___ (miss) the bus. => ’ll miss | will miss
+
+### choice: Choose the more appropriate option.
+The sky is very dark. It ___. => will rain | *is going to rain | rains | rained
+“There’s no milk.” “Oh, I ___ some.” => am going to get | *’ll get | get | got
+The ceremony ___ at noon. => is going to start it | *will start | starts it | starting
+I’ve decided. I ___ a new car. => will buy | *’m going to buy | buy | bought
+I expect she ___ late again. => is going to being | *will be | is | being
+Careful! You ___ that vase! => will break | *’re going to break | break | broke
+
+### correct: Correct the mistake in each sentence.
+I can’t come tonight. I will visit my grandmother. I arranged it last week. => I can’t come tonight. I’m going to visit my grandmother. I arranged it last week. | I can’t come tonight. I’m visiting my grandmother. I arranged it last week.
+“The phone’s ringing.” “I’m going to answer it.” (instant decision) => “The phone’s ringing.” “I’ll answer it.”
+Watch out! You will hit that car! => Watch out! You’re going to hit that car!
+I think it is raining tomorrow. => I think it will rain tomorrow. | I think it’s going to rain tomorrow.
+I’ll to call you later. => I’ll call you later.
+
+### transform: Rewrite using will or be going to.
+I plan to study medicine. (going to) => I’m going to study medicine. | I am going to study medicine.
+I offer to carry your bag. (I’ll) => I’ll carry your bag.
+I’m sure you’ll like the hotel. (You will) => You will like the hotel. | You’ll like the hotel.
+I can see he’s about to fall asleep. (going to) => He’s going to fall asleep. | He is going to fall asleep.
+
+### order: Put the words in the correct order.
+I’ll / give / you / a / lift.
+It’s / going / to / be / a hot day.
+The / shop / will / close / at six.
+We’re / going / to / paint / the kitchen.
+
+### match: Match the sentence halves.
+I’ve bought some paint. => I’m going to decorate the bedroom.
+“It’s heavy.” => “I’ll help you carry it.”
+Look at the traffic! => We’re going to be late.
+I think the new restaurant => will be a success.
+Passengers for flight BA 302 => will board at gate 12.
+
+@unit C 10
+@summary Use the present continuous for fixed personal arrangements and the present simple for timetables, schedules and in time clauses.
+## Present continuous for arrangements
+We use the present continuous for future arrangements that have been planned with other people, often with a time expression.
+E: I’m meeting Sarah for lunch tomorrow.
+E: We’re flying to Rome on Friday.
+E: What are you doing this weekend?
+E: Compare: I’m going to see the doctor (intention) / I’m seeing the doctor at 4 (fixed appointment).
+## Present simple for timetables and programmes
+We use the present simple for events on official timetables or schedules (transport, programmes, cinemas, term dates).
+E: The train leaves at 6.45 tomorrow morning.
+E: The exhibition opens on 3 May.
+E: What time does the film start?
+E: The present simple is not used for personal plans: I’m having a party on Saturday. (not I have a party)
+## Present tenses in time and conditional clauses
+After when, before, after, until, as soon as, once, if, unless, in case, we use a present tense (not will) to refer to the future. The present perfect emphasises completion.
+T: Future meaning | Example
+T: when + present simple | I’ll call you when I get home.
+T: as soon as + present perfect | I’ll tell you as soon as I’ve finished.
+T: until + present | Wait here until I come back.
+E: Once you’ve tried it, you’ll love it.
+
+### gap: Complete with the present simple or present continuous of the verb in brackets.
+I ___ (have) dinner with my boss on Thursday. => ’m having | am having
+The plane ___ (land) at 9.30 tomorrow morning. => lands
+What time ___ the concert ___ (finish) tonight? => does ; finish
+We ___ (go) to a wedding next weekend. => ’re going | are going
+I’ll phone you when I ___ (arrive). => arrive
+Term ___ (start) on 5 September. => starts
+She ___ (play) tennis with Tom after work. => ’s playing | is playing
+Don’t leave until I ___ (come) back. => come
+We’ll have dinner as soon as Dad ___ (get) home. => gets
+I can’t meet you on Monday. I ___ (fly) to Madrid. => ’m flying | am flying
+
+### choice: Choose the more appropriate option.
+The museum ___ at 9 a.m. on weekdays. => is opening | *opens | will be open it | open
+I ___ my cousin at the airport tonight. => meet | *’m meeting | will meeting | met
+Let me know when you ___ ready. => will be | *are | would be | are being
+Once I ___ this email, I’ll join you. => will finish | *’ve finished | finished | had finished
+What ___ tomorrow evening? Do you want to go out? => do you do | *are you doing | will you doing | you are doing
+The last bus ___ at midnight. => is leaving it | *leaves | leave | will leaving
+
+### correct: Correct the mistake in each sentence.
+I’ll call you when I will get home. => I’ll call you when I get home.
+I have a meeting with the director tomorrow at three, I arrange it. => I’m having a meeting with the director tomorrow at three. | I have a meeting with the director tomorrow at three.
+The train is leaving at 7.15 every morning. => The train leaves at 7.15 every morning.
+We wait here until the rain will stop. => We’ll wait here until the rain stops.
+As soon as I will have finished, I’ll call you. => As soon as I’ve finished, I’ll call you. | As soon as I have finished, I’ll call you.
+
+### transform: Rewrite using a present tense for the future.
+My plan with Anna is lunch at one tomorrow. (I’m…) => I’m having lunch with Anna at one tomorrow. | I’m meeting Anna for lunch at one tomorrow.
+According to the timetable, the ferry departs at 8. (The ferry…) => The ferry departs at 8. | The ferry leaves at 8.
+I’ll finish this. Then I’ll help you. (as soon as) => I’ll help you as soon as I’ve finished this. | I’ll help you as soon as I finish this.
+You will arrive. Then call me. (when) => Call me when you arrive.
+
+### order: Put the words in the correct order.
+We’re / having / a / party / on Saturday.
+The / film / starts / at / eight.
+I’ll / text / you / when / I land.
+What / are / you / doing / tonight?
+
+### match: Match the sentence halves.
+The conference begins => on Monday at 9 a.m.
+I’m seeing the dentist => tomorrow afternoon.
+I’ll wait => until you’re ready.
+Once you’ve signed the contract, => you can start work.
+We’re driving to the coast => this weekend.
+
+@unit C 11
+@summary Use the future continuous for actions in progress or arranged in the future, and the future perfect (continuous) for actions completed or ongoing up to a future time.
+## Future continuous
+Will be + -ing describes an action in progress at a particular time in the future, or something that will happen as part of the normal course of events. It is also a polite way to ask about plans.
+E: This time tomorrow I’ll be lying on a beach.
+E: Don’t call at 8 — we’ll be having dinner.
+E: I’ll be seeing Tom later, so I can give him the message. (it will happen anyway)
+E: Will you be using the car tonight? (polite question about plans)
+## Future perfect and future perfect continuous
+Will have + past participle describes something that will be completed before a time in the future. Will have been + -ing describes the duration of an activity up to a future time.
+T: Form | Example
+T: future perfect | By 2030, we’ll have paid off the mortgage.
+T: future perfect | I’ll have finished the report by Friday.
+T: future perfect continuous | Next month I’ll have been working here for ten years.
+E: We often use by + time with the future perfect: by then, by the end of the year.
+E: Will have can also express a confident assumption about the present: You’ll have heard the news, I suppose.
+
+### gap: Complete with the future continuous, future perfect or future perfect continuous.
+This time next week I ___ (travel) around Japan. => ’ll be travelling | will be travelling | ’ll be traveling | will be traveling
+By the time you arrive, I ___ (finish) cooking. => ’ll have finished | will have finished
+In June, they ___ (live) here for twenty years. => ’ll have been living | will have been living | ’ll have lived | will have lived
+Don’t phone between 2 and 4 — I ___ (sit) an exam. => ’ll be sitting | will be sitting
+___ you ___ (use) your laptop this evening? => Will ; be using
+By the end of the year, she ___ (save) enough money for a car. => ’ll have saved | will have saved
+At midnight, we ___ (still / dance). => ’ll still be dancing | will still be dancing
+He ___ (work) for 12 hours by the time he gets home. => ’ll have been working | will have been working
+I ___ (see) Anna at work tomorrow, so I’ll ask her. => ’ll be seeing | will be seeing | ’ll see | will see
+You ___ (hear) about the accident already, I expect. => ’ll have heard | will have heard
+
+### choice: Choose the more appropriate option.
+By next year, the new bridge ___. => will be finishing | *will have been finished | will finish being | is finishing
+This time tomorrow, we ___ over the Atlantic. => will have flown | *will be flying | fly | have flown
+By 2040, scientists ___ a cure for this disease. => will be finding | *will have found | find | are finding
+___ past the post office? Could you post this for me? => Will you go | *Will you be going | Do you go | Have you gone
+In September I ___ English for five years. => will study | *will have been studying | am studying | study
+I ___ my homework by the time you get back. => will be doing | *will have done | do | did
+
+### correct: Correct the mistake in each sentence.
+By next week I will finish the project. => By next week I will have finished the project. | By next week I’ll have finished the project.
+At 10 tomorrow, I will have sat in a meeting. => At 10 tomorrow, I will be sitting in a meeting. | At 10 tomorrow, I’ll be sitting in a meeting.
+In May we will be married for 25 years. => In May we will have been married for 25 years.
+Will you use the printer this afternoon? I need it. (polite enquiry) => Will you be using the printer this afternoon? I need it.
+By the time she retires, she will be working here for 40 years. => By the time she retires, she will have been working here for 40 years. | By the time she retires, she will have worked here for 40 years.
+
+### transform: Rewrite using the future perfect or future continuous.
+I’ll finish the book before Sunday. (by Sunday) => I’ll have finished the book by Sunday. | I will have finished the book by Sunday.
+Tomorrow at 9 I’ll be in the middle of my driving test. (take) => Tomorrow at 9 I’ll be taking my driving test. | At 9 tomorrow I’ll be taking my driving test.
+He started running at 6. At 8 it will be two hours. (By 8…) => By 8 he’ll have been running for two hours. | By 8 he will have been running for two hours.
+Are you planning to come to the party? (Will you be…) => Will you be coming to the party?
+
+### order: Put the words in the correct order.
+I’ll / be / working / late / tonight.
+She / will / have / left / by then.
+Will / you / be / needing / the car?
+By / June, / we’ll / have / moved house.
+
+### match: Match the sentence halves.
+This time next month, => I’ll be living in Berlin.
+By the end of the course, => you’ll have learned all the basics.
+Don’t call me at seven — => I’ll be driving.
+By the time we get there, => the film will have started.
+Next year she’ll have been teaching => for thirty years.
+
+@unit C 12
+@summary Use be to + infinitive for official arrangements, instructions and destiny, and be about to / be on the point of for the immediate future.
+## Be to + infinitive
+Be to + infinitive is used, especially in formal or news contexts, for official plans and arrangements, for instructions and orders, and in if-clauses meaning “if this is to happen”.
+T: Use | Example
+T: official arrangement | The President is to visit China next month.
+T: instruction / order | You are to report to reception at 9 a.m.
+T: prohibition | Students are not to use phones during exams.
+T: condition (if) | If we are to succeed, we must work together.
+E: In past narratives, was/were to can express destiny: She was to become one of the greatest scientists of her time.
+E: Newspaper headlines often omit be: PM to resign.
+## Be about to / be on the point of
+Be about to + infinitive and be on the point of + -ing mean that something will happen very soon. Just can be added for emphasis. Not about to can mean “have no intention of”.
+E: Hurry up! The train is about to leave.
+E: I was just about to call you.
+E: The company is on the point of collapse.
+E: I’m not about to give up now! (I have no intention of giving up.)
+
+### gap: Complete with the correct form of be to, be about to or be on the point of.
+The Queen ___ open the new hospital next week. => is to
+Sit down, everyone. The show ___ start. => is about to | ’s about to
+I was ___ leaving when the phone rang. => on the point of
+All visitors ___ sign in at reception. => are to
+If we ___ catch the train, we must leave now. => are to
+She ___ become the first woman to win the prize. => was to
+I was just ___ go to bed when you called. => about to
+You ___ not leave the building without permission. => are
+He’s ___ giving up his job. He’s had enough. => on the point of
+I’m not ___ apologise. I did nothing wrong! => about to
+
+### choice: Choose the more appropriate option.
+The minister ___ meet union leaders tomorrow. => is to be | *is to | is about | is on the point to
+Quick! The film ___ start. => is on the point to | *is about to | is to be | is going start
+I was ___ resigning when they offered me a pay rise. => about to | *on the point of | to | about
+If you ___ pass, you must revise every day. => are about to | *are to | will be | are on the point
+They met in 1990. Ten years later they ___ marry. => are to | *were to | were about | are about
+Employees ___ wear their badges at all times. => are about to | *are to | are on the point of | will to
+
+### correct: Correct the mistake in each sentence.
+The plane is about to taking off. => The plane is about to take off.
+I was on the point to call you. => I was on the point of calling you.
+The prime minister is to visiting Japan next week. => The prime minister is to visit Japan next week.
+If we will be to win, we need a new strategy. => If we are to win, we need a new strategy.
+She was about leaving when it started to rain. => She was about to leave when it started to rain.
+
+### transform: Rewrite using the words in brackets.
+The President will visit Spain officially next month. (is to) => The President is to visit Spain next month.
+The concert will start in a moment. (about to) => The concert is about to start.
+The company will go bankrupt very soon. (on the point of) => The company is on the point of going bankrupt.
+You must not leave until the end of the test. (are not to) => You are not to leave until the end of the test.
+
+### order: Put the words in the correct order.
+The / match / is / about / to start.
+You / are / to / remain / seated.
+She / was / on / the point / of crying.
+He / was / to / become / a famous writer.
+
+### match: Match the sentence halves.
+The government is to => introduce new taxes next year.
+Hurry up, the shop is about to => close.
+If we are to finish on time, => we need more staff.
+The bridge was on the point of => collapsing when it was repaired.
+Little did she know that she was to => meet him again ten years later.
+
+@unit C 13
+@summary Use other future expressions: be due to, be set to, be bound to, be sure to, be likely to and be certain to.
+## Scheduled and expected events
+Be due to + infinitive = expected or scheduled at a certain time. Be set to = likely to happen, often used in news.
+E: The flight is due to arrive at 9.40.
+E: The new law is due to come into force in January.
+E: The film is set to break box-office records.
+E: Interest rates are set to rise again.
+E: Be due can also be used with a noun: The baby is due in May.
+## Degrees of probability
+Be bound to / be sure to / be certain to = we are confident it will happen. Be likely to / be unlikely to = probable / not probable.
+T: Expression | Meaning | Example
+T: be bound to | it will certainly happen | It’s bound to rain — it always does on holiday.
+T: be sure / certain to | almost certainly | She’s sure to win.
+T: be likely to | probably | Prices are likely to go up.
+T: be unlikely to | probably not | He’s unlikely to come.
+E: It is likely that… / It is certain that… are also used: It’s likely that the shops will be busy.
+E: Note: we say be sure to do, not be sure of to do. Make sure (that) + clause is an instruction: Make sure you lock the door.
+
+### gap: Complete with due, set, bound, likely or unlikely.
+The train is ___ to arrive at 6.15. => due
+Don’t worry. She’s ___ to call you soon. She always does. => bound | sure | certain | likely
+The new film is ___ to be a huge success. => set | bound | likely | sure
+It’s ___ to snow — it’s too warm. => unlikely
+The building work is ___ to finish in May. => due
+Unemployment is ___ to rise sharply this year. => set | likely | bound
+The match is ___ to be cancelled if the rain continues. => likely | bound | sure | certain
+Our baby is ___ in December. => due
+He’s ___ to forget — he forgets everything. => bound | sure | certain | likely
+I’m ___ to finish today, but I’ll try. => unlikely
+
+### choice: Choose the more appropriate option.
+The meeting is ___ to start at 3 p.m. => bound | *due | set it | likely being
+House prices are ___ to fall next year, experts say. => due | *set | bound it | certain of
+If you leave your bike here, it’s ___ to get stolen. => due | *bound | set | unlikely of
+She’s ___ to pass. She has worked very hard. => due | *sure | unlikely | set of
+It’s very ___ that the shops will be open on Christmas Day. => due | *unlikely | bound | set
+The flight was ___ to leave at noon, but it was delayed. => likely | *due | bound | set
+
+### correct: Correct the mistake in each sentence.
+The plane is due to arriving at 5. => The plane is due to arrive at 5.
+He’s bound to winning the race. => He’s bound to win the race.
+It’s likely that it rains tomorrow. => It’s likely that it will rain tomorrow. | It’s likely to rain tomorrow.
+She is sure of to get the job. => She is sure to get the job.
+The company is set for announcing record profits. => The company is set to announce record profits.
+
+### transform: Rewrite using the word in brackets.
+The train should arrive at 8 according to the timetable. (due) => The train is due to arrive at 8. | The train is due at 8.
+It will almost certainly rain tomorrow. (bound) => It’s bound to rain tomorrow. | It is bound to rain tomorrow.
+He probably won’t come to the party. (unlikely) => He is unlikely to come to the party. | He’s unlikely to come to the party.
+The team will probably win the league, according to the news. (set) => The team is set to win the league.
+
+### order: Put the words in the correct order.
+The / bus / is / due / at noon.
+She’s / bound / to / find / out.
+Prices / are / set / to / rise.
+He’s / unlikely / to / be / late.
+
+### match: Match the sentence halves.
+The exhibition is due => to open next week.
+If you shout at him, he’s bound => to get upset.
+The election result is unlikely => to be known before midnight.
+The new phone is set => to be the best-selling model of the year.
+Don’t worry, they’re sure => to like your present.
+
+@unit C 14
+@summary Talk about the future seen from the past with was going to, would, was to and was about to.
+## Future in the past
+When we talk about the past, we sometimes want to say what was in the future at that time. We use the past forms of future expressions.
+T: Future form | Future in the past
+T: I’m going to call her. | I was going to call her (but I forgot).
+T: She’ll help us. | She said she would help us.
+T: The train leaves at 8. | The train was leaving at 8, so we had to hurry.
+T: He’s about to resign. | He was about to resign when they offered him more money.
+E: We were meeting at 7, but she cancelled.
+## Plans that did not happen
+Was going to, was about to, was hoping to, was supposed to and was/were to have + past participle often express plans that did not happen.
+E: I was going to buy a new car, but I couldn’t afford it.
+E: We were supposed to meet at 6, but he didn’t turn up.
+E: The bridge was to have been finished in 2020, but work was delayed. (formal)
+E: In contrast, was to + infinitive (without have) can show that the plan did happen, especially in narratives: He left in 1990. He was never to return. (He never returned.)
+
+### gap: Complete with the correct form of be going to, would, be about to or be supposed to.
+I ___ (going to) phone you, but I lost your number. => was going to
+She promised she ___ (would) help me move house. => would
+I ___ (about to) leave when the boss called me into her office. => was about to
+We ___ (supposed to) be there at 7, but we were late. => were supposed to
+They ___ (going to) get married in June, but they postponed it. => were going to
+He said the parcel ___ (would) arrive on Monday. => would
+I ___ (about to) say the same thing! => was about to | was just about to
+You ___ (supposed to) tell me first! => were supposed to
+The concert ___ (be to) have taken place in the park, but it rained. => was to
+She left the village in 1950 and ___ (be to) never see it again. => was
+
+### choice: Choose the more appropriate option.
+I ___ go out, but then it started to rain. => will | *was going to | am going to | went to
+He told me he ___ call me back. => will | *would | was going | was about
+We ___ meet at 8, but she forgot. => are supposed to | *were supposed to | supposed to | will supposed to
+The building ___ have opened last year, but it is still unfinished. => is to | *was to | was going | would to
+I ___ to call you. What a coincidence! => was going about | *was just about | was about | was going
+They knew the trip ___ be difficult. => will | *would | is going to | was being
+
+### correct: Correct the mistake in each sentence.
+I was going to visiting you, but I was ill. => I was going to visit you, but I was ill.
+She said she will come, but she didn’t. => She said she would come, but she didn’t.
+We are supposed to meet yesterday. => We were supposed to meet yesterday.
+I was about leaving when you arrived. => I was about to leave when you arrived.
+The bridge was to be finished last year, but it is still not finished. (plan that failed) => The bridge was to have been finished last year, but it is still not finished.
+
+### transform: Rewrite using the words in brackets.
+I intended to email you, but I forgot. (was going to) => I was going to email you, but I forgot.
+The plan was to finish by May, but we didn’t. (were supposed to) => We were supposed to finish by May, but we didn’t.
+I had almost left the house when the phone rang. (was about to) => I was about to leave the house when the phone rang.
+He promised: “I’ll be on time.” (He promised he…) => He promised he would be on time.
+
+### order: Put the words in the correct order.
+I / was / going / to / tell you.
+She / said / she / would / help.
+We / were / supposed / to / meet at six.
+He / was / never / to / return.
+
+### match: Match the sentence halves.
+I was going to cook dinner, => but we ordered a pizza instead.
+She said she would be late, => so we started without her.
+We were about to give up => when we finally found the house.
+The new stadium was to have been ready by 2022, => but building problems caused delays.
+He left for America in 1912, => and he was never to see his family again.

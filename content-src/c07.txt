@@ -1,0 +1,580 @@
+@unit C 44
+@summary Choose between a/an and one: one for emphasis on number, contrast with other(s), and in fixed expressions; a/an elsewhere.
+## A/an or one?
+Both a/an and one refer to a single thing, but one emphasises the number (only one, not two or more) or contrasts with other, another or a larger number. A/an simply introduces a singular countable noun.
+T: a / an | one
+T: I’d like a coffee, please. | I asked for one coffee, not two.
+T: There’s a bank in the high street. | There’s only one bank in the whole town.
+T: She has a brother. | One brother lives in Spain and the other in Peru.
+E: One day / one morning (in stories): One day, a stranger arrived in town.
+E: We use one with hundred, thousand, million for precision: one hundred and five.
+## Fixed expressions and one + of
+We use one in expressions like one of + plural noun, one or two, one day, one after another, and in contrast: on (the) one hand… on the other hand. We use a in expressions of frequency and price: twice a week, two euros a kilo.
+E: She is one of the best players in the world.
+E: I’ve got one or two questions.
+E: The guests arrived one after another.
+E: I go swimming three times a week.
+
+### gap: Complete with a, an or one.
+I’ve got ___ idea! Let’s have a picnic. => an
+Only ___ person passed the exam. Everyone else failed. => one
+___ day, I’ll write a novel. => One
+She is ___ of the most famous singers in Brazil. => one
+I need ___ umbrella. It’s raining. => an
+I visit my grandparents twice ___ month. => a
+There were two cakes — ___ chocolate and the other lemon. => one
+Can I have ___ glass of water? => a
+I had ___ or two problems with the software. => one
+These apples cost three euros ___ kilo. => a
+
+### choice: Choose the more appropriate option.
+I’ve only got ___ pair of shoes. => a | *one | an | the
+She works as ___ engineer. => one | *an | a | the
+___ of my friends is getting married. => A | *One | An | The one
+He has two cars: ___ is red and the other is black. => a | *one | an | the one of
+It was ___ amazing experience. => one | *an | a | the one
+I go to the cinema once ___ month. => one | *a | the | per one
+
+### correct: Correct the mistake in each sentence.
+She is a of the best teachers in the school. => She is one of the best teachers in the school.
+I take the bus five times one week. => I take the bus five times a week.
+We only have a bathroom for six people. (emphasis on number) => We only have one bathroom for six people.
+One day I went shopping and I bought one shirt. (no emphasis on number) => One day I went shopping and I bought a shirt.
+I have one or more question. => I have one or two questions. | I have one or more questions.
+
+### transform: Rewrite using one.
+There isn’t more than a single shop in the village. => There is only one shop in the village. | There’s only one shop in the village.
+Some day in the future, we’ll meet again. => One day, we’ll meet again.
+She is among the best doctors in the country. => She is one of the best doctors in the country.
+I have a few questions — just a couple. => I have one or two questions.
+
+### order: Put the words in the correct order.
+One / of / my / sisters / is an artist.
+I / go / running / three times / a week.
+There’s / only / one / chair / left.
+One / day / she / disappeared.
+
+### match: Match the sentence halves.
+I have two brothers. => One is a teacher, and the other is a nurse.
+On the one hand, it’s cheap; => on the other hand, it’s ugly.
+He drinks two litres of water => a day.
+The children came in => one after another.
+She’s one of => the kindest people I know.
+
+@unit C 45
+@summary Use the, a/an and zero article for general and specific meanings, with countable, uncountable and plural nouns.
+## General and specific
+For general statements about plural and uncountable nouns we use no article. When we mean a specific thing or group, known from the context, we use the.
+T: General (zero article) | Specific (the)
+T: Cats are independent animals. | The cats next door are very noisy.
+T: I love music. | The music at the wedding was great.
+T: Life is short. | The life of a soldier is hard.
+E: A/an + singular noun can also be general: A doctor must be patient. (= any doctor)
+E: The + singular noun can refer to a whole class of things: The tiger is in danger of extinction. / The computer has changed our lives.
+## First mention, unique things and superlatives
+We use a/an when we mention something for the first time and the when it is known. We use the for unique things, superlatives, ordinals and only.
+E: I bought a lamp and a rug. The lamp was cheap, but the rug was expensive.
+E: the sun, the sky, the internet, the government
+E: It’s the best restaurant in town. / the first time / the only person
+E: Adjectives + the for groups of people: the rich, the poor, the elderly, the unemployed.
+
+### gap: Complete with a, an, the or – (zero article: type – or 0).
+___ water is essential for life. => – | - | 0 | x
+___ water in this river is polluted. => The
+She’s ___ best student in the class. => the
+I saw ___ interesting film last night. => an
+___ film was about a family in Italy. => The
+___ children need love and attention. => – | - | 0 | x
+___ internet has changed everything. => The
+He gave all his money to ___ poor. => the
+___ elephant is the largest land animal. => The | An
+I don’t like ___ coffee. It’s too bitter. => – | - | 0 | x
+
+### choice: Choose the correct option.
+___ honesty is the best policy. => The | *– | A | An
+Have you seen ___ moon tonight? => a | *the | – | one
+___ books on the table are mine. => – | *The | A | Some the
+She is ___ only person who knows the truth. => an | *the | – | a
+I need ___ advice. => an | *some | the an | a
+___ rich should pay more taxes. => – | *The | A | Some
+
+### correct: Correct the mistake in each sentence.
+The life is beautiful. => Life is beautiful.
+I love the music of all kinds. => I love music of all kinds.
+She is best player in the team. => She is the best player in the team.
+Sun is very hot today. => The sun is very hot today.
+Elderly need more care. => The elderly need more care.
+
+### transform: Rewrite making the statement general (no article, plural or uncountable).
+The dogs in our street are noisy. (general: dogs) => Dogs are noisy.
+The coffee in this café is strong. (general: coffee) => Coffee is strong.
+The tiger is an endangered species. (plural) => Tigers are an endangered species.
+A teacher needs patience. (plural) => Teachers need patience.
+
+### order: Put the words in the correct order.
+The / rich / are / getting / richer.
+Love / is / all / you / need.
+The / sun / rises / in / the east.
+She’s / the / only / one / who came.
+
+### match: Match the sentence halves.
+Money => can’t buy happiness.
+The money in my wallet => isn’t enough for a taxi.
+The whale => is the largest mammal on Earth.
+I met a man on the train. => The man was a famous writer.
+The unemployed => need more support from the state.
+
+@unit C 46
+@summary Use articles with institutions (school, hospital, prison), meals, times, seasons, and place names.
+## Institutions
+With school, university, college, hospital, prison, church, court, bed, work, we use no article when we refer to the main purpose of the place, and the when we refer to the building or a specific one.
+T: Main purpose (no article) | Building / specific (the)
+T: She’s in hospital. (as a patient) | I went to the hospital to visit her.
+T: He was sent to prison. | They visited the prison to interview prisoners.
+T: The children are at school. | The school has a new gym.
+E: We say go to bed / be in bed, go to work / be at work, go home / be at home (no article).
+## Meals, times and seasons
+We usually use no article with meals, days, months, years, seasons and times of day after at and by. We use a/an or the when an adjective is added or a specific occasion is meant.
+E: We have breakfast at seven.
+E: That was a delicious lunch.
+E: The dinner we had in Paris was unforgettable.
+E: See you on Monday. / at night / by car / in spring (or in the spring)
+## Place names
+Most countries, cities, lakes, single mountains and streets have no article. We use the with plural names, republics, kingdoms, states, rivers, seas, oceans, mountain ranges and deserts.
+T: No article | the
+T: France, London, Lake Geneva | the United States, the UK, the Netherlands
+T: Mount Everest, Oxford Street | the Alps, the Sahara, the Thames, the Pacific
+
+### gap: Complete with a, the or – (zero article: type – or 0).
+My uncle is in ___ prison for robbery. => – | - | 0 | x
+We went to ___ prison to visit him. => the
+She goes to ___ church every Sunday. => – | - | 0 | x
+I usually have ___ lunch at one o’clock. => – | - | 0 | x
+We had ___ wonderful dinner on our anniversary. => a
+They live near ___ River Thames. => the
+Have you ever climbed ___ Mount Kilimanjaro? => – | - | 0 | x
+I’d love to visit ___ Netherlands. => the
+They crossed ___ Sahara on camels. => the
+He’s still at ___ work. => – | - | 0 | x
+
+### choice: Choose the correct option.
+My mother was taken to ___ hospital last night. => the a | *– | a the | an
+She lives in ___ United Kingdom. => – | *the | a | an
+They went skiing in ___ Alps. => – | *the | a | an
+I’m going to ___ bed now. Goodnight. => the | *– | a | my the
+___ Lake Victoria is in Africa. => The | *– | A | An
+We met ___ very cold winter. => in the | *in a | in | on
+
+### correct: Correct the mistake in each sentence.
+I go to the bed at eleven. => I go to bed at eleven.
+They swam in Atlantic. => They swam in the Atlantic.
+We visited the Mount Fuji last year. => We visited Mount Fuji last year.
+She is in the university studying law. => She is at university studying law.
+I had the breakfast at 7. => I had breakfast at 7.
+
+### transform: Rewrite with or without the, as appropriate.
+Her son is a pupil there. (Her son goes to…) => Her son goes to school.
+We visited the building of the church. It was old. (We visited…) => We visited the church.
+He was a patient there for a week. (He was in…) => He was in hospital for a week.
+We ate the meal in the evening. (We had…) => We had dinner in the evening.
+
+### order: Put the words in the correct order.
+She / was / in / hospital / for a week.
+They / live / in / the / United States.
+We / had / a / lovely / lunch.
+I / went / to / bed / early.
+
+### match: Match the sentence halves.
+He was sent to prison => for five years.
+The Nile flows => into the Mediterranean.
+My children go to school => by bus.
+We had a delicious breakfast => at the hotel.
+They spent their honeymoon in => the Maldives.
+
+@unit C 47
+@summary Use articles with abstract nouns, illnesses, jobs, and in common set phrases.
+## Abstract nouns
+Abstract nouns (love, freedom, education, history, nature, society) have no article when used in a general sense. We use the when they are made specific, often by an of-phrase or relative clause, and a/an with an adjective in some expressions (a good education, a deep love).
+T: General | Specific
+T: Education is important. | The education of girls is a priority.
+T: History fascinates me. | The history of Rome is fascinating.
+T: Nature is beautiful. | the nature of the problem
+E: She received a good education.
+E: He has a great love of music.
+## Illnesses, jobs and set phrases
+Most illnesses take no article (flu, cancer, measles), but common minor ones can take a (a cold, a headache) and some can take the (the flu). We use a/an with jobs. Many set phrases have no article.
+T: Category | Examples
+T: illnesses | I’ve got a cold. / She has cancer. / He’s got (the) flu.
+T: jobs | She’s an architect. (not She’s architect.)
+T: set phrases (no article) | by hand, on foot, in fact, at first sight, on purpose, in person, at war, by mistake
+E: Exception: as + job title for a unique position: She was elected (as) president.
+
+### gap: Complete with a, an, the or – (zero article: type – or 0).
+___ freedom of speech is a basic right. => – | - | 0 | x | The
+___ history of the castle goes back 800 years. => The
+She has ___ terrible headache. => a
+My brother is ___ engineer. => an
+They met by ___ chance at a party. => – | - | 0 | x
+He was diagnosed with ___ diabetes. => – | - | 0 | x
+I’ve got ___ cold. => a
+She has ___ deep knowledge of art. => a
+It was love at ___ first sight. => – | - | 0 | x
+I’m interested in ___ nature and wildlife. => – | - | 0 | x
+
+### choice: Choose the correct option.
+___ society has changed a lot in fifty years. => The | *– | A | An
+She works as ___ nurse. => – | *a | the | an
+I think I’m getting ___ flu. => a | *the | an | some
+He did it on ___ purpose. => a | *– | the | an
+She was elected ___ president of the club. => a | *– | an | one
+___ unemployment is rising. => The an | *– | A | An
+
+### correct: Correct the mistake in each sentence.
+She is doctor. => She is a doctor.
+The happiness is more important than money. => Happiness is more important than money.
+I’ve got cold. => I’ve got a cold.
+We came here on the foot. => We came here on foot.
+History of my family is complicated. => The history of my family is complicated.
+
+### transform: Rewrite making the abstract noun specific with the + of.
+Science interests me. (the… of food) => The science of food interests me.
+Music is wonderful. (the… of Mozart) => The music of Mozart is wonderful.
+Education should be free. (the… of children) => The education of children should be free.
+Psychology is complex. (the… of crowds) => The psychology of crowds is complex.
+
+### order: Put the words in the correct order.
+She’s / an / excellent / lawyer.
+In / fact, / I / agree / with you.
+Life / is / full / of / surprises.
+He / had / a / good / education.
+
+### match: Match the sentence halves.
+He broke the vase => by accident.
+The education of women => has improved greatly.
+She wants to be => a pilot.
+I’d like to thank you => in person.
+Knowledge => is power.
+
+@unit C 48
+@summary Use some and any beyond the basics: some in questions and offers, any in positive sentences, and stressed some/any for emphasis.
+## Some and any: meaning, not just grammar
+Some suggests a limited or particular quantity and a positive idea; any suggests “no limit” or “it doesn’t matter which”. So some is used in questions that expect yes, and any can appear in positive sentences.
+T: some | any
+T: Would you like some tea? (offer, expect yes) | Have you got any tea? (real question)
+T: Could I have some help? (request) | You can take any seat you like.
+T: Some people disagree. (a certain number) | Any child could do that. (every child, no matter which)
+E: After words with a negative meaning, we use any: She rarely says anything. / I refused to give him any money. / He left without any explanation.
+E: If-clauses often use any, but some is possible when we expect yes: If you need any help… / If you need some help…
+## Some with singular nouns and numbers; stressed forms
+Some + singular countable noun means a person or thing that we don’t know or don’t care about. Some + number means “approximately”. Stressed SOME can express admiration or criticism.
+E: Some idiot has scratched my car!
+E: Some woman called for you, but she didn’t leave a name.
+E: Some 500 people attended the meeting. (approximately)
+E: That was SOME party! (an amazing party)
+E: Stressed ANY = no matter which: ANY doctor will tell you the same.
+
+### gap: Complete with some or any.
+Would you like ___ more cake? => some
+She left the house without ___ money. => any
+___ fool left the gate open! => Some
+You can call me at ___ time, day or night. => any
+There were ___ 200 people at the concert. => some
+I hardly have ___ free time these days. => any
+Could you give me ___ advice? => some
+If you have ___ problems, let me know. => any | some
+I’ve never met ___ of his friends. => any
+___ person could do this job — it’s easy. => Any
+
+### choice: Choose the more appropriate option.
+Can I have ___ water, please? => any | *some | no | none
+___ man phoned while you were out. => Any | *Some | No | None
+He refused to answer ___ questions. => some | *any | no | none
+It happened ___ twenty years ago. => any | *some | none | no
+___ student who wants to apply should see me. => Some | *Any | No | None
+I seldom get ___ mail these days. => some | *any | no | none
+
+### correct: Correct the mistake in each sentence.
+Would you like any biscuits? I’ve just baked them. => Would you like some biscuits? I’ve just baked them.
+She left without saying something. => She left without saying anything.
+Any guy stole my bike! => Some guy stole my bike!
+I hardly know some people here. => I hardly know any people here. | I hardly know anyone here.
+There were any 300 guests at the wedding. => There were some 300 guests at the wedding.
+
+### transform: Rewrite using some or any.
+There were approximately 50 people there. (some) => There were some 50 people there.
+It doesn’t matter which bus you take. They all go to the centre. (any) => You can take any bus. They all go to the centre.
+A person whose name I don’t know left a message. (some) => Some person left a message. | Someone left a message.
+She didn’t give me a reason at all. (without any) => She left without giving me any reason. | She did it without any reason.
+
+### order: Put the words in the correct order.
+Could / I / have / some / more tea?
+He / left / without / any / explanation.
+Some / idiot / took / my parking space.
+You / can / come / any / day.
+
+### match: Match the sentence halves.
+Any doctor => will tell you to stop smoking.
+Some stranger => stopped me in the street.
+Would you like => some help with that?
+She barely ate => any of her dinner.
+The castle was built => some 800 years ago.
+
+@unit C 49
+@summary Use no, none (of) and not any correctly, including in formal and emphatic styles, and agreement after none of.
+## No and not any
+No + noun is more emphatic or formal than not any. No is also used in notices and in front of a noun subject at the start of a sentence (not any cannot start a sentence).
+T: not any | no
+T: There isn’t any milk. | There’s no milk.
+T: We haven’t got any time. | We have no time.
+T: (not possible at start) | No students were present. (not Not any students)
+E: NO SMOKING / No entry / No parking
+E: No can also come before comparatives and different: It’s no better. / The new one is no different.
+## None (of)
+None is used as a pronoun (alone) or with of + the/my/these/them. After none of + plural noun, the verb can be singular (more formal) or plural (more common).
+E: “How much money have you got?” “None.”
+E: None of the students has / have finished.
+E: None of the food was eaten. (uncountable: singular verb)
+E: None at all and not one are emphatic: None of them knew — not one!
+E: We use none of + pronoun (none of us/them), not no of.
+
+### gap: Complete with no, none, none of or any.
+There’s ___ point in waiting. The shop is closed. => no
+“How many tickets are left?” “___ at all.” => None
+___ the guests arrived on time. => None of
+I haven’t got ___ cash on me. => any
+___ students may enter the staff room. => No
+___ us knew what to say. => None of
+This plan is ___ better than the last one. => no
+I looked for apples, but there were ___ left. => none
+We have ___ choice. We must accept the offer. => no
+She didn’t give me ___ explanation. => any
+
+### choice: Choose the correct option.
+___ of my friends could come. => No | *None | Not any | Nobody
+___ dogs are allowed in the restaurant. => Not any | *No | None | None of
+There’s ___ sugar left. => none | *no | not any | none of
+I didn’t receive ___ messages. => no | *any | none | none of
+None of the information ___ correct. => were | *was | are | have been
+I want to buy some bread, but there’s ___ left. => no | *none | not any | nothing of
+
+### correct: Correct the mistake in each sentence.
+Not any people came to the meeting. => No people came to the meeting. | Nobody came to the meeting.
+None my friends were there. => None of my friends were there. | None of my friends was there.
+There is none water in the bottle. => There is no water in the bottle. | There isn’t any water in the bottle.
+No of them understood. => None of them understood.
+I don’t have no money. => I don’t have any money. | I have no money.
+
+### transform: Rewrite using no or none.
+There aren’t any eggs. => There are no eggs.
+Not one of the answers was right. => None of the answers was right. | None of the answers were right.
+She didn’t show any interest. => She showed no interest.
+We didn’t get any replies at all. (None at all) => We got none at all. | None at all.
+
+### order: Put the words in the correct order.
+None / of / us / was / ready.
+There’s / no / need / to / hurry.
+I / have / none / left / at all.
+No / visitors / are / allowed / after 8 p.m.
+
+### match: Match the sentence halves.
+None of the passengers => were injured.
+No news => is good news.
+I wanted some cake, => but there was none left.
+There’s no reason => to be afraid.
+This method is no different => from the old one.
+
+@unit C 50
+@summary Choose between much, many, a lot of, lots of and plenty of according to register (formal / informal) and sentence type.
+## In positive sentences
+In informal positive sentences we usually use a lot of, lots of or plenty of rather than much and many. Much and many in positive sentences sound formal, but they are normal after too, so, as and very.
+T: Informal positive | Formal positive / after too, so, as
+T: We’ve got a lot of time. | Much time was wasted on the project.
+T: There were lots of people. | Many people believe that…
+T: There’s plenty of food. | There were too many people.
+E: Much has been written about this topic. (formal)
+E: I’ve got so much work to do!
+## In negatives and questions
+Much and many are normal in negatives and questions in all styles. A lot of is also possible.
+E: I don’t have much money. / I don’t have a lot of money.
+E: Did you take many photos?
+E: Is there much traffic?
+## As pronouns and adverbs
+Much and many can be used without a noun. A lot (without of) is used as a pronoun and an adverb. Much as an adverb is mostly used in negatives and questions, and with very / so / too.
+E: “Was there any food left?” “Not much.”
+E: I like her a lot. (not I like her much in positive sentences)
+E: Thanks very much.
+E: Plenty means “more than enough”: Don’t buy more milk — we’ve got plenty.
+
+### gap: Complete with much, many, a lot (of) or plenty (of).
+There were ___ people at the party. (informal) => a lot of | lots of | plenty of
+I don’t have ___ time today. => much | a lot of
+How ___ children do you have? => many
+___ research has been done on this topic. (formal) => Much
+I like this song ___. => a lot | very much
+There’s ___ room in the car. Don’t worry. => plenty of
+I’ve got too ___ things to do. => many
+Thank you very ___. => much
+“Did you buy any cheese?” “Not ___.” => much
+___ experts believe that the climate is changing. (formal) => Many
+
+### choice: Choose the more appropriate option.
+I really like her ___. => much | *a lot | many | plenty
+We have ___ time. No need to rush. => many | *plenty of | much of | a lot
+There isn’t ___ milk in the fridge. => many | *much | plenty | a lots of
+I’ve got so ___ homework! => many | *much | a lot of | lots
+___ has been said about the decision. (formal) => A lot | *Much | Many | Plenty
+How ___ does it cost? => many | *much | a lot | plenty
+
+### correct: Correct the mistake in each sentence.
+I like very much chocolate. => I like chocolate very much. | I like chocolate a lot.
+There were much people at the concert. => There were a lot of people at the concert. | There were many people at the concert.
+We have plenty time. => We have plenty of time.
+She has a lot friends. => She has a lot of friends.
+I enjoyed the film much. => I enjoyed the film very much. | I enjoyed the film a lot.
+
+### transform: Rewrite in a more formal style using much or many.
+A lot of people believe that the law is unfair. => Many people believe that the law is unfair.
+A lot of money was spent on the project. => Much money was spent on the project.
+Lots of experts agree. => Many experts agree.
+A lot of time has been wasted. => Much time has been wasted.
+
+### order: Put the words in the correct order.
+We / don’t / have / much / time.
+There / were / a / lot / of people.
+I / enjoyed / it / very / much.
+We’ve / got / plenty / of / food.
+
+### match: Match the sentence halves.
+Don’t buy more bread — => we’ve got plenty.
+Much of the city => was destroyed in the earthquake.
+I don’t eat => much meat.
+There were too many => people on the bus.
+I miss you => a lot.
+
+@unit C 51
+@summary Use all, whole, every and each with fine distinctions of meaning and grammar.
+## All and whole
+All and whole both mean “complete”. Whole goes after a determiner (the, my, a) and is used with singular countable nouns. All is used with plural and uncountable nouns, and with singular nouns for time.
+T: all | whole
+T: all the cake / all (of) the cake | the whole cake
+T: all day / all night | the whole day / the whole night
+T: all the books (plural) | whole books (complete books, not parts)
+E: Whole is not used with uncountable nouns: all the money (not the whole money).
+E: All can come after the subject or auxiliary: They all came. / We have all finished.
+## Every and each
+Every and each both take singular nouns. Each sees things individually, one by one; every sees them as a group. Each can refer to two things; every cannot. Each can be used alone as a pronoun; every needs every one.
+E: Each of the two candidates spoke for ten minutes.
+E: Every seat was taken.
+E: The children each received a present.
+E: Every one of the windows was broken. (not every of)
+E: Every + time expression = how often: every other week, every three days.
+E: We say almost every / nearly every but not almost each.
+
+### gap: Complete with all, whole, every or each.
+I spent the ___ weekend cleaning the house. => whole
+She gave a sweet to ___ of the two children. => each
+I’ve read ___ book in the series. => every
+___ the money has been spent. => All
+He ate the ___ pizza by himself. => whole
+We see each other ___ other weekend. => every
+The players ___ have their own locker. => each | all
+Nearly ___ house in the street has a garden. => every
+It rained ___ day yesterday. => all
+They ___ agreed with the plan. => all
+
+### choice: Choose the correct option.
+___ of the twins has a different hobby. => Every | *Each | All | Whole
+I lost ___ money. => the whole my | *all my | the whole | whole my
+She stayed in bed ___. => whole day | *all day | every day long | the all day
+___ one of the students passed. => Each | *Every | All | Whole
+He visits his mother ___ two weeks. => each | *every | all | whole
+The ___ town was flooded. => all | *whole | every | each
+
+### correct: Correct the mistake in each sentence.
+I spent the whole money on clothes. => I spent all the money on clothes. | I spent all my money on clothes.
+Every of the rooms has air conditioning. => Every one of the rooms has air conditioning. | Each of the rooms has air conditioning.
+Almost each student came to the party. => Almost every student came to the party.
+They whole came to the meeting. => They all came to the meeting.
+I go swimming each two days. => I go swimming every two days.
+
+### transform: Rewrite using the word in brackets.
+I was ill for the whole week. (all) => I was ill all week.
+All the students have a laptop. (each of) => Each of the students has a laptop.
+He drank all the bottle. (whole) => He drank the whole bottle.
+All of the seats were taken. (every) => Every seat was taken.
+
+### order: Put the words in the correct order.
+We / spent / the / whole / day / at the beach.
+Each / of / us / paid / ten euros.
+Every / single / ticket / was sold.
+They / have / all / gone / home.
+
+### match: Match the sentence halves.
+She spent the whole evening => reading.
+We all => agreed to help.
+Each player => has two cards.
+I check my email => every hour.
+All the information => is on our website.
+
+@unit C 52
+@summary Use few / a few and little / a little, and fewer vs less, including formal and informal usage.
+## Few, a few, little, a little
+A few (with plural nouns) and a little (with uncountable nouns) have a positive meaning: “some”. Few and little without a have a negative meaning: “not many / not much”, often “not enough”. Few and little alone are rather formal; in informal speech we prefer not many / not much.
+T: Positive (some) | Negative (not enough)
+T: I have a few friends here. | Few people understand him.
+T: There’s a little milk left. | There’s little hope of success.
+T: Quite a few = a fairly large number | Very few / very little = almost none
+E: I’ve got quite a few books on this subject. (many)
+E: Only a few people came. (a small number)
+## Fewer and less
+Fewer is the comparative of few (plural countable nouns); less is the comparative of little (uncountable nouns). In informal English, less is often used with plurals, but this is considered incorrect in formal writing.
+E: There are fewer students this year.
+E: I spend less money on clothes now.
+E: Less than / fewer than: Fewer than 100 people came. / less than 10 kilos.
+E: With numbers expressing amounts, less is normal: It costs less than 20 euros. / The journey takes less than three hours.
+
+### gap: Complete with few, a few, little, a little, fewer or less.
+I need ___ help with this. Can you spare a minute? => a little
+___ people know the real story. It’s a secret. => Few
+There were ___ accidents this year than last year. => fewer
+I’ve got ___ friends coming over tonight. => a few
+There’s very ___ time left. Hurry! => little
+You should eat ___ sugar. => less
+Quite ___ people complained about the noise. => a few
+He has ___ interest in politics. He never reads the news. => little
+___ than ten people came to the meeting. => Fewer
+Add ___ salt — just a pinch. => a little
+
+### choice: Choose the correct option.
+Very ___ students failed the test. Almost all passed. => little | *few | less | a little
+I have ___ money, so I can buy you a coffee. => little | *a little | few | a few
+There are ___ cars on the road on Sundays. => less | *fewer | little | a little
+We have ___ time left — only five minutes. => few | *little | fewer | a few
+Can I ask you ___ questions? => a little | *a few | few | little
+I drink ___ coffee than I used to. => fewer | *less | few | little
+
+### correct: Correct the mistake in each sentence.
+There were less people at the party than I expected. => There were fewer people at the party than I expected.
+I have a little friends in this city. => I have a few friends in this city.
+We have few milk. => We have little milk. | We have a little milk. | We don’t have much milk.
+She made a few mistakes, so she failed. (not enough correct) => She made quite a few mistakes, so she failed. | She made a lot of mistakes, so she failed.
+Fewer than 5 kilos of sugar. => Less than 5 kilos of sugar.
+
+### transform: Rewrite using the word in brackets.
+There aren’t many people who know the answer. (few) => Few people know the answer.
+I have some money, but not much. (a little) => I have a little money.
+There were 100 students last year and 80 this year. (fewer) => There are fewer students this year.
+I used to eat a lot of meat; now I eat less. (less) => I eat less meat now. | I eat less meat than I used to.
+
+### order: Put the words in the correct order.
+I / have / a / few / ideas.
+There / is / little / hope / left.
+We / need / fewer / cars / in the city.
+Could / I / have / a little / more?
+
+### match: Match the sentence halves.
+Few people => have ever seen this animal in the wild.
+I speak a little => Spanish, enough to order food.
+There is little => point in arguing.
+This year, fewer tourists => visited the island.
+Quite a few people => turned up, so the event was a success.

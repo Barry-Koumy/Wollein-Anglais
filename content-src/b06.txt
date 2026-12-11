@@ -1,0 +1,393 @@
+@unit B 32
+@summary Distinguish must, mustn’t and needn’t / don’t need to, and use needn’t have done for unnecessary past actions.
+## Must, mustn’t, needn’t
+Must = it is necessary. Mustn’t = it is necessary NOT to do it (it is forbidden). Needn’t / don’t need to = it is not necessary, but you can if you want.
+T: Modal | Meaning | Example
+T: must | necessary | You must be on time.
+T: mustn’t | necessary not to | You mustn’t be late.
+T: needn’t / don’t need to | not necessary | You needn’t come early. / You don’t need to come early.
+E: We needn’t hurry. We have plenty of time.
+E: You mustn’t forget your passport.
+## Needn’t have done and didn’t need to
+Needn’t have + past participle = somebody did something that was not necessary. Didn’t need to usually means it was not necessary (and often we didn’t do it).
+E: I needn’t have cooked so much food. Nobody was hungry. (I cooked it, but it was unnecessary.)
+E: I didn’t need to go to the bank, so I stayed at home. (unnecessary, not done)
+E: You needn’t have bought me a present, but thank you!
+
+### gap: Complete with must, mustn’t, needn’t or don’t need to.
+You ___ shout. I can hear you perfectly. => needn’t | don’t need to | need not | needn't
+You ___ cross the road here. It’s dangerous. => mustn’t | must not | mustn't
+I ___ remember to send that email today. => must
+We ___ take an umbrella. It isn’t going to rain. => needn’t | don’t need to | need not | needn't
+Visitors ___ feed the animals. => mustn’t | must not | mustn't
+You ___ pay now. You can pay later. => needn’t | don’t need to | need not | needn't
+Students ___ use phones during the exam. => mustn’t | must not | mustn't
+She ___ work tomorrow. It’s a holiday. => doesn’t need to | needn’t | does not need to | doesn't need to
+You ___ wear a seat belt. It’s the law. => must
+We ___ make a noise. The baby is sleeping. => mustn’t | must not | mustn't
+
+### choice: Choose the correct option.
+I ___ taken a taxi. The station was very close. => mustn’t have | *needn’t have | needn’t | mustn’t
+We ___ queue because we had tickets already. => mustn’t | *didn’t need to | needn’t | mustn’t have
+You ___ tell her. She already knows. => mustn’t | *needn’t | must | needn’t to
+You ___ take photos inside the museum. It’s forbidden. => needn’t | *mustn’t | don’t need | don’t have
+I ___ studied so hard. The test was easy. => mustn’t have | *needn’t have | must have | didn’t need
+You ___ wash those. They’re clean. => mustn’t | *don’t need to | needn’t to | must
+
+### correct: Correct the mistake in each sentence.
+You needn’t to come if you’re busy. => You needn’t come if you’re busy. | You don’t need to come if you’re busy.
+I needn’t have buy so much bread. => I needn’t have bought so much bread.
+You mustn’t to smoke here. => You mustn’t smoke here. | You must not smoke here.
+She doesn’t need wear a uniform. => She doesn’t need to wear a uniform. | She does not need to wear a uniform.
+We needn’t worried. Everything was fine. => We needn’t have worried. Everything was fine.
+
+### transform: Rewrite using needn’t have + past participle.
+I took a coat, but it wasn’t necessary. => I needn’t have taken a coat.
+She hurried, but it wasn’t necessary. => She needn’t have hurried.
+We booked a table, but the restaurant was empty. => We needn’t have booked a table.
+They worried, but there was no problem. => They needn’t have worried.
+
+### order: Put the words in the correct order.
+You / needn’t / have / waited / for me.
+We / mustn’t / be / late / again.
+You / don’t / need / to / bring anything.
+I / didn’t / need / to / show my passport.
+
+### match: Match the sentence halves.
+You mustn’t drink this water. => It isn’t safe.
+You needn’t bring food. => There will be plenty.
+I needn’t have cleaned the car. => It rained the next day.
+You must wear a helmet => when you ride a motorbike.
+We didn’t need to buy tickets, => so we went straight in.
+
+@unit B 33
+@summary Use should to give advice, say what is right, and say what we expect to happen; should have done for past mistakes.
+## Should for advice and opinions
+Should + base verb means it is a good thing to do or the right thing to do. We often use I think / I don’t think… should.
+E: You look tired. You should go to bed.
+E: You shouldn’t eat so much sugar.
+E: I don’t think you should buy that car. (more usual than I think you shouldn’t)
+E: Should we tell her the truth?
+## Should for expectation
+Should can mean that something is probably true or will probably happen, because it is normal or expected.
+E: She’s been studying hard, so she should pass the exam.
+E: The parcel should arrive tomorrow.
+E: There shouldn’t be any problems.
+## Should have done
+Should have + past participle = it was a good thing to do, but somebody didn’t do it. Shouldn’t have done = somebody did it, but it was a mistake. Ought to (have) has the same meaning.
+T: Advice now | About the past
+T: You should apologise. | You should have apologised.
+T: I shouldn’t say that. | I shouldn’t have said that.
+E: I’m sorry I’m late. I should have left earlier.
+E: The train should have arrived by now. Where is it?
+
+### gap: Complete with should, shouldn’t, should have or shouldn’t have and the verb in brackets.
+You ___ (see) a doctor about that cough. => should see | ought to see
+You ___ (drink) so much coffee. It’s bad for you. => shouldn’t drink | should not drink | shouldn't drink
+I failed the test. I ___ (study) more. => should have studied | ought to have studied
+You ___ (shout) at him. He was only trying to help. => shouldn’t have shouted | should not have shouted
+The film starts at eight, so it ___ (finish) around ten. => should finish
+We ___ (book) a table. Now there are no free tables. => should have booked
+It’s my fault. I ___ (tell) you earlier. => should have told
+He ___ (be) here by now. He left an hour ago. => should be | should have arrived
+I ___ (eat) that last cake. Now I feel sick. => shouldn’t have eaten | should not have eaten
+Do you think I ___ (accept) the offer? => should accept
+
+### choice: Choose the correct option.
+It’s cold. You ___ wear a coat. => mustn’t | *should | shouldn’t | should have
+I ___ to the party. It was boring. => shouldn’t go | *shouldn’t have gone | should went | shouldn’t gone
+I don’t think you ___ worry. => shouldn’t | *should | should have | ought
+The train ___ at 10, but it was late. => should arrive | *should have arrived | should arrived | must arrive
+Prices ___ come down soon. That’s what the experts say. => should have | *should | shouldn’t have | ought
+You ___ told me you were coming! I’d have cooked. => should | *should have | ought | shouldn’t
+
+### correct: Correct the mistake in each sentence.
+You should to call her. => You should call her.
+I should have went to bed earlier. => I should have gone to bed earlier.
+I think you shouldn’t buy it. => I don’t think you should buy it.
+She should has finished by now. => She should have finished by now.
+You shouldn’t have tell him. => You shouldn’t have told him. | You should not have told him.
+
+### transform: Rewrite using should have or shouldn’t have.
+I didn’t take an umbrella and I got wet. (I…) => I should have taken an umbrella.
+He ate too much and felt ill. (He…) => He shouldn’t have eaten so much. | He shouldn’t have eaten too much. | He should not have eaten so much.
+We didn’t leave early and missed the train. (We…) => We should have left earlier. | We should have left early.
+She spent all her money. (She…) => She shouldn’t have spent all her money. | She should not have spent all her money.
+
+### order: Put the words in the correct order.
+You / should / try / this cake.
+I / should / have / listened / to you.
+Where / should / we / meet?
+You / shouldn’t / have / said / that.
+
+### match: Match the problems with the advice.
+I’ve got a headache. => You should take a break from the screen.
+I can’t sleep. => You shouldn’t drink coffee in the evening.
+I’m always late for work. => You should get up earlier.
+I missed the bus. => You should have left home earlier.
+My phone is broken. => You shouldn’t have dropped it.
+
+@unit B 34
+@summary Use should after certain verbs, adjectives and phrases (insist, suggest, important…), and in phrases like in case something should happen.
+## Should after verbs like suggest and insist
+After insist, suggest, recommend, demand, propose, we can use that + should + base verb, or just the base verb (subjunctive), or a normal tense in less formal English.
+E: They insisted that we should stay for dinner.
+E: They insisted that we stay for dinner.
+E: The doctor recommended that she should rest for a week.
+E: Suggest can also be followed by -ing: I suggested going to the beach. (not suggested to go)
+## Should after adjectives
+We use should after important, essential, vital, strange, odd, surprising, typical, natural, a pity.
+T: Expression | Example
+T: It’s important that… | It’s important that everyone should be informed.
+T: It’s strange that… | It’s strange that she should say that.
+T: It’s a pity that… | It’s a pity that you should feel this way.
+E: It’s essential that the patient should not eat before the operation.
+## If… should and I should…
+If something should happen = if it happens (less likely). In British English I should… (= I would…) is also used for advice: I should be careful if I were you.
+E: If anyone should call, tell them I’m in a meeting.
+E: Should you need any help, please contact reception. (formal)
+
+### gap: Complete each sentence with should and the verb in brackets, or with the base verb.
+The teacher suggested that we ___ (read) the book again. => should read | read
+It’s important that everyone ___ (arrive) on time. => should arrive | arrive
+My parents insisted that I ___ (call) them every day. => should call | call
+If anyone ___ (ask) for me, I’ll be in the library. => should ask | asks
+It’s strange that he ___ (say) nothing about it. => should say | said
+They recommended that we ___ (book) early. => should book | book
+___ you have any questions, please contact us. => Should
+It’s essential that the forms ___ (be) completed in pen. => should be | be
+I suggest that you ___ (take) a taxi. => should take | take
+It’s a pity that you ___ (have to) leave so soon. => should have to | have to
+
+### choice: Choose the correct option.
+I suggested ___ to the cinema. => to go | *going | go to | that go
+She insisted that he ___ a doctor. => sees to | *see | seeing | to see
+___ you require assistance, please ring the bell. => If | *Should | Would | Had
+It’s vital that nobody ___ the room. => leaves to | *should leave | leaving | to leave
+They demanded that the manager ___ immediately. => resigning | *resign | resigns to | to resign
+It’s natural that you ___ nervous before an exam. => should to feel | *should feel | feeling | to feel
+
+### correct: Correct the mistake in each sentence.
+I suggest you to take a holiday. => I suggest you take a holiday. | I suggest that you take a holiday. | I suggest that you should take a holiday.
+She suggested to meet at the café. => She suggested meeting at the café.
+They insisted that I should to stay. => They insisted that I should stay. | They insisted that I stay.
+It’s important that he should is told. => It’s important that he should be told. | It’s important that he be told.
+If you should needing help, call me. => If you should need help, call me.
+
+### transform: Rewrite the sentence starting with the words given.
+“Why don’t we go out for dinner?” said Jo. — Jo suggested… => Jo suggested going out for dinner. | Jo suggested that we should go out for dinner. | Jo suggested that we go out for dinner.
+“You really must stay,” they said to us. — They insisted… => They insisted that we should stay. | They insisted that we stay. | They insisted on us staying.
+If you need anything, just ask. — Should… => Should you need anything, just ask.
+“You should rest,” the doctor said to Max. — The doctor recommended… => The doctor recommended that Max should rest. | The doctor recommended that Max rest.
+
+### order: Put the words in the correct order.
+I / suggest / that / you / should / apply.
+It’s / important / that / we / should / agree.
+Should / anything / go / wrong, / call me.
+They / insisted / that / I / stay.
+
+### match: Match the sentence halves.
+If anyone should phone, => take a message.
+The doctor recommended => that I should rest.
+It’s essential => that you should wear a helmet.
+I suggested => going for a walk.
+It’s strange => that she should say that.
+
+@unit B 35
+@summary Use had better to give strong advice for a particular situation, and it’s time (for somebody) to do / it’s time somebody did.
+## Had better
+I’d better do something = it is advisable; if I don’t, there may be a problem. The form is always had (not have), followed by the base verb. The negative is had better not.
+E: It’s going to rain. We’d better take an umbrella.
+E: You’d better not be late again, or you’ll lose your job.
+E: I’d better go now. My parents are waiting.
+T: Had better | Should
+T: for a particular situation now | for general advice too
+T: You’d better hurry. The train leaves in five minutes. | You should exercise more.
+E: Had better refers to the present or future, not the past.
+## It’s time…
+It’s time to do something / It’s time for somebody to do something. It’s time + past simple means “it should have happened already”: the past form has a present meaning. We can say it’s high time / it’s about time to make it stronger.
+E: It’s time to go home.
+E: It’s time for the children to go to bed.
+E: It’s late. It’s time we left.
+E: You’re 30! It’s about time you learned to cook.
+
+### gap: Complete with had better (not), or it’s time + the correct form of the verb.
+It’s cold outside. You ___ (wear) a coat. => had better wear | ’d better wear | 'd better wear
+The baby is sleeping. We ___ (make) any noise. => had better not make | ’d better not make
+It’s 11 o’clock. It’s time we ___ (go) to bed. => went
+It’s time ___ (start) the meeting. => to start
+I ___ (check) the train times before we leave. => had better check | ’d better check | 'd better check
+You ___ (tell) Mum about the broken vase. She’ll be furious. => had better not tell | ’d better not tell
+It’s about time you ___ (get) a job. => got
+We ___ (hurry). The shop closes in ten minutes. => had better hurry | ’d better hurry
+It’s time for the children ___ (have) a bath. => to have
+It’s high time the government ___ (do) something about it. => did
+
+### choice: Choose the correct option.
+You’d better ___ to the doctor. => to go | *go | going | went
+It’s time we ___ home. => go | *went | will go | going
+We ___ leave now, or we’ll miss the plane. => have better | *had better | would better | better had
+You’d better ___ late. => don’t be | *not be | not to be | no be
+It’s time ___ a decision. => making | *to make | we make | made
+It’s about time she ___ her room. => tidies | *tidied | tidy | tidying
+
+### correct: Correct the mistake in each sentence.
+You have better phone her. => You had better phone her. | You’d better phone her.
+We’d better to leave now. => We’d better leave now. | We had better leave now.
+It’s time we go home. => It’s time we went home. | It’s time to go home.
+You’d not better be late. => You’d better not be late. | You had better not be late.
+It’s time for you leaving. => It’s time for you to leave.
+
+### transform: Rewrite using the words in brackets.
+I think you should take a taxi; otherwise you’ll be late. (had better) => You’d better take a taxi. | You had better take a taxi.
+We should go to bed now. It’s late. (It’s time we) => It’s time we went to bed.
+Don’t touch that — it’s hot! (had better not) => You’d better not touch that. | You had better not touch that.
+You should have a holiday — you’ve worked so hard. (It’s time you) => It’s time you had a holiday.
+
+### order: Put the words in the correct order.
+We’d / better / book / a table.
+It’s / time / we / went / home.
+You’d / better / not / forget.
+It’s / time / for / us / to go.
+
+### match: Match the situations with the advice.
+The film starts in five minutes. => We’d better hurry.
+You’re 35 and still live with your parents. => It’s time you found your own place.
+The road is icy. => You’d better drive slowly.
+It’s midnight. => It’s time to go to bed.
+The boss is in a bad mood. => You’d better not ask for a raise today.
+
+@unit B 36
+@summary Use would for imagined situations, after wish, for past habits, and in the future in the past.
+## Would for imagined situations
+We use would (’d) / wouldn’t when we imagine a situation or action that is not real. Would have done is used for imagined past situations.
+E: It would be nice to live by the sea.
+E: I wouldn’t like to be a politician.
+E: What would you do without your phone?
+E: I would have called you, but I didn’t have your number.
+## Would after wish and in reported promises
+I wish… would is used to complain about something that someone keeps doing, or to say we want something to change. Would is also the past of will in reported speech.
+E: I wish you would stop interrupting me.
+E: I wish it would stop raining.
+E: He promised he would phone. (He said, “I’ll phone.”)
+E: They knew the journey would be difficult.
+## Would for past habits
+Would can describe things that happened regularly in the past (like used to), but only actions, not states. Wouldn’t can mean someone refused to do something.
+T: would (past actions) | used to (actions and states)
+T: Every Sunday we would visit my grandmother. | We used to visit my grandmother.
+T: (not possible) | We used to live in a small flat.
+E: The car wouldn’t start this morning.
+
+### gap: Complete with would or wouldn’t and the verb in brackets.
+It ___ (be) great to have more free time. => would be | ’d be
+I ___ (not / want) to live in a big city. => wouldn’t want | would not want | wouldn't want
+I wish you ___ (listen) to me for once. => would listen
+When I was a child, my dad ___ (read) me a story every night. => would read | used to read
+She promised she ___ (help) me, but she didn’t. => would help | ’d help
+What ___ you ___ (do) if you won the lottery? => would ; do
+I tried to open the window, but it ___ (open). => wouldn’t open | would not open | wouldn't open
+I ___ (go) to the party, but I was ill. => would have gone | ’d have gone
+I wish my neighbours ___ (stop) playing loud music. => would stop
+He said he ___ (be) home by six. => would be | ’d be
+
+### choice: Choose the correct option.
+I ___ like to visit Japan one day. => will | *would | wish | used
+We ___ in a small house when I was young. => would live | *used to live | would living | wouldn’t live
+I wish you ___ smoking. => stop | *would stop | will stop | stopped to
+She asked him to help, but he ___. => didn’t would | *wouldn’t | won’t | wasn’t
+I ___ have helped you if you had asked. => will | *would | wish | used to
+He said he ___ call me later. => will to | *would | wish | used
+
+### correct: Correct the mistake in each sentence.
+I would to like a coffee, please. => I would like a coffee, please. | I’d like a coffee, please.
+When I was young, I would have a red bike. => When I was young, I used to have a red bike. | When I was young, I had a red bike.
+I wish it will stop raining. => I wish it would stop raining.
+She said she will come, but she didn’t. => She said she would come, but she didn’t. | She said she’d come, but she didn’t.
+What would you done in my position? => What would you have done in my position? | What would you do in my position?
+
+### transform: Rewrite using would.
+He said, “I’ll be careful.” (He promised…) => He promised he would be careful. | He promised he’d be careful.
+The door refused to open. (The door…) => The door wouldn’t open. | The door would not open.
+Every morning we walked to the river. (Every morning we…) => Every morning we would walk to the river.
+I want you to stop complaining. (I wish…) => I wish you would stop complaining. | I wish you’d stop complaining.
+
+### order: Put the words in the correct order.
+What / would / you / like / to drink?
+I / wish / you / would / be quiet.
+She / said / she / would / help us.
+I / wouldn’t / do / that / if I were you.
+
+### match: Match the sentence halves.
+It would be lovely => to see you again.
+My grandmother would tell us stories => every evening before bed.
+I wish he would => tidy his room for once.
+The baby wouldn’t stop crying, => so we took her for a walk.
+They told us => they would be late.
+
+@unit B 37
+@summary Ask people to do things, ask for permission, make offers and invitations with can, could, would, may and shall.
+## Asking people to do things
+We use can you…? / could you…? / would you…? and do you think you could…? to ask somebody to do something. Could and would are more polite.
+E: Can you pass me the salt, please?
+E: Could you open the window?
+E: Would you mind waiting a moment? (mind + -ing)
+E: Do you think you could help me with this?
+## Asking for things and for permission
+To ask for something we use Can I have…? / Could I have…? / May I have…? To ask for permission we use Can I…? / Could I…? / May I…? (May is very formal.) We use Do you mind if I…? / Would you mind if I…?
+T: Request | Possible answer
+T: Could I use your phone? | Of course. / Sure, go ahead.
+T: May I come in? | Yes, please do.
+T: Do you mind if I open the window? | No, not at all. (= You can.)
+E: Could I have the bill, please?
+## Offering and inviting
+To offer something we use Can I…? / Shall I…? / Would you like…? To invite somebody we use Would you like to…? / Would you like…?
+E: Can I get you something to drink?
+E: Shall I carry that for you?
+E: Would you like to come to dinner on Friday?
+E: Note: Would you like…? (offer) is different from Do you like…? (general question).
+
+### gap: Complete with can, could, would, shall or may.
+___ you like a cup of tea? => Would
+___ I help you with your suitcase? => Shall | Can
+___ you possibly lend me your car tomorrow? => Could
+___ I have a glass of water, please? => Can | Could | May
+Would you ___ closing the door? => mind
+___ I come in? (very formal) => May
+Do you ___ if I sit here? => mind
+___ you tell me the way to the station, please? => Could | Can | Would
+___ you like to come with us to the concert? => Would
+Do you think you ___ help me move on Saturday? => could
+
+### choice: Choose the correct option.
+___ you like to join us for lunch? => Do | *Would | Will | Shall
+Would you mind ___ me later? => to call | *calling | call | called
+“Do you mind if I smoke?” “___ I’d prefer it if you didn’t.” => Not at all. | *Yes, I do. | Of course. | Go ahead.
+“___ I carry that for you?” “Thanks, that’s kind of you.” => Will | *Shall | Would | Do
+___ I borrow your pen? => Will | *Could | Would | Shall you
+“Could I use your bathroom?” “___” => Yes, you could. | *Of course. It’s on the left. | No, you couldn’t. | Yes, I could.
+
+### correct: Correct the mistake in each sentence.
+Would you mind to open the window? => Would you mind opening the window?
+Do you like a cup of coffee? (an offer) => Would you like a cup of coffee?
+Shall you help me with this box? => Will you help me with this box? | Could you help me with this box? | Can you help me with this box?
+Could I to have the menu, please? => Could I have the menu, please?
+Would you like come to my party? => Would you like to come to my party?
+
+### transform: Make polite requests or offers with the words in brackets.
+Pass me the sugar. (Could) => Could you pass me the sugar? | Could you pass me the sugar, please?
+I want to use your phone. (Can I) => Can I use your phone? | Can I use your phone, please?
+Turn the music down. (Would you mind) => Would you mind turning the music down?
+I can make you a sandwich. (Shall I) => Shall I make you a sandwich?
+
+### order: Put the words in the correct order.
+Would / you / like / something / to eat?
+Could / you / speak / more slowly?
+Do / you / mind / if / I / open the window?
+Shall / I / call / you / a taxi?
+
+### match: Match the questions and answers.
+Would you like some cake? => Yes, please. It looks delicious.
+Could you help me? => Of course. What do you need?
+Do you mind if I sit here? => No, not at all.
+Shall I open the window? => Yes, please. It’s hot in here.
+May I see your passport? => Certainly. Here it is.

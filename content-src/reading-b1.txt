@@ -1,0 +1,161 @@
+@file B/r02
+
+@reading B-the-night-shift | Life on the night shift
+When most people are going to bed, Daniel Mensah is just starting work. He is a security guard at a large hospital, and for the past six years he has worked from ten at night until six in the morning, four nights a week.
+
+At first, Daniel found it extremely hard. His body didn’t want to sleep during the day, and he felt tired all the time. He kept waking up because of noise from the street, and he often had headaches. “For the first few months, I thought I had made a terrible mistake,” he says.
+
+Gradually, though, he found ways to cope. He bought thick curtains that block out the light, and he started wearing earplugs. He also stopped drinking coffee after two in the morning, which made a big difference. Now he usually sleeps from seven until two in the afternoon, and he feels fine.
+
+The job itself is more varied than people imagine. Daniel walks around the building every hour, checks that doors are locked, and watches the security cameras. But he also helps lost visitors, calms down people who are upset, and sometimes calls the police. “Hospitals are emotional places at night,” he explains. “People are worried about their families. Sometimes they just need someone to talk to.”
+
+The hardest part is his social life. Because he works at weekends, he often misses birthday parties and football matches. His friends have got used to it, but it isn’t always easy.
+
+Still, Daniel says there are advantages. He earns more than he would during the day, the roads are empty when he drives home, and he has his mornings free to go to the gym. “I’ve become a night person,” he laughs. “I don’t think I could go back now.”
+? How long has Daniel worked night shifts? => Four years | *Six years | Ten years | Two years
+? What was the main problem at the beginning? => He didn’t like his colleagues | *He couldn’t sleep properly during the day | He was often late | The job was boring
+? Which change helped him a lot? => Drinking more coffee | *Stopping coffee after 2 a.m. | Sleeping in the afternoon only | Moving house
+? According to Daniel, why are hospitals “emotional places at night”? => There are many accidents | *People are worried about their families | The building is dark | Doctors are tired
+? What is the most difficult part of the job for him? => The walking | *Missing social events | The low salary | The police
+? Which is NOT mentioned as an advantage? => Higher pay | Empty roads | Free mornings | *Longer holidays
+? What does “cope” mean in paragraph 3? => to give up | *to deal successfully with a difficulty | to complain | to sleep
+
+@reading B-the-repair-cafe | The repair café
+Every second Saturday of the month, a community hall in the town of Leiden is filled with broken things: toasters, lamps, bicycles, torn jeans, laptops and even an old accordion. People bring them to the Repair Café, where volunteers try to fix them for free.
+
+The idea started in Amsterdam in 2009. A journalist called Martine Postma was worried about how much we throw away. She noticed that many objects are thrown away because of one small fault, such as a broken switch or a loose wire. Her solution was simple: bring together people who have broken things and people who know how to repair them.
+
+Today there are more than two thousand repair cafés around the world. The volunteers are usually retired engineers, electricians and tailors, but there are also young people who have learned repair skills from online videos.
+
+The most important rule is that the owner must stay and watch, and help if possible. “We don’t want to be a free repair shop,” explains Henk, a seventy-year-old volunteer. “We want people to learn. If they understand how their coffee machine works, maybe they’ll fix it themselves next time.”
+
+Not everything can be saved. Some modern products are designed so that they are almost impossible to open. Henk is critical of this. “Manufacturers glue things together or use special screws,” he says. “They want you to buy a new one.” In fact, campaigners in Europe have been pushing for a “right to repair” law, which would force companies to make spare parts available.
+
+On a typical Saturday, about seventy per cent of the items are repaired successfully. Visitors drink coffee and chat while they wait, and many say the social side is as important as the repairs. “I came with a broken radio,” says one woman, “and I left with three new friends.”
+? When does the Repair Café in Leiden take place? => Every Saturday | *Every second Saturday of the month | Once a year | Every weekday
+? Why did Martine Postma start the idea? => She needed money | *She was worried about how much people throw away | She was an engineer | Her radio was broken
+? Who are the volunteers usually? => Students | *Retired engineers, electricians and tailors | Shop owners | Journalists
+? What is the most important rule? => Repairs must be paid for | *The owner must stay and watch | Only electrical items are accepted | Visitors must bring coffee
+? Why is Henk critical of some manufacturers? => Their products are expensive | *They make products hard to open and repair | They don’t sell spare parts in Leiden | They refuse to sponsor the café
+? Approximately how many items are repaired successfully? => Half | *Seventy per cent | Almost all | Thirty per cent
+? What does the last quotation suggest? => The radio couldn’t be fixed | *The café is also a place to meet people | The woman was lonely before | Radios are easy to repair
+
+@reading B-learning-from-failure | Learning from failure
+In 2017, a small museum opened in Sweden with an unusual collection. Instead of celebrating great inventions, the Museum of Failure displays products that went badly wrong: a toothpaste company’s frozen dinners, a plastic bicycle that broke easily, and a pair of glasses that were supposed to replace smartphones.
+
+The museum was created by Samuel West, a psychologist who studies innovation. He was tired of reading success stories. “Around eighty to ninety per cent of innovation projects fail,” he says, “but we never talk about them. We only see the winners.” He believes this gives people the wrong idea about how progress happens.
+
+Many of the products in the museum failed for surprisingly simple reasons. Some were too expensive. Others solved a problem that nobody actually had. In some cases, a good idea simply arrived too early, before people were ready for it. The video phone, for example, was first sold in the 1960s, but almost nobody bought one. Fifty years later, video calls became part of everyday life.
+
+West hopes visitors will leave the museum with a more relaxed attitude towards mistakes. In many workplaces, he argues, employees are so afraid of failing that they never try anything new. “If you punish failure, you also punish creativity,” he says.
+
+Visitors seem to agree. Many laugh at the strange objects, but they also find them reassuring. “It’s comforting to see that even huge companies make terrible decisions,” said one student. Teachers have started bringing school groups to the museum to discuss what can be learned from each failure.
+
+The museum has since toured cities in the United States, China and France. It is, perhaps, one of the few failures that has become a success.
+? What is unusual about the museum? => It is free | *It shows products that failed | It is underwater | It only shows phones
+? Why did Samuel West create the museum? => He wanted to sell old products | *He was tired of only hearing success stories | A company asked him to | He collected toothpaste
+? According to West, what percentage of innovation projects fail? => About half | *Eighty to ninety per cent | Ten per cent | Almost none
+? Why did the video phone fail in the 1960s? => It was dangerous | *It arrived before people were ready | It didn’t work | It was too small
+? What does West say about punishing failure? => It makes people work harder | *It also punishes creativity | It is necessary | It saves money
+? How do many visitors feel about the objects? => Angry | *Amused and reassured | Bored | Confused
+? What does the last sentence mean? => The museum closed | *A museum about failure has been successful | The tour was a failure | The museum lost money
+
+@reading B-urban-beekeeping | Bees on the roof
+On the roof of a busy hotel in central London, among air-conditioning units and satellite dishes, there are four wooden boxes. Each one contains around fifty thousand honeybees. The hotel’s head gardener, Priya Shah, looks after them, and every summer she collects about a hundred jars of honey, which are served at breakfast.
+
+Urban beekeeping has become fashionable over the past fifteen years. Hives can now be found on top of office buildings, schools, museums and even a famous department store. Many people started keeping bees after reading that bee populations were in serious decline because of pesticides, disease and the loss of wild flowers.
+
+Surprisingly, cities can be good places for bees. Parks, gardens and balconies are full of a wide variety of plants, and cities are often slightly warmer than the countryside. Urban honey frequently has a richer flavour because the bees visit so many different flowers.
+
+However, not everyone thinks the trend is a good thing. Some scientists warn that there are now too many honeybees in certain cities. Honeybees compete for food with wild bees, which are often the species that really need protection. “Putting a hive on your roof is not the same as saving bees,” says one researcher. “If you want to help, plant more flowers instead.”
+
+Priya agrees that balance is important. That is why the hotel has also planted lavender, wild flowers and fruit trees on its terraces and has stopped using chemicals in its gardens. “The bees taught me to look at the city differently,” she says. “I notice every tree and every window box now.”
+
+Guests are often nervous when they hear about the bees, but there has never been a problem. “Bees are only interested in flowers,” Priya says. “They don’t care about people at all.”
+? Where are the hives described at the beginning? => In a park | *On a hotel roof | In a school garden | In the countryside
+? What happens to the honey? => It is sold in shops | *It is served at breakfast in the hotel | It is given to guests as a present | It is used for cooking only
+? Why did many people start keeping bees? => Honey became expensive | *They read that bee numbers were falling | It was a new law | Hotels paid them
+? Why can cities be good for bees? => There are no pesticides | *There are many different plants and it is warmer | There are fewer birds | Bees like noise
+? What is the scientists’ concern? => Bees sting people | *Honeybees compete with wild bees for food | Urban honey is unhealthy | Hives are too expensive
+? What does the researcher suggest? => Keeping more hives | *Planting more flowers | Moving bees to the countryside | Banning honey
+? What has the hotel done to create balance? => Removed two hives | *Planted flowers and stopped using chemicals | Sold its honey | Closed its terraces
+
+@reading B-a-change-of-career | A change of career
+For twelve years, Laura Kim worked as an accountant for a large bank. She had a good salary, a company car and a comfortable flat. From the outside, her life looked perfect. But every Sunday evening, she felt a heavy sense of dread about the week ahead.
+
+“I wasn’t unhappy exactly,” she says. “I was just… empty. I spent all day looking at numbers that meant nothing to me.” The turning point came when she was thirty-eight. Her grandmother, who had been a baker in Seoul, died and left Laura her handwritten recipe book.
+
+Laura started baking at weekends, following her grandmother’s recipes. She brought cakes to the office, and her colleagues kept asking for more. One of them suggested that she should sell them at the local market. “I laughed at first,” she remembers. “But the idea wouldn’t go away.”
+
+For a year, she worked at the bank during the week and sold cakes at the market on Saturdays. When she realised she was earning almost a quarter of her salary from the stall, she made a decision. She handed in her notice, used her savings to rent a small shop, and opened a bakery.
+
+The first year was frightening. She was working fourteen hours a day, and she earned much less than before. Twice she nearly gave up. But slowly the bakery became known, and now there are queues outside on Saturday mornings. She employs four people.
+
+Does she regret leaving her secure job? “Not for a second,” she says. “I’m more tired than I used to be, and I’ve got less money. But I wake up wanting to go to work. You can’t put a price on that.”
+? What was Laura’s first job? => A baker | *An accountant | A teacher | A cook
+? How did she feel on Sunday evenings? => Excited | *Full of dread | Relaxed | Hungry
+? What did her grandmother leave her? => A bakery | *A recipe book | Some money | A flat
+? Who suggested selling cakes at the market? => Her grandmother | *A colleague | Her boss | A customer
+? What made her decide to leave the bank? => She was fired | *She was earning a quarter of her salary from the stall | The bank closed | Her colleagues left
+? How was the first year of the bakery? => Easy and profitable | *Very hard, with long hours | Relaxing | Boring
+? How does Laura feel about her decision now? => She regrets it | *She has no regrets | She wants to go back to the bank | She is unsure
+
+@reading B-the-four-minute-mile | The four-minute mile
+For many years, running a mile in less than four minutes was considered impossible. Doctors warned that the human body simply could not go that fast, and some even said a runner might die trying. Athletes came close — the record stood at 4 minutes 1.4 seconds for nine years — but nobody could break the barrier.
+
+Then, on 6 May 1954, a 25-year-old British medical student named Roger Bannister did it. On a cold, windy day in Oxford, he ran the distance in 3 minutes 59.4 seconds. Two friends helped him by running in front of him for most of the race to set the pace, a technique that is still used today.
+
+Bannister was not a full-time athlete. He trained for about an hour a day, usually at lunchtime, because he was studying to become a doctor. His approach was scientific: he studied how his body used oxygen and planned his training carefully.
+
+What happened next is perhaps even more interesting than the record itself. Just 46 days later, an Australian runner, John Landy, also ran a mile in under four minutes. Within a few years, dozens of athletes had done it. Today, even some talented teenagers can achieve it.
+
+Many people believe this shows the power of the mind. Once runners knew the barrier could be broken, they stopped believing it was impossible. Others argue that improvements in training and tracks were already making it inevitable, and Bannister just happened to be first.
+
+Bannister himself became a respected neurologist and said that his medical work was far more important than his running. Yet he is still remembered, above all, for those four laps of a track in 1954.
+? What did doctors say about the four-minute mile? => It was easy | *The body couldn’t do it | It was dangerous only for old people | It would happen soon
+? What did Bannister’s friends do during the race? => They timed him | *They ran in front to set the pace | They cheered from the stands | They raced against him
+? Why did Bannister train only about an hour a day? => He was injured | *He was studying medicine | He was lazy | His coach told him to
+? What happened 46 days after Bannister’s record? => The record was cancelled | *Another runner also broke four minutes | Bannister retired | Bannister ran even faster
+? What do many people believe the story shows? => Training is useless | *The power of the mind | That records are unfair | That Australians are faster
+? What did Bannister consider more important than running? => Teaching | *His medical work | Writing | Coaching
+? What does “inevitable” mean in paragraph 5? => impossible | *certain to happen | very dangerous | unexpected
+
+@reading B-digital-detox | A week without a smartphone
+When my editor asked me to spend a week without my smartphone, I agreed immediately. How hard could it be? I had survived for most of my childhood without one. But by the second morning, I realised I had seriously underestimated the challenge.
+
+The first problem was practical. My phone was my alarm clock, my map, my train ticket, my bank and my camera. I had to buy a cheap alarm clock, print out train tickets and, embarrassingly, ask strangers for directions. I got lost twice on the way to a meeting and arrived twenty minutes late.
+
+The second problem was psychological. I kept reaching into my pocket for a phone that wasn’t there, especially when I was waiting in a queue or sitting on the bus. I felt slightly anxious, as if I was missing something important. In fact, when I checked my messages at the end of the week, almost nothing was urgent.
+
+By the fourth day, however, something changed. Without the constant notifications, I found it easier to concentrate. I read two novels, which I hadn’t done in months. On the bus, I looked out of the window and noticed buildings I had passed hundreds of times without seeing. I also slept better, probably because I wasn’t looking at a screen in bed.
+
+Conversations improved too. At dinner with friends, I was the only person not glancing at a phone, and I noticed how often the others did it. It was slightly uncomfortable to watch.
+
+Did I go back to my smartphone? Of course I did. Modern life is very difficult without one. But I have made some changes. The phone now stays in the kitchen at night, I have turned off most notifications, and I leave it at home when I go for a walk. It’s a small change, but I feel less controlled by it.
+? Why did the writer stop using a smartphone? => For health reasons | *Their editor asked them to | The phone broke | To save money
+? Which practical problem is mentioned? => They couldn’t call home | *They got lost on the way to a meeting | They missed a flight | They lost their job
+? How did the writer feel at first without the phone? => Relaxed | *Slightly anxious | Very happy | Angry with the editor
+? When did things begin to improve? => On the first day | *On the fourth day | After two weeks | Never
+? What did the writer notice at dinner with friends? => Nobody had a phone | *The others often looked at their phones | The food was better | Everyone was bored
+? Which change has the writer made since? => They sold the phone | *The phone stays in the kitchen at night | They bought a second phone | They deleted all apps
+? What is the writer’s overall conclusion? => Smartphones should be banned | *Small changes help them feel more in control | The experiment was a waste of time | Life is easier without a phone
+
+@reading B-the-mystery-of-sleep | Why do we sleep?
+We spend about a third of our lives asleep. If you live to ninety, that is roughly thirty years with your eyes closed. Yet for a long time, scientists could not fully explain why sleep is necessary. Today, research has begun to provide some fascinating answers.
+
+One important function of sleep is to help the brain organise memories. During the day, we take in huge amounts of information. While we sleep, the brain appears to replay the day’s experiences, keeping what is useful and throwing away what is not. Students who sleep well after studying usually remember more than those who stay up all night revising.
+
+Sleep also seems to clean the brain. In 2013, researchers discovered that during deep sleep, fluid flows through the brain more quickly, washing away waste products that build up during the day. Some of these substances are linked to diseases such as Alzheimer’s.
+
+Lack of sleep has serious effects on the body. People who regularly sleep less than six hours a night are more likely to catch colds, put on weight and suffer from heart problems. Tired drivers are also extremely dangerous: after being awake for eighteen hours, your reactions can be as slow as those of someone who has been drinking alcohol.
+
+So how much sleep do we need? Most adults need between seven and nine hours, while teenagers need even more — around nine hours. Unfortunately, teenagers’ body clocks naturally make them feel sleepy later in the evening, which is one reason why some schools have experimented with starting lessons later.
+
+Experts recommend a few simple habits: going to bed at the same time each night, avoiding screens for an hour before bed, and keeping the bedroom cool and dark. It may sound boring, but a good night’s sleep could be one of the best things you can do for your health.
+? How many years of a ninety-year life are spent asleep? => Ten | *About thirty | Forty-five | Sixty
+? What does the brain do with memories during sleep? => It deletes them all | *It keeps useful ones and removes others | It creates new ones | Nothing
+? What was discovered in 2013? => Dreams are useful | *Fluid washes waste out of the brain during deep sleep | Teenagers need less sleep | Sleep causes Alzheimer’s
+? Which is a result of regularly sleeping too little? => Better memory | *Catching colds more easily | Losing weight | Faster reactions
+? How much sleep do teenagers need? => Six hours | *About nine hours | Seven hours | Twelve hours
+? Why have some schools started lessons later? => Teachers wanted it | *Teenagers naturally feel sleepy later | Buses were late | To save energy
+? Which habit is NOT recommended? => Going to bed at the same time | Avoiding screens before bed | Keeping the room cool and dark | *Drinking coffee in the evening

@@ -1,0 +1,162 @@
+@file B/r10
+
+@reading B-the-kindness-experiment | The kindness experiment
+For one month, journalist Nadia Rahman set herself a challenge: to do one deliberate act of kindness for a stranger every day. She wanted to find out whether small acts of generosity could really change how she felt — and how others responded.
+
+Some days were easy. She paid for the coffee of the person behind her in a queue, left a positive note on a colleague’s desk and helped an elderly man carry his shopping up the stairs to his flat. Other days required more thought. She wrote a letter to her old primary school teacher, thanking her for encouraging her to write. The teacher replied, saying she had kept the letter on her fridge.
+
+Not every attempt was successful. When Nadia offered to help a woman struggling with a heavy suitcase at the train station, the woman looked at her suspiciously and walked away quickly. A man refused her offer to pay for his parking ticket, apparently embarrassed. “I learned that kindness isn’t always welcome,” Nadia wrote. “Sometimes people prefer to be independent.”
+
+But the overall effect surprised her. By the end of the month, she felt noticeably happier and less stressed. Research supports her experience: studies have found that performing acts of kindness can increase people’s wellbeing, sometimes more than spending money on themselves. Psychologists call this the “helper’s high”.
+
+Nadia also noticed a ripple effect. When she paid for a stranger’s coffee, the stranger paid for the next customer’s, and the chain continued for six people. A colleague who received her note started leaving notes for others.
+
+“I expected to make other people happier,” Nadia concluded. “I didn’t expect it to change me so much.”
+? What was Nadia’s challenge? => To save money for a month | *To do one act of kindness for a stranger every day | To write a letter every day | To stop drinking coffee
+? How did her old teacher respond to the letter? => She didn’t reply | *She kept it on her fridge | She was angry | She sent a present
+? What happened at the train station? => A woman thanked her | *A woman looked at her suspiciously and walked away | She missed her train | A man helped her
+? What lesson did Nadia learn from failed attempts? => Kindness is useless | *Some people prefer to be independent | People are always rude | She should stop helping
+? What is the “helper’s high”? => A drug | *The increased wellbeing people feel from helping others | A tall building | A type of coffee
+? What was the ripple effect with the coffee? => The café gave free coffee | *The chain of paying for strangers continued for six people | Nobody else paid | The price went up
+? What surprised Nadia most? => How expensive kindness is | *How much the experience changed her | How rude people were | How easy it was
+
+@reading B-dyslexia | Thinking differently: dyslexia
+When Marcus was eight, his teacher told his parents he was “lazy” because he couldn’t read as well as his classmates. He tried hard, but the letters seemed to move around on the page, and he often confused “b” and “d”. It wasn’t until he was eleven that he was diagnosed with dyslexia.
+
+Dyslexia is a learning difference that mainly affects reading and spelling. It is estimated to affect around one in ten people to some degree. It has nothing to do with intelligence: people with dyslexia can be extremely bright. Instead, it involves difficulties in processing the sounds of language and connecting them to written letters.
+
+For many dyslexic children, school can be a painful experience. They may be labelled as slow or careless, and they often lose confidence. Early diagnosis makes a huge difference. With the right support — such as specialist teaching, extra time in exams, coloured overlays for reading or audiobooks — most dyslexic students can succeed.
+
+Interestingly, some researchers believe that dyslexia may come with certain strengths. Many dyslexic people report being good at seeing the “big picture”, solving problems creatively and thinking in three dimensions. A number of successful entrepreneurs, architects and artists have spoken openly about being dyslexic. However, scientists warn against romanticising the condition; many dyslexic people struggle significantly, and not everyone has special talents.
+
+Technology has also changed things. Text-to-speech software can read documents aloud, and spell checkers help with writing. Many people with dyslexia say these tools have transformed their working lives.
+
+Marcus is now twenty-five and works as an engineer. “I still read slowly,” he says. “But I’ve stopped thinking of myself as stupid. My brain just works differently.”
+? What did Marcus’s teacher say about him? => He was clever | *He was lazy | He was dyslexic | He needed glasses
+? How many people does dyslexia affect to some degree? => One in a hundred | *Around one in ten | Half of all people | Only children
+? What does the text say about dyslexia and intelligence? => Dyslexic people are less intelligent | *It has nothing to do with intelligence | Only very intelligent people have it | It improves intelligence
+? Which type of support is mentioned? => Shorter school days | *Extra time in exams and audiobooks | Changing schools | Medicine
+? What do scientists warn against? => Diagnosing dyslexia | *Romanticising the condition | Using technology | Early support
+? How has technology helped? => It cured dyslexia | *Text-to-speech and spell checkers help with reading and writing | It replaced teachers | It hasn’t helped
+? What is Marcus’s job now? => A teacher | *An engineer | An artist | A writer
+
+@reading B-the-midnight-sun-marathon | Running under the midnight sun
+Every June, in the Norwegian city of Tromsø, around six thousand runners take part in a marathon that starts at half past eight in the evening and finishes after midnight. It never gets dark. Tromsø lies more than three hundred kilometres north of the Arctic Circle, and from late May to late July, the sun never sets.
+
+The Midnight Sun Marathon was first held in 1990, and it has become one of the most unusual races in the world. Runners pass along the harbour, across a long bridge and around the island on which the city centre stands. At midnight, the sun hangs low over the mountains and the sea, casting a golden light over everything.
+
+The conditions are not always easy. Even in summer, temperatures in Tromsø can be as low as five degrees, and it sometimes rains or snows. Runners have to prepare for anything. And the constant daylight can confuse the body: many runners find it hard to sleep before or after the race.
+
+The local population has embraced the event. People stand outside their homes, cheering and playing music. Some hold parties in their gardens and offer runners sweets or drinks.
+
+For many participants, the experience is about more than sport. “I’ve run marathons in big cities,” says one runner from Spain. “But nothing compares to finishing a race at one in the morning in full daylight, with the mountains glowing pink. It felt like a dream.”
+
+Tromsø also experiences the opposite: from late November to mid-January, the sun doesn’t rise at all. During this “polar night”, the city is famous for the Northern Lights — another reason why visitors keep coming back.
+? What is unusual about the marathon’s start time? => It starts at dawn | *It starts at 8.30 in the evening | It starts at noon | It has no start time
+? Why doesn’t it get dark in Tromsø in June? => Because of street lights | *It is north of the Arctic Circle, so the sun never sets | Because of the Northern Lights | It is always cloudy
+? When was the marathon first held? => In 1980 | *In 1990 | In 2000 | In 2010
+? Which challenge do runners face? => Extreme heat | *Low temperatures and possible rain or snow | Very steep mountains | Darkness
+? How do local people react to the event? => They complain about noise | *They cheer and offer runners sweets or drinks | They leave the city | They ignore it
+? What did the Spanish runner compare the experience to? => A nightmare | *A dream | A big city race | A holiday
+? What happens in Tromsø from late November to mid-January? => The marathon takes place | *The sun doesn’t rise at all | It is very hot | The city closes
+
+@reading B-the-power-of-boredom | In defence of boredom
+When was the last time you were truly bored — with nothing to read, watch or scroll through? For many people, the answer is: they can’t remember. Smartphones mean that we can fill every spare moment, whether waiting for a bus or standing in a queue. But some psychologists argue that we may be losing something valuable.
+
+Boredom has a bad reputation. It is associated with laziness, frustration and wasted time. Yet researchers have found that it can play a useful role. In one well-known study, participants were first asked to do a very boring task: copying numbers from a phone directory. Afterwards, they were asked to think of as many uses as possible for a pair of plastic cups. Those who had done the boring task came up with more creative ideas than those who hadn’t.
+
+The explanation seems to be that boredom encourages the mind to wander. When there is nothing interesting happening around us, our brains start to daydream, make unexpected connections and think about the future. Many writers, scientists and artists have described getting their best ideas while walking, showering or staring out of the window.
+
+Boredom may also act as a signal, telling us that what we are doing is not meaningful and pushing us to look for something better. In this sense, it can motivate change.
+
+Of course, boredom is not always positive. Chronic boredom has been linked to poor mental health and risky behaviour. And for some people, such as those in repetitive jobs, it is a daily burden rather than a creative opportunity.
+
+But experts suggest that we might benefit from allowing ourselves short periods of boredom — leaving the phone in a pocket on the bus, or taking a walk without headphones. You never know what ideas might appear.
+? Why do many people rarely feel bored today? => They work more | *Smartphones let them fill every spare moment | They sleep more | They have more hobbies
+? What were participants asked to do in the study? => Watch a film | *Copy numbers from a phone directory | Write a story | Play a game
+? What was the result of the study? => Bored people were less creative | *Those who did the boring task had more creative ideas | There was no difference | Everyone gave up
+? According to the text, why might boredom help creativity? => It makes us sleep | *It encourages the mind to wander | It makes us angry | It increases concentration
+? In what way can boredom be a signal? => It shows we are tired | *It tells us what we are doing is not meaningful | It shows we are hungry | It means we are ill
+? What negative aspect of boredom is mentioned? => It makes people tall | *Chronic boredom has been linked to poor mental health | It wastes electricity | It is expensive
+? What do experts suggest? => Never be bored | *Allow short periods of boredom | Use your phone more | Work longer hours
+
+@reading B-the-wildlife-photographer | Waiting for the perfect shot
+Wildlife photographer Amara Osei once spent eleven days in a small wooden hide in the forests of Gabon, waiting to photograph a family of gorillas. On the twelfth morning, the silverback — the large adult male — walked into the clearing, sat down and looked directly at her camera. She took forty photographs in three minutes. Then he left. One of those images later won an international award.
+
+“People see the final picture,” Amara says, “but they don’t see the mosquitoes, the rain, the boredom and the days when nothing happens. Patience is ninety per cent of this job.”
+
+Amara grew up in Accra, Ghana, and became interested in photography as a teenager when her uncle gave her an old camera. She studied biology at university, which she says is essential for her work. “You need to understand animal behaviour. If you know when a bird usually feeds or where a leopard goes to drink, you can be in the right place at the right time.”
+
+Her work also has a serious purpose. Many of the animals she photographs are endangered, and she hopes her images will make people care about protecting them. She works with conservation organisations, and her photographs have been used in campaigns against illegal hunting.
+
+She is strict about ethics. She never uses food to attract animals, never disturbs nests and keeps a respectful distance. “If my presence changes the animal’s behaviour, I’ve failed,” she says. She is critical of photographers who stage scenes or use captive animals while pretending they are wild.
+
+Her advice for young photographers? “Start in your own garden or local park. Learn to watch. The best wildlife photographers are not the ones with the most expensive cameras — they are the ones who notice the most.”
+? How long did Amara wait to photograph the gorillas? => Two days | *Eleven days | Three minutes | A month
+? What does Amara say is ninety per cent of her job? => Luck | *Patience | Equipment | Travel
+? Why does Amara say studying biology is essential? => To get a degree | *To understand animal behaviour | To treat injured animals | To write reports
+? What is the serious purpose of her work? => To sell photos | *To make people care about protecting endangered animals | To win prizes | To study gorillas
+? Which ethical rule does Amara follow? => She uses food to attract animals | *She keeps a respectful distance | She photographs captive animals | She stages scenes
+? What does she say about the best wildlife photographers? => They have expensive cameras | *They notice the most | They travel the most | They are young
+
+@reading B-the-mystery-of-the-mary-celeste | The ghost ship
+On 4 December 1872, the crew of a British ship called the Dei Gratia spotted another vessel drifting in the Atlantic Ocean, between the Azores and Portugal. It was the Mary Celeste, an American merchant ship that had left New York a month earlier carrying barrels of alcohol to Italy. Something seemed wrong: its sails were partly set, but it was moving erratically, and nobody was at the wheel.
+
+When sailors from the Dei Gratia climbed on board, they found the ship completely empty. The captain, Benjamin Briggs, his wife, their two-year-old daughter and seven crew members had all disappeared. The ship’s lifeboat was missing. Yet there was plenty of food and water on board, the crew’s personal belongings were still there, and the cargo was almost untouched.
+
+What had happened? Over the years, many theories have been suggested. Some people claimed that pirates had attacked the ship, but nothing valuable had been taken. Others blamed a sea monster, a mutiny or even supernatural forces. In 1884, the writer Arthur Conan Doyle — later famous for Sherlock Holmes — published a fictional story about the ship, which added many invented details that people later believed were true.
+
+Historians today favour more realistic explanations. One theory is that alcohol fumes leaking from the barrels made the captain fear an explosion, so he ordered everyone into the lifeboat, intending to return later. Another suggests that a faulty pump made him believe the ship was sinking. In either case, the lifeboat may have been separated from the ship and lost at sea.
+
+We will probably never know for certain. More than 150 years later, the Mary Celeste remains one of the most famous mysteries of the sea.
+? Where was the Mary Celeste found? => Near New York | *In the Atlantic between the Azores and Portugal | In Italy | In the Pacific
+? What was the Mary Celeste carrying? => Gold | *Barrels of alcohol | Passengers | Food
+? What was missing from the ship? => The food | *The people and the lifeboat | The cargo | The sails
+? Why is the pirate theory unlikely? => There were no pirates then | *Nothing valuable had been taken | The ship was too big | Pirates never attacked American ships
+? What effect did Arthur Conan Doyle’s story have? => It solved the mystery | *It added invented details people later believed | It was banned | It found the crew
+? What is one realistic theory? => A sea monster attacked | *Alcohol fumes made the captain fear an explosion | The crew stole the ship | The ship was never manned
+? What is the current situation regarding the mystery? => It has been solved | *It will probably never be known for certain | The crew was found | The ship is in a museum
+
+@reading B-learning-languages-as-an-adult | Is it too late to learn a language?
+Many adults believe that learning a new language is something best done in childhood. “Children are like sponges,” people say. “After a certain age, it’s too late.” But the scientific picture is more complicated — and more encouraging — than this suggests.
+
+It is true that young children have some advantages, especially with pronunciation. Children who grow up with a language usually speak it without a foreign accent, while adults who start later often keep one. Some research suggests that there may be a “critical period” for acquiring native-like grammar, ending around late adolescence.
+
+However, adults have advantages of their own. They already understand how language works, can use grammar rules consciously, have larger vocabularies in their first language and are better at using learning strategies. Studies have shown that in the early stages of learning, adults and teenagers often progress faster than young children.
+
+Motivation and opportunity matter enormously. Children who move to a new country are surrounded by the language every day, at school and with friends. Adults often learn in a classroom for a few hours a week, while working and managing other responsibilities. It is not surprising that the results differ.
+
+The goal also matters. Few adult learners need to sound exactly like native speakers. For most people, the aim is to communicate effectively — to travel, work, make friends or enjoy books and films. Millions of adults achieve this level of fluency every year.
+
+Some research even suggests that learning a language in later life may help keep the brain healthy, possibly delaying the effects of age-related memory decline.
+
+So is it too late? Almost certainly not. As one linguist put it: “The best time to start learning a language was twenty years ago. The second-best time is today.”
+? What popular belief does the text discuss? => Adults learn faster | *It is too late for adults to learn a language | Children cannot learn languages | Languages are easy
+? What advantage do young children have? => Bigger vocabularies | *Better pronunciation | Better learning strategies | More motivation
+? What advantage do adults have? => No accent | *They can use grammar rules consciously | More free time | Better memory
+? What do studies show about the early stages of learning? => Young children learn fastest | *Adults and teenagers often progress faster | Nobody makes progress | Only adults learn
+? Why might children who move abroad learn better? => They are more intelligent | *They are surrounded by the language every day | They have better teachers | They study harder
+? What possible benefit for older learners is mentioned? => They get better jobs | *It may help keep the brain healthy | They lose their accent | They forget their first language
+? What does the linguist’s quotation suggest? => You should have started earlier, so give up | *It is still worthwhile to start now | Only young people should learn | Twenty years is needed to learn a language
+
+@reading B-the-honest-mistake | The honest mistake
+Leila worked as a cashier at a busy supermarket on the edge of town. One Friday afternoon, an elderly man paid for his shopping with a fifty-euro note. She gave him change and he left. It was only half an hour later, when she checked her till, that she realised what had happened. She had given him change for a hundred euros. She was fifty euros short.
+
+Her manager was not sympathetic. “If the till is short at the end of the day,” he said, “the money comes out of your wages.” Leila earned very little, and fifty euros was almost a day’s pay. She felt sick.
+
+There was nothing she could do. She didn’t know the man’s name, and he had paid in cash. She went home that evening feeling miserable.
+
+The next morning, when Leila arrived at work, her colleague called her over. “There’s someone here to see you,” she said. It was the elderly man. He was holding an envelope.
+
+“I think you made a mistake yesterday,” he said kindly. “I only realised when I got home and counted my money. I was a bank manager for forty years — I always count my money.” Inside the envelope was a fifty-euro note.
+
+Leila was so relieved that she almost cried. She thanked him again and again. He waved her thanks away. “When I was young,” he said, “I worked in a shop too. Someone once did the same for me. I’ve been waiting fifty years to pass it on.”
+
+Since then, the man — whose name, she discovered, was Mr Abara — has shopped at the supermarket every Friday. And he always chooses Leila’s till.
+? What mistake did Leila make? => She charged too much | *She gave change for a hundred euros instead of fifty | She lost a fifty-euro note | She forgot to give change
+? What did her manager say? => It didn’t matter | *The missing money would come out of her wages | She was fired | He would pay it
+? Why couldn’t Leila contact the man? => He lived far away | *She didn’t know his name and he paid in cash | He had no phone | He was on holiday
+? Why did the man notice the mistake? => The bank told him | *He always counts his money because he was a bank manager | His wife noticed | Leila called him
+? What did he bring back? => Flowers | *An envelope with fifty euros | A complaint | His shopping
+? Why did Mr Abara return the money? => He was afraid of the police | *Someone had once done the same for him | He wanted a reward | Leila asked him
+? What does Mr Abara do now? => He works at the supermarket | *He shops there every Friday and chooses Leila’s till | He never returns | He gave Leila a job

@@ -1,0 +1,399 @@
+@unit B 47
+@summary Report what people said with said (that)… and move the verb back into the past when the situation has changed.
+## Reported speech: the basic pattern
+When we report what somebody said, we often use said / told somebody + (that) + clause. The verb usually moves one step back into the past.
+T: Direct speech | Reported speech
+T: “I am tired.” | She said (that) she was tired.
+T: “I’m working.” | He said he was working.
+T: “I’ve lost my key.” | She said she had lost her key.
+T: “I saw him.” | He said he had seen him. / he saw him.
+T: “I will help.” | She said she would help.
+T: “I can swim.” | He said he could swim.
+E: Tom said that he was leaving.
+E: She told me that she didn’t like her job.
+## Changes of pronouns, places and times
+Pronouns and time or place words often change, depending on the situation.
+T: Direct | Reported
+T: today / tonight | that day / that night
+T: tomorrow | the next day / the following day
+T: yesterday | the day before / the previous day
+T: here / this | there / that
+E: “I’ll see you tomorrow,” said Ann. → Ann said she would see me the next day.
+E: Say and tell: say something (to somebody); tell somebody something. He told me… (not He said me…)
+
+### gap: Complete the reported speech.
+“I’m hungry.” → She said she ___ hungry. => was
+“I live in Rome.” → He said he ___ in Rome. => lived
+“We’re having a party.” → They said they ___ a party. => were having
+“I’ve finished.” → She said she ___ finished. => had
+“I will call you.” → He said he ___ call me. => would
+“I can’t come.” → She said she ___ come. => couldn’t | could not | couldn't
+“I don’t know.” → He said he ___ know. => didn’t | did not | didn't
+“I saw the film.” → She said she ___ the film. => had seen | saw
+“We may be late.” → They said they ___ be late. => might
+“I’ll do it tomorrow.” → He said he would do it the ___ day. => next | following
+
+### choice: Choose the correct option.
+She ___ me she was busy. => said | *told | say | talked
+He ___ that he would come. => told | *said | told me that to | says me
+“I’m leaving today.” → She said she was leaving ___. => today | *that day | yesterday | the day before
+“I’ve been ill.” → He said he ___ ill. => has been | *had been | is | will be
+“I’ll help you.” → She said she ___ help me. => will | *would | can | shall
+“I saw her yesterday.” → He said he had seen her ___. => yesterday | *the day before | tomorrow | the next day
+
+### correct: Correct the mistake in each sentence.
+She said me that she was tired. => She told me that she was tired. | She said that she was tired. | She told me she was tired.
+He told that he lived in London. => He said that he lived in London. | He told me that he lived in London.
+“I can drive.” → She said she can drive yesterday, but she lied. => She said she could drive yesterday, but she lied.
+They said they will come, but they didn’t. => They said they would come, but they didn’t.
+He told to me that he was a doctor. => He told me that he was a doctor. | He told me he was a doctor.
+
+### transform: Report what these people said, starting with the words given.
+“I’m very busy.” (Sam said…) => Sam said he was very busy. | Sam said that he was very busy.
+“We’ve bought a new car.” (They said…) => They said they had bought a new car. | They said that they had bought a new car.
+“I won’t be late.” (Lisa said…) => Lisa said she wouldn’t be late. | Lisa said that she wouldn’t be late. | Lisa said she would not be late.
+“I don’t like coffee.” (He told me…) => He told me he didn’t like coffee. | He told me that he didn’t like coffee.
+
+### order: Put the words in the correct order.
+She / told / me / she / was / pregnant.
+He / said / that / he / had / lost his job.
+They / said / they / would / call back.
+I / told / him / I / was / sorry.
+
+### match: Match the direct speech with the reported speech.
+“I’m tired.” => She said she was tired.
+“I’ve been to Paris.” => She said she had been to Paris.
+“I’ll be there.” => She said she would be there.
+“I can’t swim.” => She said she couldn’t swim.
+“I must go.” => She said she had to go.
+
+@unit B 48
+@summary Learn when the tense does not need to change in reported speech, and how to report with say and tell correctly.
+## When we don’t need to change the tense
+If the situation is still true now, we can keep the original tense. If the reporting verb is present (says, has said), the tense does not change.
+E: “My brother lives in Canada.” → He said his brother lives in Canada. (He still does.)
+E: “The Earth is round.” → The teacher said the Earth is round.
+E: Paul says he’s coming to the party. (present reporting verb)
+E: But if something was said and is no longer true, we must change it: “Ann is in hospital.” → (Later) You said Ann was in hospital, but she’s at home now!
+## Say and tell
+Tell must have a person object: tell somebody. Say does not need a person; if we include one we use to: say something to somebody. Common fixed phrases: tell the truth, tell a lie, tell a story, tell a joke, tell the time.
+T: say | tell
+T: He said (that) he was tired. | He told me (that) he was tired.
+T: She said hello to me. | She told me about her trip.
+T: What did he say? | What did he tell you?
+E: Tell somebody to do something reports an order: The doctor told me to rest.
+
+### gap: Complete with say, said, tell or told.
+She ___ me she was going to be late. => told
+He ___ that he loved the film. => said
+Can you ___ me the time, please? => tell
+What did she ___ to you? => say
+I always ___ the truth. => tell
+They ___ goodbye and left. => said
+Don’t ___ anyone about this. => tell
+The children asked their grandmother to ___ them a story. => tell
+He ___ he was sorry. => said
+She ___ us to wait outside. => told
+
+### choice: Choose the correct option.
+“Mark is in Spain.” (Mark is still there.) → She said Mark ___ in Spain. => *is | will be | had | be
+He ___ he’s coming tonight. => tells | *says | tell | say
+“I like jazz.” (I’m reporting this an hour later.) → She said she ___ jazz. => *likes | is liking | had liked | will like
+She ___ a joke and everybody laughed. => said | *told | spoke | talked
+You said the shop ___ open, but it’s closed! => is | *was | had | will
+The teacher ___ us to be quiet. => said | *told | said to | talked
+
+### correct: Correct the mistake in each sentence.
+He said me a funny story. => He told me a funny story.
+She told that she was happy. => She said that she was happy. | She said she was happy. | She told me that she was happy.
+Can you say me where the station is? => Can you tell me where the station is?
+They said to me to wait. => They told me to wait.
+He told hello to everyone. => He said hello to everyone.
+
+### transform: Report these orders and requests with told or asked + to-infinitive.
+“Sit down,” the teacher said to us. => The teacher told us to sit down.
+“Please help me,” she said to him. => She asked him to help her.
+“Don’t touch it,” he said to me. => He told me not to touch it.
+“Please close the door,” Mum said to Tom. => Mum asked Tom to close the door.
+
+### order: Put the words in the correct order.
+She / told / me / not / to / worry.
+He / says / he / is / feeling / better.
+Did / you / tell / him / the truth?
+They / said / goodbye / to everyone.
+
+### match: Match the sentence halves.
+She told us => to switch off our phones.
+He said => that he was busy.
+Please tell me => the answer.
+She said hello => to me in the street.
+Never tell => a lie to your friends.
+
+@unit B 49
+@summary Make questions with the right word order, and know when a question has no do/does/did (subject questions).
+## Word order in questions
+In most questions the auxiliary verb (am/is/are, have, can, will…) comes before the subject. In the present and past simple we use do/does/did + base verb.
+T: Statement | Question
+T: You are tired. | Are you tired?
+T: She has gone. | Where has she gone?
+T: They live here. | Do they live here?
+T: He arrived late. | When did he arrive?
+E: What time does the film start?
+E: How many people did you invite?
+## Subject questions: who, what, which without do
+When who/what/which is the subject of the question, we do not use do/does/did. The word order is the same as in a statement.
+T: Object question | Subject question
+T: Who did you see? (You saw someone.) | Who saw you? (Someone saw you.)
+T: What did Emma say? | What happened?
+E: Who lives in that house?
+E: Which bus goes to the airport?
+## Prepositions at the end; negative questions
+In questions with a preposition, the preposition usually goes at the end. Negative questions show surprise or ask for agreement.
+E: Who are you talking to? / What is this book about?
+E: Didn’t you hear the alarm? (I’m surprised.)
+E: Isn’t it a beautiful day?
+
+### gap: Complete the questions.
+Where ___ you live? => do
+What time ___ the train leave yesterday? => did
+How long ___ you been waiting? => have
+Who ___ (break) the window? => broke
+What ___ you talking about? => are
+What ___ (happen) at the meeting yesterday? => happened
+Which team ___ (win) the match? => won
+Who ___ you invite to your party? => did
+What ___ this word mean? => does
+Who ___ (phone) you last night? => phoned
+
+### choice: Choose the correct option.
+Who ___ the first moon landing? => did watch | *watched | did watched | watches
+What ___ you buy at the market? => *did | do did | were | has
+Who ___ to at the party? => you spoke | *did you speak | spoke you | you did speak
+How many people ___ the concert? => did come to | *came to | came | did came
+Where ___ he work? => is | *does | do | has
+“___ you hear the alarm?” “No, I was asleep.” => *Didn’t | Weren’t | Hadn’t | Wasn’t
+
+### correct: Correct the mistake in each sentence.
+Where you went on holiday? => Where did you go on holiday?
+Who did tell you that? => Who told you that?
+What does she wants? => What does she want?
+Who you are waiting for? => Who are you waiting for?
+What did happen last night? => What happened last night?
+
+### transform: Write questions about the words in brackets.
+Someone called the police. (Who…?) => Who called the police?
+Lucy called someone. (Who…?) => Who did Lucy call?
+Something broke. (What…?) => What broke?
+Tom is thinking about something. (What…?) => What is Tom thinking about? | What’s Tom thinking about?
+
+### order: Put the words in the correct order.
+Who / lives / in / that flat?
+What / are / you / looking / at?
+How / often / do / you / go swimming?
+Which / bus / goes / to the beach?
+
+### match: Match the questions and answers.
+Who called you? => My sister did.
+Who did you call? => I called my sister.
+What happened? => There was an accident.
+What are you looking for? => My glasses.
+Which one do you want? => The red one.
+
+@unit B 50
+@summary Use indirect questions (Do you know where…? / He asked me where…) with statement word order and no do/does/did.
+## Indirect questions
+When a question is inside another sentence (Do you know…?, Can you tell me…?, I wonder…, I’d like to know…), we use statement word order: subject + verb, without do/does/did. For yes/no questions we use if or whether.
+T: Direct question | Indirect question
+T: Where is the station? | Can you tell me where the station is?
+T: What time does it start? | Do you know what time it starts?
+T: Did she go? | I wonder if she went.
+T: Is it open? | Do you know whether it’s open?
+E: I don’t know what he wants.
+E: Have you any idea how much it costs?
+## Reported questions
+When we report a question, we also use statement word order, and the verb usually moves back into the past. Asked can be followed by the person.
+E: “Where do you live?” → She asked me where I lived.
+E: “Are you married?” → He asked me if I was married.
+E: “Why did you leave?” → They asked why I had left.
+E: Note: no question mark is used after a reported question.
+
+### gap: Complete the indirect questions.
+Where is the bank? → Do you know where the bank ___? => is
+What time does the shop close? → Can you tell me what time the shop ___? => closes
+Did they arrive? → I wonder ___ they arrived. => if | whether
+How much did it cost? → I’d like to know how much it ___. => cost
+Is she married? → He asked me ___ she was married. => if | whether
+“Where do you work?” → She asked me where I ___. => worked
+“Can you swim?” → He asked me if I ___ swim. => could
+“What are you doing?” → She asked what I ___ doing. => was
+Why is he angry? → I don’t know why he ___ angry. => is
+“Have you seen my keys?” → She asked if I ___ seen her keys. => had
+
+### choice: Choose the correct option.
+Do you know where ___? => is the post office | *the post office is | does the post office | the post office does be
+Can you tell me what time ___? => does the train leave | *the train leaves | leaves the train | the train does leave
+She asked me where ___. => did I live | *I lived | do I live | I do live
+I wonder ___ he’s coming. => that | *if | what | which
+He asked me ___ I was tired. => that | *whether | what | do
+Have you any idea how old ___? => is she | *she is | does she | she does be
+
+### correct: Correct the mistake in each sentence.
+Do you know where does she live? => Do you know where she lives?
+Can you tell me what time is it? => Can you tell me what time it is?
+He asked me where did I go. => He asked me where I went. | He asked me where I had gone.
+I wonder what does this word mean. => I wonder what this word means.
+She asked me was I hungry. => She asked me if I was hungry. | She asked me whether I was hungry.
+
+### transform: Make indirect questions with the words in brackets.
+Where is the museum? (Can you tell me…) => Can you tell me where the museum is?
+How much does this cost? (Do you know…) => Do you know how much this costs?
+Is the restaurant open on Sundays? (I’d like to know…) => I’d like to know if the restaurant is open on Sundays. | I’d like to know whether the restaurant is open on Sundays.
+What did he say? (I don’t know…) => I don’t know what he said.
+
+### order: Put the words in the correct order.
+Do / you / know / where / the toilets / are?
+She / asked / me / how old / I / was.
+I / wonder / if / it / will rain.
+Can / you / tell / me / what / happened?
+
+### match: Match the direct and indirect questions.
+Where does he live? => Do you know where he lives?
+Is he at home? => Do you know if he’s at home?
+When did he leave? => Do you know when he left?
+Can he drive? => Do you know if he can drive?
+What does he do? => Do you know what he does?
+
+@unit B 51
+@summary Use auxiliary verbs to avoid repeating, in short answers, with so/neither, and in I think so / I hope not.
+## Auxiliary verbs instead of repeating
+We often use an auxiliary verb (am, is, have, do, can, will…) instead of repeating a whole verb phrase. For the present and past simple we use do/does/did.
+E: “Have you finished?” “Yes, I have.”
+E: I wasn’t tired, but my friends were.
+E: “Do you like opera?” “No, I don’t, but my wife does.”
+E: She can swim faster than I can.
+E: Short questions show interest: “I’ve just won a prize.” “Have you? That’s great!”
+## So and neither
+So + auxiliary + subject = also (after a positive sentence). Neither / Nor + auxiliary + subject = also not (after a negative sentence).
+T: Statement | Agreement
+T: I’m hungry. | So am I.
+T: I don’t like fish. | Neither do I. / Nor do I.
+T: Tom has been to Peru. | So has Emma.
+T: I can’t swim. | Neither can I.
+## I think so / I hope not
+We use so after think, hope, expect, suppose, guess, I’m afraid to avoid repeating a clause. For negatives: I don’t think so / I hope not / I’m afraid not / I suppose not.
+E: “Is it going to rain?” “I hope not.”
+E: “Will you be home early?” “I think so.”
+E: “Is the shop open?” “I don’t think so.”
+
+### gap: Complete with an auxiliary verb (am, is, are, do, does, did, have, has, can, will…).
+“Are you hungry?” “Yes, I ___.” => am
+I don’t like coffee, but my sister ___. => does
+“Have you seen Tom?” “No, I ___.” => haven’t | have not | haven't
+She can speak French, but I ___. => can’t | cannot | can't
+“I’m tired.” “So ___ I.” => am
+“I didn’t go to the party.” “Neither ___ I.” => did
+He said he would help, but he ___. => didn’t | did not | didn't
+“I’ve been to Japan.” “So ___ my brother.” => has
+“I won’t be there.” “Nor ___ we.” => will
+“I bought a new car.” “___ you? What kind?” => Did
+
+### choice: Choose the correct option.
+“I love chocolate.” “So ___ I.” => am | *do | have | love
+“I can’t drive.” “Neither ___ I.” => do | *can | am | can’t
+“Is it going to snow?” “I ___ not.” => think | *hope | don’t think | am
+“Will the train be late?” “I don’t ___.” => think it | *think so | hope so | so think
+“I wasn’t at school yesterday.” “Neither ___ Lucy.” => did | *was | wasn’t | is
+“She has a dog.” “___ she? I didn’t know.” => Is | *Has | Does | Did
+
+### correct: Correct the mistake in each sentence.
+“I’m cold.” “So I am.” => “I’m cold.” “So am I.”
+“I don’t eat meat.” “Neither I do.” => “I don’t eat meat.” “Neither do I.”
+“Is she coming?” “I think yes.” => “Is she coming?” “I think so.”
+“Will it rain?” “I don’t hope so.” => “Will it rain?” “I hope not.”
+“I like tennis.” “So am I.” => “I like tennis.” “So do I.”
+
+### transform: Agree with these statements using So… or Neither….
+I’m very tired. => So am I.
+I didn’t sleep well. => Neither did I. | Nor did I.
+I’ve never been to Spain. => Neither have I. | Nor have I.
+I can play the piano. => So can I.
+
+### order: Put the words in the correct order.
+I / don’t / think / so.
+So / does / my brother.
+Neither / have / I.
+I’m / afraid / not.
+
+### match: Match the statements and responses.
+“I’m going to Rome.” => “Are you? Lucky you!”
+“I don’t understand.” => “Neither do I.”
+“Is the shop still open?” => “I think so.”
+“I’ve lost my wallet.” => “Have you? Oh no!”
+“I can’t come tonight.” => “Nor can I.”
+
+@unit B 52
+@summary Use question tags (isn’t it? / do you?) to check information or ask for agreement.
+## Form
+A question tag is a short question at the end of a sentence. A positive sentence has a negative tag; a negative sentence has a positive tag. The tag uses the same auxiliary verb (or do/does/did) and a pronoun.
+T: Sentence | Tag
+T: It’s cold, | isn’t it?
+T: You don’t smoke, | do you?
+T: She lives here, | doesn’t she?
+T: They went home, | didn’t they?
+T: You haven’t seen Joe, | have you?
+T: He can swim, | can’t he?
+E: You’re coming tonight, aren’t you?
+## Special cases and meaning
+I am → aren’t I? Let’s → shall we? Imperative → will you? / can you? There is → isn’t there? Negative words (never, nobody, nothing) make the sentence negative, so the tag is positive.
+E: I’m late, aren’t I?
+E: Let’s go out, shall we?
+E: Open the door, will you?
+E: Nobody called, did they?
+E: You never listen, do you?
+E: With falling intonation we expect agreement; with rising intonation it is a real question.
+
+### gap: Complete with a question tag.
+It’s a lovely day, ___? => isn’t it | is not it | isn't it
+You don’t like fish, ___? => do you
+She can drive, ___? => can’t she | cannot she | can't she
+They went to Italy, ___? => didn’t they | didn't they
+You’ve met Tom, ___? => haven’t you | haven't you
+He isn’t married, ___? => is he
+I’m right, ___? => aren’t I | aren't I
+Let’s have a break, ___? => shall we
+Nobody phoned, ___? => did they
+Pass me the salt, ___? => will you | can you | could you | would you
+
+### choice: Choose the correct option.
+You’re a doctor, ___? => are you | *aren’t you | don’t you | isn’t it
+She works here, ___? => isn’t she | *doesn’t she | does she | didn’t she
+There’s a bank near here, ___? => isn’t it | *isn’t there | is there | hasn’t it
+You never eat meat, ___? => don’t you | *do you | aren’t you | never you
+Let’s go to the beach, ___? => let’s we | *shall we | will we | don’t we
+He won’t be late, ___? => won’t he | *will he | does he | is he
+
+### correct: Correct the mistake in each sentence.
+You live in London, isn’t it? => You live in London, don’t you?
+She’s been here before, isn’t she? => She’s been here before, hasn’t she?
+I’m late, amn’t I? => I’m late, aren’t I?
+They didn’t call, didn’t they? => They didn’t call, did they?
+Let’s start, will we? => Let’s start, shall we?
+
+### transform: Add a question tag.
+You’re tired. => You’re tired, aren’t you?
+She didn’t come. => She didn’t come, did she?
+They’ll help us. => They’ll help us, won’t they?
+He has finished. => He has finished, hasn’t he?
+
+### order: Put the words in the correct order.
+You / can / swim, / can’t / you?
+It / wasn’t / expensive, / was / it?
+Let’s / eat / out, / shall / we?
+You’ve / been / there, / haven’t / you?
+
+### match: Match the sentences with the tags.
+You speak German, => don’t you?
+She’s from Brazil, => isn’t she?
+They haven’t arrived, => have they?
+He’ll be here soon, => won’t he?
+I’m invited, => aren’t I?

@@ -1,0 +1,234 @@
+@file A/r03
+
+@reading A-the-weather-today | What’s the weather like? | Quel temps fait-il ?
+Hello and good morning! Here is the weather for today.
+
+In the north of the country, it’s cold and cloudy this morning. The temperature is only four degrees. In the afternoon, it will rain, so don’t forget your umbrella!
+
+In the centre, the morning is foggy, but the fog will disappear at about ten o’clock. Then it will be sunny and warm, with a temperature of fifteen degrees. It’s a good day for a walk in the park.
+
+In the south, it’s windy today, especially near the sea. Be careful on the beach! The temperature will be eighteen degrees.
+
+Tonight, it will be cold everywhere, and there may be some snow in the mountains. Tomorrow will be warmer and sunnier. Have a nice day!
+= cloudy => nuageux
+= degree => degré
+= foggy => brumeux
+= to disappear => disparaître
+= warm => chaud, doux
+= windy => venteux
+= snow => neige
+? What’s the weather like in the north this morning? => Sunny and hot | *Cold and cloudy | Windy
+? When will the fog disappear in the centre? => At noon | *At about ten o’clock | Tonight
+? What is the temperature in the south? => Four degrees | *Eighteen degrees | Fifteen degrees
+? Where may it snow tonight? => In the south | *In the mountains | In the centre
+? What will tomorrow be like? => Colder | *Warmer and sunnier | Rainy
+
+@reading A-at-the-doctor | At the doctor’s | Chez le médecin
+Marco didn’t feel well on Monday morning. He had a headache, a sore throat and a temperature. He called the doctor’s surgery and made an appointment for eleven o’clock.
+
+The doctor was a tall woman with glasses. “What’s the matter?” she asked. Marco explained his problem. The doctor looked in his mouth and listened to his chest.
+
+“You have a bad cold,” she said. “It’s not serious. You need to stay in bed for two or three days and drink a lot of water. Take this medicine three times a day, after meals.”
+
+Marco went to the chemist’s and bought the medicine. Then he went home and slept all afternoon. His flatmate made him a hot lemon drink with honey.
+
+On Thursday, Marco felt much better and went back to work.
+= headache => mal de tête
+= sore throat => mal de gorge
+= appointment => rendez-vous
+= chest => poitrine
+= serious => grave
+= chemist’s => pharmacie
+= honey => miel
+? What was NOT one of Marco’s problems? => A headache | *A broken arm | A sore throat
+? What time was his appointment? => At nine o’clock | *At eleven o’clock | At three o’clock
+? What did the doctor say he had? => The flu | *A bad cold | An allergy
+? How often must he take the medicine? => Once a day | *Three times a day | Before bed only
+? When did he go back to work? => On Tuesday | *On Thursday | The next week
+
+@reading A-a-day-at-the-beach | A day at the beach | Une journée à la plage
+It was a hot Sunday in July, so the Garcia family decided to go to the beach. They left home at nine o’clock with a big bag full of towels, sun cream and sandwiches.
+
+The beach was very busy, but they found a nice place near the water. The children, Ana and Pablo, ran into the sea immediately. The water was cold at first, but then it was lovely.
+
+Mr Garcia read a book under a big umbrella, and Mrs Garcia went for a long walk along the beach. She found some beautiful shells.
+
+At one o’clock, they ate their sandwiches and some watermelon. In the afternoon, the children built a big sandcastle. Pablo put a flag on the top.
+
+At six o’clock, they went home, tired but happy. Pablo’s nose was a bit red because he forgot his hat.
+= towel => serviette
+= sun cream => crème solaire
+= busy => fréquenté, plein de monde
+= shell => coquillage
+= watermelon => pastèque
+= sandcastle => château de sable
+= flag => drapeau
+? Why did the family go to the beach? => It was a holiday | *It was a hot day | It was Ana’s birthday
+? What did Mr Garcia do? => He swam | *He read a book | He played football
+? What did Mrs Garcia find? => Some money | *Some shells | A hat
+? What did the children build? => A boat | *A sandcastle | A tent
+? Why was Pablo’s nose red? => He fell over | *He forgot his hat | He was cold
+
+@reading A-my-best-friend | My best friend | Mon meilleur ami
+My best friend is called Jamal. We met at primary school when we were six years old, and now we are fifteen. We are in the same class.
+
+Jamal is tall and thin, with short black hair and brown eyes. He always wears a blue cap, even in class — the teachers don’t like it!
+
+He’s very funny and he tells great jokes. He’s also very clever, especially in science. When I don’t understand my homework, he always helps me.
+
+We have a lot in common. We both love basketball and we play in the school team. We also like the same music and the same films. But Jamal likes horror films and I don’t — they scare me!
+
+Sometimes we argue, but we never stay angry for long. I think we will be friends for ever.
+= primary school => école primaire
+= thin => mince
+= cap => casquette
+= joke => blague
+= clever => intelligent
+= to scare => faire peur
+= to argue => se disputer
+? When did the writer meet Jamal? => At secondary school | *At primary school | At the basketball club
+? What does Jamal always wear? => Glasses | *A blue cap | A red scarf
+? What is Jamal good at? => Art | *Science | Music
+? What sport do they play? => Football | *Basketball | Tennis
+? What doesn’t the writer like? => Basketball | *Horror films | Jokes
+
+@reading A-a-postcard-from-rome | A postcard from Rome | Une carte postale de Rome
+Dear Grandma,
+
+Greetings from Rome! We arrived on Wednesday and we are staying in a small hotel near the station. Our room is on the fifth floor and there is no lift, so we walk up a lot of stairs!
+
+Rome is amazing. Yesterday we visited the Colosseum. It’s very old and very big. Then we threw a coin into the Trevi Fountain. People say that if you do this, you will come back to Rome one day.
+
+The food here is delicious. I eat pizza or pasta every day, and ice cream twice a day! My favourite flavour is pistachio.
+
+It’s very hot — about thirty-two degrees — so we go back to the hotel in the afternoon and have a rest.
+
+See you next week. Lots of love,
+Clara
+= greetings => salutations
+= floor => étage
+= lift => ascenseur
+= stairs => escaliers
+= coin => pièce de monnaie
+= flavour => parfum (goût)
+= to have a rest => se reposer
+? Where is Clara’s hotel? => Near the Colosseum | *Near the station | Near the sea
+? Why does she walk up a lot of stairs? => She likes exercise | *There is no lift | The lift is slow
+? What did they throw into the fountain? => A flower | *A coin | A stone
+? What is Clara’s favourite ice cream flavour? => Chocolate | *Pistachio | Lemon
+? What do they do in the afternoon? => Visit museums | *Rest at the hotel | Go shopping
+
+@reading A-the-library | At the library | À la bibliothèque
+Every Wednesday afternoon, Noah goes to the public library in his town. It’s a big modern building with lots of windows. It’s quiet and comfortable, and it’s free.
+
+Noah loves reading adventure stories and comics. He can borrow five books at a time for three weeks. If he brings them back late, he has to pay a small fine — but that doesn’t happen often!
+
+The library doesn’t only have books. There are computers, newspapers, magazines and films. On the first floor, there is a room for children with games and cushions.
+
+Noah usually does his homework there because his house is noisy. The librarian, Mrs Okafor, is very helpful. When Noah can’t find a book, she always finds it for him.
+
+Next month, there will be a reading competition at the library. Noah wants to win!
+= public library => bibliothèque municipale
+= quiet => calme
+= to borrow => emprunter
+= fine => amende
+= cushion => coussin
+= librarian => bibliothécaire
+= competition => concours
+? When does Noah go to the library? => Every Saturday | *Every Wednesday afternoon | Every evening
+? How many books can he borrow at a time? => Three | *Five | Ten
+? What happens if he brings books back late? => Nothing | *He pays a fine | He can’t borrow again
+? Why does Noah do his homework at the library? => His teacher asks him | *His house is noisy | He has no computer
+? What will happen next month? => The library will close | *A reading competition | A new librarian will arrive
+
+@reading A-learning-to-swim | Learning to swim | Apprendre à nager
+When Fatou was a child, she lived in a city far from the sea, and she never learned to swim. Last year, when she was thirty-five, she decided to take lessons.
+
+The first lesson was difficult. Fatou was afraid of the water and she didn’t want to put her face in it. Her teacher, Kevin, was very patient. “Don’t worry,” he said. “Everyone is nervous at the beginning.”
+
+Every Tuesday and Friday evening, she went to the swimming pool after work. Slowly, she learned to float, then to kick her legs and move her arms.
+
+After three months, she could swim one length of the pool. After six months, she could swim ten lengths without stopping!
+
+This summer, Fatou is going on holiday to Greece. For the first time in her life, she is going to swim in the sea.
+= to take lessons => prendre des cours
+= afraid of => avoir peur de
+= patient => patient
+= swimming pool => piscine
+= to float => flotter
+= to kick => battre des jambes
+= length => longueur
+? Why didn’t Fatou learn to swim as a child? => She didn’t like water | *She lived far from the sea | She was ill
+? How old was she when she started lessons? => Twenty-five | *Thirty-five | Forty
+? How did she feel in the first lesson? => Happy | *Afraid | Bored
+? When could she swim ten lengths? => After one month | *After six months | After a year
+? Where is she going this summer? => To Spain | *To Greece | To Italy
+
+@reading A-a-busy-restaurant | A busy restaurant | Un restaurant animé
+Mia works as a waitress in an Italian restaurant called Bella Luna. It’s a small place with only twelve tables, but it’s always busy, especially on Friday and Saturday evenings.
+
+Mia starts work at five o’clock. First, she cleans the tables and puts out the knives, forks and glasses. At six, the first customers arrive.
+
+“Good evening! Do you have a reservation?” she asks. Then she gives them the menu and takes their order. The most popular dish is the lasagne. The chef, Giorgio, makes it with his grandmother’s recipe.
+
+The work is hard because Mia is on her feet all evening. But the customers are usually nice and they often leave tips.
+
+The restaurant closes at eleven. Mia gets home at midnight, very tired. On Mondays, the restaurant is closed, so Mia sleeps until ten o’clock!
+= waitress => serveuse
+= customer => client
+= reservation => réservation
+= order => commande
+= dish => plat
+= to be on your feet => être debout
+= tip => pourboire
+? How many tables does the restaurant have? => Ten | *Twelve | Twenty
+? What does Mia do first at work? => She takes orders | *She cleans the tables | She cooks
+? What is the most popular dish? => Pizza | *Lasagne | Spaghetti
+? Why is the work hard? => The customers are rude | *She stands all evening | The chef shouts
+? When is the restaurant closed? => On Sundays | *On Mondays | On Fridays
+
+@reading A-my-room | My bedroom | Ma chambre
+My bedroom is not very big, but I love it. It’s on the second floor of our house and it has a big window. From my window I can see the garden and the hills.
+
+The walls are light green and there are posters of my favourite bands on them. My bed is next to the window. I have a blue duvet with white stars.
+
+Opposite the bed, there is a desk with my computer and my lamp. I do my homework there. Next to the desk, there is a bookcase with books, games and photos of my friends.
+
+There is a small wardrobe for my clothes in the corner. My mum always says my room is messy, and she’s right! There are often clothes on the floor and on the chair.
+
+My favourite thing in my room is my guitar. I play it every evening before I go to sleep.
+= bedroom => chambre
+= hill => colline
+= wall => mur
+= duvet => couette
+= desk => bureau
+= wardrobe => armoire
+= messy => en désordre
+? Where is the bedroom? => On the ground floor | *On the second floor | In the attic
+? What colour are the walls? => Blue | *Light green | White
+? What is on the desk? => A TV | *A computer and a lamp | A guitar
+? What does the writer’s mum say about the room? => It’s small | *It’s messy | It’s dark
+? What is the writer’s favourite thing? => The computer | *The guitar | The posters
+
+@reading A-the-school-trip | The school trip | La sortie scolaire
+Last Friday, class 6B went on a school trip to a farm in the countryside. They left school at eight o’clock by coach. The journey took one hour.
+
+The farmer, Mr Jones, was very friendly. He showed the children his cows, pigs, sheep and chickens. The children fed the goats and collected eggs from the chickens. Some of the eggs were still warm!
+
+At lunchtime, they had a picnic in a field. After lunch, they had a ride on a tractor. Everybody loved it, except Rosie — she was scared of the noise.
+
+In the afternoon, the farmer’s wife showed them how to make cheese and butter. They tasted the fresh cheese. It was delicious.
+
+They arrived back at school at four o’clock. The children were tired and dirty, but very happy. On Monday, they wrote stories about the trip.
+= school trip => sortie scolaire
+= countryside => campagne
+= coach => car (autobus)
+= sheep => mouton(s)
+= to feed (fed) => nourrir
+= field => champ
+= to taste => goûter
+? How did class 6B travel to the farm? => By train | *By coach | On foot
+? What did the children collect? => Apples | *Eggs | Flowers
+? Why didn’t Rosie like the tractor ride? => It was too fast | *The noise scared her | She felt sick
+? What did the farmer’s wife show them? => How to milk a cow | *How to make cheese and butter | How to drive a tractor
+? What did the children do on Monday? => They went back to the farm | *They wrote stories | They made cheese

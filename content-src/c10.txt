@@ -1,0 +1,461 @@
+@unit C 66
+@summary Know which adjectives go only before a noun (main, utter), only after a verb (asleep, alone), and which can follow the noun (the people involved).
+## Attributive-only and predicative-only adjectives
+Most adjectives can go before a noun (attributive) or after a linking verb (predicative). But some adjectives are used only before a noun: chief, main, only, principal, sole, utter, mere, former, elder, eldest. Others, many beginning with a-, are used only after a verb: afraid, alive, alone, asleep, awake, aware, ill (= sick, in British English), well, glad.
+T: Before a noun only | After a verb only
+T: the main reason (not the reason is main) | The baby is asleep. (not an asleep baby)
+T: my elder sister | She was alone. (not an alone woman)
+T: utter nonsense | Are you awake?
+E: Alternatives before a noun: a sleeping baby, a living creature, a frightened child, a lonely man.
+## Adjectives after the noun
+Some adjectives can or must follow the noun: with something/anything/nobody etc., in fixed expressions, with measurement, and with adjectives such as involved, concerned, present, responsible, available, possible, which change meaning by position.
+T: Before the noun | After the noun
+T: the concerned parents (worried) | the parents concerned (the ones affected)
+T: the present situation (current) | the people present (who were there)
+T: a responsible person (sensible) | the person responsible (who caused it)
+E: I want something different. / Is there anybody important here?
+E: a river 100 metres wide / a man six feet tall
+E: Fixed: the Secretary General, the President elect, the time available
+
+### gap: Complete with the correct adjective (asleep, alive, alone, main, only, elder, responsible, present, involved, available).
+Be quiet! The baby is ___. => asleep
+The ___ reason I came was to see you. => main | only
+Is the fish still ___? => alive
+My ___ brother is a pilot. => elder | older
+Everyone ___ at the meeting agreed. => present
+She lives ___ in a big house. => alone
+The person ___ for the damage must pay. => responsible
+All the people ___ in the project were praised. => involved
+Are there any rooms ___ for tonight? => available
+He’s the ___ person who understands me. => only
+
+### choice: Choose the correct option.
+She was ___ during the operation. => sleeping | *asleep | sleepy | slept
+There was a ___ child in the corner. => afraid | *frightened | alone | asleep
+I want to talk to the people ___. => concerning | *concerned | concerns | concern
+The ___ problem is money. => alone | *main | asleep | afraid
+The tree was ten metres ___. => tallest | *tall | taller | in tall
+Is there anything ___ in the paper? => interesting news | *interesting | interest | interested
+
+### correct: Correct the mistake in each sentence.
+There was an asleep dog on the sofa. => There was a sleeping dog on the sofa.
+The reason is main. => It is the main reason. | That is the main reason.
+She felt very alone woman. => She was a very lonely woman. | She felt very alone.
+I want different something. => I want something different.
+The responsible people for the accident were arrested. => The people responsible for the accident were arrested.
+
+### transform: Rewrite using the adjective in brackets in the correct position.
+The cat is sleeping. (asleep) => The cat is asleep.
+Who caused the mistake? (responsible) => Who was responsible for the mistake? | Who is the person responsible?
+Everyone who was there voted. (present) => Everyone present voted.
+The river is 50 metres across. (wide) => The river is 50 metres wide.
+
+### order: Put the words in the correct order.
+The / children / are / still / awake.
+I’d / like / something / cheaper.
+The / people / involved / were / questioned.
+My / elder / sister / lives / abroad.
+
+### match: Match the sentence halves.
+Was anyone injured? => Yes, everyone involved was taken to hospital.
+I’m afraid => of spiders.
+The main thing => is to stay calm.
+The President elect => will take office in January.
+He was the only person => still awake.
+
+@unit C 67
+@summary Distinguish gradable adjectives (cold, big) from non-gradable ones (freezing, enormous, unique) and use the right intensifiers.
+## Gradable and non-gradable adjectives
+Gradable adjectives describe qualities that can be more or less (hot, big, tired, interesting). Non-gradable adjectives describe extreme qualities (boiling, huge, exhausted, fascinating) or absolute categories (dead, married, unique, impossible, perfect).
+T: Gradable | Extreme (non-gradable)
+T: cold | freezing
+T: big | enormous / huge
+T: tired | exhausted
+T: good | excellent / fantastic
+T: bad | awful / terrible
+T: angry | furious
+T: interesting | fascinating
+T: surprised | astonished / amazed
+E: Classifying adjectives (non-gradable): electric, nuclear, medical, annual, wooden, French.
+## Which intensifiers?
+With gradable adjectives we use very, extremely, rather, fairly, a bit, slightly, reasonably. With extreme adjectives we use absolutely, completely, totally, utterly. Really and quite work with both (quite has different meanings).
+T: Gradable | Non-gradable
+T: very cold (not absolutely cold) | absolutely freezing (not very freezing)
+T: extremely tired | completely exhausted
+T: rather angry | utterly furious
+E: Quite + gradable = fairly: The film was quite good. Quite + non-gradable = completely: You’re quite right.
+E: Really can be used with both: really hot / really boiling.
+
+### gap: Complete with very or absolutely.
+The water was ___ cold. => very
+The soup was ___ delicious. => absolutely
+I was ___ tired after the walk. => very
+After the marathon, I was ___ exhausted. => absolutely
+Their house is ___ enormous. => absolutely
+The test was ___ difficult. => very
+The view from the top was ___ amazing. => absolutely
+The film was ___ good. => very
+She was ___ furious when she found out. => absolutely
+It’s ___ impossible to finish by tomorrow. => absolutely | completely | totally
+
+### choice: Choose the correct option.
+It was ___ freezing outside. => very | *absolutely | slightly | fairly
+I’m ___ hungry. Let’s eat. => absolutely | *very | completely | utterly
+The museum was ___ fascinating. => a bit | *absolutely | very | rather
+His story is ___ unbelievable. => very | *completely | slightly | fairly
+She was ___ surprised to see me. => absolutely | *very | utterly | completely
+You’re ___ right. I agree completely. => very | *quite | fairly | slightly
+
+### correct: Correct the mistake in each sentence.
+The weather was very boiling. => The weather was absolutely boiling.
+I’m absolutely tired. => I’m very tired. | I’m absolutely exhausted.
+The concert was very fantastic. => The concert was absolutely fantastic. | The concert was really fantastic.
+The house is completely big. => The house is very big. | The house is completely enormous.
+That idea is very perfect. => That idea is absolutely perfect.
+
+### transform: Rewrite using an extreme adjective and absolutely.
+The room was very big. => The room was absolutely enormous. | The room was absolutely huge.
+I was very angry. => I was absolutely furious.
+The food was very good. => The food was absolutely delicious. | The food was absolutely excellent. | The food was absolutely fantastic.
+The hotel was very bad. => The hotel was absolutely awful. | The hotel was absolutely terrible.
+
+### order: Put the words in the correct order.
+It’s / absolutely / freezing / in here.
+The / book / was / very / interesting.
+I’m / completely / exhausted / after work.
+You’re / quite / right.
+
+### match: Match the gradable adjectives with the extreme adjectives.
+hot => boiling
+small => tiny
+dirty => filthy
+hungry => starving
+frightened => terrified
+
+@unit C 68
+@summary Use modifying adverbs with adjectives: collocations (highly unlikely, deeply concerned), focusing adverbs and adverbs with comparatives.
+## Adverb + adjective collocations
+Certain adverbs combine with certain adjectives. These collocations are common in formal and written English.
+T: Adverb | Typical adjectives
+T: highly | unlikely, successful, recommended, qualified, effective
+T: deeply | concerned, disappointed, moved, committed, rooted
+T: bitterly | disappointed, cold, opposed
+T: perfectly | normal, reasonable, acceptable, safe
+T: seriously / badly | injured, ill, damaged
+T: fully | aware, qualified, booked
+E: It’s highly unlikely that he’ll come.
+E: We were bitterly disappointed with the result.
+E: She is fully aware of the risks.
+## Adverbs with comparatives and too
+Before comparatives, we use much, far, a lot, a little, slightly, considerably, significantly, rather, even (not very). Before too, we use much, far, a little, rather (not very).
+E: This one is far better. (not very better)
+E: It’s considerably more expensive.
+E: The shoes are much too small.
+E: Very much + comparative is also possible: very much better.
+E: Not at all / not in the least + gradable adjective for strong negatives: I’m not in the least surprised.
+
+### gap: Complete with a suitable adverb (highly, deeply, bitterly, perfectly, fully, seriously, far, much, slightly, considerably).
+It’s ___ unlikely that it will snow in July. => highly
+The fans were ___ disappointed by the defeat. => bitterly | deeply
+Your request is ___ reasonable. => perfectly
+She was ___ injured in the accident. => seriously | badly
+The hotel is ___ booked for the summer. => fully
+This method is ___ better than the old one. => far | much | considerably
+The dress was ___ too small for her. => much | far
+I was ___ moved by his speech. => deeply
+The price has risen ___. It’s now 5% higher. => slightly | considerably
+He is a ___ qualified engineer. => highly | fully
+
+### choice: Choose the correct option.
+This film is ___ better than the first one. => very | *far | too | so
+I’m ___ aware of the problem. => highly | *fully | bitterly | deeply
+The restaurant is ___ recommended. => bitterly | *highly | deeply | perfectly
+It was ___ cold in the mountains. => highly | *bitterly | fully | deeply
+These shoes are ___ too big. => very | *much | so | more
+It’s ___ safe to swim here. => highly | *perfectly | bitterly | fully
+
+### correct: Correct the mistake in each sentence.
+This hotel is very cheaper than the other. => This hotel is much cheaper than the other. | This hotel is far cheaper than the other.
+I’m bitterly concerned about the situation. => I’m deeply concerned about the situation.
+The coat is very too expensive. => The coat is much too expensive. | The coat is far too expensive.
+It’s deeply unlikely he’ll win. => It’s highly unlikely he’ll win.
+She was highly injured in the crash. => She was seriously injured in the crash. | She was badly injured in the crash.
+
+### transform: Rewrite using the adverb in brackets.
+There’s very little chance that she’ll agree. (highly) => It’s highly unlikely that she’ll agree.
+This car is a lot more expensive. (considerably) => This car is considerably more expensive.
+I know about the risks completely. (fully aware) => I’m fully aware of the risks.
+We were very sad and disappointed. (bitterly) => We were bitterly disappointed.
+
+### order: Put the words in the correct order.
+It’s / highly / unlikely / to rain.
+I’m / deeply / sorry / for your loss.
+This / is / far / more / interesting.
+She’s / fully / aware / of the danger.
+
+### match: Match the sentence halves.
+The book is highly => recommended by critics.
+They were seriously => injured in the crash.
+I was deeply => moved by the film.
+It’s a perfectly => normal reaction.
+The new model is significantly => faster than the old one.
+
+@unit C 69
+@summary Form and use participle adjectives (-ing / -ed) and compound adjectives (well-known, time-consuming, left-handed).
+## Participle adjectives
+Present participle adjectives (-ing) describe what causes a feeling or what something does; past participle adjectives (-ed) describe a feeling or a result. Some participle adjectives have no corresponding verb use (a talented player, a skilled worker).
+T: -ing (active / cause) | -ed (passive / result / feeling)
+T: a boring lecture | a bored student
+T: a growing problem | a grown man
+T: falling prices | fallen leaves
+T: a frightening experience | frightened children
+E: an amusing story / an amused audience
+E: a broken window / a well-paid job / a locked door
+## Compound adjectives
+Compound adjectives are formed with a hyphen when they come before a noun. Common patterns combine adjective/adverb/noun with a participle, or number + noun.
+T: Pattern | Examples
+T: adverb + past participle | well-known, badly-paid, well-dressed
+T: adjective + -ing | good-looking, easy-going, long-lasting
+T: noun + -ing | time-consuming, record-breaking, mouth-watering
+T: adjective + noun + -ed | left-handed, blue-eyed, open-minded, kind-hearted
+T: self- + participle | self-employed, self-confident
+E: After the noun, the hyphen is often omitted: The author is well known.
+
+### gap: Complete with the -ing or -ed form of the verb in brackets, or a compound adjective.
+The film had a very ___ (surprise) ending. => surprising
+The ___ (exhaust) runners crossed the finish line. => exhausted
+We swept up the ___ (fall) leaves. => fallen
+She’s a well-___ (know) writer. => known
+It’s a ___ (time) -consuming job. => time
+He has blue eyes. He’s ___-eyed. => blue
+There is a ___ (grow) demand for electric cars. => growing
+She works for herself. She’s ___-employed. => self
+He writes with his left hand. He’s left-___. => handed
+The news was ___ (worry), so we called home. => worrying
+
+### choice: Choose the correct option.
+It was an ___ experience. I’ll never forget it. => amazed | *amazing | amaze | amazement
+The kitchen smelled of ___ bread. => baking | *freshly baked | fresh baking | freshly baking
+He’s a very ___ person — nothing worries him. => easily-going | *easy-going | easy-went | going-easy
+The museum was full of ___ tourists. => boring | *bored | bore | bores
+We need a ___ solution to this problem. => last-longing | *long-lasting | longly-lasting | lasting-long
+She’s a ___ doctor. => high-qualifying | *highly qualified | highly qualifying | high qualified
+
+### correct: Correct the mistake in each sentence.
+I was very interesting in the lecture. => I was very interested in the lecture.
+He’s a well-know actor. => He’s a well-known actor.
+The broke window must be repaired. => The broken window must be repaired.
+It was a record-broken performance. => It was a record-breaking performance.
+She’s a very kind-heart woman. => She’s a very kind-hearted woman.
+
+### transform: Rewrite using a compound adjective.
+The job pays very well. (It’s a…) => It’s a well-paid job.
+This task takes a lot of time. (It’s a…) => It’s a time-consuming task.
+He has a lot of confidence in himself. (He’s…) => He’s self-confident. | He is self-confident.
+The food makes your mouth water. (It’s…) => It’s mouth-watering. | It’s mouth-watering food.
+
+### order: Put the words in the correct order.
+She’s / a / well-known / journalist.
+It’s / a / very / time-consuming / process.
+We / were / amazed / by the view.
+He / is / an / open-minded / person.
+
+### match: Match the compound adjectives with their meanings.
+easy-going => relaxed and not easily upset
+open-minded => willing to accept new ideas
+self-employed => working for yourself
+short-sighted => unable to see far clearly
+well-off => rich
+
+@unit C 70
+@summary Use adjectives followed by to-infinitive (easy to use), -ing (worth seeing), that-clauses (sure that) and wh-clauses (unclear why).
+## Adjective + to-infinitive
+Many adjectives can be followed by a to-infinitive. With easy, hard, difficult, impossible, nice, pleasant, the subject of the sentence is the object of the infinitive.
+E: This phone is easy to use. (= It’s easy to use this phone.)
+E: He’s difficult to talk to.
+E: I’m happy to help.
+E: She was the first to arrive.
+E: It’s kind of you to come. (of + person with adjectives of character: kind, nice, stupid, careless)
+## Adjective + -ing, that-clause or wh-clause
+Some adjectives are followed by -ing (worth, busy, no good). Adjectives of feeling and certainty can be followed by a that-clause. Some adjectives can be followed by a wh-clause, especially in negative or interrogative sentences.
+T: Pattern | Example
+T: adjective + -ing | The film is worth seeing. / She’s busy writing.
+T: adjective + that-clause | I’m sure that he’ll come. / It’s strange that she left.
+T: adjective + wh-clause | I’m not sure why he left. / It’s unclear what happened.
+E: Afraid of + -ing vs afraid to + infinitive: I’m afraid of flying. (fear) / I was afraid to open the door. (too frightened to do it)
+E: Sure/certain to + infinitive = the speaker is sure: He’s sure to win. / He’s sure (that) he’ll win = he believes it.
+
+### gap: Complete with to + infinitive, -ing, that or a wh-word.
+This book is worth ___ (read). => reading
+The instructions were easy ___ (follow). => to follow
+I’m not sure ___ she lives. => where
+It’s amazing ___ nobody was hurt. => that
+She’s busy ___ (prepare) for the exam. => preparing
+It was careless of you ___ (leave) the door open. => to leave
+I was afraid ___ (move) in case the dog attacked. => to move
+It’s unclear ___ the accident happened. => how | why | when
+He’s certain ___ (pass) the test. He’s an excellent student. => to pass
+I’m delighted ___ you could come. => that
+
+### choice: Choose the correct option.
+This machine is difficult ___. => to using | *to use | using | use it
+The museum is ___ visiting. => worthy | *worth | worth of | worthwhile of
+It was nice ___ you to call. => for | *of | to | with
+I’m afraid ___ heights. => to | *of | from | for
+It’s not clear ___ she resigned. => that | *why | what | which
+She’s sure ___ the job. Everyone agrees. => getting | *to get | of get | get
+
+### correct: Correct the mistake in each sentence.
+This book is worth to read. => This book is worth reading.
+The exercise is easy to do it. => The exercise is easy to do.
+It was kind for you to help. => It was kind of you to help.
+I’m not sure what did he mean. => I’m not sure what he meant.
+She is busy to cook dinner. => She is busy cooking dinner.
+
+### transform: Rewrite using the adjective in brackets.
+Talking to him is difficult. (He is…) => He is difficult to talk to. | He’s difficult to talk to.
+You should see the exhibition. (worth) => The exhibition is worth seeing.
+I don’t know why she left. (not sure) => I’m not sure why she left.
+You helped me. That was kind. (It was kind…) => It was kind of you to help me.
+
+### order: Put the words in the correct order.
+The / film / is / worth / seeing.
+It’s / easy / to / get / lost here.
+I’m / not / sure / where / he is.
+It / was / silly / of / me to forget.
+
+### match: Match the sentence halves.
+This software is easy => to install.
+That restaurant is worth => trying.
+I’m glad => that you enjoyed the party.
+It’s unclear => who will win the election.
+She was the last => to leave the office.
+
+@unit C 71
+@summary Choose between adjective and adverb in tricky cases: linking verbs, flat adverbs (hard, late, fast), and adverbs with two forms (high/highly, near/nearly).
+## Adjective after linking verbs; adverb after action verbs
+Look, feel, smell, sound, taste, appear, seem are followed by an adjective when they describe the subject, and by an adverb when they describe an action.
+T: Adjective (describes subject) | Adverb (describes action)
+T: She looked angry. | She looked angrily at the boy.
+T: The soup tastes good. | The chef tasted the soup carefully.
+T: He appeared calm. | He appeared suddenly in the doorway.
+## Flat adverbs and two-form adverbs
+Some adverbs have the same form as the adjective: fast, hard, late, early, straight, high, low, deep, wide, near, direct. Some of these also have an -ly form with a different meaning.
+T: Without -ly | With -ly (different meaning)
+T: He works hard. | He hardly works. (almost not)
+T: She arrived late. | Have you seen her lately? (recently)
+T: The bird flew high. | It’s highly unlikely. (very)
+T: Don’t go near the edge. | I nearly fell. (almost)
+T: The door was wide open. | It is widely believed… (by many people)
+T: We flew direct to Rome. | I’ll call you directly. (immediately)
+E: Friendly, lovely, lonely, silly, ugly, likely end in -ly but are adjectives: She smiled in a friendly way.
+
+### gap: Complete with the correct form of the word in brackets.
+The milk smells ___ (bad). Don’t drink it. => bad
+She looked ___ (nervous) around the room. => nervously
+I could ___ (hard) hear him. => hardly
+He works very ___ (hard). => hard
+It is ___ (wide) accepted that smoking is harmful. => widely
+The plane flew ___ (high) above the clouds. => high
+I ___ (near) missed the train. => nearly
+Have you heard from Tom ___ (late)? => lately
+She’s a ___ (highly / high) respected scientist. => highly
+He spoke to me in a ___ (friendly) way. => friendly
+
+### choice: Choose the correct option.
+The flowers smell ___. => beautifully | *beautiful | beauty | beautify
+She ___ ever goes out. => hard | *hardly | hardest | harder
+He was ___ praised for his work. => high | *highly | higher | highest
+The train arrived ___. => lately | *late | latest | later on
+I ___ forgot your birthday! => near | *nearly | nearest | nearby
+He looked ___ at the letter. => careful | *carefully | care | cared
+
+### correct: Correct the mistake in each sentence.
+This cake tastes deliciously. => This cake tastes delicious.
+She works very hardly. => She works very hard.
+I haven’t been sleeping well late. => I haven’t been sleeping well lately.
+It’s high unlikely that he’ll call. => It’s highly unlikely that he’ll call.
+He smiled friendly at me. => He smiled at me in a friendly way.
+
+### transform: Rewrite using the word in brackets.
+I almost lost my passport. (nearly) => I nearly lost my passport.
+Many people believe that the story is true. (widely) => It is widely believed that the story is true.
+She’s a person who works with great effort. (hard) => She works hard.
+I can almost not see. (hardly) => I can hardly see.
+
+### order: Put the words in the correct order.
+The / soup / smells / delicious.
+She / looked / angrily / at him.
+I / have / hardly / any / money.
+He / arrived / late / again.
+
+### match: Match the sentence halves.
+The door was wide => open when we arrived.
+It is widely => believed that he will resign.
+I could hardly => breathe in the heat.
+The kite flew high => over the beach.
+She sounded upset => when she called.
+
+@unit C 72
+@summary Use finer points of comparative and superlative forms: two-syllable adjectives, irregular forms, older/elder, further/farther, and most = very.
+## Forming comparatives and superlatives
+Two-syllable adjectives vary. Those ending in -y, -le, -ow, -er often take -er/-est (happier, simpler, narrower, cleverer), but many can also take more/most (more simple, most clever). Adjectives ending in -ful, -less, -ing, -ed always take more/most.
+T: Usually -er / -est | Both possible | Always more / most
+T: easy, happy, busy | clever, simple, narrow, quiet, polite | careful, useless, boring, tired
+E: The more/most form is common when the adjective comes after a linking verb or for emphasis: It couldn’t be more simple.
+E: Real is always more real; right / wrong: more right / more wrong.
+## Irregular and special forms
+Some adjectives have two comparative or superlative forms, and each form has its own use.
+T: Adjective | Comparative | Superlative | Note
+T: old | older / elder | oldest / eldest | elder/eldest only for family members, before a noun
+T: far | further / farther | furthest / farthest | further also means “additional”
+T: late | later / latter | latest / last | latter = second of two; last = final
+E: My elder sister / She is older than me. (not elder than)
+E: For further information, call us. (additional — not farther)
+E: Most + adjective without the = very (formal): It was a most interesting talk.
+
+### gap: Complete with the comparative or superlative form of the word in brackets.
+She’s my ___ (old) sister. (family, before a noun) => elder | older
+He’s three years ___ (old) than me. => older
+This is the ___ (narrow) street in the city. => narrowest | most narrow
+For ___ (far) details, please visit our website. => further
+I was the ___ (tired) person in the room. => most tired
+Which is the ___ (late) version of the software? => latest
+It was the ___ (useful) advice I’ve ever had. => most useful
+Of the two options, I prefer the ___ (late). => latter
+The ___ (far) planet from the sun is Neptune. => farthest | furthest
+That was a ___ (most) enjoyable evening. (= very) => most
+
+### choice: Choose the correct option.
+My brother is ___ than me. => elder | *older | eldest | more old
+Have you heard the ___ news? => last | *latest | latter | lately
+We need ___ information before we decide. => farther | *further | far | farthest
+She’s the ___ person I know. => most happy of | *happiest | happier | most happiest
+This is ___ boring film I’ve ever seen. => the more | *the most | most | the boringest
+It was a ___ interesting lecture. (= very) => more | *most | the most | much
+
+### correct: Correct the mistake in each sentence.
+My sister is elder than me. => My sister is older than me.
+This is the most easy exercise. => This is the easiest exercise.
+For farther information, contact the office. => For further information, contact the office.
+She is more careful as her brother. => She is more careful than her brother.
+He is the most tiredest of all. => He is the most tired of all.
+
+### transform: Rewrite using the word in brackets.
+Of the two plans, I prefer the second one. (latter) => I prefer the latter.
+I need more information. (further) => I need further information.
+She was born before all her siblings. (eldest) => She is the eldest. | She is the eldest child.
+It was a very interesting talk. (most) => It was a most interesting talk.
+
+### order: Put the words in the correct order.
+My / eldest / son / is / a doctor.
+This / is / the / most / beautiful view.
+For / further / details, / call / us.
+She / is / cleverer / than / her brother.
+
+### match: Match the sentence halves.
+Of tea and coffee, => I prefer the former.
+For further information, => visit our website.
+My elder brother => is a pilot.
+This is the latest => model of the phone.
+It was a most => unusual experience.

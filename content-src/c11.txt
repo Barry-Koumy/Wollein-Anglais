@@ -1,0 +1,392 @@
+@unit C 73
+@summary Use comparative phrases and clauses: as… as, the same as, than + clause, so… as, twice as… as, and comparisons with nouns.
+## Comparative clauses
+After than and as we can use a noun phrase, a pronoun or a clause. In a clause, we often leave out repeated words or use an auxiliary.
+E: He’s taller than his brother (is).
+E: The job was more difficult than I (had) expected.
+E: She works harder than she used to.
+E: It’s not as easy as it looks.
+E: We can use a past participle: The hotel was better than expected.
+## Equality, multiples and nouns
+As… as shows equality; not as/so… as shows inequality. Multiples use twice / three times / half as… as. We can compare nouns with as much/many… as and more/fewer/less… than.
+T: Pattern | Example
+T: as + adj + as | The new model is as fast as the old one.
+T: not so/as + adj + as | It’s not so cold as yesterday.
+T: twice as + adj + as | Petrol is twice as expensive as it was.
+T: as much/many + noun + as | I don’t have as much time as you.
+T: the same + noun + as | She has the same car as me.
+E: Comparisons with like and similar to: His house is similar to mine. / It looks like a castle.
+E: Different from (or to, in British English): This is different from what I ordered.
+
+### gap: Complete the comparisons.
+The film was much longer ___ I expected. => than
+She’s just ___ talented as her sister. => as
+This box is ___ as heavy as that one. It weighs half. => half
+I don’t earn as ___ money as my boss. => much
+There weren’t as ___ people as last year. => many
+Your phone is the ___ as mine. => same
+The new system is very different ___ the old one. => from | to
+Houses here cost three ___ as much as in my town. => times
+It’s not ___ hot as it was yesterday. => as | so
+He drives more carefully ___ he used to. => than
+
+### choice: Choose the correct option.
+The test was easier ___ I thought. => as | *than | that | then
+She has the same dress ___ me. => like | *as | than | that
+This hotel is twice ___ expensive as the other one. => more | *as | so | much
+I have ___ books as you. => as much | *as many | more many | so much
+The result was better ___ expected. => as | *than | that | from
+My bag is similar ___ yours. => as | *to | than | with
+
+### correct: Correct the mistake in each sentence.
+She is as tall than her brother. => She is as tall as her brother.
+This one is the same like that one. => This one is the same as that one.
+I have more money as you. => I have more money than you.
+The house is twice as big than ours. => The house is twice as big as ours.
+I don’t have as many time as you. => I don’t have as much time as you.
+
+### transform: Rewrite using the words in brackets.
+The film wasn’t as good as I expected. (worse) => The film was worse than I expected.
+Her salary is double his. (twice as much) => She earns twice as much as he does. | She earns twice as much as him.
+Tom has fewer friends than Ana. (as many) => Tom doesn’t have as many friends as Ana.
+My phone and yours are the same model. (the same) => My phone is the same as yours.
+
+### order: Put the words in the correct order.
+It’s / not / as / easy / as it looks.
+She / earns / twice / as much / as I do.
+The / exam / was / harder / than expected.
+I / have / the / same / bag as you.
+
+### match: Match the sentence halves.
+The journey took longer => than we had planned.
+Life in the city is very different => from life in a village.
+He isn’t nearly as clever => as he thinks he is.
+Prices are three times as high => as they were ten years ago.
+I don’t have as much free time => as I used to.
+
+@unit C 74
+@summary Position adverbs correctly: front, mid and end position; adverbs of manner, place and time at the end; and focus with front position.
+## Three positions
+Adverbs can go in front position (before the subject), mid position (between the subject and the main verb, or after be or the first auxiliary) or end position (after the verb and object).
+T: Position | Example
+T: front | Suddenly, the lights went out.
+T: mid | She often works late. / He has probably left. / They are usually busy.
+T: end | She works late often. (less common) / He spoke quietly.
+E: An adverb doesn’t normally go between a verb and its object: She speaks English well. (not speaks well English)
+## Adverbs at the end
+Adverbs of manner, place and time usually go at the end. The usual order is manner → place → time, but with verbs of movement, place often comes before manner.
+E: She sang beautifully at the concert last night.
+E: He walked home slowly. (movement verb: place before manner)
+E: We arrived at the hotel late.
+E: Long adverbial phrases usually go at the end: I’ll meet you outside the cinema at eight.
+E: Front position gives emphasis or contrast: Last year we went to Spain; this year we’re staying here.
+
+### gap: Write the adverb in brackets in the most natural position. Complete the sentence.
+She ___ to the gym. (often) => often goes
+They ___ finished their work. (have / already) => have already
+He opened the door ___. (quietly) => quietly
+___, the car broke down. (Unfortunately) => Unfortunately
+I met him ___. (in Paris / last year) => in Paris last year
+She speaks ___. (Italian / fluently) => Italian fluently
+We ___ eat out on Fridays. (usually) => usually
+He ___ forgotten. (has / probably) => has probably
+The children played ___. (happily / in the garden) => happily in the garden
+I’ll see you ___. (at the station / tomorrow) => at the station tomorrow
+
+### choice: Choose the correct sentence.
+Which sentence is correct? => She plays very well the piano. | *She plays the piano very well. | She very well plays the piano. | Very well she plays the piano.
+Which sentence is correct? => I have seen never this film. | *I have never seen this film. | I never have seen this film film. | Never I have seen this film.
+Which sentence is correct? => He drove carefully home. | *He drove home carefully. | He carefully home drove. | Home he carefully drove.
+Which sentence is correct? => We arrived late at the airport last night. | *We arrived at the airport late last night. | We last night arrived at the airport late. | We arrived last night late at the airport.
+Which sentence is correct? => They are busy always. | *They are always busy. | They always are busy. | Always they busy are.
+Which sentence is correct? => She reads every evening the paper. | *She reads the paper every evening. | She every evening reads the paper. | She reads the every evening paper.
+
+### correct: Correct the word order.
+I like very much this music. => I like this music very much.
+She has finished already her homework. => She has already finished her homework.
+He speaks quite well English. => He speaks English quite well.
+We went last summer to Greece. => We went to Greece last summer.
+They play often tennis. => They often play tennis.
+
+### transform: Add the adverb in brackets in the most natural position.
+I have been to Japan. (never) => I have never been to Japan.
+She closed the window. (slowly) => She closed the window slowly. | She slowly closed the window.
+We will be late. (probably) => We will probably be late.
+The train left. (suddenly — front position) => Suddenly, the train left. | Suddenly the train left.
+
+### order: Put the words in the correct order.
+She / always / gets / up / early.
+He / has / probably / missed / the bus.
+We / walked / home / slowly.
+Luckily, / nobody / was / hurt.
+
+### match: Match the sentence halves.
+She spoke => very clearly during the interview.
+They have just => arrived at the station.
+Suddenly, => there was a loud knock at the door.
+He usually => cycles to work.
+I’ll call you => from the office tomorrow.
+
+@unit C 75
+@summary Know the details of mid-position and end-position adverbs: with auxiliaries, in negatives, with probably/certainly, and stressed auxiliaries.
+## Mid position with auxiliaries and negatives
+In mid position the adverb comes after the first auxiliary, after be as a main verb, and before other verbs. In negative sentences, some adverbs come before the negative auxiliary (probably, certainly, definitely, still) and others after it (always, ever, often, really).
+T: Before the negative | After the negative
+T: He probably won’t come. | I don’t often go there.
+T: She still hasn’t replied. | They don’t always agree.
+T: I definitely didn’t say that. | You haven’t really finished.
+E: Really changes meaning: I don’t really like it. (not very much) / I really don’t like it. (I strongly dislike it)
+## Stressed auxiliaries and short answers
+When the auxiliary is stressed (for emphasis or contrast), or in short answers, the adverb usually comes before it.
+E: “You should call her.” “I already have called her.” → “I already HAVE.”
+E: “Are you working tonight?” “I usually am.”
+E: “Does he help?” “He sometimes does.”
+## End position for certain adverbs
+Some adverbs prefer end position: yet, anymore, too, as well, either, again, before, afterwards, still (with negative contrast).
+E: Have you finished yet?
+E: She doesn’t live here anymore.
+E: I like it too. / I don’t like it either.
+
+### gap: Write the adverb in brackets in the correct position. Complete the sentence.
+He ___ come to the party. (probably / won’t) => probably won’t | probably will not
+I ___ go to the cinema. (don’t / often) => don’t often | do not often
+She ___ answered my email. (still / hasn’t) => still hasn’t | still has not
+I ___ like spicy food. It’s OK, but not my favourite. (don’t / really) => don’t really | do not really
+“Have you called her?” “Yes, I ___.” (already / have) => already have
+They ___ eat meat. (don’t / usually) => don’t usually | do not usually
+“Do you cook?” “I ___.” (sometimes / do) => sometimes do
+I ___ said that! (definitely / didn’t) => definitely didn’t | definitely did not
+She doesn’t work here ___. (anymore) => anymore | any more
+I didn’t like the film, and my wife didn’t like it ___. (either) => either
+
+### choice: Choose the correct sentence.
+Which sentence is correct? => He won’t probably be late. | *He probably won’t be late. | He won’t be late probably not. | Probably won’t he be late.
+Which sentence is correct? => I really don’t mind. Do what you like. | *I don’t really mind. Do what you like. | I don’t mind really really. | Really I mind don’t.
+Which sentence is correct? => She hasn’t still called. | *She still hasn’t called. | She hasn’t called still yet. | Still she called hasn’t.
+Which sentence is correct? => I usually don’t go out on Mondays. | *I don’t usually go out on Mondays. | I don’t go usually out on Mondays. | I go usually not out on Mondays.
+Which sentence is correct? => “Are you happy?” “I am usually.” | *“Are you happy?” “I usually am.” | “Are you happy?” “Usually I.” | “Are you happy?” “I usually.”
+Which sentence is correct? => Have you yet finished? | *Have you finished yet? | Yet have you finished? | Have yet you finished?
+
+### correct: Correct the word order.
+She doesn’t probably know. => She probably doesn’t know.
+I haven’t yet seen it. => I haven’t seen it yet.
+He hasn’t still paid me. => He still hasn’t paid me.
+I don’t anymore live there. => I don’t live there anymore. | I don’t live there any more.
+They won’t certainly agree. => They certainly won’t agree.
+
+### transform: Add the adverb in brackets in the correct position.
+I can’t believe it. (still) => I still can’t believe it.
+She doesn’t eat breakfast. (always) => She doesn’t always eat breakfast.
+We won’t finish today. (definitely) => We definitely won’t finish today.
+I don’t like opera. (really — meaning “not very much”) => I don’t really like opera.
+
+### order: Put the words in the correct order.
+She / probably / won’t / come.
+I / don’t / often / eat / meat.
+He / still / hasn’t / found / a job.
+Have / you / eaten / yet?
+
+### match: Match the sentence halves.
+I still haven’t => decided what to do.
+They probably won’t => be able to come.
+“Do you ever go jogging?” => “I sometimes do.”
+I don’t really like => modern art.
+I really don’t like => being lied to.
+
+@unit C 76
+@summary Use adverbs of place and direction (upstairs, abroad, here/there), frequency (hourly, every so often) and time (lately, ever since, from now on).
+## Place and direction
+Adverbs of place and direction usually go at the end. Some words are both adverbs and prepositions (inside, outside, above, below). Note: we don’t use to before home, abroad, upstairs, downstairs, here, there, somewhere.
+E: Let’s go upstairs.
+E: She lives abroad. (not lives in abroad)
+E: Here comes the bus! / There goes my bonus! (inversion with here/there + noun)
+E: Here it is. / There she is. (no inversion with pronouns)
+## Frequency
+Frequency adverbs include definite frequency (daily, weekly, hourly, every two weeks, twice a year), usually at the end, and indefinite frequency (always, often, now and then, from time to time, every so often).
+T: Definite (end position) | Indefinite
+T: The magazine comes out monthly. | We meet now and then.
+T: I check my email twice a day. | I go there from time to time.
+T: Trains run every 15 minutes. | Every so often, she calls me.
+## Time
+Some time adverbs refer to a specific time (yesterday, now, then, tonight); others express duration or a relation to now (lately, recently, ever since, so far, from now on, by then, in the meantime).
+E: I haven’t seen him lately.
+E: From now on, I’ll be more careful.
+E: She moved to Rome in 2015 and has lived there ever since.
+E: The film starts at 8. In the meantime, let’s have dinner.
+
+### gap: Complete with a suitable adverb or phrase (abroad, upstairs, home, here, daily, now and then, lately, ever since, from now on, in the meantime).
+She studied ___ for a year, in Japan. => abroad
+The bedrooms are ___. => upstairs
+___ comes the train! => Here
+The newspaper is published ___. => daily
+We go out for dinner ___ — not very often. => now and then | from time to time | every so often
+I’ve been really busy ___. => lately | recently
+___, I’ll arrive on time. I promise. => From now on
+The doctor will see you in ten minutes. ___, please take a seat. => In the meantime | Meanwhile
+They met in 2010 and have been friends ___. => ever since
+I went ___ early because I was tired. => home
+
+### choice: Choose the correct option.
+She works ___. => in abroad | *abroad | to abroad | at abroad
+___ she is! I was looking for her. => Here is | *There | There is | Is there
+I get paid ___. => month | *monthly | monthlies | in month
+Haven’t you seen Tom ___? => late | *lately | latest | later
+I go to the theatre ___ — maybe twice a year. => always | *from time to time | daily | constantly
+___ now on, things will be different. => Since | *From | By | Of
+
+### correct: Correct the mistake in each sentence.
+We went to home after the film. => We went home after the film.
+Here the bus comes! => Here comes the bus!
+I haven’t seen her late. => I haven’t seen her lately.
+She lives in abroad. => She lives abroad.
+Here is she! => Here she is!
+
+### transform: Rewrite using the word in brackets.
+The magazine is published every week. (weekly) => The magazine is published weekly.
+Occasionally, we go fishing. (from time to time) => We go fishing from time to time. | From time to time, we go fishing.
+Starting today, I’ll exercise every day. (From now on) => From now on, I’ll exercise every day.
+He left school in 2015 and has worked here since that time. (ever since) => He left school in 2015 and has worked here ever since.
+
+### order: Put the words in the correct order.
+There / goes / the / last / bus.
+I / haven’t / slept / well / lately.
+They / live / and / work / abroad.
+Every / so / often / we / eat out.
+
+### match: Match the sentence halves.
+The buses run => every ten minutes.
+She moved to Spain in 2010 and => has lived there ever since.
+From now on, => all staff must wear badges.
+I haven’t been feeling well => lately.
+Here comes => the bride!
+
+@unit C 77
+@summary Use degree adverbs (extremely, quite, rather, hardly) and focus adverbs (only, even, just, also, especially) and place them correctly.
+## Degree adverbs
+Degree adverbs say “how much” and go before adjectives, adverbs or verbs: extremely, very, really, quite, rather, pretty, fairly, slightly, a bit, completely, almost, hardly, scarcely.
+E: It’s extremely important.
+E: I almost forgot.
+E: I can hardly believe it.
+E: She rather liked him. (fairly, to some degree)
+E: Enough goes after adjectives/adverbs: good enough, fast enough.
+## Focus adverbs
+Focus adverbs (only, even, just, also, especially, particularly, mainly, simply) point to the part of the sentence that is important. Their position can change the meaning, especially in writing. In speech, only and even usually go in mid position, and stress shows the focus.
+T: Sentence | Meaning
+T: Only I saw the accident. | Nobody else saw it.
+T: I only saw the accident. (stress on saw) | I didn’t do anything else.
+T: I saw only the accident. | I didn’t see anything else.
+E: Even my grandmother uses social media. (surprising)
+E: I like all fruit, especially mangoes.
+E: In formal writing, place only directly before the word it focuses on: The service is available only to members.
+
+### gap: Complete with a suitable adverb (extremely, hardly, almost, only, even, just, especially, slightly, enough, also).
+I ___ forgot my keys — luckily I remembered at the door. => almost | nearly
+She speaks five languages. She ___ speaks Chinese! => even
+The test was ___ difficult. Nobody finished it. => extremely
+I can ___ hear you. Please speak up. => hardly | barely | scarcely
+He’s not old ___ to vote. => enough
+Members ___ can use the pool — no visitors. => only
+I love all sports, ___ football. => especially | particularly
+The new version is ___ better than the old one. => slightly
+She plays the piano and she ___ sings. => also
+I ___ want to say thank you. => just | only | simply
+
+### choice: Choose the correct option.
+___ the teacher didn’t know the answer. => Only | *Even | Just | Hardly
+I ___ know him — we’ve met once. => especially | *hardly | almost | even
+It’s ___ cold in here. Can you close the window? => slight | *rather | enough | even
+The room isn’t big ___ for a party. => too | *enough | quite | very
+I like Italian food, ___ pasta. => even | *especially | only | hardly
+This offer is available ___ until Friday. => even | *only | especially | hardly
+
+### correct: Correct the mistake in each sentence.
+I almost can’t hear you. => I can hardly hear you. | I can barely hear you.
+He isn’t enough old to drive. => He isn’t old enough to drive.
+Even my grandmother she uses email. => Even my grandmother uses email.
+She hardly doesn’t eat anything. => She hardly eats anything.
+I like especially chocolate cake. => I especially like chocolate cake. | I like chocolate cake especially.
+
+### transform: Rewrite using the word in brackets.
+Nobody except Tom knew the answer. (only) => Only Tom knew the answer.
+It was very surprising that my dad danced. (even) => Even my dad danced.
+I nearly fell over. (almost) => I almost fell over.
+I have very little money. (hardly any) => I have hardly any money.
+
+### order: Put the words in the correct order.
+I / can / hardly / believe / it.
+Even / the / children / enjoyed / the opera.
+The / car / isn’t / fast / enough.
+I / love / animals, / especially / dogs.
+
+### match: Match the sentence halves.
+Only members => can use the gym.
+I can hardly => keep my eyes open.
+Even the best players => make mistakes.
+I almost => missed the last train.
+The water isn’t warm enough => to swim in.
+
+@unit C 78
+@summary Use comment and viewpoint adverbs (fortunately, surprisingly, clearly, financially, personally) to give an opinion or point of view on the whole sentence.
+## Comment adverbs
+Comment adverbs express the speaker’s attitude to the whole sentence. They usually go in front position (often with a comma), but can go in mid or end position.
+T: Type | Examples
+T: evaluation | fortunately, unfortunately, luckily, sadly, surprisingly, interestingly
+T: certainty | clearly, obviously, apparently, probably, definitely, undoubtedly
+T: honesty | frankly, honestly, to be honest, admittedly
+E: Unfortunately, the flight was cancelled.
+E: She apparently left without saying goodbye. (= I’ve heard that…)
+E: Frankly, I don’t care.
+E: Compare: She spoke clearly. (manner) / Clearly, she was angry. (comment = it was obvious)
+## Viewpoint adverbs
+Viewpoint adverbs (often adjective + -ly + speaking, or adverb alone) say from which point of view a statement is true: financially, politically, technically, scientifically, environmentally, personally, generally speaking.
+E: Financially, the project was a disaster. (from a financial point of view)
+E: Technically, you’re right, but in practice it won’t work.
+E: Personally, I prefer the old design.
+E: Generally speaking, people here are very friendly.
+E: Other phrases: as far as… is concerned, from a… point of view, in terms of.
+
+### gap: Complete with a suitable comment or viewpoint adverb.
+___, nobody was injured in the fire. (it was lucky) => Luckily | Fortunately
+___, the hotel was full, so we had to sleep in the car. (it was bad) => Unfortunately | Sadly
+___, I think you made the wrong decision. (to be honest) => Frankly | Honestly
+___, the company is doing well, but staff are unhappy. (from a money point of view) => Financially
+___, she’s going to resign — that’s what I heard. => Apparently
+___, I prefer tea to coffee. (my own opinion) => Personally
+___, the test was easier than I expected. (it was surprising) => Surprisingly
+___, he’s the best candidate. Nobody can deny it. => Clearly | Obviously | Undoubtedly
+___ speaking, men are taller than women. => Generally
+___, the building is safe, but it needs repairs. (from a technical point of view) => Technically
+
+### choice: Choose the correct option.
+___, I don’t think that’s a good idea. => Hopefully | *Frankly | Financially | Hardly
+___, the plan makes sense, but politically it’s risky. => Luckily | *Economically | Frankly | Apparently
+She smiled. ___, she was pleased. => Hopefully | *Obviously | Financially | Technically
+___, we arrived just before the storm. => Frankly | *Luckily | Personally | Technically
+___, he has three wives! I read it in the paper. => Personally | *Apparently | Hopefully | Financially
+___, I’d rather stay at home. => Obviously it | *Personally | Technically | Apparently it
+
+### correct: Correct the mistake in each sentence.
+Fortunate, the rain stopped. => Fortunately, the rain stopped.
+Personal, I don’t like it. => Personally, I don’t like it.
+Financial speaking, it was a success. => Financially speaking, it was a success. | Financially, it was a success.
+Surprising, she agreed. => Surprisingly, she agreed.
+Generally speak, the service is good. => Generally speaking, the service is good.
+
+### transform: Rewrite using a comment or viewpoint adverb.
+It was lucky that we found a taxi. => Luckily, we found a taxi. | Fortunately, we found a taxi.
+From an environmental point of view, the plan is a disaster. => Environmentally, the plan is a disaster.
+I’ve heard that the shop is closing. => Apparently, the shop is closing.
+To be honest, I didn’t enjoy the meal. (Frankly) => Frankly, I didn’t enjoy the meal.
+
+### order: Put the words in the correct order.
+Unfortunately, / the / match / was / cancelled.
+Personally, / I / prefer / the / city.
+Apparently, / she’s / moving / to Spain.
+Technically, / it’s / not / allowed.
+
+### match: Match the sentence halves.
+Financially, the business is doing well, => but the staff are overworked.
+Luckily, => someone found my wallet and returned it.
+Apparently, => the concert has been postponed.
+Personally, => I think the old version was better.
+Surprisingly, => the cheapest wine was the best.

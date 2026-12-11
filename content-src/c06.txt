@@ -1,0 +1,510 @@
+@unit C 36
+@summary Report offers, suggestions, orders, requests and intentions with verb + to-infinitive, verb + object + to-infinitive, verb + -ing, and suggest/recommend + that.
+## Verb (+ object) + to-infinitive
+To report orders, requests, advice and warnings, we often use verb + object + to-infinitive (tell, ask, order, advise, urge, warn, invite, encourage, remind). For offers, promises, threats and refusals we use verb + to-infinitive (offer, promise, threaten, refuse, agree).
+T: Direct | Reported
+T: “Please sit down.” | She asked me to sit down.
+T: “Don’t touch it!” | He told us not to touch it.
+T: “I’ll carry your bag.” | He offered to carry my bag.
+T: “I won’t pay!” | She refused to pay.
+E: Ask can also take to-infinitive without an object: She asked to see the manager.
+## Suggest, recommend, propose, insist
+Suggest, recommend, propose and insist are not followed by object + to-infinitive. Use -ing or a that-clause (often with should or a present-subjunctive base form).
+T: Direct | Reported
+T: “Let’s take a taxi.” | She suggested taking a taxi.
+T: “You should see a doctor.” | He suggested (that) I (should) see a doctor.
+T: “You must stay for dinner!” | They insisted on my staying / that I stay for dinner.
+E: Not: He suggested me to see a doctor.
+
+### gap: Complete the reported sentences.
+“Please help me.” → She asked me ___ her. => to help
+“Don’t be late.” → He told us ___ late. => not to be
+“I’ll lend you my bike.” → He offered ___ me his bike. => to lend
+“Let’s go to the beach.” → She suggested ___ to the beach. => going
+“I won’t do it.” → He refused ___ it. => to do
+“You should read this book.” → She recommended ___ the book. => reading
+“I’ll call the police!” → The man threatened ___ the police. => to call
+“You must try the fish.” → He insisted that I ___ the fish. => try | should try
+“Remember to lock the door.” → She reminded me ___ the door. => to lock
+“Please come to my party.” → He invited me ___ to his party. => to come
+
+### choice: Choose the correct option.
+She suggested ___ the train. => us to take | *taking | to take | take it
+He advised me ___ the contract carefully. => reading | *to read | read | that read
+They offered ___ us at the station. => meeting | *to meet | us to meet | meet
+The doctor recommended that he ___ more exercise. => to take | *take | taking | takes to
+She warned us ___ swim in the river. => to not | *not to | don’t | no to
+He insisted ___ for the meal. => to pay | *on paying | paying | that paying
+
+### correct: Correct the mistake in each sentence.
+He suggested me to apply for the job. => He suggested that I apply for the job. | He suggested that I should apply for the job. | He suggested applying for the job.
+She told me don’t worry. => She told me not to worry.
+They offered helping us. => They offered to help us.
+He recommended me to visit the museum. => He recommended that I visit the museum. | He recommended visiting the museum. | He recommended that I should visit the museum.
+She refused paying the bill. => She refused to pay the bill.
+
+### transform: Report the sentences using the verb in brackets.
+“Shall I carry your suitcase?” he said. (offered) => He offered to carry my suitcase.
+“Why don’t we eat out tonight?” she said. (suggested) => She suggested eating out tonight. | She suggested eating out that night. | She suggested that we eat out.
+“Don’t go out alone at night,” he said to me. (warned) => He warned me not to go out alone at night.
+“I’ll definitely be there,” she said. (promised) => She promised to be there. | She promised that she would be there.
+
+### order: Put the words in the correct order.
+She / told / me / not / to worry.
+He / suggested / going / for / a walk.
+They / invited / us / to / dinner.
+She / refused / to / answer / the question.
+
+### match: Match the sentence halves.
+The guide warned us => not to feed the animals.
+My friend suggested => trying the new café.
+He promised => to pay me back on Friday.
+The manager insisted => that everyone attend the meeting.
+She encouraged me => to enter the competition.
+
+@unit C 37
+@summary Use modal verbs in reported speech: will → would, can → could, may → might, must → must / had to; and modals that do not change.
+## Changes to modals
+After a past reporting verb, will, can, may and shall usually change to would, could, might and should. Must can stay the same or change to had to (for obligation).
+T: Direct | Reported
+T: “I’ll be there.” | She said she would be there.
+T: “I can help.” | He said he could help.
+T: “It may rain.” | They said it might rain.
+T: “Shall I open the window?” | He asked if he should open the window.
+T: “You must wear a helmet.” | She said I must / had to wear a helmet.
+## Modals that don’t change
+Would, could, should, might, ought to, and modal + have + past participle do not change in reported speech. Must for deduction does not change to had to.
+E: “I would love to come.” → She said she would love to come.
+E: “You should rest.” → The doctor said I should rest.
+E: “It might be true.” → He said it might be true.
+E: “He must be tired.” → She said he must be tired. (deduction)
+E: “I could have won.” → He said he could have won.
+
+### gap: Complete the reported sentences.
+“I can speak four languages.” → She said she ___ speak four languages. => could
+“We will meet you at six.” → They said they ___ meet us at six. => would
+“It may snow tonight.” → The forecast said it ___ snow. => might
+“You must sign here.” → The clerk said I ___ sign there. => had to | must
+“Shall I call a taxi?” → He asked if he ___ call a taxi. => should
+“You should apologise.” → She said I ___ apologise. => should
+“I might be late.” → He said he ___ be late. => might
+“He must be at home — his car’s outside.” → She said he ___ be at home. => must
+“I would help if I could.” → He said he ___ help if he could. => would
+“You ought to see a dentist.” → She said I ___ see a dentist. => ought to | should
+
+### choice: Choose the correct option.
+“I can’t come.” She said she ___ come. => can’t | *couldn’t | can | won’t
+“I’ll phone you.” He promised he ___ me. => will phone | *would phone | phoned | phones
+“You must be hungry.” She said I ___ hungry. => had to be | *must be | must have | have to be
+“We might go out.” They said they ___ go out. => may | *might | might to | will
+“Can I borrow your pen?” He asked if he ___ borrow my pen. => can | *could | may to | will
+“You should have told me.” She said I ___ told her. => should | *should have | shall have | have should
+
+### correct: Correct the mistake in each sentence.
+She said she can come tomorrow. (said last week) => She said she could come the next day. | She said she could come the following day.
+He said he will help us. (said yesterday; he didn’t help) => He said he would help us.
+She said I must to be more careful. => She said I must be more careful. | She said I had to be more careful.
+He asked if he shall bring anything. => He asked if he should bring anything.
+They said it mights rain. => They said it might rain.
+
+### transform: Report the sentences.
+“I can fix your computer,” he said. => He said he could fix my computer.
+“We will be late,” they said. => They said they would be late.
+“You must hand in your work on Friday,” the teacher told us. => The teacher told us we had to hand in our work on Friday. | The teacher told us we must hand in our work on Friday.
+“It may be dangerous,” she said. => She said it might be dangerous.
+
+### order: Put the words in the correct order.
+He / said / he / could / help.
+She / said / it / might / rain.
+They / said / we / had / to leave.
+He / asked / if / he / should wait.
+
+### match: Match the direct speech with the reported speech.
+“I’ll come.” => He said he would come.
+“I can come.” => He said he could come.
+“I may come.” => He said he might come.
+“Shall I come?” => He asked if he should come.
+“I must leave.” => He said he had to leave.
+
+@unit C 38
+@summary Report with nouns and adjectives followed by that-clauses or to-infinitives: the claim that…, a promise to…, I’m sure that….
+## Reporting nouns
+Many reporting verbs have related nouns that can be followed by a that-clause or a to-infinitive. These are common in formal and news writing.
+T: Noun + that-clause | Noun + to-infinitive
+T: the claim that he was innocent | a promise to reduce taxes
+T: the fact that she resigned | a decision to close the factory
+T: the news that prices would rise | a request to leave
+T: the suggestion that we should wait | an offer to help
+E: There is growing concern that the river is polluted.
+E: The government’s promise to build more homes was broken.
+E: We cannot say the fact to: the fact that is the only pattern.
+## Reporting adjectives
+Adjectives of feeling, certainty and knowledge can be followed by a that-clause, and some by a to-infinitive.
+E: I’m sure that she’ll pass.
+E: She was aware that she was being watched.
+E: He was convinced that he was right.
+E: We were surprised to hear the news.
+E: Common adjectives: afraid, aware, certain, confident, convinced, disappointed, glad, pleased, sorry, sure, surprised.
+
+### gap: Complete with a suitable noun or adjective (claim, decision, fact, promise, news, aware, sure, convinced, suggestion, offer).
+The ___ that she had lied shocked everyone. => fact | news | claim
+His ___ to resign surprised the board. => decision | offer
+The minister made a ___ to cut taxes. => promise
+I’m not ___ that this is the right way. => sure | convinced | certain
+Were you ___ that the shop had closed? => aware
+The ___ that he was a spy was never proved. => claim | suggestion
+We were delighted by the ___ that you’re getting married. => news
+She’s ___ that she’s going to win. => convinced | sure | certain | confident
+They rejected our ___ that we should share the costs. => suggestion | proposal
+He made an ___ to drive us home. => offer
+
+### choice: Choose the correct option.
+The ___ that he was guilty was never proved. => offer | *claim | decision | promise
+She made a ___ to work harder. => fact | *promise | claim that | news
+I’m ___ that I left my keys here. => aware of | *sure | sure of | certain of that
+Her ___ to leave the company surprised us. => fact | *decision | news | claim that
+We were ___ to hear about your accident. => sorry that | *sorry | sorrow | sorry for to
+There is concern ___ the bridge is unsafe. => to | *that | of | for
+
+### correct: Correct the mistake in each sentence.
+The fact to he lied made me angry. => The fact that he lied made me angry.
+She made a promise that to call me. => She made a promise to call me. | She promised to call me.
+I’m sure of that he is right. => I’m sure that he is right.
+Their decision that to sell the house was surprising. => Their decision to sell the house was surprising.
+He was aware about the danger. => He was aware of the danger.
+
+### transform: Rewrite using the noun in brackets.
+He claimed that he was innocent, but no one believed it. (His claim…) => His claim that he was innocent was not believed. | Nobody believed his claim that he was innocent.
+They decided to close the school. It upset parents. (Their decision…) => Their decision to close the school upset parents.
+She offered to help. I accepted. (I accepted…) => I accepted her offer to help. | I accepted her offer of help.
+He promised he would change. Nobody believed it. (Nobody believed his promise…) => Nobody believed his promise that he would change. | Nobody believed his promise to change.
+
+### order: Put the words in the correct order.
+I’m / sure / that / she’s / right.
+His / promise / to / help / was broken.
+The / news / that / he / had won / spread quickly.
+She / was / aware / that / they were watching.
+
+### match: Match the sentence halves.
+There is a growing fear => that the economy will slow down.
+The company announced its decision => to relocate to Dublin.
+I’m confident => that we will succeed.
+They rejected the suggestion => that the meeting be postponed.
+We were surprised => to see him at the party.
+
+@unit C 39
+@summary Use should + infinitive or the present subjunctive (base form) in that-clauses after verbs, nouns and adjectives of necessity, advice and importance.
+## Should in that-clauses
+After verbs like advise, insist, propose, recommend, request, suggest, demand, and adjectives like essential, important, vital, necessary, crucial, we can use should + infinitive in the that-clause.
+E: They recommended that the building should be closed.
+E: It is essential that everyone should attend.
+E: I insist that he should apologise.
+## The present subjunctive
+In formal English, especially American English, we can use the present subjunctive instead: the base form of the verb for all persons, with no -s and no do in negatives.
+T: should + infinitive | Present subjunctive
+T: It’s vital that he should be informed. | It’s vital that he be informed.
+T: They suggested that she should take a break. | They suggested that she take a break.
+T: I propose that the meeting should not be held. | I propose that the meeting not be held.
+E: We also use should after adjectives of feeling and judgement: It’s strange that she should say that. / I’m surprised that he should feel that way.
+E: Fixed expressions with the subjunctive: God save the King. / Be that as it may… / Long live…
+
+### gap: Complete with should + verb or the present subjunctive of the verb in brackets.
+The doctor recommended that he ___ (stop) smoking. => stop | should stop
+It is essential that every student ___ (have) a copy. => have | should have
+They demanded that the manager ___ (resign). => resign | should resign
+I suggest that she ___ (not / drive) in this weather. => not drive | should not drive | shouldn’t drive
+It’s vital that the patient ___ (be) kept warm. => be | should be
+The committee proposed that the rules ___ (change). => be changed | should be changed
+It is important that he ___ (arrive) on time. => arrive | should arrive
+She insisted that I ___ (stay) for lunch. => stay | should stay
+It’s odd that she ___ (say) such a thing. => should say | said
+We request that all phones ___ (switch off). => be switched off | should be switched off
+
+### choice: Choose the correct option.
+It is crucial that she ___ the truth. => tells it | *be told | is telling | tells to
+The judge ordered that the prisoner ___ released. => is being | *be | was be | to be
+I recommend that he ___ a lawyer. => sees to | *see | seeing | to see
+They insisted that we ___ late. => don’t be | *not be | not to be | weren’t being
+It’s essential that the meeting ___ cancelled. => not is | *not be | doesn’t be | isn’t to
+She suggested that I ___ for the job. => to apply | *apply | applying | applies to
+
+### correct: Correct the mistake in each sentence.
+I suggest that he applies for the job. (formal subjunctive) => I suggest that he apply for the job. | I suggest that he should apply for the job.
+It’s important that she doesn’t be late. => It’s important that she not be late. | It’s important that she shouldn’t be late. | It’s important that she isn’t late.
+They demanded that he to leave. => They demanded that he leave. | They demanded that he should leave.
+The doctor recommended him to rest. (use a that-clause) => The doctor recommended that he rest. | The doctor recommended that he should rest.
+It is vital that everyone is be informed. => It is vital that everyone be informed. | It is vital that everyone should be informed.
+
+### transform: Rewrite using a that-clause with the present subjunctive.
+“You should take a holiday,” the doctor said to her. (recommended) => The doctor recommended that she take a holiday.
+Everyone must wear a helmet. It’s essential. (It is essential that…) => It is essential that everyone wear a helmet.
+“Leave immediately!” they said to him. (demanded) => They demanded that he leave immediately.
+“The report should be finished by Monday,” the boss said. (insisted) => The boss insisted that the report be finished by Monday.
+
+### order: Put the words in the correct order.
+It’s / vital / that / she / be told.
+I / suggest / that / he / rest.
+They / insisted / that / we / stay.
+It’s / strange / that / he / should say that.
+
+### match: Match the sentence halves.
+The union demanded that => wages be increased.
+It is essential that => all passengers wear seat belts.
+I propose that => we take a short break.
+It’s surprising that => she should feel so upset.
+The teacher insisted that => everyone hand in their work.
+
+@unit C 40
+@summary Use singular or plural verbs after collective nouns (team, government, family, staff) and after the names of organisations.
+## Collective nouns
+Nouns that refer to a group of people (audience, class, committee, family, government, staff, team, public, police) can take a singular verb when we think of the group as a unit, or a plural verb when we think of the members as individuals (common in British English).
+T: Singular (group as a unit) | Plural (individual members)
+T: The committee has made its decision. | The committee are discussing the issue among themselves.
+T: The team is top of the league. | The team are all wearing new shirts.
+E: Pronouns and possessives should match: The family has its own room / The family have their own rooms.
+E: In American English, singular verbs are usual: The team is playing well.
+## Always plural; names of organisations
+Police, people, cattle and staff (meaning employees) normally take a plural verb. Names of companies, shops and sports teams can take singular or plural in British English.
+E: The police are investigating the robbery. (not is)
+E: Many people were injured.
+E: Microsoft has announced new software. / Microsoft have announced…
+E: England are playing France tonight. (team)
+
+### gap: Complete with is or are, has or have.
+The police ___ looking for a missing child. => are
+The government ___ announced new measures. => has | have
+My family ___ very important to me. => is
+The staff ___ all very friendly. => are
+People ___ getting more interested in green energy. => are
+The audience ___ clapping and cheering. => are | is
+The committee ___ meet once a month. => meets | meet
+Cattle ___ grazing in the field. => are
+The class ___ going on a trip tomorrow. => is | are
+Our team ___ won every match this season. => has | have
+
+### choice: Choose the correct option.
+The police ___ arrested two men. => has | *have | is | was
+The jury ___ still discussing the case. => is being | *are | has | have been
+Everyone in my family ___ tall. => are | *is | have | were
+The public ___ the right to know. => has having | *has | is | are having
+Cattle ___ in the barn during winter. => is kept | *are kept | keeps | has kept
+The company ___ its headquarters in London. => have it | *has | are | is having
+
+### correct: Correct the mistake in each sentence.
+The police is investigating the crime. => The police are investigating the crime.
+People is worried about the economy. => People are worried about the economy.
+The team have won its last five games. => The team has won its last five games. | The team have won their last five games.
+The staff is arguing among themselves. => The staff are arguing among themselves.
+The family have its own garden. => The family has its own garden. | The family have their own garden.
+
+### transform: Rewrite using a plural verb to emphasise the individuals.
+The team is preparing for the final. (are) => The team are preparing for the final.
+The committee has different opinions. (have) => The committee have different opinions.
+The class is doing different projects. (are) => The class are doing different projects.
+The audience was arriving one by one. (were) => The audience were arriving one by one.
+
+### order: Put the words in the correct order.
+The / police / are / on / their way.
+The / committee / has / reached / a decision.
+My / family / are / all / musicians.
+People / are / waiting / outside.
+
+### match: Match the sentence halves.
+The government has => announced an election.
+The police are => questioning a suspect.
+The orchestra are => tuning their instruments.
+The public is => invited to the opening.
+Many people were => trapped in the building.
+
+@unit C 41
+@summary Choose verb agreement with quantities and measurements, nouns in pairs (trousers), and plural-looking singular nouns (news, physics, means).
+## Quantities, amounts and measurements
+When we talk about a sum of money, a period of time, a distance or a weight as a single amount, we use a singular verb, even if the noun is plural.
+E: Ten euros is too much for a coffee.
+E: Three weeks is a long time to wait.
+E: Fifty kilometres is quite a long way to walk.
+E: A number of + plural noun takes a plural verb (a number of people are…). The number of + plural noun takes a singular verb (the number of people is…).
+E: A majority of / a lot of + plural noun: plural verb; + uncountable noun: singular verb.
+## Plural-looking nouns and pairs
+Some nouns ending in -s are singular: news, physics, mathematics, economics, athletics, measles, means, series, species (singular and plural). Nouns for things with two parts are plural: trousers, jeans, glasses, scissors, pyjamas.
+T: Singular verb | Plural verb
+T: The news is good. | My jeans are too tight.
+T: Mathematics is my favourite subject. | These scissors aren’t sharp.
+T: Economics was hard at first. | Your glasses are on the table.
+E: With a pair of, we use a singular verb: A pair of scissors is in the drawer.
+E: Means, series and species can be singular or plural: This species is rare. / These species are rare.
+
+### gap: Complete with is or are, was or were.
+The news ___ very surprising. => is | was
+My new trousers ___ too long. => are | were
+Two hours ___ not enough time to see the museum. => is | was
+Physics ___ my best subject at school. => is | was
+A number of students ___ absent today. => are | were
+The number of students ___ increasing. => is
+Where ___ my glasses? => are
+A pair of scissors ___ in the top drawer. => is
+Twenty euros ___ a fair price. => is
+Athletics ___ very popular in Kenya. => is
+
+### choice: Choose the correct option.
+The news ___ on at 9. => are | *is | have | were being
+Your jeans ___ dirty. => is | *are | has | was being
+Economics ___ a difficult subject. => are | *is | were | have
+Five kilometres ___ a long way for a child. => are | *is | were | have
+The number of cars ___ risen. => have | *has | are | were
+These scissors ___ blunt. => is | *are | was | has
+
+### correct: Correct the mistake in each sentence.
+The news are bad, I’m afraid. => The news is bad, I’m afraid.
+My pyjamas is in the wash. => My pyjamas are in the wash.
+Mathematics are my favourite subject. => Mathematics is my favourite subject.
+A number of people has complained. => A number of people have complained.
+Ten years are a long time. => Ten years is a long time.
+
+### transform: Rewrite using the words in brackets.
+These trousers are torn. (This pair of…) => This pair of trousers is torn.
+Many complaints have been received. (A number of…) => A number of complaints have been received.
+How many visitors are there? It’s rising. (The number of…) => The number of visitors is rising.
+I need two weeks. That’s enough. (Two weeks…) => Two weeks is enough.
+
+### order: Put the words in the correct order.
+The / news / is / not / good.
+My / glasses / are / on / the table.
+Physics / is / a / fascinating / subject.
+A / number / of / people / have left.
+
+### match: Match the sentence halves.
+Linguistics is => the study of language.
+These shorts are => too big for me.
+A thousand pounds is => a lot of money.
+The number of tourists has => doubled this year.
+A number of shops have => closed recently.
+
+@unit C 42
+@summary Make the verb agree with the real subject in long subjects, with relative clauses, with each/every, either/neither, and with what-clauses and -ing subjects.
+## Finding the real subject
+In long noun phrases, the verb agrees with the head noun, not with a noun that comes just before the verb.
+E: The quality of the products is excellent. (not are)
+E: A list of the candidates’ names was published.
+E: The man with the two dogs lives next door.
+E: The results of the survey were surprising.
+## Special cases
+Some subjects follow special agreement rules.
+T: Subject | Verb
+T: each / every / everyone / nobody | singular: Every student has a locker.
+T: either / neither (of) + plural | singular (formal) or plural (informal): Neither of them is / are ready.
+T: one of + plural noun | singular: One of my friends is a pilot.
+T: -ing form / clause as subject | singular: Swimming is good exercise. / What we need is more time.
+E: Two subjects joined by and take a plural verb: My brother and sister live in Rome. But a single idea takes a singular verb: Fish and chips is my favourite meal.
+E: With there is / there are, the verb agrees with the noun that follows: There are a lot of people. / There is a man and two women. (informal: There’s…)
+E: A what-clause takes a singular verb, but plural is possible before a plural complement: What we need are new ideas.
+
+### gap: Complete with the correct form of be (present).
+The cost of the repairs ___ very high. => is
+One of my brothers ___ a doctor. => is
+Each of the rooms ___ a balcony. (have) => has
+Learning languages ___ fun. => is
+The books on the top shelf ___ mine. => are
+Neither of the answers ___ correct. => is | are
+What I need ___ a long holiday. => is
+My mother and father ___ both teachers. => are
+Every child ___ the right to education. (have) => has
+The house with the red windows ___ for sale. => is
+
+### choice: Choose the correct option.
+The price of these shoes ___ too high. => are | *is | were | have
+One of the students ___ missing. => are | *is | were | have
+Everybody ___ happy with the result. => are | *is | were | have
+Reading novels ___ my favourite hobby. => are | *is | were | have
+The keys to the car ___ on the table. => is | *are | was | has
+Each of the players ___ a different number. => have | *has | are | were
+
+### correct: Correct the mistake in each sentence.
+The quality of the photos are excellent. => The quality of the photos is excellent.
+One of my friends live in Japan. => One of my friends lives in Japan.
+Every student have to wear a uniform. => Every student has to wear a uniform.
+Smoking cigarettes are bad for you. => Smoking cigarettes is bad for you.
+The people in the office is very friendly. => The people in the office are very friendly.
+
+### transform: Rewrite beginning with the words given.
+The students each have a laptop. (Each of the students…) => Each of the students has a laptop.
+We need more time. (What we need…) => What we need is more time.
+She swims every day. It keeps her fit. (Swimming every day…) => Swimming every day keeps her fit.
+Not one of the two films was good. (Neither of…) => Neither of the films was good. | Neither of the two films was good.
+
+### order: Put the words in the correct order.
+One / of / my / sisters / is a nurse.
+Everyone / has / gone / home.
+The / colour / of / her eyes / is blue.
+Cycling / is / good / for you.
+
+### match: Match the sentence halves.
+The results of the experiment => were unexpected.
+Each of the children => has a name tag.
+What worries me => is the cost.
+The leader of the protesters => was arrested.
+Jogging in the park => is my favourite way to relax.
+
+@unit C 43
+@summary Form compound nouns (a car park, a two-hour meeting) and build complex noun phrases with adjectives, nouns, prepositional phrases and clauses.
+## Compound nouns
+A compound noun combines two (or more) nouns. The first noun works like an adjective and is usually singular, even if the meaning is plural. Numbers + noun used before another noun are hyphenated and singular.
+T: Compound | Meaning
+T: a bus stop / a toothbrush | a stop for buses / a brush for teeth
+T: a shoe shop | a shop that sells shoes (not shoes shop)
+T: a ten-minute walk | a walk that takes ten minutes
+T: a five-year-old boy | a boy who is five years old
+E: Some plural first nouns are used: sports car, clothes shop, savings account, arms dealer.
+E: Compare: a coffee cup (a cup for coffee) / a cup of coffee (a cup full of coffee).
+## Complex noun phrases
+In academic and news writing, information is often packed into long noun phrases. A noun can be modified before it (adjectives, nouns) and after it (prepositional phrases, relative clauses, -ing / -ed clauses, to-infinitives).
+E: a significant increase in the number of young people living alone
+E: the government’s new five-year plan to reduce air pollution in cities
+E: recent research carried out by scientists at Oxford University
+E: Long noun phrases can often replace whole clauses: Because prices rose quickly… → The rapid rise in prices…
+
+### gap: Complete the compound nouns.
+A shop that sells books is a ___. => bookshop | book shop
+A walk that takes twenty minutes is a twenty-___ walk. => minute
+A girl who is ten years old is a ten-___-old girl. => year
+A place where you park cars is a car ___. => park
+A brush for your teeth is a ___. => toothbrush
+A trip lasting three days is a ___ trip. => three-day
+A note of five pounds is a five-___ note. => pound
+A key for a door is a ___ key. => door
+A manager of a bank is a bank ___. => manager
+A cup used for drinking tea is a ___ cup. => tea
+
+### choice: Choose the correct option.
+We went on a ___ holiday. => two-weeks | *two-week | two weeks’s | two-weeks’
+She works in a ___ shop. => shoes | *shoe | shoe’s | shoes’
+I’d like a ___, please. (a cup full of coffee) => coffee cup | *cup of coffee | coffee’s cup | coffees cup
+It’s a ___ drive from here. => three-hours | *three-hour | three hour’s | three-hours’
+He has a ___ son. => six-years-old | *six-year-old | six-year-olds | six years-old
+We met at the ___. => stop bus | *bus stop | bus’s stop | buses stop
+
+### correct: Correct the mistake in each sentence.
+We stayed in a five-stars hotel. => We stayed in a five-star hotel.
+She has a three-years-old daughter. => She has a three-year-old daughter.
+I bought it at the shoes shop. => I bought it at the shoe shop.
+It was a ten-kilometres race. => It was a ten-kilometre race.
+He works in a books shop. => He works in a book shop. | He works in a bookshop.
+
+### transform: Rewrite using a compound noun or a complex noun phrase.
+The journey took four hours. (It was a…) => It was a four-hour journey.
+a programme on television => a television programme | a TV programme
+The flat has two bedrooms. (It’s a…) => It’s a two-bedroom flat.
+Prices rose sharply. This worried everyone. (The sharp rise…) => The sharp rise in prices worried everyone.
+
+### order: Put the words in the correct order.
+It’s / a / ten-minute / walk / from here.
+She / has / a / two-year-old / son.
+We / need / a / new / washing machine.
+There / has / been / a / rise / in unemployment.
+
+### match: Match the compound nouns with their meanings.
+a wine glass => a glass for drinking wine
+a glass of wine => a glass containing wine
+a sports car => a fast car designed for driving fun
+a credit card => a card used to buy things on credit
+a fire alarm => a device that warns of fire

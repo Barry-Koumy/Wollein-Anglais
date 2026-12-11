@@ -1,0 +1,131 @@
+@file C/r13
+
+@reading C-the-dunning-kruger-effect | Confident and wrong
+In 1995, a man named McArthur Wheeler robbed two banks in Pittsburgh in broad daylight, making no attempt to disguise himself. When police arrested him later that day, after showing surveillance footage on the evening news, he was genuinely bewildered. “But I wore the juice,” he reportedly protested. Wheeler had rubbed lemon juice on his face, believing — on the basis of its use as invisible ink — that it would render him invisible to cameras.
+
+The case reportedly inspired the psychologists David Dunning and Justin Kruger to investigate a broader question: why do people who lack competence in a particular domain so often fail to recognise their incompetence? In a series of studies published in 1999, they tested participants on logical reasoning, grammar and humour, and then asked them to estimate their own performance. Those who scored in the bottom quarter dramatically overestimated their abilities, typically believing that they had performed better than most of their peers. Meanwhile, the highest performers tended slightly to underestimate their relative standing.
+
+Dunning and Kruger proposed an explanation sometimes summarised as a “double burden”: the skills required to perform well in a domain are often the same skills required to recognise good performance. Someone who does not understand the rules of grammar is poorly placed to notice their own grammatical errors. Incompetence, in other words, deprives people of the very insight needed to recognise it.
+
+The “Dunning–Kruger effect” has since become a fixture of popular culture, frequently invoked to mock others’ ignorance. Ironically, its popular version is often a distortion. Graphs circulating online typically depict a dramatic “peak of Mount Stupid”, where novices are supremely confident, followed by a “valley of despair” — but these curves do not appear in the original research. Dunning himself has emphasised that the effect is not about stupid people; it applies to everyone, in domains where they lack expertise.
+
+More recently, some researchers have questioned whether the effect is as strong as originally claimed. They argue that much of the pattern could arise from a statistical artefact known as regression to the mean, combined with a general tendency for people to rate themselves as above average. Simulations using random data can produce graphs resembling the original findings. Others respond that, even when such artefacts are taken into account, a genuine effect remains, albeit perhaps smaller than first thought.
+
+Whatever its precise magnitude, the research highlights a valuable insight about the limits of self-assessment. Confidence is a poor guide to competence. Feedback from others, objective measures of performance and a willingness to acknowledge uncertainty are more reliable. As the philosopher Bertrand Russell observed long before Dunning and Kruger, “The fundamental cause of the trouble is that in the modern world the stupid are cocksure while the intelligent are full of doubt.”
+? Why did McArthur Wheeler not disguise himself? => He wanted to be famous | *He believed lemon juice made him invisible to cameras | He was drunk | He forgot
+? What did Dunning and Kruger find about the lowest performers? => They underestimated themselves | *They dramatically overestimated their abilities | They rated themselves accurately | They refused to estimate
+? How did the highest performers tend to rate themselves? => They greatly overestimated | *They slightly underestimated their relative standing | They were perfectly accurate | They didn’t participate
+? What is the “double burden”? => Being poor and incompetent | *The skills needed to perform well are needed to recognise good performance | Working two jobs | Taking two tests
+? What does the writer say about the popular “Mount Stupid” graph? => It comes from the original paper | *It does not appear in the original research | It is scientifically proven | Dunning drew it
+? What statistical issue have some researchers raised? => Small sample sizes | *Regression to the mean and above-average self-ratings | Fraudulent data | Wrong calculations
+? What practical lesson does the writer draw? => Trust your confidence | *Confidence is a poor guide to competence | Avoid feedback | Experts are always right
+
+@reading C-the-ocean-floor | The last frontier
+It is often said that we know more about the surface of the Moon than about the floor of our own oceans. Like many popular claims, this contains an element of exaggeration, but it gestures towards a genuine truth. The surface of the Moon, and indeed of Mars, has been mapped in considerable detail by orbiting spacecraft. By contrast, as recently as 2017, less than a tenth of the global seafloor had been mapped using modern high-resolution sonar. Even today, despite an international initiative aiming to complete a detailed map by 2030, roughly three-quarters remains unmapped to that standard.
+
+The difficulty is primarily physical. Radio waves and light, which allow satellites to map planetary surfaces, cannot penetrate more than a few hundred metres of water. Mapping the deep seafloor therefore requires ships equipped with sonar, which emits sound pulses and measures their echoes — a slow and expensive process given that the ocean covers more than seventy per cent of the Earth’s surface and averages nearly four kilometres in depth.
+
+What has been explored has repeatedly overturned scientific assumptions. In 1977, scientists aboard the submersible Alvin, investigating hydrothermal vents near the Galápagos Islands, discovered thriving communities of giant tube worms, clams and crabs in total darkness, thousands of metres below the surface. These ecosystems depend not on sunlight but on chemosynthesis: bacteria derive energy from chemicals, such as hydrogen sulphide, emerging from the vents. The discovery transformed understanding of where life can exist, and has since informed speculation about life on icy moons such as Europa and Enceladus, which may harbour subsurface oceans.
+
+The deep sea teems with creatures adapted to extreme conditions: crushing pressure, near-freezing temperatures and perpetual darkness. Many produce their own light through bioluminescence, used to attract prey, deter predators or communicate. Researchers estimate that a large proportion of deep-sea species remain undescribed.
+
+These remote environments are now attracting commercial interest. The seafloor in parts of the Pacific is scattered with potato-sized “polymetallic nodules” rich in cobalt, nickel, manganese and copper — metals in high demand for batteries used in electric vehicles. Proponents of deep-sea mining argue that these resources could support the transition away from fossil fuels while reducing reliance on environmentally and socially damaging mining on land.
+
+Many scientists, however, urge extreme caution. The nodules take millions of years to form and provide habitat for organisms found nowhere else. Mining would disturb the seabed and generate sediment plumes that could spread over large areas, with consequences that are poorly understood. Recovery from such disturbance may take decades or centuries. Several countries and companies have called for a moratorium until the ecological impacts are better known.
+
+The deep ocean thus confronts us with a familiar dilemma in an unfamiliar setting: whether to exploit a resource before we have fully understood what we might lose.
+? Why is the claim about the Moon and the ocean floor partly true? => We have never visited the Moon | *The Moon is mapped in detail, while most of the seafloor isn’t to high resolution | The ocean floor is fully mapped | Satellites map the ocean easily
+? Why can’t satellites map the deep seafloor? => They are too far | *Radio waves and light cannot penetrate deep water | The seafloor moves | It is illegal
+? What did scientists discover near the Galápagos in 1977? => A shipwreck | *Communities of life around hydrothermal vents in darkness | A new island | Oil reserves
+? What is chemosynthesis? => Producing light | *Deriving energy from chemicals rather than sunlight | Breathing underwater | Mining metals
+? Why are polymetallic nodules commercially interesting? => They are beautiful | *They contain metals used in batteries | They produce oil | They are easy to find on land
+? What concern do scientists raise about deep-sea mining? => It is too expensive | *Nodules take millions of years to form and provide unique habitats | It is too slow | There are not enough nodules
+? What dilemma does the conclusion describe? => Whether to explore space or the sea | *Whether to exploit a resource before understanding what might be lost | Whether to build more ships | Whether to protect the Moon
+
+@reading C-the-weight-of-words | Euphemism and the language of power
+When a government announces “collateral damage”, a company refers to “rightsizing” or a military report describes “enhanced interrogation techniques”, it is drawing on a long tradition of euphemism: the substitution of mild or vague expressions for ones considered harsh, blunt or embarrassing. Euphemisms are ubiquitous in everyday life, and many serve benign social purposes. But they can also be instruments of evasion and manipulation, as George Orwell argued in his celebrated 1946 essay “Politics and the English Language”.
+
+Orwell contended that political language was “designed to make lies sound truthful and murder respectable”. He offered vivid examples from his own era: defenceless villages bombed and inhabitants driven out were described as “pacification”; millions of people forcibly removed from their homes became a “transfer of population”. Such phrasing, he argued, was needed “if one wants to name things without calling up mental pictures of them”. By anaesthetising the imagination, euphemism made atrocities easier to accept.
+
+Not all euphemisms, however, are sinister. Many arise from tact and compassion. Saying that someone has “passed away” rather than “died” may soften painful news; references to bodily functions are routinely veiled out of politeness. Euphemism also reflects taboo, and the domains it covers — death, sex, illness, money, bodily functions — reveal what a culture finds uncomfortable to name directly.
+
+The linguist Steven Pinker has described a phenomenon he calls the “euphemism treadmill”. When a new term is introduced to replace one that has acquired negative connotations, the new term itself gradually absorbs those connotations, prompting a further replacement. Terms for disability, for instance, have changed repeatedly over the past century, as each successive word came to carry the stigma attached to the condition it described. Pinker’s conclusion is that changing words alone cannot change attitudes; the stigma lies not in the term but in the concept.
+
+Others argue that language can nonetheless influence attitudes, at least at the margins, and that choosing respectful terms signals respect regardless. Debates over terminology — whether to say “refugee” or “migrant”, “climate change” or “climate crisis” — are often fierce precisely because participants believe that framing matters. Research on framing effects supports this belief to some extent: the same policy may attract different levels of support depending on how it is described.
+
+The opposite of euphemism, “dysphemism”, deliberately employs harsh or derogatory expressions to provoke a negative reaction, as when an inheritance tax is branded a “death tax”. Both devices exploit the emotional power of words.
+
+Orwell’s prescription was clarity: use short, concrete words; avoid jargon and stale metaphors; say what you mean. His advice remains a useful discipline. Yet language is rarely neutral. Every choice of words involves a choice of perspective, and the responsibility of speakers and listeners alike is to notice which perspective is being offered.
+? What is a euphemism? => A harsh expression | *A mild or vague expression substituted for a harsh or embarrassing one | A type of metaphor | A grammatical error
+? What did Orwell argue political language was designed to do? => Inform citizens clearly | *Make lies sound truthful and murder respectable | Entertain voters | Simplify complex ideas
+? According to Orwell, why was euphemism needed? => To save time | *To name things without calling up mental pictures of them | To sound educated | To translate foreign terms
+? Which is given as a benign use of euphemism? => Collateral damage | *Saying someone has “passed away” | Enhanced interrogation | Rightsizing
+? What is the “euphemism treadmill”? => Using more euphemisms over time | *New terms gradually absorb the negative connotations of old ones | Exercise vocabulary | Political slogans
+? What is a “dysphemism”? => A medical term | *A deliberately harsh expression to provoke a negative reaction | A polite expression | A spelling mistake
+? What does the writer conclude about language? => It is always neutral | *Every word choice involves a perspective that listeners should notice | Euphemisms should be banned | Orwell was wrong
+
+@reading C-the-island-of-the-colorblind | The island where colours fade
+On the tiny Pacific atoll of Pingelap, in the Federated States of Micronesia, an unusually large proportion of the population is born with a rare genetic condition called achromatopsia, or complete colour blindness. Elsewhere in the world, the condition affects roughly one person in thirty thousand. On Pingelap, it affects somewhere between five and ten per cent of the inhabitants, and around a third are believed to carry the gene.
+
+The explanation lies in a catastrophe. Around 1775, a powerful typhoon swept across the island, followed by famine. The population fell to perhaps twenty people. Among the survivors was the island’s ruler, who is believed to have carried the recessive gene responsible for the condition. In a small, isolated population, his descendants intermarried over subsequent generations, and the gene became concentrated far beyond its normal frequency — a classic example of what geneticists call the “founder effect”, compounded by a “population bottleneck”.
+
+People with achromatopsia see the world in shades of grey. Because the cone cells in their retinas, responsible for colour and detailed daytime vision, do not function, they rely entirely on rod cells, which are adapted to dim light. As a result, they are also extremely sensitive to bright light and often have poor visual acuity. On a tropical island bathed in intense sunlight, many squint or keep their eyes half-closed during the day.
+
+The neurologist and writer Oliver Sacks visited Pingelap in the 1990s and described his experiences in a book entitled “The Island of the Colorblind”. He was struck by the ways in which the islanders had adapted. Some colour-blind fishermen were said to be particularly skilled at night fishing, perhaps because their rod-dominated vision functioned well in low light. Sacks also observed that people with achromatopsia often noticed subtle differences in texture, pattern and brightness that others overlooked.
+
+His account raised intriguing questions about perception and culture. In a community where colour blindness is familiar, it may be experienced less as a disability than as a different way of seeing. Yet Sacks did not romanticise the condition; he also recorded the practical difficulties and social disadvantages it could bring, including limited educational and employment opportunities in a world designed for those with full colour vision.
+
+The story of Pingelap illustrates broader principles of human genetics. Similar founder effects have produced unusually high rates of particular conditions in other isolated or closely knit communities around the world. Studying such populations has helped scientists identify the genes responsible for various disorders, and gene therapy trials for achromatopsia are now under way.
+
+It also reminds us that what counts as “normal” perception is, to some extent, a matter of statistics and circumstance — and that a world without colour is, for some, simply the world.
+? How common is achromatopsia on Pingelap compared with elsewhere? => Much rarer | *Far more common, affecting five to ten per cent | About the same | It doesn’t exist there
+? What caused the gene to become concentrated on Pingelap? => Migration from Europe | *A typhoon and famine reduced the population drastically, with a carrier among survivors | Pollution | A medical experiment
+? What is the “founder effect”? => A new island forming | *A gene becoming concentrated because a small group founded a population | A ruler founding a city | Discovering a gene
+? Why are people with achromatopsia sensitive to bright light? => They have too many cone cells | *They rely on rod cells adapted to dim light | They have damaged eyelids | They live near the sea
+? What skill were some colour-blind fishermen said to have? => Diving deeper | *Night fishing | Spotting colourful fish | Building boats
+? How did Sacks treat the condition in his account? => He romanticised it completely | *He described adaptations but also recorded difficulties and disadvantages | He ignored the difficulties | He criticised the islanders
+? What does the conclusion suggest about “normal” perception? => It is universal | *It is partly a matter of statistics and circumstance | It can be easily defined | It only applies to colours
+
+@reading C-the-anthropocene | Naming an age
+Geologists divide the Earth’s 4.6-billion-year history into a hierarchy of time units — eons, eras, periods, epochs and ages — each defined by distinctive changes preserved in layers of rock. For the past 11,700 years, since the end of the last ice age, we have officially been living in the Holocene epoch. But in 2000, the Nobel Prize-winning atmospheric chemist Paul Crutzen, attending a scientific conference, reportedly interrupted a colleague to declare that we were no longer in the Holocene. We were, he said, in the “Anthropocene” — the age of humans.
+
+Crutzen’s point was that human activity had become a geological force in its own right, comparable in scale to volcanic eruptions or shifts in the Earth’s orbit. Humans have altered the composition of the atmosphere, raising carbon dioxide concentrations to levels not seen for millions of years. We move more sediment than all the world’s rivers combined, have transformed a large proportion of the planet’s land surface, and are driving species extinctions at rates far above natural background levels. Future geologists, examining the rock record, would find unmistakable traces of our presence: plastic, concrete, radioactive particles from nuclear weapons tests, and the bones of domesticated chickens in extraordinary abundance.
+
+The term spread rapidly beyond geology, becoming a shorthand in the humanities, arts and public debate for humanity’s transformative impact on the planet. In 2009, the International Commission on Stratigraphy established a working group to consider whether the Anthropocene should be formally adopted as a new unit of geological time.
+
+The process proved contentious. A central question was when the Anthropocene should begin. Proposals ranged from the spread of agriculture thousands of years ago, to the European colonisation of the Americas, to the Industrial Revolution. The working group eventually favoured the early 1950s, marked by a sharp spike in radioactive plutonium from nuclear testing and the “Great Acceleration” in population, energy use and resource consumption. In 2023, it proposed Crawford Lake in Canada, whose undisturbed sediment layers record these changes precisely, as the reference site.
+
+In 2024, however, a committee of the International Union of Geological Sciences voted against formally recognising the Anthropocene as an epoch. Some members argued that a span of seventy years was too short compared with other geological units, or that defining a single start date obscured the long and uneven history of human impact. Others feared that the term had become more political than scientific.
+
+The decision does not mean that geologists deny humanity’s influence. The term remains widely used informally, and many scientists argue that it captures an undeniable reality. Some critics have proposed alternatives, such as “Capitalocene”, arguing that responsibility lies not with humanity in general but with particular economic systems and nations.
+
+Whatever its formal status, the debate has forced a profound shift in perspective: the recognition that human history and geological history can no longer be told separately.
+? What is the Holocene? => The age of humans | *The epoch since the end of the last ice age | A type of rock | A future epoch
+? What did Crutzen mean by the “Anthropocene”? => An ancient epoch | *An age in which human activity has become a geological force | A new type of human | A scientific conference
+? Which trace of human presence would future geologists find? => Dinosaur bones | *Plastic, concrete and radioactive particles | Only fossils of trees | Ice cores
+? Which start date did the working group favour? => The spread of agriculture | *The early 1950s | The Industrial Revolution | The year 2000
+? Why was Crawford Lake proposed? => It is very large | *Its undisturbed sediments record the changes precisely | It is near a nuclear site | It is polluted
+? What happened in 2024? => The Anthropocene was officially adopted | *A committee voted against formally recognising it as an epoch | Crutzen won a prize | The Holocene ended
+? What does the conclusion suggest? => The debate was pointless | *Human and geological history can no longer be told separately | Humans have no geological impact | Geologists reject human influence
+
+@reading C-the-memory-of-water | The memory of water
+Every morning for thirty-two years, my father swam in the river. He went in at the same place, below the old mill where the current slowed and widened into a pool, and he swam upstream until his arms tired, then turned and let the water carry him back. In summer the river was warm and brown and smelled of mud and mint. In winter it was black and so cold that the first minute felt like being slapped by a giant hand. He never missed a day, not for illness, not for snow, not on the morning my mother left.
+
+I was eight that morning. I remember standing on the bank in my pyjamas and wellington boots, watching him swim, because I did not know where else to stand. When he came out, steaming in the frost, he wrapped me in his towel, which was wet, and we walked back to the house together. He did not explain anything, then or later. I think now that he did not know how.
+
+As a teenager, I found his ritual embarrassing. Other fathers watched football or went to the pub. Mine walked through the village every morning in a faded dressing gown with a towel round his neck, nodding gravely to the milkman. When I left for university, I told myself I was escaping more than just the village.
+
+He swam until he was seventy-six. The doctors told him to stop after his first heart attack; he ignored them. After the second, he did stop, and something in him seemed to stop with it. He sat by the window of the house that looked towards the river and watched the water as though waiting for it to say something.
+
+He died in October. The funeral was small. Afterwards, the people who had come — the milkman, now retired; a woman who ran the post office; two men I did not recognise — stood awkwardly by the cars, and one of the strangers told me that, forty years ago, my father had pulled his son out of the river when he had slipped on the weir. Nobody had known. My father had never mentioned it.
+
+The next morning, I woke early, before light. I did not decide to go to the river; I simply found myself there, below the mill, in the grey hour before dawn. The water was black and very still. I took off my coat and my shoes and walked in, and the cold was exactly as he had always said: like being slapped by a giant hand.
+
+I swam upstream until my arms tired. Then I turned and let the river carry me back.
+? What did the father do every morning for thirty-two years? => Walked to work | *Swam in the river | Fished below the mill | Ran through the village
+? What happened on the morning the narrator was eight? => The father stopped swimming | *The mother left | The narrator fell in the river | The mill closed
+? How did the father respond to the narrator that morning? => He explained everything | *He wrapped the narrator in a wet towel without explaining | He was angry | He sent the narrator to school
+? How did the narrator feel about the ritual as a teenager? => Proud | *Embarrassed | Indifferent | Jealous
+? What happened after the father’s second heart attack? => He swam more | *He stopped swimming and seemed diminished | He moved away | He became a doctor
+? What did the stranger reveal at the funeral? => The father owed him money | *The father had saved his son from the river forty years earlier | The father was his brother | The father had been a lifeguard
+? What does the ending suggest? => The narrator wants to sell the house | *The narrator is connecting with and honouring the father through his ritual | The narrator nearly drowns | The narrator hates the river

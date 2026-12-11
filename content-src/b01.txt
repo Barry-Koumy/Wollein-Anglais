@@ -1,0 +1,383 @@
+@unit B 1
+@summary Use the present continuous (am/is/are + -ing) for actions in progress now or around now, and for changing situations.
+## Form and main use
+The present continuous is am/is/are + verb-ing. We use it for something that is happening at the moment of speaking: the action has started but has not finished.
+T: Positive | Negative | Question
+T: I am (I’m) working | I’m not working | Am I working?
+T: he/she/it is working | he isn’t working | Is she working?
+T: we/you/they are working | they aren’t working | Are you working?
+E: Please be quiet — the baby is sleeping.
+E: “Where’s Leo?” “He’s having a shower.”
+E: It isn’t raining any more, so we can go out.
+## Around now, temporary situations and change
+We also use it for actions in progress around now, even if not at this exact moment, and for temporary situations. With words like getting, changing, rising, improving it describes a situation that is changing.
+
+Spelling: write → writing (drop -e), stop → stopping (double the consonant after one short stressed vowel), lie → lying.
+E: I’m reading a great novel at the moment. (not necessarily right now)
+E: Mia is living with her aunt until she finds a flat.
+E: The climate is getting warmer.
+E: Prices are rising faster than wages this year.
+
+### gap: Complete with the present continuous of the verb in brackets.
+Can you turn the music down? I ___ (try) to concentrate. => am trying | ’m trying | 'm trying
+Look! Those two dogs ___ (fight) again. => are fighting | ’re fighting
+Sam can’t come to the phone — he ___ (have) lunch. => is having | ’s having
+We ___ (not / watch) this programme. Switch it off. => are not watching | aren’t watching | aren't watching | ’re not watching
+Why ___ you ___ (smile)? What’s funny? => are ; smiling
+The population of the town ___ (grow) quickly. => is growing | ’s growing
+I ___ (not / work) this week — I’m on holiday. => am not working | ’m not working | 'm not working
+___ it still ___ (snow) outside? => Is ; snowing
+Your English ___ (get) much better. => is getting | ’s getting
+They ___ (build) a new bridge across the river. => are building | ’re building
+
+### choice: Choose the correct option.
+Hurry up! Everybody ___ for you. => waits | *is waiting | wait | waiting
+Shh! I ___ to the news. => *’m listening | listen | listening | am listen
+The number of electric cars ___ every year. => increase | *is increasing | are increasing | increasing
+“What ___?” “A letter to my grandmother.” => do you write | *are you writing | you are writing | you write
+She ___ at a hotel this month while her house is being repaired. => stays | *is staying | stay | is stay
+Be careful! You ___ coffee on the carpet. => spill | spills | *are spilling | is spilling
+
+### correct: Correct the mistake in each sentence.
+Look, it rains again. => Look, it’s raining again. | Look, it is raining again.
+I am siting next to the window. => I am sitting next to the window. | I’m sitting next to the window.
+Is your sister work today? => Is your sister working today?
+They’re makeing too much noise. => They’re making too much noise. | They are making too much noise.
+We not are going out tonight. => We are not going out tonight. | We aren’t going out tonight. | We’re not going out tonight.
+
+### transform: Make questions in the present continuous.
+you / enjoy / the party => Are you enjoying the party?
+what / Anna / cook => What is Anna cooking? | What’s Anna cooking?
+why / they / laugh => Why are they laughing?
+who / you / wait for => Who are you waiting for?
+
+### order: Put the words in the correct order.
+The / situation / is / getting / worse / every day.
+I’m / not / feeling / very well / today.
+Who / is / Laura / talking / to?
+More and more people / are / working / from home.
+
+### match: Match the sentence halves.
+Turn the oven off — => the cake is burning.
+My brother is studying law => at university this year.
+Can I call you back? => I’m driving at the moment.
+The days are getting longer => now that it’s spring.
+Don’t make a noise — => the children are sleeping.
+
+@unit B 2
+@summary Use the present simple for habits, repeated actions, permanent situations and general truths.
+## Form
+The present simple uses the base verb, with -s/-es after he/she/it. Negatives and questions use do/does + base verb.
+T: Positive | Negative | Question
+T: I/we/you/they work | I don’t work | Do you work?
+T: he/she/it works | she doesn’t work | Does he work?
+E: My parents live in a small village.
+E: Water boils at 100 degrees Celsius.
+E: Does this bus stop at the station?
+E: I don’t eat meat.
+## Use: habits, facts and how often
+We use it for things that happen again and again, things that are true in general, and permanent situations. It often goes with always, usually, often, sometimes, never, every day.
+
+Spelling of -s: watch → watches, go → goes, study → studies, play → plays. Have → has.
+E: The museum opens at nine and closes at five.
+E: How often do you go to the gym?
+E: Ben never drinks coffee after lunch.
+E: The Earth goes round the Sun.
+
+### gap: Complete with the present simple of the verb in brackets.
+The shop ___ (close) at 8 p.m. on weekdays. => closes
+My sister ___ (not / like) horror films. => doesn’t like | does not like | doesn't like
+How often ___ you ___ (see) your cousins? => do ; see
+Rice ___ (grow) in warm, wet climates. => grows
+Tom ___ (study) every evening after dinner. => studies
+I ___ (not / understand) this word. => don’t understand | do not understand | don't understand
+What time ___ the film ___ (start)? => does ; start
+Bees ___ (make) honey. => make
+She ___ (watch) the news every morning. => watches
+We usually ___ (go) to the coast in August. => go
+
+### choice: Choose the correct option.
+My brother ___ in a bank. => work | *works | is work | working
+___ your flat have a balcony? => Do | *Does | Is | Has
+Cats ___ to sleep a lot. => tends | *tend | are tend | tending
+He ___ speak French, but he understands it. => isn’t | *doesn’t | don’t | not
+What ___ this word mean? => do | is | *does | are
+I ___ to the cinema very often. => am not going | doesn’t go | *don’t go | not go
+
+### correct: Correct the mistake in each sentence.
+She don’t live here any more. => She doesn’t live here any more. | She does not live here any more.
+Does he works on Saturdays? => Does he work on Saturdays?
+My father watchs football every weekend. => My father watches football every weekend.
+The sun rise in the east. => The sun rises in the east.
+Where you buy your bread? => Where do you buy your bread?
+
+### transform: Make the sentences negative.
+I eat breakfast every day. => I don’t eat breakfast every day. | I do not eat breakfast every day.
+Kate plays the guitar. => Kate doesn’t play the guitar. | Kate does not play the guitar.
+The train stops here. => The train doesn’t stop here. | The train does not stop here.
+They know the answer. => They don’t know the answer. | They do not know the answer.
+
+### order: Put the words in the correct order.
+How / often / do / you / check / your emails?
+My grandmother / never / uses / a mobile phone.
+What / does / your brother / do / for a living?
+We / usually / have / dinner / at seven.
+
+### match: Match the questions and answers.
+Do you like jazz? => Not really. I prefer rock.
+Where does Paola come from? => She’s from Naples.
+How often do you exercise? => About three times a week.
+What do you do? => I’m a nurse.
+Does the shop open on Sundays? => No, it doesn’t.
+
+@unit B 3
+@summary Choose between the present continuous (now, temporary) and the present simple (always, permanent).
+## Now or in general?
+Use the present continuous for something in progress now or around now. Use the present simple for things in general or things that happen repeatedly.
+T: Present continuous | Present simple
+T: The water is boiling. Turn it off. | Water boils at 100 °C.
+T: Why are you laughing? | Why do you always laugh at my jokes?
+T: Lisa is cooking dinner tonight. | Lisa cooks dinner most evenings.
+E: I’m wearing a jacket because it’s cold today.
+E: I usually wear a jacket in winter.
+## Temporary or permanent?
+The present continuous is for temporary situations; the present simple is for permanent ones. Always + present continuous means “too often” and often sounds annoyed.
+E: I’m living with friends until I find a place of my own. (temporary)
+E: My parents live in Toronto. (permanent)
+E: You’re always interrupting me! (annoying habit)
+E: I always get up early. (normal habit)
+
+### gap: Put the verb into the present continuous or the present simple.
+Kim ___ (work) in a café this summer, but she’s a student. => is working | ’s working
+Kim ___ (work) in a café every summer. => works
+Listen! Somebody ___ (knock) at the door. => is knocking | ’s knocking
+The River Thames ___ (flow) through London. => flows
+I ___ (not / usually / drive) to work, but my bike is broken. => don’t usually drive | do not usually drive | don't usually drive
+I ___ (drive) to work this week. => am driving | ’m driving | 'm driving
+What ___ you usually ___ (do) at weekends? => do ; do
+What ___ you ___ (do)? Stop it! => are ; doing
+He ___ (always / lose) his keys. It drives me crazy! => is always losing | ’s always losing
+How much ___ it ___ (cost) to send a parcel to Spain? => does ; cost
+
+### choice: Choose the correct option.
+“Where’s Sara?” “She ___ in the garden.” => works | *’s working | work | worked
+I ___ to bed late every night. => *go | am going | goes | going
+Hurry! The bus ___. => leaves now | *is leaving | leave | leaving now is
+Normally I ___ tea, but today I’m having coffee. => am drinking | *drink | drinks | drinking
+My sister ___ for a new job at the moment. => looks | *is looking | look | looked
+He’s so annoying — he ___ his phone during meals! => always checks | *is always checking | always check | check always
+
+### correct: Correct the mistake in each sentence.
+I’m usually going to work by bus. => I usually go to work by bus.
+Look! The man over there tries to open your car. => Look! The man over there is trying to open your car.
+Water is boiling at 100 degrees. => Water boils at 100 degrees.
+Sorry, I can’t talk. I have dinner. => Sorry, I can’t talk. I’m having dinner. | Sorry, I can’t talk. I am having dinner.
+They live in a hotel until their house is ready. => They’re living in a hotel until their house is ready. | They are living in a hotel until their house is ready.
+
+### transform: Rewrite each sentence as an annoyed complaint using always + present continuous.
+He leaves the door open. => He’s always leaving the door open. | He is always leaving the door open.
+You forget my birthday. => You’re always forgetting my birthday. | You are always forgetting my birthday.
+They complain about the food. => They’re always complaining about the food. | They are always complaining about the food.
+She borrows my clothes. => She’s always borrowing my clothes. | She is always borrowing my clothes.
+
+### order: Put the words in the correct order.
+I / am / staying / with my cousin / this month.
+My cousin / lives / in / a big house / near the sea.
+What / are / you / reading / at the moment?
+How / often / does / it / rain / here?
+
+### match: Match each sentence with its meaning.
+I’m living in Rome. => temporary situation
+I live in Rome. => permanent situation
+It’s raining. => happening now
+It rains a lot in autumn. => general fact
+You’re always shouting! => annoying habit
+
+@unit B 4
+@summary Some verbs describe states, not actions, and are not normally used in the continuous; others change meaning.
+## State verbs
+Some verbs are normally used only in simple tenses because they describe states, not actions: like, love, hate, want, need, prefer, know, realise, believe, mean, understand, remember, belong, own, contain, consist, seem.
+E: I don’t understand this sentence. (not I’m not understanding)
+E: Do you know that woman over there?
+E: This box contains old photos.
+E: It seems that nobody is at home.
+## Verbs with two meanings
+Some verbs have a state meaning (simple) and an action meaning (continuous): think, have, see, taste, smell, be.
+T: State (simple) | Action (continuous)
+T: I think you’re right. (= believe) | I’m thinking about my plans. (= considering)
+T: She has a car. (= owns) | She’s having a shower. (= taking)
+T: I see what you mean. (= understand) | I’m seeing the doctor tomorrow. (= meeting)
+T: This soup tastes good. | He’s tasting the soup.
+T: He’s selfish. (character) | He’s being selfish. (behaviour now)
+E: Are you thinking of moving? / What do you think of my idea?
+
+### gap: Put the verb into the correct form, present simple or present continuous.
+I ___ (not / believe) a word he says. => don’t believe | do not believe | don't believe
+This bag ___ (belong) to my brother. => belongs
+Who ___ this car ___ (belong) to? => does ; belong
+I ___ (think) about changing my job. => am thinking | ’m thinking | 'm thinking
+I ___ (think) you should apologise. => think
+We ___ (have) a great time here! => are having | ’re having
+They ___ (have) three children. => have
+This cake ___ (taste) delicious. => tastes
+I ___ (need) some help with these bags. => need
+Why ___ you ___ (be) so unfriendly today? You’re not usually like this. => are ; being
+
+### choice: Choose the correct option.
+I ___ what you mean. => *see | am seeing | sees | seeing
+Do you ___ my phone number? => remembering | *remember | remembers | are remember
+She ___ her lawyer this afternoon. => sees | *is seeing | see | seeing
+This book ___ to the library. => is belonging | *belongs | belong | belonging
+What ___ of the new teacher? => are you thinking | *do you think | you think | think you
+I ___ a terrible headache today. => am having | *have | has | having
+
+### correct: Correct the mistake in each sentence.
+I’m knowing her very well. => I know her very well.
+Are you wanting a drink? => Do you want a drink?
+This soup is tasting too salty. => This soup tastes too salty.
+I’m not understanding the question. => I don’t understand the question. | I do not understand the question.
+He’s owning two flats in the city. => He owns two flats in the city.
+
+### transform: Rewrite using the verb in brackets in the correct form.
+In my opinion, it’s a good idea. (think) => I think it’s a good idea. | I think it is a good idea.
+She’s considering a trip to Japan. (think about) => She’s thinking about a trip to Japan. | She is thinking about a trip to Japan.
+The jar is full of coins. (contain) => The jar contains coins.
+Tim is behaving very rudely at the moment. (be) => Tim is being very rude. | Tim’s being very rude.
+
+### order: Put the words in the correct order.
+I / don’t / remember / his name.
+What / are / you / thinking / about?
+Who / does / this umbrella / belong / to?
+The kitchen / smells / of fresh bread.
+
+### match: Match the sentence with its meaning.
+I’m having lunch. => I’m eating it now.
+I have a bike. => I own one.
+I think so. => That is my opinion.
+I’m thinking. => My mind is working on it.
+I’m seeing Jo tonight. => I have arranged to meet her.
+
+@unit B 5
+@summary Use the past simple for finished actions and situations at a definite time in the past.
+## Form
+Regular verbs add -ed (work → worked, live → lived, stop → stopped, study → studied). Many common verbs are irregular (go → went, see → saw). Negatives and questions use did/didn’t + base verb.
+T: Positive | Negative | Question
+T: I worked / I went | I didn’t work / go | Did you work / go?
+T: she was / they were | she wasn’t / they weren’t | Was she? / Were they?
+E: We visited Prague in 2022.
+E: I didn’t sleep well last night.
+E: Did you see the match on Saturday?
+## Use
+Use the past simple when the action or situation is finished and we know or say when it happened: yesterday, last week, in 2010, two days ago, when I was a child. It is also the normal tense for telling a series of events.
+E: Mozart wrote more than 600 pieces of music.
+E: She opened the door, looked around and went in.
+E: When did your grandparents get married?
+E: The shops were closed, so we came home.
+
+### gap: Complete with the past simple of the verb in brackets.
+We ___ (spend) two weeks in Greece last summer. => spent
+I ___ (not / have) time to call you yesterday. => didn’t have | did not have | didn't have
+Where ___ you ___ (buy) that jacket? => did ; buy
+The film ___ (be) really boring. => was
+They ___ (stop) the car and ___ (ask) for directions. => stopped ; asked
+Shakespeare ___ (write) Hamlet around 1600. => wrote
+___ the children ___ (enjoy) the trip? => Did ; enjoy
+I ___ (lose) my wallet on the train. => lost
+We ___ (not / be) at home when you called. => weren’t | were not | weren't
+She ___ (try) to call you three times. => tried
+
+### choice: Choose the correct option.
+I ___ him two days ago. => have seen | *saw | see | was seeing
+When ___ the accident happen? => was | *did | has | does
+We ___ the museum because it was closed. => didn’t visited | *didn’t visit | not visited | wasn’t visit
+They ___ very tired after the journey. => was | *were | did | been
+Who ___ the telephone? => did invent | *invented | was invent | invents
+He ___ his leg when he was skiing. => breaked | *broke | broken | has broke
+
+### correct: Correct the mistake in each sentence.
+I didn’t went to work yesterday. => I didn’t go to work yesterday. | I did not go to work yesterday.
+Did you saw the news? => Did you see the news?
+We was very happy with the hotel. => We were very happy with the hotel.
+She buyed a new laptop last week. => She bought a new laptop last week.
+I have met him last year. => I met him last year.
+
+### transform: Write past simple questions.
+you / go out / last night => Did you go out last night?
+where / you / stay / in Paris => Where did you stay in Paris?
+what time / the train / leave => What time did the train leave?
+how much / your phone / cost => How much did your phone cost?
+
+### order: Put the words in the correct order.
+We / didn’t / get / home / until midnight.
+When / did / you / start / learning English?
+The weather / was / terrible / last weekend.
+She / left / school / when she was sixteen.
+
+### match: Match the verbs with their past forms.
+think => thought
+catch => caught
+choose => chose
+fall => fell
+teach => taught
+
+@unit B 6
+@summary Use the past continuous (was/were + -ing) for an action in progress at a past moment, often interrupted by a shorter action.
+## Form and use
+The past continuous is was/were + verb-ing. It describes an action that was in progress at a particular time in the past: it had started but had not finished.
+T: Positive | Negative | Question
+T: I/he/she/it was working | I wasn’t working | Was she working?
+T: we/you/they were working | they weren’t working | Were you working?
+E: At 8 o’clock last night I was watching a film.
+E: This time yesterday we were flying over the Alps.
+E: It was raining when I woke up.
+## Past continuous and past simple together
+Use the past continuous for the longer background action and the past simple for the shorter action that happened in the middle of it. Use the past simple (not continuous) for actions that happened one after another.
+E: I was walking home when I saw an old friend.
+E: While she was cooking, the phone rang.
+E: When the phone rang, she answered it. (one action after the other)
+E: The sun was shining and the birds were singing. (scene description)
+
+### gap: Put the verb into the past continuous.
+At midnight I ___ (still / study). => was still studying
+What ___ you ___ (do) at ten o’clock this morning? => were ; doing
+We ___ (not / listen), so we didn’t hear the announcement. => weren’t listening | were not listening | weren't listening
+It ___ (snow) when we left the house. => was snowing
+The children ___ (play) in the garden all afternoon. => were playing
+___ she ___ (wear) a coat when you saw her? => Was ; wearing
+I ___ (not / drive) fast when the accident happened. => wasn’t driving | was not driving | wasn't driving
+They ___ (have) dinner when the lights went out. => were having
+Who ___ you ___ (talk) to when I came in? => were ; talking
+
+### choice: Choose the correct option.
+I ___ in the shower when you called. => was | *was being | were | am
+While we ___ dinner, the doorbell rang. => had | *were having | have | was having
+He ___ his arm when he was playing rugby. => was breaking | *broke | breaks | has broken
+When I arrived, they ___ for me. => waited | *were waiting | was waiting | wait
+She opened the letter and ___ it. => was reading | *read | reading | were reading
+What ___ when the fire started? => did you do | *were you doing | you were doing | have you done
+
+### correct: Correct the mistake in each sentence.
+I was see a strange light in the sky. => I saw a strange light in the sky.
+When the teacher came in, we talked loudly. => When the teacher came in, we were talking loudly.
+They was waiting at the bus stop. => They were waiting at the bus stop.
+While I walked to work, I met Tom. => While I was walking to work, I met Tom.
+What did you doing at nine o’clock? => What were you doing at nine o’clock?
+
+### transform: Join the sentences using when and the past continuous / past simple.
+I was having a bath. The phone rang. => I was having a bath when the phone rang.
+We were watching TV. The power went off. => We were watching TV when the power went off.
+She was crossing the road. She dropped her bag. => She was crossing the road when she dropped her bag.
+They were sleeping. The alarm went off. => They were sleeping when the alarm went off.
+
+### order: Put the words in the correct order.
+What / were / you / doing / at midnight?
+The sun / was / shining / when we arrived.
+I / wasn’t / paying / attention / to the teacher.
+While / they / were / talking, / the train / left.
+
+### match: Match the sentence halves.
+I cut my finger => while I was chopping onions.
+He fell asleep => while he was reading.
+We met our neighbours => when we were walking the dog.
+She was living in Berlin => when she met her husband.
+The phone rang => while I was driving.

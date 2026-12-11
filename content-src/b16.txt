@@ -1,0 +1,525 @@
+@unit B 105
+@summary Form comparatives with -er (cheaper) for short adjectives and more (more expensive) for longer ones.
+## -er or more?
+We use -er for one-syllable adjectives and two-syllable adjectives ending in -y. We use more for most other adjectives of two or more syllables, and for adverbs ending in -ly.
+T: Type | Comparative
+T: short (one syllable) | cheap → cheaper, big → bigger, nice → nicer
+T: ending in -y | easy → easier, happy → happier, early → earlier
+T: long (two+ syllables) | expensive → more expensive, modern → more modern
+T: -ly adverbs | slowly → more slowly, carefully → more carefully
+E: Some adjectives use both: quieter / more quiet, clever / more clever, narrow, simple.
+E: Less is the opposite of more: This car is less expensive.
+## Irregular comparatives
+A few very common adjectives and adverbs have irregular comparative forms.
+T: Base | Comparative
+T: good / well | better
+T: bad / badly | worse
+T: far | further / farther
+E: Is your leg feeling better today?
+E: The weather got worse.
+E: How much further is it?
+
+### gap: Write the comparative form of the word in brackets.
+This chair is ___ (comfortable) than that one. => more comfortable
+My brother is ___ (old) than me. => older
+Today is ___ (hot) than yesterday. => hotter
+The test was ___ (easy) than I expected. => easier
+Can you speak ___ (slowly), please? => more slowly
+Her English is ___ (good) than mine. => better
+The traffic is ___ (bad) today than usual. => worse
+This street is ___ (busy) than ours. => busier
+Is it much ___ (far) to the beach? => further | farther
+Gold is ___ (expensive) than silver. => more expensive
+
+### choice: Choose the correct option.
+My car is ___ than yours. => more fast | *faster | fastest | more faster
+She’s ___ than her sister. => more pretty | *prettier | prettiest | more prettier
+This film is ___ than the book. => interestinger | *more interesting | most interesting | interesting more
+I feel ___ today. => more good | *better | best | gooder
+He drives ___ than his wife. => carefuler | *more carefully | more careful | carefully more
+The weather is getting ___. => badder | *worse | worst | more bad
+
+### correct: Correct the mistake in each sentence.
+This exercise is more easy than the last one. => This exercise is easier than the last one.
+He is more taller than me. => He is taller than me. | He is taller than I am.
+My new job is more good than my old one. => My new job is better than my old one.
+Her house is biger than mine. => Her house is bigger than mine.
+Can you work more quick? => Can you work more quickly? | Can you work quicker?
+
+### transform: Rewrite using the comparative of the adjective in brackets.
+My bag isn’t as heavy as yours. (heavy) => Your bag is heavier than mine.
+The bus isn’t as fast as the train. (fast) => The train is faster than the bus.
+This hotel is not as modern as that one. (modern) => That hotel is more modern than this one.
+Yesterday wasn’t as cold as today. (cold) => Today is colder than yesterday.
+
+### order: Put the words in the correct order.
+My / sister / is / younger / than me.
+This / one / is / more / expensive.
+The / weather / is / getting / better.
+Can / you / speak / more / clearly?
+
+### match: Match the adjectives with their comparatives.
+good => better
+bad => worse
+far => further
+thin => thinner
+dry => drier
+
+@unit B 106
+@summary Make comparatives stronger or weaker (much better, a bit cheaper), use any/no + comparative, and double comparatives.
+## Much, a lot, far, a bit, slightly
+We can use much / a lot / far (= a big difference) and a bit / a little / slightly (= a small difference) before comparatives. Even makes the comparison stronger.
+T: Big difference | Small difference
+T: much bigger / a lot cheaper / far more expensive | a bit older / a little faster / slightly better
+E: This hotel is much nicer than the last one.
+E: Could you speak a bit more slowly?
+E: The second film was even better than the first.
+## Any / no + comparative
+We use any and no with comparatives, especially any longer, no longer, no better.
+E: I can’t wait any longer.
+E: This one is no better than the other. (= not better at all)
+E: Is it any easier now?
+## Repeated comparatives; the… the…
+Comparative and comparative = increasing or decreasing continuously. The + comparative, the + comparative = one thing depends on another.
+E: It’s getting colder and colder.
+E: Travel is becoming more and more expensive.
+E: The sooner, the better.
+E: The more you practise, the better you get.
+
+### gap: Complete the sentences.
+This one is ___ cheaper — only 10 euros instead of 50. => much | a lot | far
+I’m feeling a ___ better today, thanks. => bit | little
+It’s getting ___ and ___ (dark). => darker ; darker
+The ___ you study, the more you learn. => more
+I can’t stand it any ___. => longer | more
+The ___ (soon) we leave, the ___ (early) we’ll arrive. => sooner ; earlier
+His second book was ___ better than his first. => even | much | far | a lot
+Prices are getting ___ and ___ expensive. => more ; more
+The food here is ___ better than at the other place. => no | much | a lot | far | slightly
+Is the exam any ___ (easy) this year? => easier
+
+### choice: Choose the correct option.
+This bag is ___ heavier than that one. => very | *much | more | many
+The ___ I see him, the more I like him. => much | *more | most | many
+My English is getting ___. => more better and better | *better and better | best and best | good and good
+I can’t walk ___. My feet hurt. => no further | *any further | any more further | further any
+It’s ___ more difficult than I thought. => very | *slightly | many | too
+The ___ the better. => soon | *sooner | soonest | more soon
+
+### correct: Correct the mistake in each sentence.
+This car is very cheaper than that one. => This car is much cheaper than that one. | This car is a lot cheaper than that one.
+It’s getting more cold and more cold. => It’s getting colder and colder.
+The more you sleep, the more better you feel. => The more you sleep, the better you feel.
+I can’t wait no longer. => I can’t wait any longer. | I can wait no longer.
+Things are getting more bad. => Things are getting worse.
+
+### transform: Rewrite using the… the….
+If you practise more, you play better. => The more you practise, the better you play. | The more you practice, the better you play.
+If the room is bigger, it is more expensive. => The bigger the room, the more expensive it is.
+If you leave earlier, you’ll arrive earlier. => The earlier you leave, the earlier you’ll arrive.
+When I get older, I get happier. => The older I get, the happier I am. | The older I get, the happier I get.
+
+### order: Put the words in the correct order.
+It’s / getting / hotter / and hotter.
+The / sooner / the / better.
+She’s / a / lot / taller / than her brother.
+I / don’t / work / there / any longer.
+
+### match: Match the sentence halves.
+The more you read, => the more you know.
+The weather got worse => and worse.
+The train is much => faster than the bus.
+I’m a bit => tired, but I’m fine.
+He doesn’t live here => any more.
+
+@unit B 107
+@summary Use as… as to say things are equal, not as… as for less, and use than / as with pronouns correctly.
+## As… as and not as… as
+As + adjective/adverb + as means equal. Not as/so… as means less.
+E: My bike is as fast as yours. (the same)
+E: Tom isn’t as tall as his brother. (= Tom is shorter)
+E: It’s not as cold as yesterday.
+E: Twice as / three times as: Petrol is twice as expensive as it was.
+E: As much as / as many as: I don’t earn as much as you.
+## The same as
+We say the same as (not the same like).
+E: Your phone is the same as mine.
+E: She has the same job as her mother.
+## Than me / than I am
+After than and as we can use object pronouns (me, him, her) or subject + auxiliary (I am, he does) — the second is more formal.
+T: Informal | Formal
+T: She’s older than me. | She’s older than I am.
+T: He works as hard as her. | He works as hard as she does.
+E: You’re much better at this than I am.
+
+### gap: Complete with as, than or the same as.
+She’s as tall ___ her father. => as
+My house is bigger ___ yours. => than
+This book isn’t ___ good as the film. => as
+Your bag is ___ mine. Did we buy them in the same shop? => the same as
+He earns twice ___ much as I do. => as
+I don’t speak French as well ___ you. => as
+She’s older ___ I am. => than
+The weather today is ___ yesterday — grey and rainy. => the same as
+It’s not ___ expensive as I thought. => as | so
+You’re much faster ___ me. => than
+
+### choice: Choose the correct option.
+My score was the same ___ yours. => like | *as | than | that
+He’s not ___ clever as he thinks. => more | *as | than | same
+She can run as fast ___ me. => than | *as | like | that
+This room is three times as big ___ the other one. => than | *as | like | so
+You are taller ___ him. => as | *than | that | like
+I didn’t enjoy it as ___ as I expected. => more | *much | many | most
+
+### correct: Correct the mistake in each sentence.
+She is as tall than her brother. => She is as tall as her brother.
+My phone is the same like yours. => My phone is the same as yours.
+He is not so clever like his sister. => He is not as clever as his sister. | He isn’t as clever as his sister.
+I am older as you. => I am older than you. | I’m older than you.
+This city is twice as big than mine. => This city is twice as big as mine.
+
+### transform: Rewrite using not as… as.
+Anna is taller than Lisa. (Lisa…) => Lisa isn’t as tall as Anna. | Lisa is not as tall as Anna.
+The train is more comfortable than the bus. (The bus…) => The bus isn’t as comfortable as the train. | The bus is not as comfortable as the train.
+Today is warmer than yesterday. (Yesterday…) => Yesterday wasn’t as warm as today. | Yesterday was not as warm as today.
+He works harder than me. (I…) => I don’t work as hard as him. | I don’t work as hard as he does.
+
+### order: Put the words in the correct order.
+She / isn’t / as / old / as me.
+Your / car / is / the same / as mine.
+It’s / twice / as / big / as our flat.
+He’s / taller / than / I / am.
+
+### match: Match the sentence halves.
+This test wasn’t as hard => as the last one.
+She has the same eyes => as her mother.
+I don’t have as much time => as I would like.
+He is much taller => than his father.
+The tickets cost twice as much => as last year.
+
+@unit B 108
+@summary Form superlatives (the longest, the most enjoyable) and use them with in, of, and the present perfect.
+## Form
+We use the + -est for short adjectives and the most / the least for longer ones. Spelling rules are the same as for comparatives.
+T: Adjective | Superlative
+T: long | the longest
+T: big | the biggest
+T: happy | the happiest
+T: enjoyable | the most enjoyable
+T: good / bad / far | the best / the worst / the furthest
+E: Mount Everest is the highest mountain in the world.
+E: It was the most boring film I’ve ever seen.
+## In, of, ever and one of
+After superlatives we use in for places and groups (in the world, in the class) and of for periods or numbers (of the year, of the three). We often use the present perfect with ever.
+E: He’s the best player in the team.
+E: It was the hottest day of the year.
+E: She’s the nicest person I’ve ever met.
+E: One of the + superlative + plural noun: It’s one of the oldest buildings in the city.
+E: Most + adjective without the can mean “very”: That’s most kind of you.
+
+### gap: Write the superlative form of the word in brackets.
+It’s the ___ (cold) winter for twenty years. => coldest
+She’s the ___ (intelligent) student in the class. => most intelligent
+That was the ___ (bad) meal I’ve ever eaten. => worst
+Who is the ___ (good) singer in the world? => best
+This is the ___ (easy) question of all. => easiest
+It’s one of the ___ (big) cities in Europe. => biggest
+What’s the ___ (far) you have ever run? => furthest | farthest
+That’s the ___ (funny) joke I’ve ever heard. => funniest
+It was the ___ (exciting) day of my life. => most exciting
+Which is the ___ (expensive) of the three? => most expensive
+
+### choice: Choose the correct option.
+It’s the tallest building ___ the city. => of | *in | at | on
+She’s the best student ___ the three. => in | *of | at | on
+This is the ___ book I’ve ever read. => more interesting | *most interesting | interestingest | most interested
+He is one of the richest ___ in the world. => man | *men | mans | of men
+That’s the ___ film I’ve ever seen! => baddest | *worst | most bad | worse
+It was the ___ day of the year. => hotest | *hottest | most hot | hoter
+
+### correct: Correct the mistake in each sentence.
+She is the most tall girl in the school. => She is the tallest girl in the school.
+It is the better restaurant in town. => It is the best restaurant in town.
+He is one of the best player in the team. => He is one of the best players in the team.
+This is the most cheap hotel. => This is the cheapest hotel.
+It was the happiest day in my life. => It was the happiest day of my life.
+
+### transform: Rewrite using a superlative + ever.
+I have never seen such a beautiful place. => It’s the most beautiful place I’ve ever seen. | It is the most beautiful place I have ever seen.
+I have never eaten such a good pizza. => It’s the best pizza I’ve ever eaten. | It is the best pizza I have ever eaten.
+I have never read such a boring book. => It’s the most boring book I’ve ever read. | It is the most boring book I have ever read.
+I have never met such a funny person. => He’s the funniest person I’ve ever met. | She’s the funniest person I’ve ever met. | They’re the funniest person I’ve ever met.
+
+### order: Put the words in the correct order.
+It’s / the / longest / river / in Europe.
+She’s / the / kindest / person / I know.
+What’s / the / most / dangerous / animal?
+It / was / one / of / the best days / of my life.
+
+### match: Match the sentence halves.
+The Pacific is the largest => ocean in the world.
+Today is the shortest => day of the year.
+She’s the youngest => person in the team.
+That was the worst => storm in years.
+It’s one of the most popular => tourist attractions in Spain.
+
+@unit B 109
+@summary Put the object directly after the verb, and put place before time at the end of a sentence.
+## Verb + object
+The verb and the object normally go together. We don’t put an adverb or other words between them.
+T: Right | Wrong
+T: I like football very much. | I like very much football.
+T: She speaks English well. | She speaks well English.
+T: Did you see Tom yesterday? | Did you see yesterday Tom?
+E: I read the newspaper every day.
+E: He ate his breakfast quickly. / He quickly ate his breakfast.
+## Place and time
+After a verb, we usually say where (place) before when (time). Time can also go at the beginning.
+T: Place | Time
+T: I go to work | every morning.
+T: We arrived at the hotel | late at night.
+T: She was born in Lisbon | in 1990.
+E: I’ve lived in this house since I was a child.
+E: On Saturday we went to the beach.
+E: Order of place expressions: small before big — at a café in the old town in Rome.
+
+### gap: Write the words in brackets in the correct position.
+I like ___ (very much / chocolate). => chocolate very much
+She speaks ___ (Japanese / fluently). => Japanese fluently
+We went ___ (last summer / to Greece). => to Greece last summer
+He arrived ___ (at 8 o’clock / at work). => at work at 8 o’clock
+I met ___ (in the street / your sister) yesterday. => your sister in the street
+Please read ___ (carefully / the instructions). => the instructions carefully
+She has worked ___ (since 2015 / at the bank). => at the bank since 2015
+I didn’t sleep ___ (last night / well). => well last night
+They play ___ (every Sunday / tennis). => tennis every Sunday
+We’ll see you ___ (tomorrow / at the station). => at the station tomorrow
+
+### choice: Choose the correct sentence.
+Which sentence is correct? => I like very much this song. | *I like this song very much. | I very much this song like. | Very much I like this song.
+Which sentence is correct? => She plays well the piano. | *She plays the piano well. | She well plays the piano. | Well she plays the piano.
+Which sentence is correct? => We went last week to Rome. | *We went to Rome last week. | We last week to Rome went. | To Rome went we last week.
+Which sentence is correct? => He drinks every morning coffee. | *He drinks coffee every morning. | He coffee drinks every morning. | Every morning drinks he coffee.
+Which sentence is correct? => I left at 7 home. | *I left home at 7. | I at 7 left home. | Home I left at 7.
+Which sentence is correct? => They have lived since 2010 here. | *They have lived here since 2010. | They here have lived since 2010. | Since 2010 here they have lived.
+
+### correct: Correct the word order.
+I bought for my mother a present. => I bought a present for my mother. | I bought my mother a present.
+She cleaned very carefully the room. => She cleaned the room very carefully.
+We arrived yesterday in London. => We arrived in London yesterday.
+He speaks very well French. => He speaks French very well.
+I go every day to the gym. => I go to the gym every day.
+
+### transform: Rewrite the sentence starting with the time expression.
+We went to the cinema on Friday. (On Friday…) => On Friday we went to the cinema. | On Friday, we went to the cinema.
+I visited my grandparents last weekend. (Last weekend…) => Last weekend I visited my grandparents. | Last weekend, I visited my grandparents.
+She moved to Canada in 2019. (In 2019…) => In 2019 she moved to Canada. | In 2019, she moved to Canada.
+They play football every Saturday. (Every Saturday…) => Every Saturday they play football. | Every Saturday, they play football.
+
+### order: Put the words in the correct order.
+I / didn’t / like / the film / very much.
+She / goes / to the gym / three times a week.
+We / met / at a café / in the old town.
+He / read / the letter / slowly.
+
+### match: Match the sentence halves.
+I’ve been waiting => at the bus stop for an hour.
+She speaks Spanish => very well.
+We had dinner => at a lovely restaurant last night.
+He finished his homework => quickly.
+They got married => in Paris in 2018.
+
+@unit B 110
+@summary Put frequency adverbs and words like also, just, still, all, both in the middle of the sentence, in the right position.
+## Position in the middle
+Some adverbs (always, often, usually, sometimes, never, also, just, already, still, probably, even, all, both) go in the middle of the sentence. Their position depends on the verb.
+T: Verb | Position | Example
+T: be (am/is/are/was) | after be | She is always late.
+T: one-word verb | before the verb | I often go out.
+T: auxiliary + verb | after the first auxiliary | I have never been there. / I can always help.
+E: We were both tired.
+E: They have all gone home.
+E: She probably knows the answer.
+## Questions and negatives
+In questions, the adverb goes after the subject. In negative sentences, probably goes before the negative auxiliary.
+E: Do you often go swimming?
+E: Have you ever been to Peru?
+E: He probably won’t come. (not He won’t probably come)
+E: I don’t usually eat breakfast. (usually after don’t)
+E: Sometimes and usually can also go at the beginning: Sometimes I walk to work.
+
+### gap: Write the adverb in brackets in the correct position.
+She ___ late. (is / always) => is always
+I ___ breakfast (never / eat). => never eat
+They ___ (have / already) left. => have already
+We ___ (were / both) very happy. => were both
+He ___ (probably / won’t) come. => probably won’t | probably will not
+Do you ___ (often / go) to the cinema? => often go
+I ___ (can / never) remember his name. => can never
+She ___ (also / speaks) Italian. => also speaks
+They ___ (are / still) waiting. => are still
+I ___ (have / just) finished my work. => have just | ’ve just
+
+### choice: Choose the correct sentence.
+Which sentence is correct? => She always is happy. | *She is always happy. | Always she is happy. | She is happy always is.
+Which sentence is correct? => I go never to the gym. | *I never go to the gym. | I go to the gym never. | Never go I to the gym.
+Which sentence is correct? => We have finished all. | *We have all finished. | We all have finished. | All we have finished.
+Which sentence is correct? => He won’t probably come. | *He probably won’t come. | He won’t come probably not. | Probably he come won’t.
+Which sentence is correct? => I have been never to Japan. | *I have never been to Japan. | I never have been to Japan. | Never I have been to Japan.
+Which sentence is correct? => Are always you so busy? | *Are you always so busy? | Always are you so busy? | You are so busy always are?
+
+### correct: Correct the word order.
+I eat usually at home. => I usually eat at home.
+She is late often. => She is often late.
+They have finished both. => They have both finished.
+I don’t know still the answer. => I still don’t know the answer.
+He has been always kind to me. => He has always been kind to me.
+
+### transform: Add the word in brackets in the correct position.
+I go to the cinema. (rarely) => I rarely go to the cinema.
+She has finished. (already) => She has already finished.
+We were tired. (all) => We were all tired.
+They will be late. (probably) => They will probably be late.
+
+### order: Put the words in the correct order.
+I / have / never / seen / snow.
+She / is / always / in a hurry.
+We / usually / have / lunch / at one.
+They / can / both / speak / German.
+
+### match: Match the sentence halves.
+I always => drink coffee in the morning.
+She has never => been on a plane.
+We were all => very surprised.
+He will probably => call you tonight.
+You can also => pay by card.
+
+@unit B 111
+@summary Use still, any more / any longer / no longer, yet and already to talk about whether something continues, has stopped or has happened.
+## Still and any more
+Still = something continues; it has not stopped. Not… any more / not… any longer / no longer = something has stopped. No longer goes in the middle of the sentence and is more formal.
+T: Continues | Has stopped
+T: She still lives in Rome. | She doesn’t live in Rome any more.
+T: It’s still raining. | It isn’t raining any longer.
+T: I still remember it. | He no longer works here.
+E: Still usually goes in the middle (I still love you), but before a negative auxiliary: I still haven’t finished.
+## Yet and already
+Yet = until now; it is used in questions and negatives, usually at the end. Already = something has happened sooner than expected; it goes in the middle.
+E: Have you finished yet?
+E: I haven’t decided yet.
+E: “When is Kate leaving?” “She has already left.”
+E: Is it ten o’clock already? (surprise)
+E: Compare: She still hasn’t replied. (stronger, surprised) / She hasn’t replied yet.
+
+### gap: Complete with still, yet, already or any more.
+Have you finished your homework ___? => yet
+I’m ___ hungry. Is there any more food? => still
+He doesn’t work here ___. He left last year. => any more | any longer
+Hurry up! The film has ___ started. => already
+It’s 11 o’clock and she ___ hasn’t woken up. => still
+“Shall I call Tom?” “I’ve ___ called him.” => already
+We haven’t booked our holiday ___. => yet
+Do you ___ live in the same flat? => still
+I don’t play the piano ___. I stopped years ago. => any more | any longer
+Is it lunchtime ___? The morning went so fast. => already
+
+### choice: Choose the correct option.
+I ___ remember my first day at school. => yet | *still | already | any more
+She’s ___ arrived. She’s in the kitchen. => yet | *already | still | any more
+They don’t live here ___. => still | *any more | already | yet
+Have you read the book ___? => still | *yet | already yet | any more
+He ___ hasn’t paid me back. => yet | *still | already | any more
+I ___ smoke. I gave up last year. => still not | *no longer | any longer | yet
+
+### correct: Correct the mistake in each sentence.
+I haven’t yet finished. => I haven’t finished yet.
+She doesn’t still live with her parents. (she has moved out) => She doesn’t live with her parents any more. | She no longer lives with her parents.
+Have you already eaten yet? => Have you eaten yet? | Have you already eaten?
+He works no longer here. => He no longer works here. | He doesn’t work here any more.
+I still don’t have finished. => I still haven’t finished.
+
+### transform: Rewrite using the word in brackets.
+She stopped working at the bank. (any more) => She doesn’t work at the bank any more.
+The rain hasn’t stopped. (still) => It’s still raining. | It is still raining.
+I haven’t done it. I’ll do it later. (yet) => I haven’t done it yet.
+They don’t live in Paris now. (no longer) => They no longer live in Paris.
+
+### order: Put the words in the correct order.
+Is / it / still / raining?
+I / haven’t / decided / yet.
+She / has / already / left.
+We / don’t / go / there / any more.
+
+### match: Match the questions and answers.
+Are you still working at the bank? => No, I left last month.
+Have you finished yet? => Not yet. Give me five minutes.
+Has the train left already? => Yes, you just missed it.
+Do you still play tennis? => Yes, every Sunday.
+Is Tom still asleep? => No, he’s already up.
+
+@unit B 112
+@summary Use even to say something is surprising or unusual, and even + comparative, even if / even when / even though.
+## Even
+We use even to say that something is unusual or surprising. Even usually goes in the middle of the sentence (with the verb), but can go before the word it focuses on. Not even = surprising in a negative sentence.
+E: Everybody came to the party, even Tom. (Tom rarely goes to parties.)
+E: She’s very rich. She even has her own plane.
+E: He didn’t even say thank you.
+E: I can’t even remember her name.
+## Even + comparative
+Even + comparative makes the comparison stronger.
+E: It was cold yesterday, but today it’s even colder.
+E: The second book is even better than the first.
+## Even though, even if, even when
+Even though = although (a fact). Even if = it doesn’t matter if something happens (a possibility). Even when = it doesn’t matter when.
+T: Expression | Example
+T: even though + fact | Even though she was tired, she kept working.
+T: even if + possibility | I’ll go even if it rains.
+T: even when | He never smiles, even when he’s happy.
+E: We cannot use even alone to join clauses: Even though it was late, we went out. (not Even it was late)
+
+### gap: Complete with even, even though, even if or even when.
+She speaks five languages. She ___ speaks Chinese. => even
+I couldn’t sleep ___ I was very tired. => even though
+I’ll finish this ___ it takes all night. => even if
+This test is ___ harder than the last one. => even
+He didn’t ___ say goodbye. => even
+She’s always cheerful, ___ things go wrong. => even when
+___ he’s rich, he lives in a small flat. => Even though
+I wouldn’t tell you ___ I knew. => even if
+Everyone was there — ___ my grandmother came! => even
+I never go out ___ I have time. => even when | even if
+
+### choice: Choose the correct option.
+___ it was raining, we went for a walk. => Even | *Even though | Even if | Even when
+I’ll come to the party, ___ I’m tired. => even | *even if | even so | even when if
+She didn’t ___ look at me. => even though | *even | even if | yet
+This hotel is ___ more expensive than the last one. => even if | *even | very | even though
+He works hard ___ he’s on holiday. => even though if | *even when | even | yet
+___ my little brother knows that! => Even if | *Even | Even though | Even so
+
+### correct: Correct the mistake in each sentence.
+Even it was cold, we went swimming. => Even though it was cold, we went swimming.
+I can’t remember even his name. => I can’t even remember his name.
+She is even more tall than her mother. => She is even taller than her mother.
+Even though I have time tomorrow, I won’t go. (I don’t know if I’ll have time) => Even if I have time tomorrow, I won’t go.
+He didn’t even to say sorry. => He didn’t even say sorry.
+
+### transform: Rewrite using the word in brackets.
+She was ill, but she went to work. (even though) => Even though she was ill, she went to work. | She went to work even though she was ill.
+It doesn’t matter if it’s expensive. I’ll buy it. (even if) => I’ll buy it even if it’s expensive. | Even if it’s expensive, I’ll buy it.
+Yesterday was hot. Today is hotter. (even) => Today is even hotter than yesterday. | Today is even hotter.
+He didn’t say hello. That surprised me. (not even) => He didn’t even say hello.
+
+### order: Put the words in the correct order.
+She / didn’t / even / call me.
+It’s / even / colder / than yesterday.
+I’ll / go / even / if / it rains.
+Even / my / dad / liked / the film.
+
+### match: Match the sentence halves.
+I couldn’t sleep, => even though I was exhausted.
+She’ll help you => even if she’s busy.
+He’s always polite, => even when he’s angry.
+Everyone laughed, => even the teacher.
+The sequel is => even better than the original.

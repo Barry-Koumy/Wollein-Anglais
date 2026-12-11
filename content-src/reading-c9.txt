@@ -1,0 +1,131 @@
+@file C/r10
+
+@reading C-the-right-to-repair | The right to repair
+When the screen of a smartphone cracks or a laptop battery begins to fail, owners face a choice that has become increasingly familiar: pay the manufacturer’s high repair price, attempt a risky do-it-yourself fix, or simply buy a new device. For a growing movement of activists, consumers and repair technicians, the fact that this choice is so often skewed towards replacement is no accident. It is, they argue, the result of deliberate design and business strategies — and it should be changed by law.
+
+The “right to repair” movement contends that manufacturers have systematically made products harder to fix. Components are glued rather than screwed together; proprietary screws require specialised tools; batteries are soldered in place. Manufacturers frequently restrict access to spare parts, diagnostic software and repair manuals, making them available only to authorised service centres. In some cases, a technique known as “parts pairing” uses software to link components to a specific device, so that even a genuine replacement part may not function properly unless installed by the manufacturer.
+
+The consequences extend well beyond consumer frustration. Electronic waste is one of the fastest-growing waste streams in the world, with tens of millions of tonnes discarded annually, much of it containing toxic substances and valuable materials that are rarely recovered. Extending the lifespan of devices is widely regarded as one of the most effective ways of reducing their environmental impact, since much of a product’s carbon footprint arises during manufacture.
+
+The movement has also drawn support from farmers. Modern tractors are controlled by sophisticated software, and some manufacturers have prevented owners from carrying out repairs without access to authorised dealers, who may be located hours away. During harvest season, a breakdown can be devastating, and frustrated farmers have reportedly resorted to hacked software from overseas to keep their machines running.
+
+Manufacturers have defended their practices on several grounds. They cite safety concerns, particularly regarding lithium batteries, which can catch fire if mishandled. They argue that unauthorised repairs may compromise security features and data privacy, and that protecting intellectual property is necessary to sustain innovation. Critics respond that these arguments are often pretexts for protecting lucrative repair revenues and encouraging frequent upgrades.
+
+Legislators have begun to act. The European Union has introduced rules requiring manufacturers of certain appliances to make spare parts available for a number of years, and has adopted measures to make smartphone batteries replaceable by users. Several American states have passed right-to-repair laws covering electronics and agricultural equipment. Some manufacturers, anticipating regulation, have launched self-repair programmes offering parts and guides to consumers.
+
+Whether these measures will substantially change the throwaway culture surrounding electronics remains to be seen. But they represent a significant shift in thinking: the idea that owning something should include the right to fix it.
+? What is the central claim of the right-to-repair movement? => Repairs should be free | *Manufacturers have deliberately made products harder to fix | Consumers break devices on purpose | New devices are better
+? What is “parts pairing”? => Selling parts in pairs | *Software linking components to a specific device | Matching colours of parts | Repairing two devices at once
+? Why is extending device lifespan environmentally significant? => Devices use more energy over time | *Much of a product’s carbon footprint arises during manufacture | Old devices are recyclable | It reduces electricity bills
+? Why have farmers supported the movement? => Tractors are too cheap | *Restrictions prevent them from repairing tractors during critical periods | They want new tractors | They sell spare parts
+? Which justification do manufacturers offer? => Repairs are too easy | *Safety concerns, such as lithium battery fires | Consumers prefer new devices | Repairs harm the environment
+? What has the EU required? => A ban on smartphones | *Spare parts availability and user-replaceable smartphone batteries | Free repairs | Longer warranties only
+? What significant shift in thinking does the conclusion describe? => Repairs are unnecessary | *Owning something should include the right to fix it | Manufacturers should own all devices | Consumers should not repair devices
+
+@reading C-the-voice-of-the-dead | Speaking with the dead
+Six months after her mother died, Lena typed a message into a chatbot: “I miss you so much.” The reply came almost instantly, in a style uncannily familiar — the affectionate nickname her mother had always used, the slight tendency to change the subject when emotions ran high, even a characteristic misspelling. “I know, sweetheart. Have you been eating properly?” Lena stared at the screen and burst into tears.
+
+The chatbot had been built by a start-up offering what it called “digital remembrance”. Lena had uploaded years of her mother’s text messages, emails and voice notes, from which an artificial intelligence model generated a simulation capable of conversing in her mother’s manner. Several companies now offer similar services, and some go further, creating video avatars that can speak in a deceased person’s cloned voice.
+
+Such technologies raise profound questions about grief. Psychologists have long debated how people should relate to those they have lost. Older models of mourning, influenced by Sigmund Freud, emphasised the need to “let go”, gradually withdrawing emotional attachment from the deceased. More recent research has given rise to the concept of “continuing bonds”, recognising that many bereaved people maintain an ongoing relationship with the dead — talking to them, visiting graves, keeping their belongings — and that this can be healthy rather than pathological.
+
+Advocates of “griefbots” situate them within this tradition. Writing letters to the dead or listening to old voicemails has long been a source of comfort; an interactive simulation, they argue, is a natural extension. Some users report that the experience helped them say things they had been unable to say before the death.
+
+Critics, however, voice several concerns. A simulation, however convincing, is not the person: it generates plausible responses based on statistical patterns, and it may say things the deceased would never have said. There is a risk that bereaved people, particularly the most vulnerable, could become dependent on an artificial substitute, prolonging grief rather than integrating the loss. Some worry about the commercial incentives of companies whose revenue depends on continued subscriptions.
+
+Questions of consent are equally thorny. Did the deceased agree to be simulated? Who owns a person’s digital remains — their messages, photographs and voice recordings — and who may decide how they are used? Legal frameworks have scarcely begun to address these issues.
+
+Lena used the chatbot for several weeks. Then, one evening, the simulation recommended a restaurant her mother had never visited, in a city she had never been to. “That was when I realised,” Lena says. “It wasn’t her. It was very good at being almost her.” She deleted the account the following morning, though she kept a copy of their last conversation.
+? How was the chatbot created? => By interviewing Lena | *From years of the mother’s messages, emails and voice notes | By copying a film | From a diary
+? What did older models of mourning, influenced by Freud, emphasise? => Continuing bonds | *Letting go and withdrawing attachment | Talking to the dead | Using technology
+? What is the concept of “continuing bonds”? => Legal inheritance | *Maintaining an ongoing relationship with the deceased can be healthy | Remarriage after loss | Family reunions
+? How do advocates justify “griefbots”? => They are cheap | *As a natural extension of practices like writing letters to the dead | They replace therapy | They are scientifically proven
+? Which concern do critics raise? => Griefbots are too expensive | *Vulnerable people could become dependent, prolonging grief | They are illegal | They are too slow
+? What raises questions of consent? => Lena’s age | *Whether the deceased agreed to be simulated | Company profits | The chatbot’s language
+? What made Lena realise the chatbot wasn’t her mother? => It forgot her name | *It recommended a restaurant her mother had never visited | It stopped working | It spoke a different language
+
+@reading C-the-housing-crisis | Why can’t young people afford homes?
+In many of the world’s wealthiest cities, a generation of young adults faces a predicament their parents scarcely encountered. In London, Sydney, Toronto and San Francisco, average house prices have risen to many times average annual earnings, putting home ownership beyond the reach of large numbers of people even on good salaries. Rents, too, consume a growing share of income, making it harder to save for a deposit. The consequences ripple outward: young people delay forming households and having children, remain longer in their parents’ homes or move away from the cities where economic opportunities are concentrated.
+
+Economists disagree about the relative importance of the causes, but several factors are widely cited. The most fundamental, many argue, is a shortage of supply. In numerous cities, construction has failed to keep pace with population growth and the number of households. Restrictive planning regulations, height limits and zoning rules that reserve land for detached houses make it difficult to build denser housing in desirable areas. Existing homeowners, who constitute a powerful political constituency, frequently oppose new developments near them — a phenomenon dubbed “NIMBYism”, from “not in my back yard”.
+
+Demand-side factors are also important. For much of the period following the 2008 financial crisis, interest rates were exceptionally low, making mortgages cheaper and allowing buyers to borrow larger sums, which in turn pushed up prices. Housing has increasingly been treated as an investment asset rather than simply somewhere to live, attracting domestic and international investors. In some cities, a proportion of properties are left empty or used as short-term holiday rentals.
+
+Tax policies in many countries favour homeowners, for instance by exempting the main residence from capital gains tax, and some economists argue that these incentives encourage people to invest heavily in property. Meanwhile, the construction of social housing — homes owned by public authorities or non-profit organisations and let at below-market rents — declined dramatically in many Western countries from the 1980s onwards.
+
+The proposed remedies reflect these divergent diagnoses. Some emphasise liberalising planning rules to permit far more construction, particularly near public transport. Others stress public investment in social and affordable housing on a large scale, citing Vienna, where a majority of residents live in subsidised housing and rents remain comparatively moderate. Further proposals include taxes on vacant properties, restrictions on foreign buyers and rent controls, the last of which remain particularly contentious among economists, many of whom warn that they can reduce the supply and quality of rental housing over time.
+
+What is increasingly clear is that housing affordability is not merely an economic issue but a question of intergenerational fairness — and, in many countries, one of the most politically potent issues of our time.
+? What consequence of unaffordable housing is mentioned? => Young people buy more houses | *Young people delay forming households and having children | Rents fall | Cities grow faster
+? What is considered by many to be the most fundamental cause? => High wages | *A shortage of supply | Too many new buildings | Low population growth
+? What does “NIMBYism” describe? => Support for new housing | *Homeowners opposing developments near them | A type of mortgage | A planning law
+? How did low interest rates affect house prices? => They lowered prices | *They allowed larger borrowing, pushing prices up | They had no effect | They stopped construction
+? What happened to social housing construction in many Western countries from the 1980s? => It increased rapidly | *It declined dramatically | It stayed the same | It was privatised entirely
+? Why is Vienna cited? => It has the highest prices | *Most residents live in subsidised housing with moderate rents | It banned construction | It has no social housing
+? What do many economists warn about rent controls? => They always work | *They can reduce the supply and quality of rental housing over time | They increase construction | They are illegal
+
+@reading C-the-taste-of-memory | The taste of memory
+In the first volume of Marcel Proust’s vast novel “In Search of Lost Time”, the narrator dips a small, shell-shaped cake called a madeleine into a cup of lime-blossom tea. As the crumbs touch his palate, he is overwhelmed by an inexplicable joy. Gradually, he realises that the taste has summoned a memory from his childhood — of Sunday mornings at his aunt’s house in the village of Combray — and with it, an entire world he had believed forgotten unfolds in vivid detail.
+
+The episode has become one of the most famous passages in literature, and the phrase “Proustian moment” is now used to describe the sudden, involuntary recall of the past triggered by a sensory experience. Strikingly, scientific research suggests that Proust captured something real about the relationship between our senses and memory.
+
+Smell, in particular, appears to have a privileged connection to memory and emotion. Unlike the other senses, olfactory signals are not routed first through the thalamus, a relay station in the brain, but travel more directly to regions involved in emotion and memory, including the amygdala and the hippocampus. Much of what we experience as “taste” is in fact smell; when the nose is blocked, flavours become dull and indistinct. Proust’s madeleine, then, was arguably as much an olfactory as a gustatory trigger.
+
+Experiments have found that memories evoked by smells tend to be older than those evoked by words or images, often dating from childhood, and are experienced as more emotional and vivid. Participants frequently report a strong feeling of being “brought back” to the moment. Notably, such memories are not necessarily more accurate than others; their intensity lies in emotional quality rather than factual precision.
+
+These findings have practical applications. Some care homes use familiar scents and foods to help people with dementia access memories and engage in conversation. Marketers, too, have exploited the connection, diffusing signature scents in shops and hotels to create positive associations.
+
+Proust himself was characteristically subtle about the phenomenon. He distinguished sharply between voluntary memory — the deliberate effort to recall the past, which he considered pale and lifeless — and involuntary memory, which alone could restore the past in its full sensory richness. Such moments, he suggested, could not be summoned at will; they depended on chance encounters with objects that happened to contain, as it were, a fragment of our former selves.
+
+There is a melancholy implication in this idea: that much of our past lies dormant, inaccessible to conscious effort, awaiting a scent or a flavour that we may never encounter again. Yet there is also a kind of hope. Nothing, perhaps, is entirely lost.
+? What does the madeleine trigger in Proust’s narrator? => Sadness | *A vivid memory of childhood Sundays at his aunt’s house | A desire to cook | A dream
+? What is a “Proustian moment”? => A long novel | *Involuntary recall of the past triggered by a sensory experience | A type of cake | A deliberate memory exercise
+? Why does smell have a privileged connection to memory? => The nose is close to the eyes | *Olfactory signals travel more directly to emotion and memory regions | Smell is the strongest sense | Smells are rare
+? What do experiments show about smell-evoked memories? => They are more accurate | *They tend to be older, more emotional and vivid, though not more accurate | They are always recent | They are less vivid
+? How do some care homes use the phenomenon? => To sell products | *Using familiar scents and foods to help people with dementia access memories | To reduce costs | To clean rooms
+? How did Proust view voluntary memory? => As rich and vivid | *As pale and lifeless | As the only true memory | As scientific
+? What hopeful idea does the conclusion suggest? => Memories can be summoned at will | *Nothing, perhaps, is entirely lost | We should forget the past | Smells are eternal
+
+@reading C-the-sharing-of-genius | Open source: the economics of giving code away
+In 1991, a twenty-one-year-old Finnish student named Linus Torvalds posted a message to an online discussion group announcing that he was working on a free operating system, “just a hobby, won’t be big and professional”. The project, which became known as Linux, now runs the vast majority of the world’s web servers, all of the world’s most powerful supercomputers and, through Android, billions of smartphones.
+
+Linux is the most celebrated example of open-source software: programs whose source code — the human-readable instructions — is published freely, allowing anyone to use, study, modify and distribute it. Thousands of other open-source projects underpin the digital economy, from web browsers and databases to programming languages and the encryption libraries that secure online banking.
+
+To economists, the phenomenon initially appeared puzzling. Why would skilled programmers devote countless hours to producing software that they then give away? Conventional theory, which assumes that individuals respond primarily to financial incentives, struggled to explain it. Researchers have since identified a variety of motivations. Many contributors are intrinsically motivated: they enjoy solving technical problems and take pride in elegant code. Others are driven by ideology, believing that knowledge should be freely shared. Reputation also plays a significant role; a visible record of contributions can enhance a programmer’s career prospects. And increasingly, contributors are paid by companies that depend on open-source software and have a strategic interest in improving it.
+
+The open-source model offers distinctive advantages. Because the code is visible to all, errors can be identified and fixed by a large community — a principle summarised in the saying “given enough eyeballs, all bugs are shallow”. Organisations can adapt software to their needs without depending on a single vendor.
+
+Yet the model also has vulnerabilities. Many critical projects are maintained by a handful of volunteers, often unpaid, while being used by enormous corporations. In 2014, a serious security flaw known as “Heartbleed” was discovered in OpenSSL, an encryption library used by a large proportion of websites. It emerged that the project, essential to internet security worldwide, had been maintained largely by a small number of developers with minimal funding. A widely shared cartoon depicted the entire edifice of modern digital infrastructure resting on a single small block labelled as a project “some random person in Nebraska has been thanklessly maintaining since 2003”.
+
+The episode prompted efforts to provide more sustainable support, including foundations funded by technology companies. Questions of fairness persist, however, particularly when firms profit handsomely from volunteer labour.
+
+Open source challenges simplistic assumptions about human motivation and economic organisation. It suggests that, under the right conditions, collaboration among strangers can produce goods of extraordinary value — but also that such collaboration requires care if it is to endure.
+? How did Torvalds originally describe his project? => As a commercial product | *As “just a hobby, won’t be big and professional” | As a government project | As a replacement for the internet
+? What is open-source software? => Software sold cheaply | *Software whose source code is published for anyone to use, study and modify | Software without bugs | Software for supercomputers only
+? Why was open source initially puzzling to economists? => It was illegal | *Conventional theory assumes people respond mainly to financial incentives | It made too much money | Nobody used it
+? Which motivation for contributors is mentioned? => Avoiding taxes | *Building a reputation that enhances career prospects | Government requirements | Selling the code
+? What does “given enough eyeballs, all bugs are shallow” mean? => Programmers need glasses | *With many people examining code, errors are found and fixed easily | Bugs are unimportant | Code should be hidden
+? What did the Heartbleed incident reveal? => Open source is always secure | *A critical project was maintained by few developers with minimal funding | Companies funded it well | Nebraska is a technology hub
+? What does the conclusion suggest about collaboration? => It never works | *It can produce extraordinary value but requires care to endure | It should be replaced by markets | It only works among friends
+
+@reading C-the-art-of-the-apology | The art of the apology
+“I’m sorry if anyone was offended.” Few phrases provoke such widespread irritation. Politicians, celebrities and corporations regularly issue statements of this kind, and they are regularly condemned as “non-apologies”: expressions that adopt the outward form of contrition while evading genuine responsibility. Yet the question of what makes an apology effective — sincere, satisfying and capable of repairing damaged relationships — has received serious attention from psychologists, linguists and philosophers.
+
+Research suggests that effective apologies typically contain several components. A study published in 2016 identified six: an expression of regret, an explanation of what went wrong, an acknowledgement of responsibility, a declaration of repentance, an offer of repair and a request for forgiveness. Of these, acknowledgement of responsibility was found to be the most important, followed by an offer of repair. A request for forgiveness was the least influential. Apologies containing more components were generally rated as more effective.
+
+Linguists have analysed the features that undermine apologies. The conditional “if” (“I’m sorry if you were hurt”) casts doubt on whether any harm occurred. The passive voice (“mistakes were made”) obscures who made them. Shifting focus to the recipient’s reaction (“I’m sorry you feel that way”) implies that the problem lies in their sensitivity rather than the apologiser’s conduct. Excessive explanation can sound like justification; adding “but” to an apology frequently cancels it entirely.
+
+Why do people find genuine apologies so difficult? Admitting wrongdoing can threaten one’s self-image and invite further criticism or, in some contexts, legal liability. Some research suggests that refusing to apologise can temporarily boost the refuser’s sense of power and self-esteem, although at a cost to the relationship.
+
+Concern about legal liability has led many jurisdictions to adopt “apology laws”, which prevent expressions of sympathy or regret from being used as evidence of liability in civil proceedings. Advocates argue that such laws encourage doctors, for example, to apologise to patients after medical errors, which may reduce anger and the likelihood of lawsuits. Studies of some hospital programmes that encourage disclosure and apology have reported fewer legal claims, though the evidence is not unanimous.
+
+Cultural differences also shape apologies. In Japan, apologies are frequent and often expected even when the speaker bears little personal fault, functioning to maintain social harmony. In some other cultures, apologising can be interpreted as a sign of weakness. Misunderstandings can arise when people with different expectations interact.
+
+Ultimately, perhaps the most reliable test of an apology lies not in its wording but in what follows it. Words of regret unaccompanied by changed behaviour soon ring hollow. As one psychologist put it, the best apology is “changed behaviour”.
+? Why is “I’m sorry if anyone was offended” criticised? => It is too long | *It adopts the form of an apology while evading responsibility | It is too emotional | It is grammatically wrong
+? According to the 2016 study, which component was most important? => Request for forgiveness | *Acknowledgement of responsibility | Explanation | Expression of regret
+? Which was the least influential component? => Offer of repair | *A request for forgiveness | Acknowledgement of responsibility | Declaration of repentance
+? Why does the passive voice undermine apologies? => It sounds old-fashioned | *It obscures who made the mistakes | It is too direct | It is too short
+? What is the purpose of “apology laws”? => To force people to apologise | *To prevent expressions of regret being used as evidence of liability | To punish non-apologies | To regulate politicians
+? How are apologies in Japan described? => Rare and reserved for serious faults | *Frequent, often maintaining social harmony even without personal fault | Seen as weakness | Legally binding
+? What is the “most reliable test” of an apology, according to the conclusion? => Its wording | *Changed behaviour that follows it | Its length | Whether it is public

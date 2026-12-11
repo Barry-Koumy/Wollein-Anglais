@@ -1,0 +1,653 @@
+@unit B 82
+@summary Use reflexive pronouns (myself, themselves) when subject and object are the same, by myself for “alone”, and each other for a mutual action.
+## Reflexive pronouns
+We use myself, yourself, himself, herself, itself, ourselves, yourselves, themselves when the subject and object are the same person. We also use them for emphasis.
+T: Subject | Reflexive
+T: I / you | myself / yourself
+T: he / she / it | himself / herself / itself
+T: we / you (plural) / they | ourselves / yourselves / themselves
+E: She cut herself while cooking.
+E: Help yourselves to drinks!
+E: I fixed the car myself. (nobody helped me)
+## Verbs without reflexive pronouns
+Some verbs that are reflexive in other languages are not reflexive in English: feel, relax, concentrate, meet, wash, dress, shave (unless for emphasis).
+E: I feel great today. (not I feel myself)
+E: Try to relax.
+E: He got up, washed and got dressed.
+## Each other; by myself
+Each other (or one another) shows a mutual action: A does it to B and B does it to A. By myself = alone.
+E: They looked at themselves in the mirror. (each looked at his/her own reflection)
+E: They looked at each other. (A looked at B, B looked at A)
+E: She lives by herself.
+
+### gap: Complete with a reflexive pronoun or each other.
+Be careful! You’ll hurt ___. => yourself | yourselves
+We enjoyed ___ at the party. => ourselves
+He taught ___ to play the guitar. => himself
+The children dressed ___ without help. => themselves
+Sam and Anna have known ___ since school. => each other | one another
+The machine switches ___ off automatically. => itself
+I made this cake ___. => myself
+They send ___ messages every day. => each other | one another
+Did you paint the house ___, Tom? => yourself
+She looked at ___ in the mirror. => herself
+
+### choice: Choose the correct option.
+I can’t concentrate ___. => myself | *– | me | by me
+Please help ___ to some cake, everyone. => yourself | *yourselves | ourselves | themselves
+They hate ___. They are always arguing. => themselves | *each other | itself | ourselves
+He lives ___. He doesn’t have a flatmate. => by him | *by himself | himself alone | of himself
+Do you feel ___ today? => better yourself | *better | yourself better | better you
+Let’s meet ___ at the station. => ourselves | *– | each other | us
+
+### correct: Correct the mistake in each sentence.
+I feel myself tired. => I feel tired.
+They introduced themself. => They introduced themselves.
+We looked at ourselves and smiled. (She looked at me; I looked at her.) => We looked at each other and smiled.
+She did it by her own. => She did it by herself. | She did it on her own.
+He hurt him when he fell. => He hurt himself when he fell.
+
+### transform: Rewrite using a reflexive pronoun or by + reflexive.
+Nobody helped me. I built it. => I built it myself.
+She was alone at home. => She was at home by herself.
+I love you and you love me. (We…) => We love each other.
+The door closed. Nobody touched it. => The door closed by itself.
+
+### order: Put the words in the correct order.
+Did / you / enjoy / yourselves?
+She / lives / by / herself.
+They / don’t / talk / to / each other.
+He / cut / himself / shaving.
+
+### match: Match the sentence halves.
+Help yourself => to some coffee.
+They blamed => themselves for the accident.
+We’ve known => each other for years.
+The cat washed => itself carefully.
+I taught => myself to swim.
+
+@unit B 83
+@summary Use a friend of mine, my own, and on my own / by myself.
+## A friend of mine
+We say a friend of mine/yours/his/hers/ours/theirs (= one of my friends), or a friend of + name’s. We don’t say a my friend.
+E: I met a friend of mine in town.
+E: Is he a colleague of yours?
+E: That’s a good idea of Tom’s.
+E: He is a cousin of Maria’s.
+## My own
+We use own after my/your/his etc. to emphasise that something belongs to one person only, or that someone does it without help. We can say my own + noun or a … of my own.
+T: Pattern | Example
+T: my own + noun | I’d like my own room.
+T: a … of my own | I’d like a room of my own.
+T: own + verb | She makes her own clothes.
+E: We need our own car.
+## On my own / by myself
+On my own and by myself both mean “alone” or “without help”.
+E: I went to the cinema on my own.
+E: Did you do this by yourself?
+E: The children are too young to be at home on their own.
+
+### gap: Complete the sentences.
+She’s a good friend of ___ (I). => mine
+I’ve always wanted a room ___ ___ own. => of ; my
+He’s an old colleague of ___ (she). => hers
+They grow their ___ vegetables. => own
+I don’t need help. I can do it ___ my own. => on
+Is this a book of ___ (you)? => yours
+He lives on his ___. => own
+I met a friend of ___ (Tom). => Tom’s | Tom's
+We want ___ ___ house one day. => our ; own
+She did the whole puzzle ___ herself. => by
+
+### choice: Choose the correct option.
+I went on holiday with ___. => a my friend | *a friend of mine | friend of me | a friend of my
+She wants a car ___. => of her | *of her own | of hers own | her own of
+Do you live ___? => by your own | *on your own | of your own | by you
+He makes ___ bread. => his | *his own | own | of his own
+They are neighbours ___. => of us | *of ours | of our | ours of
+I painted the room ___. => on myself | *by myself | of myself | by my own
+
+### correct: Correct the mistake in each sentence.
+She’s a friend of me. => She’s a friend of mine.
+I want an own flat. => I want my own flat. | I want a flat of my own.
+He did it by his own. => He did it on his own. | He did it by himself.
+They’re friends of our. => They’re friends of ours.
+I’d like a room of me own. => I’d like a room of my own.
+
+### transform: Rewrite using the words in brackets.
+One of my friends called me. (a friend of mine) => A friend of mine called me.
+Nobody helped her. She did it alone. (on her own) => She did it on her own.
+I don’t want to share a bedroom. (my own) => I want my own bedroom. | I want a bedroom of my own.
+He is one of Lisa’s cousins. (a cousin of) => He is a cousin of Lisa’s.
+
+### order: Put the words in the correct order.
+She’s / an / old / friend / of mine.
+I’d / love / a / garden / of my own.
+He / likes / travelling / on / his own.
+They / built / their / own / house.
+
+### match: Match the sentence halves.
+He’s a cousin => of mine.
+They wanted a place => of their own.
+She lives => on her own.
+I fixed it => by myself.
+We cook => our own food.
+
+@unit B 84
+@summary Use there to say something exists or to introduce new information, and it to refer to a specific thing, situation, time or distance.
+## There… or it…?
+We use there + be when we say that something exists or happens for the first time. We use it to refer to a specific thing, place or situation already known.
+T: there | it
+T: There’s a new restaurant in King Street. | It’s very good.
+T: There was a storm last night. | It was very strong.
+T: Is there a bank near here? | Yes, it’s next to the station.
+E: There’s somebody at the door.
+E: There will be a meeting tomorrow.
+## It for time, weather, distance and situations
+We use it for time, dates, weather, distance and to talk about a situation. It is also used as a dummy subject with adjectives + to-infinitive.
+E: It’s ten o’clock. / It’s Tuesday.
+E: It’s raining. / It’s cold.
+E: How far is it from here to the airport?
+E: It’s a pity you can’t come.
+E: It’s difficult to understand him.
+## There is likely / bound to be
+There + be can combine with seem, appear, be likely, be bound: There seems to be a problem.
+E: There’s no need to hurry.
+E: There’s bound to be a lot of traffic.
+
+### gap: Complete with there or it.
+___ is a big park near my house. => There
+___ is very beautiful in spring. => It
+___ was a lot of rain last week. => There
+___ is a long way from here to the station. => It
+Is ___ a chemist near here? => there
+I’ve lost my phone. ___ was on the table a minute ago. => It
+___ is no point in arguing. => There
+___ is a shame that you missed the party. => It
+___ seems to be something wrong with the car. => There
+How far is ___ to the coast? => it
+
+### choice: Choose the correct option.
+___ is a strange smell in here. => It | *There | This | That
+I like this town. ___ is very friendly. => There | *It | This is | That’s
+___ was nobody in the office. => It | *There | They | That
+___ is important to drink enough water. => There | *It | This | That
+___ will be a concert in the park tonight. => It | *There | They | That
+“What’s the weather like?” “___ is sunny.” => There | *It | This | That
+
+### correct: Correct the mistake in each sentence.
+It is a problem with my computer. => There is a problem with my computer. | There’s a problem with my computer.
+There is very cold today. => It is very cold today. | It’s very cold today.
+Is far from here to the beach? => Is it far from here to the beach?
+There was impossible to sleep. => It was impossible to sleep.
+It were a lot of people at the party. => There were a lot of people at the party.
+
+### transform: Rewrite beginning with There or It.
+A lot of people came to the meeting. => There were a lot of people at the meeting.
+Learning a language is difficult. => It is difficult to learn a language. | It’s difficult to learn a language.
+A woman is waiting outside. => There is a woman waiting outside. | There’s a woman waiting outside.
+To travel by train is cheaper. => It is cheaper to travel by train. | It’s cheaper to travel by train.
+
+### order: Put the words in the correct order.
+There’s / no / milk / in the fridge.
+It’s / too / late / to / call her.
+Is / there / a / bus / to the airport?
+It / takes / an hour / to get there.
+
+### match: Match the questions and answers.
+Is there a bank near here? => Yes, there’s one on Main Street.
+What’s the time? => It’s half past six.
+Is it far to the station? => No, it’s only five minutes.
+Was there much traffic? => No, there wasn’t.
+What’s the new café like? => It’s really nice.
+
+@unit B 85
+@summary Use some in positive sentences and offers, any in negatives and questions, and any meaning “it doesn’t matter which”.
+## Some and any: the basics
+We generally use some in positive sentences and any in negative sentences and questions. We use some in questions when we offer or ask for something, or expect the answer yes.
+T: some | any
+T: I’ve got some money. | I haven’t got any money.
+T: Would you like some tea? (offer) | Have you got any brothers?
+T: Can I have some water? (request) | Is there any milk left?
+E: There are some letters for you.
+E: We didn’t buy any bread.
+## Any = it doesn’t matter which
+In positive sentences any can mean “it doesn’t matter which one / who / what”. Compounds work the same way: somebody / anybody, something / anything, somewhere / anywhere.
+E: You can take any bus. They all go to the centre.
+E: Come and see me any time.
+E: She’ll talk to anybody.
+E: If there are any problems, call me. (any after if)
+E: I didn’t see anyone. / I saw someone in the garden.
+
+### gap: Complete with some, any, someone, anyone, something or anything.
+I need ___ help with my homework. => some
+There isn’t ___ coffee left. => any
+Would you like ___ cake? => some
+Did you buy ___ eggs? => any
+___ is knocking at the door. => Someone | Somebody
+I can’t see ___ in the dark. => anything | anyone | anybody
+You can sit ___ where you like. => any | anywhere
+Is there ___ I can do to help? => anything
+If you have ___ questions, just ask. => any
+I’d like ___ to drink, please. => something
+
+### choice: Choose the correct option.
+Can I have ___ water, please? => any | *some | no | anything
+I didn’t meet ___ interesting. => someone | *anyone | no one | somebody
+You can choose ___ colour you like. => some | *any | no | something
+Has ___ seen my glasses? => someone | *anyone | somebody else’s | no one
+There’s ___ in my eye. => anything | *something | nothing | everything
+We don’t have ___ plans for the weekend. => some | *any | no | none
+
+### correct: Correct the mistake in each sentence.
+I haven’t got some money. => I haven’t got any money. | I have no money.
+Would you like any coffee? (offer) => Would you like some coffee?
+Is somebody here? I can’t see anybody. (genuine question) => Is anybody here? I can’t see anybody. | Is anyone here? I can’t see anybody.
+I didn’t say nothing. => I didn’t say anything. | I said nothing.
+There is any bread on the table. => There is some bread on the table. | There’s some bread on the table.
+
+### transform: Rewrite the sentences as negatives.
+I bought some fruit. => I didn’t buy any fruit.
+She saw someone in the garden. => She didn’t see anyone in the garden. | She didn’t see anybody in the garden.
+There are some chairs in the room. => There aren’t any chairs in the room. | There are no chairs in the room.
+He said something. => He didn’t say anything.
+
+### order: Put the words in the correct order.
+Is / there / anything / to eat?
+I / don’t / know / anyone / here.
+Could / I / have / some / more?
+You / can / call / me / any time.
+
+### match: Match the sentence halves.
+Would you like => some more soup?
+I didn’t hear => anything strange.
+Take any book => you like.
+Somebody left => their umbrella here.
+If anyone calls, => tell them I’m out.
+
+@unit B 86
+@summary Use no / none / not any, and nothing, nobody, nowhere; know the difference between no and none.
+## No and none
+No + noun = not any. We use no before a noun; none without a noun. None of + the/my/those + noun. In formal style, none of can take a singular or plural verb.
+T: no + noun | none (alone) / none of
+T: There’s no milk. | “How much milk is there?” “None.”
+T: I have no time. | None of the students passed.
+E: There are no buses after midnight.
+E: “How many emails did you get?” “None.”
+E: None of my friends live(s) nearby.
+## Nothing, nobody, no one, nowhere
+Nothing = not anything, nobody/no one = not anybody, nowhere = not anywhere. We use them with a positive verb. In English we don’t use two negatives together.
+E: I said nothing. / I didn’t say anything. (not I didn’t say nothing)
+E: Nobody called.
+E: There’s nowhere to sit.
+E: After nobody/no one we often use they: Nobody came, did they?
+## Any + negative meaning
+Any and its compounds can start a sentence with a negative meaning: “Who did you see?” “Nobody.”; “Anybody can do it.” = It’s easy.
+
+### gap: Complete with no, none, nothing, nobody or nowhere.
+There’s ___ sugar in my coffee. => no
+“How many tickets are left?” “___.” => None
+___ answered the phone. => Nobody | No one
+There’s ___ to park round here. => nowhere
+I have ___ idea what you mean. => no
+___ of my friends could come. => None
+He said ___ about the accident. => nothing
+There was ___ in the fridge. It was empty. => nothing
+We have ___ plans for tonight. => no
+___ of the shops were open. => None
+
+### choice: Choose the correct option.
+I’ve got ___ money. => none | *no | not | nothing
+“How much did it cost?” “___. It was free.” => No | *Nothing | Nobody | Nowhere
+There’s ___ to go in this town. => nothing | *nowhere | nobody | no
+___ of us knew the answer. => No | *None | Nothing | Nobody
+I didn’t see ___. => nobody | *anybody | no one | none
+___ wants to work on Sunday. => No | *Nobody | None | Nothing
+
+### correct: Correct the mistake in each sentence.
+I didn’t do nothing wrong. => I didn’t do anything wrong. | I did nothing wrong.
+There is none milk. => There is no milk. | There’s no milk.
+No of my friends came. => None of my friends came.
+Nobody didn’t come. => Nobody came.
+I went nowhere yesterday — I didn’t go nowhere. => I didn’t go anywhere.
+
+### transform: Rewrite using the word in brackets.
+There isn’t any bread. (no) => There is no bread. | There’s no bread.
+I didn’t speak to anyone. (nobody) => I spoke to nobody.
+We didn’t go anywhere. (nowhere) => We went nowhere.
+Not one of the guests stayed late. (none) => None of the guests stayed late.
+
+### order: Put the words in the correct order.
+There’s / nothing / on / TV / tonight.
+None / of / them / were / ready.
+Nobody / knows / the answer.
+I / have / no / time / today.
+
+### match: Match the questions and answers.
+Who called? => Nobody.
+What did you buy? => Nothing.
+Where did you go? => Nowhere special.
+How many people came? => None.
+Is there any milk? => No, there’s no milk left.
+
+@unit B 87
+@summary Use much / many / a lot of / plenty of for large quantities and little / a little / few / a few for small quantities.
+## Much, many, a lot of, plenty of
+Much + uncountable, many + plural countable. Much and many are most common in negatives and questions. In positive sentences we usually say a lot of / lots of. Plenty of = more than enough.
+T: uncountable | countable plural
+T: much time / How much money? | many friends / How many people?
+T: a lot of / lots of / plenty of + both | a lot of / lots of / plenty of + both
+E: We didn’t spend much money.
+E: Do you have many friends here?
+E: There’s a lot of traffic today.
+E: Take your time. We have plenty of time.
+## Little, a little, few, a few
+Little + uncountable, few + plural countable. A little / a few = some, a small amount (positive idea). Little / few without a = not much, not many (negative idea, often “not enough”).
+T: positive (some) | negative (not enough)
+T: I have a little money, so we can buy lunch. | I have little money. I can’t afford it.
+T: She has a few friends. | She has few friends. She’s lonely.
+E: Only a few people came.
+E: There was very little rain this summer.
+
+### gap: Complete with much, many, a lot of, little, a little, few or a few.
+How ___ sugar do you take? => much
+How ___ people were at the meeting? => many
+I need ___ help with this box. Can you lend a hand? => a little
+He has very ___ friends. He’s quite lonely. => few
+We have ___ time, so let’s have a coffee. => a little | plenty of | a lot of
+There weren’t ___ cars on the road. => many
+I’ve got ___ questions for you. => a few | a lot of
+There’s ___ hope of finding them alive. It’s very unlikely. => little
+She has ___ money — she’s very rich. => a lot of | lots of | plenty of
+Can you wait ___ minutes? => a few
+
+### choice: Choose the correct option.
+I don’t have ___ free time. => many | *much | a few | few
+There are ___ good restaurants in this street. => much | *a lot of | a little | little
+Hurry! There’s ___ time left. => few | *little | a few | many
+I have ___ friends in Paris, so I won’t be lonely. => few | *a few | little | a little
+How ___ eggs do we need? => much | *many | a lot | little
+Don’t worry, we have ___ food for everyone. => many | *plenty of | a few | few
+
+### correct: Correct the mistake in each sentence.
+How many money do you have? => How much money do you have?
+There is much people here. => There are a lot of people here. | There are many people here.
+I have a few time. => I have a little time.
+She made little mistakes, so she got a great score. => She made few mistakes, so she got a great score.
+We don’t have much chairs. => We don’t have many chairs.
+
+### transform: Rewrite with the word in brackets.
+There aren’t many people here. (few) => There are few people here.
+I don’t have much money, but I have some. (a little) => I have a little money.
+We have more than enough time. (plenty of) => We have plenty of time.
+She has some good ideas. (a few) => She has a few good ideas.
+
+### order: Put the words in the correct order.
+How / many / languages / do / you speak?
+There / is / very / little / time left.
+I / need / a / few / more minutes.
+We / have / plenty / of / chairs.
+
+### match: Match the sentence halves.
+I only know a few => words of Greek.
+There’s very little => milk left. Can you buy some?
+How much => does this cost?
+We’ve got plenty of => food, so invite more people.
+Few people => remember his name today.
+
+@unit B 88
+@summary Use all, most, some, any, no and none with or without of: most people / most of the people.
+## Without of: general meaning
+We use all, most, some, any, no + noun (without the) when we talk about things or people in general.
+E: Most people like chocolate.
+E: All cars need regular servicing.
+E: Some children are scared of the dark.
+E: No students are allowed in the staff room.
+## With of: a particular group
+We use all of, most of, some of, any of, none of + the/my/these/those + noun, or + us/you/them, when we mean a particular group.
+T: general | particular group
+T: Most people enjoy music. | Most of the people at the party were students.
+T: Some books are boring. | Some of these books are mine.
+T: No shops were open. | None of the shops were open.
+E: All of us were tired. / We were all tired.
+E: With all we can leave out of before a noun: all the students / all of the students. But with pronouns we need of: all of them (not all them).
+E: Most of it was eaten. / I didn’t like any of the songs.
+
+### gap: Complete with of or – (no word: type – or 0).
+Most ___ people want a good job. => – | - | 0 | x
+Most ___ my friends live in the city. => of
+Some ___ the questions were very difficult. => of
+All ___ cats are good hunters. => – | - | 0 | x
+None ___ them knew what to do. => of
+I spent all ___ my money. => of | – | - | 0
+Did you eat any ___ the cake? => of
+Some ___ people believe in ghosts. => – | - | 0 | x
+Not all ___ us agreed with the decision. => of
+Most ___ it was useless. => of
+
+### choice: Choose the correct option.
+___ children like ice cream. => Most of | *Most | The most | Most the
+___ my colleagues are friendly. => Most | *Most of | The most | Most the
+I invited ten people, but ___ came. => no | *none of them | none them | nobody of them
+___ the shops are closed on Sunday. => Some | *Some of | Of some | Any
+I’ve read ___ his books. => all them | *all of | all of the | each of
+___ us want to go home. => All | *All of | Every | All the
+
+### correct: Correct the mistake in each sentence.
+Most of people like music. => Most people like music.
+All them were very kind. => All of them were very kind. | They were all very kind.
+None of student passed. => None of the students passed.
+Some my friends are coming. => Some of my friends are coming.
+The most people have mobile phones. => Most people have mobile phones.
+
+### transform: Rewrite using the word in brackets + of.
+They were all at home. (all) => All of them were at home.
+Not one of the answers was right. (none) => None of the answers were right. | None of the answers was right.
+Nearly all the guests left early. (most) => Most of the guests left early.
+A few of my cousins live in Spain. (some) => Some of my cousins live in Spain.
+
+### order: Put the words in the correct order.
+Most / of / the / guests / were late.
+None / of / us / knew / the way.
+All / children / need / love.
+Some / of / these / photos / are mine.
+
+### match: Match the sentence halves.
+Most people => have a mobile phone these days.
+Most of the people in my office => cycle to work.
+All of us => were invited.
+None of the tickets => were sold.
+Some of the food => was cold.
+
+@unit B 89
+@summary Use both, neither and either to talk about two things or people.
+## Both, neither, either
+We use these words when we talk about two things or people. Both = the one and the other. Neither = not the one and not the other. Either = one or the other (it doesn’t matter which).
+T: Word | Example
+T: both + plural noun | Both restaurants are good.
+T: neither + singular noun | Neither restaurant is expensive.
+T: either + singular noun | We can go to either restaurant.
+E: “Do you want tea or coffee?” “Either. I don’t mind.”
+E: “Which do you prefer?” “Neither. I don’t like either of them.”
+## Both of, neither of, either of
+With the/these/my + noun or with us/you/them we use of. After neither of we can use a singular or a plural verb.
+E: Both of my parents are teachers. / Both my parents…
+E: Neither of us has / have been there.
+E: Can either of you help me?
+## Both… and, neither… nor, either… or
+These pairs link two words or phrases. With neither… nor the verb is positive, because neither already makes the sentence negative.
+E: Both Tom and Ann were late.
+E: Neither Tom nor Ann came.
+E: You can pay either by cash or by card.
+
+### gap: Complete with both, neither or either.
+“Is it Monday or Tuesday?” “___. It’s Wednesday.” => Neither
+___ my brothers live in London. => Both
+You can sit on ___ side. It doesn’t matter. => either
+___ of the hotels was very good. We were disappointed. => Neither
+I’ll have ___ the fish or the chicken. => either
+___ Ana and Luis speak French. => Both
+I like ___ of them. They’re both nice. => both
+I don’t like ___ of them. => either
+___ the bus nor the train goes there. => Neither
+We can meet ___ today or tomorrow. => either
+
+### choice: Choose the correct option.
+___ of my parents are doctors. => Either | *Both | Neither | All
+“Tea or coffee?” “___ — I’m not thirsty.” => Both | *Neither | Either | None
+There are shops on ___ side of the street. => both | *either | neither | all
+___ Tom nor his sister can swim. => Either | *Neither | Both | Not
+Have ___ of you seen my keys? => both | *either | neither | all
+We invited Jo and Kim, but ___ of them came. => either | *neither | both | none of both
+
+### correct: Correct the mistake in each sentence.
+Both of restaurants are expensive. => Both restaurants are expensive. | Both of the restaurants are expensive.
+Neither my sister nor my brother don’t smoke. => Neither my sister nor my brother smokes.
+I don’t like neither of them. => I don’t like either of them. | I like neither of them.
+Either Tom and Ann can help you. => Either Tom or Ann can help you.
+Both of them is coming. => Both of them are coming.
+
+### transform: Rewrite using both… and / neither… nor / either… or.
+Tom is tired. Ann is tired too. => Both Tom and Ann are tired.
+He doesn’t speak French. He doesn’t speak German. => He speaks neither French nor German.
+You can come on Friday. Or you can come on Saturday. => You can come either on Friday or on Saturday. | You can come on either Friday or Saturday.
+The film wasn’t funny. It wasn’t exciting. => The film was neither funny nor exciting.
+
+### order: Put the words in the correct order.
+Both / of / them / are / students.
+Neither / of / us / was / hungry.
+You / can / take / either / one.
+I / speak / both / English / and Spanish.
+
+### match: Match the sentence halves.
+Both my sisters => are married.
+Neither answer => is correct.
+Either of these buses => goes to the centre.
+I like both => cats and dogs.
+She’s neither => rich nor famous.
+
+@unit B 90
+@summary Use all, every and whole correctly: all + plural/uncountable, every + singular, the whole + singular noun.
+## All and every
+Every + singular countable noun with a singular verb. All + plural or uncountable noun. Every day = all the days, regularly; all day = the whole day.
+T: every | all
+T: Every student has a laptop. | All the students have laptops.
+T: I go swimming every day. (Mon, Tue…) | I was at home all day. (from morning to evening)
+T: everybody / everything (singular verb) | all (of) us / all of it
+E: Everybody is here. (not are)
+E: Everything was perfect.
+E: All I need is a holiday. (= the only thing I need)
+## Whole
+Whole = complete, entire. We normally use the/my/a + whole + singular noun. We don’t use whole with uncountable nouns.
+E: She ate the whole cake.
+E: I spent the whole day in bed. / I spent all day in bed.
+E: The whole family came. / All the family came.
+E: We say all the money (not the whole money).
+
+### gap: Complete with all, every, everybody, everything or whole.
+She reads the newspaper ___ morning. => every
+I’ve been waiting ___ day! => all
+___ is ready. Let’s start. => Everything
+He spent the ___ weekend studying. => whole
+___ the shops were closed. => All
+___ knows the answer. It’s easy. => Everybody | Everyone
+I’ve read the ___ book in one night. => whole
+___ room in the hotel has a balcony. => Every
+She told me ___ about her trip. => everything
+We spent ___ our money on the trip. => all
+
+### choice: Choose the correct option.
+___ student must bring a pencil. => All | *Every | Whole | The all
+I didn’t sleep. I was awake ___ night. => every | *all | whole | the every
+___ are here now. => Everybody | *All of us | Every | Whole
+She drank the ___ bottle. => all | *whole | every | everything
+___ was lost in the fire. => Every | *Everything | Whole | All of
+We go to the gym ___ week. => all | *every | whole | the whole
+
+### correct: Correct the mistake in each sentence.
+Everybody are waiting for you. => Everybody is waiting for you. | Everyone is waiting for you.
+I go to work all day except Sunday. => I go to work every day except Sunday.
+Every the students passed. => All the students passed. | Every student passed.
+She spent the whole money. => She spent all the money. | She spent all her money.
+I have read every books in the library. => I have read every book in the library. | I have read all the books in the library.
+
+### transform: Rewrite using the word in brackets.
+All the children have a uniform. (every) => Every child has a uniform.
+I was ill for the whole week. (all) => I was ill all week.
+Everybody in the family came. (the whole) => The whole family came.
+I watched all of the film. (the whole) => I watched the whole film.
+
+### order: Put the words in the correct order.
+Everything / is / under / control.
+I / spent / the / whole / day / at the beach.
+Every / room / has / a / view.
+All / I / want / is / some sleep.
+
+### match: Match the sentence halves.
+I go jogging => every morning.
+It rained => all day yesterday.
+She told the whole => story from the beginning.
+Everybody => was very kind to us.
+All the chairs => were taken.
+
+@unit B 91
+@summary Distinguish each (things seen separately) and every (things seen as a group), and use each of / each one.
+## Each and every
+Each and every are similar and both take a singular noun. We use each when we think of things or people separately, one by one, usually in a smaller group. We use every when we think of them as a group, like all. Each can be used for two things; every cannot.
+T: each | every
+T: Each student received a certificate. (one by one) | Every student passed. (all of them)
+T: She had a ring on each hand. (two hands) | Every house in the street is white.
+E: Each player has two cards.
+E: I’ve read every book by this author.
+## Each of, each one, and every + numbers
+We can say each of + the/these/us/them, but not every of (use every one of). Each can also go after the subject or at the end.
+E: Each of the rooms has a TV. / Every one of the rooms has a TV.
+E: The tickets cost ten euros each.
+E: We each have our own room. / We have our own room each.
+E: Every + number = how often: every two weeks, every three hours, every other day.
+
+### gap: Complete with each or every.
+There were four of us and ___ person paid ten euros. => each
+She visits her parents ___ weekend. => every
+The children ___ got a present. => each
+He has a tattoo on ___ arm. => each
+I take the medicine ___ six hours. => every
+___ of the students had to give a talk. => Each
+These apples cost 50 cents ___. => each
+I’ve watched ___ episode of the series. => every
+The bus comes ___ ten minutes. => every
+We ___ have different hobbies. => each
+
+### choice: Choose the correct option.
+___ of my friends came to the party. => Every | *Each | All | Whole
+The lessons are on ___ other day. => each | *every | all | whole
+He shook hands with ___ guest one by one. => all | *each | every of | whole
+The tickets are 15 euros ___. => every | *each | all | one
+There are trees on ___ side of the road. => every | *each | all | both of
+___ house in the village was destroyed. => All | *Every | Each of | The whole
+
+### correct: Correct the mistake in each sentence.
+Every of the rooms has a balcony. => Each of the rooms has a balcony. | Every one of the rooms has a balcony.
+She had a bag in every hand. => She had a bag in each hand.
+Each students got a book. => Each student got a book.
+I go to the dentist each six months. => I go to the dentist every six months.
+The pens cost one euro every. => The pens cost one euro each.
+
+### transform: Rewrite using each of or every one of.
+All the players have a number. (each of) => Each of the players has a number.
+All of the houses are painted blue. (every one of) => Every one of the houses is painted blue.
+They each have a car. (each of them) => Each of them has a car.
+All the questions were difficult. (every one of) => Every one of the questions was difficult.
+
+### order: Put the words in the correct order.
+Each / of / us / has / a key.
+I / see / her / every / day.
+The / books / cost / five euros / each.
+Every / seat / was / taken.
+
+### match: Match the sentence halves.
+The teacher spoke to each => student individually.
+We have a meeting every => two weeks.
+Each of the twins => has a different personality.
+Every room in the hotel => has free Wi-Fi.
+They gave us two sweets => each.

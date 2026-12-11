@@ -1,0 +1,513 @@
+@unit C 28
+@summary Identify intransitive and transitive verbs, verbs that can be both, and verbs followed by object + complement (They elected her president).
+## Transitive and intransitive verbs
+Transitive verbs need an object (enjoy, describe, reach). Intransitive verbs have no object (arrive, happen, sleep). Many verbs can be both, sometimes with a change of meaning.
+T: Intransitive | Transitive
+T: The door opened. | She opened the door.
+T: The ice melted. | The sun melted the ice.
+T: Prices have increased. | They have increased prices.
+E: I enjoyed the party. (not I enjoyed.) / I enjoyed myself.
+E: We arrived at the station. (not arrived the station)
+E: Some transitive verbs need an object even when it is obvious: Did you reach the top? / Did you reach it?
+## Object + complement
+Some verbs are followed by an object + a complement (adjective or noun) that describes the object: call, consider, elect, find, keep, leave, make, name, prove, think.
+E: They elected her president.
+E: I found the film rather boring.
+E: The news made him very happy.
+E: Leave the door open, please.
+E: We consider him (to be) the best candidate.
+## Verbs with an object or a complement + preposition
+Some verbs need both an object and a prepositional phrase: put the keys on the table, lay the baby in the cot.
+E: She put the book on the shelf. (not She put the book.)
+
+### gap: Complete with a suitable verb in the correct form (arrive, find, happen, make, reach, elect, keep, leave, enjoy, increase).
+The noise ___ it impossible to sleep. => made
+What time did you ___ at the hotel? => arrive
+The team ___ the final after a difficult season. => reached
+I ___ the exam surprisingly easy. => found
+They ___ him captain of the team. => elected | made
+Something strange ___ last night. => happened
+Please ___ the windows closed. => keep
+We really ___ ourselves at the festival. => enjoyed
+The company has ___ its prices by 10%. => increased | raised
+Don’t ___ the children alone in the house. => leave
+
+### choice: Choose the correct sentence.
+Which sentence is correct? => We arrived the airport at six. | *We arrived at the airport at six. | We arrived to the airport at six. | We arrived airport at six.
+Which sentence is correct? => I really enjoyed at the concert. | *I really enjoyed the concert. | I really enjoyed with the concert. | I really enjoyed.
+Which sentence is correct? => The accident was happened at 3 p.m. | *The accident happened at 3 p.m. | The accident happened it at 3 p.m. | Happened the accident at 3 p.m.
+Which sentence is correct? => They named Maria the baby. | *They named the baby Maria. | They named the baby as Maria to. | The baby they named to Maria.
+Which sentence is correct? => She made happy him. | *She made him happy. | She made him to be happy. | She made happily him.
+Which sentence is correct? => He put on the table. | *He put the cup on the table. | He put the cup. | He put to the table the cup.
+
+### correct: Correct the mistake in each sentence.
+I enjoyed very much. => I enjoyed it very much. | I enjoyed myself very much.
+We reached to the summit at noon. => We reached the summit at noon.
+The film made me to cry. => The film made me cry.
+They considered him as the best player. => They considered him the best player. | They considered him to be the best player.
+She discussed about the problem. => She discussed the problem.
+
+### transform: Rewrite using the verb in brackets with object + complement.
+I think the book is very interesting. (find) => I find the book very interesting.
+The people chose her as their leader. (elect) => The people elected her their leader. | The people elected her leader.
+Don’t close the door. (leave) => Leave the door open.
+The present caused her to feel happy. (make) => The present made her happy.
+
+### order: Put the words in the correct order.
+They / named / their / son / Leo.
+I / find / the / work / very rewarding.
+The / news / made / everyone / nervous.
+Please / keep / the / room / tidy.
+
+### match: Match the sentence halves.
+The ice melted => in the sun.
+The government has raised => taxes again.
+They appointed her => head of department.
+I consider him => a close friend.
+The long walk left us => exhausted.
+
+@unit C 29
+@summary Use verbs with two objects (give her a book / give a book to her), and verbs that only allow one pattern (explain, describe, suggest).
+## Two objects: two patterns
+Verbs such as give, send, lend, show, offer, tell, bring, buy, make can have an indirect object (usually a person) and a direct object (a thing). We can use verb + indirect object + direct object, or verb + direct object + to/for + indirect object.
+T: Indirect + direct | Direct + to / for + indirect
+T: She gave me a present. | She gave a present to me.
+T: I’ll send you the details. | I’ll send the details to you.
+T: He bought his wife some flowers. | He bought some flowers for his wife.
+E: We use to with give, lend, offer, send, show, teach, tell, and for with buy, find, make, get, keep, save.
+E: We prefer to put new or longer information at the end: She gave the money to a homeless man she met on the street.
+E: With pronouns as direct objects, use to/for: Give it to me. (not Give me it, which is informal)
+## Verbs with only one pattern
+Some verbs cannot take the indirect object directly after the verb: explain, describe, suggest, announce, introduce, report, say, mention, propose. We must use to + person.
+E: Can you explain the problem to me? (not explain me the problem)
+E: She described the man to the police.
+E: He suggested a new idea to us.
+E: Let me introduce you to my sister.
+E: Some verbs take two objects but no to-pattern: The repairs cost us a fortune. / I envy you your freedom.
+
+### gap: Complete with to or for.
+Could you pass the salt ___ me? => to
+I bought a new scarf ___ my mother. => for
+She explained the rules ___ the new players. => to
+He made a cake ___ his daughter’s birthday. => for
+Can you describe the thief ___ us? => to
+I sent an email ___ the manager. => to
+Could you save a seat ___ me? => for
+She suggested a good restaurant ___ us. => to
+I’ll get a coffee ___ you. => for
+The teacher announced the results ___ the class. => to
+
+### choice: Choose the correct sentence.
+Which sentence is correct? => Can you explain me this word? | *Can you explain this word to me? | Can you explain to me word this? | Can you explain this word me?
+Which sentence is correct? => She described me the house. | *She described the house to me. | She described for me the house to. | She described the house me.
+Which sentence is correct? => He lent to me his car. | *He lent me his car. | He lent me to his car. | He lent his car me.
+Which sentence is correct? => I bought to her a present. | *I bought her a present. | I bought a present to her. | I bought her for a present.
+Which sentence is correct? => Let me introduce you my friend. | *Let me introduce you to my friend. | Let me introduce my friend you. | Let me introduce to you my friend to.
+Which sentence is correct? => The trip cost to us a lot of money. | *The trip cost us a lot of money. | The trip cost a lot of money to us. | The trip cost for us a lot of money.
+
+### correct: Correct the mistake in each sentence.
+Could you explain me how this works? => Could you explain to me how this works? | Could you explain how this works to me?
+He suggested me a good book. => He suggested a good book to me.
+She bought a ticket to me. => She bought a ticket for me. | She bought me a ticket.
+Give me it, please. => Give it to me, please.
+I described him the problem. => I described the problem to him.
+
+### transform: Rewrite the sentence using the other pattern.
+She showed us her photos. => She showed her photos to us.
+I made a sandwich for my brother. => I made my brother a sandwich.
+They offered the job to Kate. => They offered Kate the job.
+He sent his parents a postcard. => He sent a postcard to his parents.
+
+### order: Put the words in the correct order.
+She / told / us / a / funny story.
+Can / you / lend / me / some money?
+He / explained / the / plan / to the team.
+I’ll / buy / you / a / drink.
+
+### match: Match the sentence halves.
+Could you explain => the instructions to me?
+She taught => the children a song.
+I bought => a gift for my teacher.
+He described => the accident to the police.
+They offered => him a better salary.
+
+@unit C 30
+@summary Choose between verb + -ing and verb + to-infinitive, including verbs that take both with little change in meaning.
+## Verb + -ing or to-infinitive
+Some verbs are followed by -ing (admit, avoid, consider, deny, enjoy, finish, imagine, involve, mind, miss, postpone, risk, suggest). Others are followed by a to-infinitive (afford, agree, arrange, decide, expect, fail, hope, manage, offer, plan, promise, refuse, seem, tend, threaten).
+T: Verb + -ing | Verb + to-infinitive
+T: She avoided answering the question. | She refused to answer the question.
+T: I’m considering moving abroad. | I’ve decided to move abroad.
+T: Do you mind waiting? | They agreed to wait.
+E: Some verbs take object + to-infinitive: advise, allow, encourage, force, invite, persuade, remind, teach, tell, warn. She persuaded me to come.
+E: Advise, allow, encourage, permit, recommend take -ing without an object: They don’t allow smoking. / They don’t allow us to smoke.
+## Verbs with both patterns and little difference
+Begin, start, continue, intend, bother can be followed by -ing or to-infinitive with little difference in meaning. Like, love, hate, prefer usually take both; the -ing form often emphasises enjoyment, and would like/love/hate/prefer always take to-infinitive.
+E: It started raining / to rain.
+E: I hate getting up early. / I hate to get up early.
+E: I’d love to come to your party. (not I’d love coming)
+E: We avoid two -ing forms together: It was starting to rain. (not starting raining)
+
+### gap: Complete with the -ing form or to-infinitive of the verb in brackets.
+I can’t afford ___ (buy) a new car. => to buy
+Would you mind ___ (open) the window? => opening
+She denied ___ (take) the money. => taking | having taken
+They’ve agreed ___ (lend) us their van. => to lend
+I’m considering ___ (apply) for that job. => applying
+He refused ___ (help) us. => to help
+Have you finished ___ (read) that book? => reading
+The doctor advised me ___ (rest) for a week. => to rest
+I’d love ___ (visit) Japan one day. => to visit
+She suggested ___ (go) to the cinema. => going
+
+### choice: Choose the correct option.
+He managed ___ the door. => opening | *to open | open | opened
+I really enjoy ___ in the sea. => to swim | *swimming | swim | swum
+They threatened ___ the police. => calling | *to call | call | called
+I don’t mind ___ the washing-up. => to do | *doing | do | done
+She persuaded me ___ the course. => taking | *to take | take | that I take
+The museum doesn’t allow ___ photos. => to take | *taking | take | us take
+
+### correct: Correct the mistake in each sentence.
+I enjoy to read in bed. => I enjoy reading in bed.
+She decided studying law. => She decided to study law.
+They suggested us to wait. => They suggested that we wait. | They suggested waiting. | They suggested that we should wait.
+I’d love going to the concert with you. => I’d love to go to the concert with you.
+It was beginning getting dark. => It was beginning to get dark.
+
+### transform: Rewrite using the verb in brackets.
+“I didn’t break the vase,” he said. (deny) => He denied breaking the vase. | He denied having broken the vase.
+“Let’s take a taxi,” she said. (suggest) => She suggested taking a taxi.
+“I’ll help you,” he said. (offer) => He offered to help me. | He offered to help.
+“You should see a doctor,” she told me. (advise) => She advised me to see a doctor.
+
+### order: Put the words in the correct order.
+I / can’t / imagine / living / without music.
+She / promised / to / call / me.
+They / avoided / talking / about / it.
+He / encouraged / me / to / apply.
+
+### match: Match the sentence halves.
+We’re planning => to spend the summer in Italy.
+I’ll never forgive him for => lying to me.
+She risked => losing her job.
+My parents taught me => to be honest.
+Would you mind => closing the door?
+
+@unit C 31
+@summary Learn verbs that change meaning with -ing or to-infinitive: remember, forget, stop, try, regret, go on, mean, need.
+## Remember, forget, regret
+With -ing, these verbs refer to an action that happened before; with to-infinitive, to an action that follows.
+T: + -ing (earlier action) | + to-infinitive (later action)
+T: I remember locking the door. (I locked it and I remember that.) | Remember to lock the door. (Don’t forget to do it.)
+T: I’ll never forget meeting her. | Don’t forget to call me.
+T: I regret telling him. (I told him and I’m sorry.) | We regret to inform you that… (formal: we are sorry to tell you now)
+## Stop, try, go on, mean, need
+These verbs also change their meaning depending on the form that follows.
+T: Verb | + -ing | + to-infinitive
+T: stop | stop an activity: He stopped smoking. | stop in order to: He stopped to smoke a cigarette.
+T: try | do it as an experiment: Try adding some salt. | make an effort: I tried to open the window, but it was stuck.
+T: go on | continue the same: She went on talking. | move to something new: She went on to become a judge.
+T: mean | involve: The new job means travelling a lot. | intend: I didn’t mean to hurt you.
+T: need | passive meaning: The car needs washing. | active: I need to wash the car.
+E: Verbs of perception (see, hear, watch, feel) + object + -ing = an action in progress; + bare infinitive = the complete action: I saw him crossing the road. / I saw him cross the road.
+
+### gap: Complete with the -ing form or to-infinitive of the verb in brackets.
+Please remember ___ (post) this letter. => to post
+I remember ___ (see) this film when I was a child. => seeing
+We stopped ___ (buy) some petrol. => to buy
+He stopped ___ (work) when he was 65. => working
+I tried ___ (lift) the box, but it was too heavy. => to lift
+If you can’t sleep, try ___ (drink) a glass of warm milk. => drinking
+I regret ___ (not / study) harder at school. => not studying | not having studied
+I didn’t mean ___ (upset) you. => to upset
+After her degree, she went on ___ (do) a PhD. => to do
+This shirt needs ___ (iron). => ironing | to be ironed
+
+### choice: Choose the correct option.
+I’ll never forget ___ the Eiffel Tower for the first time. => to see | *seeing | see | seen
+Don’t forget ___ the lights off. => turning | *to turn | turn | turned
+We regret ___ you that the flight is cancelled. => informing | *to inform | inform | informed
+She went on ___ for hours. Nobody could stop her. => to talk | *talking | talk | talked
+Being a doctor means ___ long hours. => to work | *working | work | worked
+I heard someone ___ the piano as I walked past. => to play | *playing | played | plays
+
+### correct: Correct the mistake in each sentence.
+I remember to meet her at a party years ago. => I remember meeting her at a party years ago.
+Did you remember locking the car? It’s open. => Did you remember to lock the car? It’s open.
+I stopped to smoke ten years ago. I don’t smoke now. => I stopped smoking ten years ago. I don’t smoke now.
+I didn’t mean hurting you. => I didn’t mean to hurt you.
+The windows need to clean. => The windows need cleaning. | The windows need to be cleaned.
+
+### transform: Rewrite using the verb in brackets.
+I’m sorry I said that. (regret) => I regret saying that. | I regret having said that.
+He paused his walk so that he could talk to me. (stopped) => He stopped to talk to me.
+She continued working without a break. (went on) => She went on working without a break.
+Don’t forget: call the bank tomorrow. (remember) => Remember to call the bank tomorrow.
+
+### order: Put the words in the correct order.
+I / remember / locking / the door.
+Try / turning / it / off / and on again.
+She / stopped / to / tie / her shoelace.
+I / regret / not / telling / her.
+
+### match: Match the sentence halves.
+I tried to call you, => but your phone was off.
+If the door won’t open, => try pushing it harder.
+I’ll never forget => winning my first race.
+Remember to take => your keys with you.
+Taking the job would mean => moving to another city.
+
+@unit C 32
+@summary Report speech and thoughts directly and indirectly, and use reporting verbs such as say, tell, ask, think, wonder, explain.
+## Direct and indirect reporting
+In direct speech we quote the exact words. In indirect (reported) speech we give the content in our own words, usually in a that-clause, often with changes of pronoun, tense and time expressions.
+T: Direct | Indirect
+T: “I’m tired,” she said. | She said (that) she was tired.
+T: “Where do you live?” he asked. | He asked where I lived.
+T: “I’ll call you tomorrow,” Tom said. | Tom said he would call me the next day.
+E: In stories, reporting clauses with direct speech can be inverted: “Stop!” shouted the officer.
+## Say, tell, ask; reporting thoughts
+Tell needs a person object (tell somebody something); say does not (say something to somebody). Ask can be followed by if/whether for yes/no questions. Thoughts are reported in the same way with think, wonder, realise, know.
+E: She told me she was leaving. (not She said me)
+E: She said to me that she was leaving.
+E: He asked (me) if/whether I was free.
+E: I wondered why she hadn’t called.
+E: I didn’t know that he was married.
+E: Tell is also used with a story, a joke, a lie, the truth, the time.
+
+### gap: Complete with say, tell or ask in the correct form.
+She ___ me that she was getting married. => told
+He ___ that he would be late. => said
+I ___ him if he wanted a drink. => asked
+Can you ___ me the time, please? => tell
+What did she ___ to you? => say
+They ___ us a very funny story. => told
+I ___ her where she had bought her dress. => asked
+Don’t ___ lies! => tell
+He ___ goodbye and left. => said
+She ___ me to wait outside. => told | asked
+
+### choice: Choose the correct option.
+He ___ me he was a doctor. => said | *told | asked | spoke
+She ___ that she didn’t feel well. => told | *said | told me that | asked
+I ___ whether the shop was open. => said | *wondered | told | spoke
+“Get out!” ___ the man. => told | *shouted | said to | asked to
+They ___ me what my name was. => said | *asked | told | spoke
+She ___ the truth at last. => said | *told | asked | spoke
+
+### correct: Correct the mistake in each sentence.
+He said me that he was hungry. => He told me that he was hungry. | He said that he was hungry.
+She told that she would come. => She said that she would come. | She told me that she would come.
+I asked her where did she live. => I asked her where she lived.
+He said to me to sit down. => He told me to sit down.
+They asked me that I was ready. => They asked me if I was ready. | They asked me whether I was ready.
+
+### transform: Report the sentences.
+“I’m very busy,” said Tom. (Tom said…) => Tom said he was very busy. | Tom said that he was very busy.
+“Are you coming?” she asked me. (She asked me…) => She asked me if I was coming. | She asked me whether I was coming.
+“I can’t swim,” he told us. (He told us…) => He told us he couldn’t swim. | He told us that he couldn’t swim.
+“Where is the station?” I wondered. (I wondered…) => I wondered where the station was.
+
+### order: Put the words in the correct order.
+She / told / me / a / secret.
+He / asked / if / I / was okay.
+I / wondered / why / she / was late.
+They / said / they / were / sorry.
+
+### match: Match the sentence halves.
+She told me => that she had found a new job.
+He asked me => whether I liked my new school.
+I wondered => what was going to happen.
+They said => they would arrive at six.
+“Stand back!” => shouted the police officer.
+
+@unit C 33
+@summary Use reporting verbs with that-clauses, including verbs that need an object (assure, inform, remind) and that omitted in informal speech.
+## Verbs + that-clause
+Many reporting verbs can be followed by a that-clause: admit, agree, announce, claim, complain, confirm, deny, explain, insist, mention, promise, reply, state, suggest. That is often omitted in informal English after common verbs (say, think, tell), but rarely after formal verbs (reply, state, complain).
+E: She admitted (that) she had made a mistake.
+E: He claimed that he had never seen the woman before.
+E: The minister confirmed that taxes would rise.
+E: He replied that he was not interested. (that not normally omitted)
+## Verb + object + that-clause
+Some reporting verbs need a person object before the that-clause: assure, convince, inform, notify, persuade, remind, tell, warn. Others can take to + person: admit, explain, mention, say, suggest.
+T: Verb + object + that | Verb + (to + person) + that
+T: She reminded me that the shop closed early. | She mentioned (to me) that the shop closed early.
+T: He assured us that everything was fine. | He explained (to us) that everything was fine.
+T: They informed the staff that the office would close. | They announced (to the staff) that the office would close.
+E: Not: He explained me that… / She reminded that…
+
+### gap: Complete with a reporting verb in the correct form (admit, assure, complain, inform, remind, deny, explain, claim, warn, announce).
+He ___ that he had broken the window. => admitted | confessed
+The airline ___ passengers that the flight was delayed. => informed
+She ___ me that I had an appointment at four. => reminded
+They ___ to the hotel manager that the room was too noisy. => complained
+The doctor ___ us that the operation was routine. => assured
+He ___ that he had ever met her. => denied
+The teacher ___ to the class that the test had been moved. => explained | announced
+The company ___ that its products were the best on the market. => claimed
+She ___ us that the ice was very thin. => warned
+The government ___ that elections would be held in May. => announced
+
+### choice: Choose the correct option.
+She ___ us that the train would be late. => explained | *informed | said | announced
+He ___ that he was innocent. => assured | *insisted | told | informed
+They ___ to us that they were moving. => told | *mentioned | informed | reminded
+I ___ him that he needed to bring his passport. => explained | *reminded | said | suggested
+The police ___ that two men had been arrested. => told | *confirmed | informed | assured
+Can you ___ to me why this happened? => tell | *explain | inform | assure
+
+### correct: Correct the mistake in each sentence.
+He explained me that the shop was closed. => He explained to me that the shop was closed. | He explained that the shop was closed.
+She reminded that I owed her money. => She reminded me that I owed her money.
+They informed that the meeting was cancelled. => They informed us that the meeting was cancelled.
+He assured that everything would be fine. => He assured me that everything would be fine. | He assured us that everything would be fine.
+She mentioned me that she was tired. => She mentioned to me that she was tired.
+
+### transform: Rewrite using the reporting verb in brackets.
+“Yes, I lied,” he said. (admitted) => He admitted that he had lied. | He admitted lying.
+“Don’t forget the meeting is at 9,” she told me. (reminded) => She reminded me that the meeting was at 9.
+“The road is dangerous,” he told us. (warned) => He warned us that the road was dangerous.
+“I didn’t take the money,” she said. (denied) => She denied that she had taken the money. | She denied taking the money.
+
+### order: Put the words in the correct order.
+She / assured / me / that / it was safe.
+He / admitted / that / he / was wrong.
+They / informed / us / of / the changes.
+I / explained / to / them / what had happened.
+
+### match: Match the sentence halves.
+The manager assured the customers => that the problem would be fixed.
+He complained => that the food was cold.
+She reminded me => that it was her birthday.
+The spokesperson confirmed => that the company was closing.
+He mentioned to me => that he was thinking of leaving.
+
+@unit C 34
+@summary Use verbs followed by wh-clauses (explain how, wonder what, decide whether) and by wh-word + to-infinitive.
+## Verb + wh-clause
+Many verbs can be followed by a clause beginning with who, what, where, when, why, how, whether or if. These clauses use statement word order.
+E: I can’t decide what I should wear.
+E: Can you explain how this machine works?
+E: I wonder whether she’ll come.
+E: Nobody knows why he left.
+E: Common verbs: ask, decide, discover, explain, find out, forget, know, remember, see, show, think, understand, wonder.
+## Verb + wh-word + to-infinitive
+With some verbs, we can use wh-word + to-infinitive instead of a full clause, when the subject is the same or the meaning is general. Why is not used in this pattern.
+T: wh-clause | wh-word + to-infinitive
+T: I don’t know what I should do. | I don’t know what to do.
+T: Can you show me how I can use it? | Can you show me how to use it?
+T: She couldn’t decide whether she should go. | She couldn’t decide whether to go.
+E: Whether (not if) is used before to-infinitive: I don’t know whether to stay or leave.
+E: Some verbs need an object before the wh-word: show, teach, tell, advise, remind: He showed me how to do it.
+
+### gap: Complete with a wh-word (what, where, how, when, whether, who).
+I don’t know ___ to cook for dinner. => what
+Can you show me ___ to turn on the computer? => how
+She couldn’t decide ___ to accept the offer or not. => whether
+I forgot ___ I had parked the car. => where
+Do you know ___ the meeting starts? => when | what time
+Nobody knows ___ sent the letter. => who
+I wonder ___ he’s so angry. => why
+Tell me ___ to go. I don’t know the way. => where | how
+I’m not sure ___ to invite to the party. => who | whom
+Have you found out ___ much the tickets cost? => how
+
+### choice: Choose the correct option.
+I can’t decide ___ to buy the red one or the blue one. => if | *whether | what | that
+Could you tell me ___? => where is the bank | *where the bank is | the bank where is | where’s is the bank
+He showed ___ to use the camera. => how me | *me how | to me how | how to me
+I don’t know ___ to do. => why | *what | that | whether what
+We wondered ___ the plane was late. => what | *why | how to | whether to
+Do you remember ___ we first met? => where did | *where | that where | where to
+
+### correct: Correct the mistake in each sentence.
+I don’t know what should I do. => I don’t know what I should do. | I don’t know what to do.
+She asked me where was the station. => She asked me where the station was.
+I can’t decide if to go or not. => I can’t decide whether to go or not.
+He explained how to me to fix it. => He explained to me how to fix it. | He explained how to fix it.
+Do you know why to she left? => Do you know why she left?
+
+### transform: Rewrite using wh-word + to-infinitive.
+I don’t know what I should say. => I don’t know what to say.
+Can you tell me how I can get to the museum? => Can you tell me how to get to the museum?
+She wasn’t sure whether she should call him. => She wasn’t sure whether to call him.
+We discussed where we should go on holiday. => We discussed where to go on holiday.
+
+### order: Put the words in the correct order.
+I / don’t / know / where / to start.
+Can / you / explain / how / it works?
+She / wondered / whether / to / tell him.
+He / showed / me / how / to do it.
+
+### match: Match the sentence halves.
+I’m not sure => whether to laugh or cry.
+Could you tell me => what time the shop opens?
+My grandmother taught me => how to knit.
+Nobody knows => why the dinosaurs died out.
+We need to decide => who to invite.
+
+@unit C 35
+@summary Choose tenses in reported speech: back-shifting, and when it is optional or unnecessary (facts still true, present reporting verb).
+## Back-shifting after a past reporting verb
+When the reporting verb is in the past, we usually move the tense of the original words back: present → past, present perfect / past → past perfect, will → would.
+T: Original words | Reported
+T: “I work in a bank.” | She said she worked in a bank.
+T: “I’ve lost my keys.” | He said he had lost his keys.
+T: “I saw the film.” | She said she had seen the film. / she saw the film.
+T: “We’ll be late.” | They said they would be late.
+E: Time and place words also change: today → that day, tomorrow → the next day, here → there.
+## When back-shifting is not necessary
+If the situation is still true at the time of reporting, or is a general fact, we can keep the original tense. With a present reporting verb (says, has said), there is no back-shift.
+E: She told me she lives in Madrid. (She still lives there.)
+E: The teacher said that the sun is a star. (general truth)
+E: Tom says he’s going to be late.
+E: The past simple often stays the same, especially in speech: He said he saw her last week.
+E: Modals could, would, should, might, ought to do not change.
+
+### gap: Complete the reported sentences, using back-shifting where necessary.
+“I’m hungry.” → She said she ___ hungry. => was
+“We have finished.” → They said they ___ finished. => had
+“I will help you.” → He said he ___ help me. => would
+“I can’t swim.” → She said she ___ swim. => couldn’t | could not
+“I’m leaving tomorrow.” → He said he was leaving the ___ day. => next | following
+“I saw him yesterday.” → She said she ___ seen him the day before. => had
+“Water boils at 100°C.” → The teacher said that water ___ at 100°C. => boils | boiled
+“I might be late.” → He said he ___ be late. => might
+“I’m working on a new project.” → She says she ___ working on a new project. => is | ’s
+“We are going to move.” → They said they ___ going to move. => were
+
+### choice: Choose the correct option.
+“I like pizza.” He said he ___ pizza. => likes it | *liked | had liked it | like
+“I’ve been to Rome.” She said she ___ to Rome. => has been it | *had been | was going | is been
+“I’ll phone you.” He said he ___ me. => will phone it | *would phone | phones | has phoned
+“I live in Oslo.” (She still lives there.) She told me she ___ in Oslo. => is living there | *lives | live | lived it
+“Come here!” → He told me to come ___. => here | *there | this | that place here
+“I should go.” She said she ___ go. => should have | *should | shall | had should
+
+### correct: Correct the mistake in each sentence.
+She said she will come to the party. (said yesterday, party was last night) => She said she would come to the party.
+He told me he has lost his job. (reported a year later) => He told me he had lost his job.
+They said they are arriving tomorrow. (said last week) => They said they were arriving the next day.
+She said me she was tired. => She told me she was tired. | She said she was tired.
+He said that he can drive. (said years ago; he can’t now) => He said that he could drive.
+
+### transform: Report the sentences using the verb in the past.
+“I’m meeting Tom today,” she said. => She said she was meeting Tom that day.
+“We have never been to Asia,” they said. => They said they had never been to Asia.
+“I’ll finish it tomorrow,” he said. => He said he would finish it the next day. | He said he would finish it the following day.
+“I bought this coat last week,” she said. => She said she had bought that coat the week before. | She said she had bought the coat the previous week.
+
+### order: Put the words in the correct order.
+He / said / he / had / been ill.
+She / told / me / she / would call.
+They / said / they / were / tired.
+He / says / he / is / coming.
+
+### match: Match the direct speech with the reported speech.
+“I can’t come.” => She said she couldn’t come.
+“I’ve finished.” => She said she had finished.
+“I’ll be there.” => She said she would be there.
+“I’m busy.” => She said she was busy.
+“I may be late.” => She said she might be late.

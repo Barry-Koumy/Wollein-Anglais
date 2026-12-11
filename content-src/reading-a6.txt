@@ -1,0 +1,231 @@
+@file A/r07
+
+@reading A-the-dentist | A visit to the dentist | Une visite chez le dentiste
+Jack is nine years old and he is afraid of the dentist. Last Tuesday, he had a toothache, so his mother made an appointment.
+
+In the waiting room, Jack was very nervous. He held his mother’s hand. There was a fish tank with orange and blue fish, and he watched them to forget his fear.
+
+The dentist was a young man called Dr Lee. He was very kind and he explained everything. “I’m just going to look at your teeth,” he said. He used a little mirror and a light.
+
+“You have a small hole in this tooth,” said Dr Lee. “I can fix it today. It won’t hurt.” And he was right — it didn’t hurt very much.
+
+After the appointment, Dr Lee gave Jack a sticker and a new toothbrush. “Brush your teeth twice a day, and don’t eat too many sweets!” he said.
+= dentist => dentiste
+= toothache => mal de dents
+= waiting room => salle d’attente
+= fish tank => aquarium
+= fear => peur
+= hole => trou
+= sticker => autocollant
+? Why did Jack go to the dentist? => For a check-up | *He had a toothache | He broke a tooth
+? What did Jack watch in the waiting room? => TV | *Fish | Birds
+? What was wrong with his tooth? => It was broken | *It had a small hole | It was loose
+? Did the treatment hurt a lot? => Yes, very much | *No, not very much | We don’t know
+? What did Dr Lee give Jack? => Some sweets | *A sticker and a toothbrush | A book
+
+@reading A-recycling-at-home | Recycling at home | Le recyclage à la maison
+In our house, we try to recycle as much as possible. We have four different bins in the kitchen.
+
+The blue bin is for paper and cardboard, like newspapers and cereal boxes. The yellow bin is for plastic bottles and tins. The green bin is for glass, like jam jars and wine bottles. The brown bin is for food waste, like vegetable peel and old bread.
+
+My job is to take the bins outside on Wednesday evening, because the rubbish lorry comes on Thursday morning.
+
+We also try to buy less plastic. We take our own bags to the supermarket and we buy fruit and vegetables at the market without packaging. My mother makes her own cleaning products with vinegar and lemon.
+
+My little sister thinks recycling is a game. She loves putting the bottles in the right bin. It’s good for the planet, and it’s fun too!
+= to recycle => recycler
+= bin => poubelle
+= cardboard => carton
+= tin => boîte de conserve
+= glass => verre
+= food waste => déchets alimentaires
+= packaging => emballage
+? How many bins are there in the kitchen? => Two | *Four | Six
+? What goes in the green bin? => Paper | *Glass | Plastic
+? When does the rubbish lorry come? => Wednesday evening | *Thursday morning | Friday
+? What does the mother make? => Bags | *Cleaning products | Jam
+? What does the little sister think recycling is? => Boring | *A game | Difficult
+
+@reading A-the-best-day-of-my-life | The best day of my life | Le plus beau jour de ma vie
+The best day of my life was when I met my favourite footballer. It was two years ago, when I was ten.
+
+My uncle works at the stadium in our city. One day he called my dad and said, “Bring Diego to the stadium on Saturday morning. I have a surprise for him.”
+
+On Saturday, we went to the stadium. My uncle took us to the training ground. The players were practising. Then my uncle said, “Look who’s here!” It was Marcus Silva, my hero!
+
+Marcus shook my hand and asked my name. He signed my football shirt and we took a photo together. Then he showed me how to kick the ball with the side of my foot. I was so happy that I couldn’t speak!
+
+I still have the shirt. It’s on the wall in my bedroom, and I never wear it. It’s too special.
+= footballer => footballeur
+= stadium => stade
+= training ground => terrain d’entraînement
+= to practise => s’entraîner
+= hero => héros
+= to shake hands => serrer la main
+= to sign => signer
+? How old was Diego? => Eight | *Ten | Twelve
+? Where does his uncle work? => At a school | *At the stadium | At a shop
+? What did Marcus sign? => A ball | *A football shirt | A photo
+? What did Marcus show Diego? => A trophy | *How to kick the ball | The changing room
+? Why doesn’t Diego wear the shirt? => It’s too small | *It’s too special | It’s dirty
+
+@reading A-a-difficult-exam | A difficult exam | Un examen difficile
+Last week, Lina had her final maths exam. Maths isn’t her best subject, so she studied very hard for two weeks. Every evening, she did practice exercises with her friend Omar, who is very good at maths.
+
+On the morning of the exam, Lina felt sick. She couldn’t eat her breakfast. Her mother said, “Don’t worry. You studied a lot. You’ll be fine.”
+
+The exam started at nine o’clock and lasted two hours. The first questions were easy, but then there was a very difficult problem about triangles. Lina thought for a long time. Then she remembered an exercise she did with Omar, and she found the answer!
+
+She finished five minutes before the end and checked all her answers.
+
+Yesterday, she got her result: seventy-eight per cent! It was her best mark ever in maths. She bought Omar a big box of chocolates to say thank you.
+= final exam => examen final
+= to study => réviser, étudier
+= practice => entraînement
+= to feel sick => avoir mal au cœur
+= to last => durer
+= to check => vérifier
+= mark => note
+? Who helped Lina study? => Her mother | *Her friend Omar | Her teacher
+? How did Lina feel on the morning of the exam? => Excited | *Sick | Tired
+? How long was the exam? => One hour | *Two hours | Three hours
+? What was the difficult problem about? => Circles | *Triangles | Money
+? What did she get? => Fifty per cent | *Seventy-eight per cent | One hundred per cent
+
+@reading A-my-grandfathers-stories | My grandfather’s stories | Les histoires de mon grand-père
+My grandfather is eighty-five years old and he has amazing stories. When he was young, he was a sailor. He travelled all over the world on big ships.
+
+He visited more than fifty countries. He saw whales in the Pacific Ocean and penguins in South America. Once, in Africa, he saw an elephant in the middle of the road. The ship’s cook was very scared!
+
+His favourite country was Japan. He loved the food, the gardens and the people. He still has a small Japanese teapot in his living room.
+
+When he was thirty, he met my grandmother in a port in Portugal. She was selling fish at the market. They fell in love and he stopped being a sailor. They opened a small restaurant by the sea.
+
+Every Sunday, I visit my grandfather and he tells me a new story. I write them in a notebook because I don’t want to forget them.
+= sailor => marin
+= ship => navire
+= whale => baleine
+= teapot => théière
+= port => port
+= to fall in love => tomber amoureux
+= to forget => oublier
+? What was the grandfather’s job? => A cook | *A sailor | A fisherman
+? How many countries did he visit? => Fifteen | *More than fifty | About a hundred
+? What was his favourite country? => Portugal | *Japan | Brazil
+? Where did he meet the grandmother? => In Japan | *In Portugal | In Africa
+? Why does the writer write the stories down? => For school | *So as not to forget them | To publish a book
+
+@reading A-the-flat-tyre | Help on the road | De l’aide sur la route
+On Friday evening, Elena was driving home from work. It was dark and it was raining. Suddenly, she heard a loud noise and the car started to move strangely. She stopped at the side of the road. One of her tyres was flat.
+
+Elena didn’t know how to change a tyre. She called her husband, but he didn’t answer. She was cold and a bit scared.
+
+After ten minutes, a car stopped behind her. A woman got out. “Do you need help?” she asked. Her name was Kate, and she was a mechanic!
+
+Kate took the spare tyre from the back of Elena’s car. In fifteen minutes, she changed the tyre. Elena held the torch.
+
+Elena wanted to give her some money, but Kate said no. “I’m happy to help,” she said. The next day, Elena watched a video and learned how to change a tyre herself.
+= tyre => pneu
+= flat => crevé, à plat
+= side of the road => bas-côté
+= scared => effrayé
+= mechanic => mécanicien(ne)
+= spare tyre => roue de secours
+= torch => lampe de poche
+? What was the weather like? => Snowy | *Rainy | Foggy
+? Why did Elena stop the car? => She was lost | *She had a flat tyre | She needed petrol
+? Who did Elena call? => The police | *Her husband | A garage
+? What was Kate’s job? => A nurse | *A mechanic | A police officer
+? What did Elena do the next day? => She bought a new car | *She learned to change a tyre | She called Kate
+
+@reading A-a-picnic-in-the-park | A picnic in the park | Un pique-nique au parc
+On the first sunny day of spring, Mrs Taylor took her class of seven-year-olds to the park for a picnic. Each child brought a packed lunch.
+
+The children sat on big blankets under a tall tree. They had sandwiches, fruit, crisps and juice. One boy, Harry, had a very big lunch: three sandwiches, two bananas and a whole cake! He shared the cake with everyone.
+
+After lunch, the children played games. They ran races, played hide and seek and looked for insects under the leaves. A girl called Amy found a ladybird and showed it to everyone.
+
+Suddenly, some ducks came out of the pond and walked towards the blankets. They wanted the bread! The children laughed and threw them some small pieces.
+
+At two o’clock, they walked back to school. Everybody agreed it was the best lesson of the year.
+= packed lunch => panier-repas
+= blanket => couverture
+= crisps => chips
+= to share => partager
+= race => course
+= ladybird => coccinelle
+= pond => mare, étang
+? How old are the children? => Five | *Seven | Ten
+? What did Harry share with everyone? => His sandwiches | *His cake | His bananas
+? What did Amy find? => A frog | *A ladybird | A coin
+? What did the ducks want? => Water | *The bread | To play
+? What time did they go back to school? => At twelve | *At two | At four
+
+@reading A-my-favourite-film | My favourite film | Mon film préféré
+My favourite film is an animated film called “The Little Robot”. I watched it for the first time when I was seven, and I still love it now at fifteen.
+
+The film is about a small robot called Bolt. He lives alone in a city where all the people left many years ago. Every day, he cleans the streets and collects interesting things.
+
+One day, a girl arrives in the city in a spaceship. Her name is Nova. At first, Bolt is scared of her, but they become friends. Together they go on a dangerous journey to find a new home for the people of Earth.
+
+The music in the film is beautiful and the pictures are very colourful. Some parts are funny and some parts are very sad. I always cry at the end!
+
+I think it’s a film for children and adults. My dad loves it too.
+= animated film => film d’animation
+= robot => robot
+= to collect => ramasser, collectionner
+= spaceship => vaisseau spatial
+= journey => voyage
+= colourful => coloré
+= to cry => pleurer
+? How old was the writer the first time they saw the film? => Five | *Seven | Fifteen
+? What does Bolt do every day? => He builds houses | *He cleans the streets | He flies
+? How does Nova arrive? => By car | *In a spaceship | On foot
+? How does Bolt feel about Nova at first? => Happy | *Scared | Angry
+? What happens to the writer at the end of the film? => They laugh | *They cry | They fall asleep
+
+@reading A-a-new-hobby-painting | A new hobby | Un nouveau passe-temps
+Last year, my mother retired after forty years as a nurse. At first, she didn’t know what to do with her free time. She was bored at home.
+
+Then her friend Linda invited her to a painting class. My mother never painted before, but she decided to try. The first class was difficult. Her picture of a vase of flowers looked terrible, and she wanted to stop.
+
+But the teacher said, “Everyone starts like that. Come again next week.” So she did. Now she goes every Monday and Thursday. She paints flowers, landscapes and portraits of our family.
+
+Her paintings are much better now. Last month, she sold two paintings at a small exhibition in the town hall! With the money, she bought new brushes and paints.
+
+She says painting makes her calm and happy. Now she’s never bored.
+= to retire => prendre sa retraite
+= nurse => infirmière
+= painting => peinture
+= vase => vase
+= landscape => paysage
+= exhibition => exposition
+= brush => pinceau
+? What was the mother’s job? => A teacher | *A nurse | A painter
+? Who invited her to the class? => Her daughter | *Her friend Linda | The teacher
+? What did she paint in the first class? => A landscape | *A vase of flowers | A portrait
+? Where did she sell her paintings? => Online | *At the town hall | In a shop
+? How does painting make her feel? => Tired | *Calm and happy | Nervous
+
+@reading A-the-escape-room | The escape room | L’escape game
+For Lily’s birthday, she and five friends went to an escape room. In an escape room, you are locked in a room and you have one hour to find the key and get out.
+
+Their room looked like an old pirate ship. There were maps, old boxes, a big wooden chest and a parrot made of plastic. The first clue was inside a bottle. It said: “Look where the parrot looks.”
+
+They looked at the parrot. It was looking at a painting on the wall. Behind the painting, there was a number: 427. They used the number to open a box. Inside the box there was another clue.
+
+They worked as a team. Lily was good at the puzzles and her friend Jake found things quickly. After fifty-two minutes, they found the key in the chest and opened the door!
+
+They were so happy. The staff took a photo of them with pirate hats.
+= escape room => escape game
+= locked => enfermé (à clé)
+= chest => coffre
+= clue => indice
+= behind => derrière
+= puzzle => énigme
+= staff => personnel
+? How many people went to the escape room? => Four | *Six | Eight
+? What did the room look like? => A castle | *A pirate ship | A prison
+? Where was the first clue? => Under the chest | *Inside a bottle | On the parrot
+? What was behind the painting? => A key | *A number | A map
+? How long did they need to get out? => Thirty minutes | *Fifty-two minutes | One hour and ten minutes

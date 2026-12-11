@@ -1,0 +1,96 @@
+import type { Reading } from '../../schema'
+
+const texts: Reading[] = [
+  {
+    id: "A-the-street-musician",
+    level: 'A',
+    title: "The street musician",
+    titleFr: "Le musicien de rue",
+    text: "Every afternoon, an old man plays the violin in front of the train station. His name is Viktor and he comes from Ukraine. He is seventy years old and he has white hair and a long grey coat.\n\nViktor plays classical music, but sometimes he plays popular songs too. People stop to listen. Some of them put coins in his violin case. Children often dance in front of him.\n\nWhen he was young, Viktor played in a big orchestra in Kyiv. He travelled to many countries and played in famous concert halls. Now he is retired, but he still loves playing for people.\n\n“Music is for everyone,” he says. “Not only for people with expensive tickets.”\n\nLast month, a journalist wrote an article about Viktor in the local newspaper. Now even more people come to listen to him. A music school asked him to teach children on Saturdays, and he said yes.",
+    glossary: [["street musician", "musicien de rue"], ["violin", "violon"], ["coin", "pièce"], ["case", "étui"], ["orchestra", "orchestre"], ["concert hall", "salle de concert"], ["journalist", "journaliste"]],
+    questions: [
+      { prompt: "Where does Viktor play?", options: ["In a park", "In front of the train station", "In a café"], answer: 1 },
+      { prompt: "Where is Viktor from?", options: ["Russia", "Ukraine", "Poland"], answer: 1 },
+      { prompt: "What did he do when he was young?", options: ["He was a teacher", "He played in an orchestra", "He was a journalist"], answer: 1 },
+      { prompt: "What does Viktor say about music?", options: ["It is difficult", "It is for everyone", "It is expensive"], answer: 1 },
+      { prompt: "What will Viktor do on Saturdays?", options: ["Play in a concert hall", "Teach children", "Write articles"], answer: 1 },
+    ],
+  },
+  {
+    id: "A-a-cheap-holiday",
+    level: 'A',
+    title: "A holiday at home",
+    titleFr: "Des vacances à la maison",
+    text: "This summer, the Jensen family didn’t have enough money for a holiday abroad. The children, Mia and Oscar, were disappointed. So their parents had an idea: a holiday at home!\n\nEvery day, they did something different in their own city. On Monday, they visited a museum they never went to before. On Tuesday, they had a picnic by the river and went swimming in the lake. On Wednesday, they took bikes and cycled to a castle twenty kilometres away.\n\nOn Thursday, they stayed at home and had a “pizza day”. Everybody made their own pizza. Oscar put chocolate on his!\n\nOn Friday, they slept in a tent in the garden. They looked at the stars and told stories.\n\nAt the end of the week, Mia said, “This was the best holiday ever!” And it only cost one hundred euros.",
+    glossary: [["abroad", "à l’étranger"], ["disappointed", "déçu"], ["own", "propre (à soi)"], ["picnic", "pique-nique"], ["castle", "château"], ["tent", "tente"], ["to cost", "coûter"]],
+    questions: [
+      { prompt: "Why didn’t the family go abroad?", options: ["The parents had to work", "They didn’t have enough money", "The children were ill"], answer: 1 },
+      { prompt: "What did they do on Tuesday?", options: ["They visited a museum", "They had a picnic and swam", "They cycled to a castle"], answer: 1 },
+      { prompt: "How far was the castle?", options: ["Two kilometres", "Twenty kilometres", "Two hundred kilometres"], answer: 1 },
+      { prompt: "What did Oscar put on his pizza?", options: ["Fish", "Chocolate", "Bananas"], answer: 1 },
+      { prompt: "How much did the holiday cost?", options: ["Nothing", "One hundred euros", "One thousand euros"], answer: 1 },
+    ],
+  },
+  {
+    id: "A-my-neighbourhood-cafe",
+    level: 'A',
+    title: "The café in my street",
+    titleFr: "Le café de ma rue",
+    text: "There is a small café at the end of my street called The Blue Cup. It opened two years ago and now it’s my favourite place in the neighbourhood.\n\nThe owners are a young couple, Sam and Leila. Sam makes the coffee and Leila makes the cakes. Her lemon cake is famous. People come from other parts of the city just to eat it.\n\nThe café is not very big. There are eight tables, a big sofa and lots of plants. There are also shelves with books. You can take a book, read it and bring it back later.\n\nIn the morning, the café is busy with people going to work. In the afternoon, it’s quieter. Students come to study and old people meet their friends.\n\nI go there every Saturday morning. I sit in the corner, drink a cappuccino and read the newspaper. Sam always knows what I want.",
+    glossary: [["neighbourhood", "quartier"], ["owner", "propriétaire"], ["couple", "couple"], ["lemon cake", "gâteau au citron"], ["shelf (shelves)", "étagère(s)"], ["busy", "animé, plein de monde"], ["corner", "coin"]],
+    questions: [
+      { prompt: "What is the café called?", options: ["The Red Cup", "The Blue Cup", "Leila’s Café"], answer: 1 },
+      { prompt: "What is Leila famous for?", options: ["Her coffee", "Her lemon cake", "Her bread"], answer: 1 },
+      { prompt: "How many tables are there?", options: ["Five", "Eight", "Twelve"], answer: 1 },
+      { prompt: "Who comes to the café in the afternoon?", options: ["Workers", "Students and old people", "Tourists"], answer: 1 },
+      { prompt: "What does the writer drink?", options: ["Tea", "A cappuccino", "Orange juice"], answer: 1 },
+    ],
+  },
+  {
+    id: "A-the-time-capsule",
+    level: 'A',
+    title: "The time capsule",
+    titleFr: "La capsule temporelle",
+    text: "In 2005, when Hana was ten, her class made a time capsule. Every student put something special into a metal box. Then they buried the box in the school garden. The teacher said, “We will open it in twenty years.”\n\nHana put in a letter to herself, a photo of her family and her favourite pencil. Her best friend Yuto put in a toy car and a drawing of a spaceship.\n\nTwenty years later, in 2025, the school invited all the old students back. Hana was thirty now. She was a doctor and she lived in another city. She saw Yuto again for the first time in many years. He was an engineer — and he really worked on spaceships!\n\nThey opened the box together. Hana read her letter. It said: “I hope you are happy and I hope you have a dog.” Hana laughed. She has two dogs!",
+    glossary: [["time capsule", "capsule temporelle"], ["metal", "métal"], ["to bury", "enterrer"], ["pencil", "crayon"], ["drawing", "dessin"], ["engineer", "ingénieur"], ["to laugh", "rire"]],
+    questions: [
+      { prompt: "How old was Hana in 2005?", options: ["Five", "Ten", "Twenty"], answer: 1 },
+      { prompt: "Where did they bury the box?", options: ["In a park", "In the school garden", "Under a tree at home"], answer: 1 },
+      { prompt: "What did Yuto put in the box?", options: ["A letter", "A toy car and a drawing", "A photo"], answer: 1 },
+      { prompt: "What is Yuto’s job now?", options: ["A doctor", "An engineer", "A teacher"], answer: 1 },
+      { prompt: "How many dogs does Hana have?", options: ["None", "Two", "One"], answer: 1 },
+    ],
+  },
+  {
+    id: "A-the-lost-tourist",
+    level: 'A',
+    title: "Helping a tourist",
+    titleFr: "Aider un touriste",
+    text: "Last Saturday, I was waiting for the bus when a young man came to me with a map. He looked lost. “Excuse me, do you speak English?” he asked. “Yes, a little,” I said.\n\nHis name was Tom and he was from Australia. He wanted to go to the old castle, but he couldn’t find it. The map was very confusing.\n\nI explained the way: “Go straight on to the end of this street. Then turn left at the bank. Walk for five minutes, cross the bridge and you will see the castle on your right.”\n\nTom thanked me, but he still looked confused. So I decided to walk with him. My bus could wait! On the way, we talked about Australia and my city. He told me about kangaroos and the beaches in Sydney.\n\nAt the castle, he gave me a small koala keyring. I put it on my bag, and I think of him every time I see it.",
+    glossary: [["lost", "perdu"], ["map", "plan, carte"], ["confusing", "déroutant"], ["to go straight on", "aller tout droit"], ["to turn left", "tourner à gauche"], ["to cross", "traverser"], ["keyring", "porte-clés"]],
+    questions: [
+      { prompt: "Where was Tom from?", options: ["America", "Australia", "England"], answer: 1 },
+      { prompt: "Where did Tom want to go?", options: ["The station", "The old castle", "The beach"], answer: 1 },
+      { prompt: "Where should Tom turn left?", options: ["At the church", "At the bank", "At the bridge"], answer: 1 },
+      { prompt: "Why did the writer walk with Tom?", options: ["He was going there too", "Tom still looked confused", "Tom asked him to"], answer: 1 },
+      { prompt: "What did Tom give the writer?", options: ["Some money", "A koala keyring", "A map"], answer: 1 },
+    ],
+  },
+  {
+    id: "A-the-snowstorm",
+    level: 'A',
+    title: "Stuck in the snow",
+    titleFr: "Bloqués par la neige",
+    text: "In February, Lena and her husband Max drove to the mountains for a skiing weekend. On Sunday afternoon, they started the drive home. Then it began to snow very heavily.\n\nAfter an hour, they couldn’t see the road. The cars in front of them stopped. A police officer walked along the road and said, “The road is closed. You can’t continue tonight.”\n\nLuckily, there was a small village two kilometres away. Lena and Max drove there very slowly. There was a little hotel, but it was full. The owner, an old woman called Greta, said, “Don’t worry, you can sleep in my living room.”\n\nGreta made them a hot soup and gave them blankets. In the evening, other travellers came too. Everyone sat by the fire and told stories.\n\nThe next morning, the road opened again. Lena and Max said it was the most beautiful night of their holiday.",
+    glossary: [["skiing", "ski"], ["heavily", "fortement"], ["to continue", "continuer"], ["luckily", "heureusement"], ["full", "complet"], ["blanket", "couverture"], ["traveller", "voyageur"]],
+    questions: [
+      { prompt: "Why did Lena and Max go to the mountains?", options: ["To visit family", "For a skiing weekend", "For work"], answer: 1 },
+      { prompt: "What did the police officer say?", options: ["Drive slowly", "The road is closed", "Go back"], answer: 1 },
+      { prompt: "How far was the village?", options: ["Twenty kilometres", "Two kilometres", "Two hundred metres"], answer: 1 },
+      { prompt: "Where did they sleep?", options: ["In the car", "In Greta’s living room", "In a hotel room"], answer: 1 },
+      { prompt: "What did Greta give them?", options: ["A room", "Soup and blankets", "A map"], answer: 1 },
+    ],
+  },
+]
+
+export default texts

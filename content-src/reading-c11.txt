@@ -1,0 +1,141 @@
+@file C/r12
+
+@reading C-the-cost-of-free | Nothing is free
+In 1975, the economist Milton Friedman popularised an old saying in the title of a book: “There’s no such thing as a free lunch.” The phrase originated in American saloons of the nineteenth century, which offered complimentary food to customers who bought drinks — food that was, of course, salty enough to encourage them to buy more. Half a century after Friedman’s book, the digital economy has made the principle more relevant than ever, even as it has rendered it harder to see.
+
+Many of the most widely used services on the internet cost users nothing: search engines, email, social networks, maps, video platforms. Yet the companies that provide them are among the most valuable in history. The apparent paradox dissolves once one recognises that users pay in a different currency. As a frequently quoted line has it, “If you are not paying for the product, you are the product.” More precisely, users provide attention, which is sold to advertisers, and data, which enables that advertising to be precisely targeted.
+
+The scale of data collection is often underestimated. Apps may record location, contacts, browsing behaviour and purchasing history; this information can be combined with data from other sources, including data brokers who compile detailed profiles of millions of individuals. The scholar Shoshana Zuboff coined the term “surveillance capitalism” to describe an economic logic in which human experience is treated as raw material to be extracted, analysed and used to predict — and ultimately influence — behaviour.
+
+Psychological research helps explain why people accept such arrangements. Behavioural economists have documented a powerful “zero price effect”: people respond to free offers far more enthusiastically than a simple cost-benefit calculation would predict. In one experiment, participants offered a choice between a high-quality chocolate for fifteen cents and an ordinary one for one cent mostly chose the premium chocolate. When both prices were reduced by one cent — making the ordinary chocolate free — preferences reversed dramatically. Free, it seems, triggers an emotional response that overrides careful evaluation.
+
+Privacy researchers also describe a “privacy paradox”: people consistently report concern about privacy yet readily disclose personal information online. Explanations include the difficulty of understanding lengthy privacy policies, the immediate benefits of services compared with the abstract and delayed risks of data collection, and a sense of resignation that opting out is impractical.
+
+Regulators have responded with varying degrees of vigour. The European Union’s General Data Protection Regulation, which came into force in 2018, requires a legal basis for processing personal data and grants individuals rights to access and delete it. Critics argue, however, that consent banners have become a ritual that users click through without reading.
+
+Some propose alternative models, such as paid subscriptions without advertising, or data cooperatives in which users collectively control and benefit from their information. Whether such alternatives can compete with “free” remains uncertain. What is clear is that the lunch is still not free — the bill has simply become harder to read.
+? Where did the phrase “no such thing as a free lunch” originate? => In Friedman’s book | *In nineteenth-century American saloons | In European restaurants | In the digital economy
+? Why was saloon food salty? => It was cheaper | *To encourage customers to buy more drinks | Salt preserved it | Customers preferred it
+? How do users “pay” for free online services? => With money | *With attention and data | With subscriptions | They don’t pay at all
+? What does “surveillance capitalism” describe? => Government spying | *Treating human experience as raw material to predict and influence behaviour | Security cameras in shops | Online banking
+? What did the chocolate experiment show? => People always choose quality | *Making an option free dramatically changed preferences | Price doesn’t matter | People dislike chocolate
+? What is the “privacy paradox”? => Privacy is impossible | *People report concern about privacy yet readily disclose information | Privacy laws reduce privacy | People never share data
+? What criticism is made of GDPR consent banners? => They are illegal | *Users click through them without reading | They are too rare | They are too short
+
+@reading C-the-colour-blue | The curious history of blue
+In 1858, the British statesman and classical scholar William Gladstone published a study of Homer’s epics in which he noted a peculiarity. The ancient Greek poet described the sea as “wine-dark” and used colour terms in ways that seemed strange to modern readers: honey was described as green, sheep as violet. Most strikingly, Homer seemed to have no word for blue. Gladstone speculated, controversially, that the ancient Greeks had a less developed sense of colour than modern Europeans.
+
+His physiological explanation was mistaken — there is no evidence that human colour vision has changed in recorded history — but he had identified a genuine and fascinating linguistic pattern. In the 1860s, the philologist Lazarus Geiger examined ancient texts in many languages, including the Hebrew Bible, the Icelandic sagas and ancient Indian hymns, and found that a word for blue was absent from all of them, despite frequent references to the sky and sea.
+
+A century later, in 1969, the anthropologists Brent Berlin and Paul Kay published a landmark study comparing basic colour terms across nearly a hundred languages. They proposed that languages acquire colour words in a broadly predictable order. All languages have terms for dark and light; if a language has a third term, it is almost always red; then green or yellow; then both; and only after these, blue. Their hypothesis has since been refined and criticised, but the general observation that blue tends to be named relatively late has proved remarkably robust.
+
+Why should this be? Several explanations have been proposed. Blue is comparatively rare in the natural world as a colour of objects people handle. Very few plants produce blue pigments, blue animals are uncommon, and the sky, though blue, is not an object one can touch or trade. Crucially, blue dyes and pigments were difficult and expensive to produce. The ancient Egyptians, who manufactured a synthetic pigment now known as Egyptian blue, were among the few ancient cultures to have a distinct word for the colour.
+
+The extraordinary value of blue pigment persisted for centuries. Ultramarine, made by grinding the semi-precious stone lapis lazuli imported from Afghanistan, was at times more expensive than gold. Renaissance patrons sometimes specified in contracts exactly how much ultramarine painters should use, often reserving it for the robes of the Virgin Mary.
+
+Does having a word for a colour affect how we see it? Research suggests that it can, subtly. As noted in studies of Russian speakers, who distinguish light and dark blue with separate basic terms, linguistic categories can modestly speed the discrimination of shades that cross a named boundary.
+
+Today, blue is frequently cited in surveys as the world’s favourite colour. That a colour once so elusive in language should now be so universally embraced is a reminder that even our perception of the familiar has a history.
+? What peculiarity did Gladstone notice in Homer? => Homer described colours precisely | *Homer seemed to have no word for blue and used colour terms strangely | Homer never described the sea | Homer wrote in Latin
+? What was wrong with Gladstone’s explanation? => He was right | *There is no evidence that human colour vision has changed | He ignored Greek | He studied the wrong poet
+? What did Geiger find in ancient texts? => Many words for blue | *A word for blue was absent from all of them | Blue was the most common colour | Only Greek lacked blue
+? According to Berlin and Kay, which colour term usually comes third? => Blue | *Red | Green | Yellow
+? Why might blue have been named late? => The sky was grey | *Blue is rare in handled objects and blue pigments were hard to produce | Blue was forbidden | People disliked it
+? Why was ultramarine so valuable? => It was made from gold | *It was made from lapis lazuli imported from Afghanistan | It was very bright | It was easy to make
+? What does the conclusion suggest? => Blue has always been popular | *Even our perception of the familiar has a history | Colour words don’t matter | Blue will disappear
+
+@reading C-the-four-day-week | Working less, achieving more?
+In 2022, around seventy British companies, ranging from software firms to a fish-and-chip shop, took part in what was then the world’s largest trial of a four-day working week. For six months, employees worked roughly eighty per cent of their previous hours for one hundred per cent of their pay, on the condition that they maintained one hundred per cent of their productivity. At the end of the trial, the overwhelming majority of participating companies chose to continue with the arrangement, and several made it permanent.
+
+The results reported by researchers were striking. Employees described reduced stress and burnout, better sleep and improved mental health. Rates of sick leave and staff turnover fell. Many companies reported that revenue remained broadly stable, and some saw it increase. Similar trials in Iceland, Spain, Australia and elsewhere have produced comparable findings.
+
+How can working less fail to reduce output? Advocates point to several mechanisms. Much working time, they argue, is not productive: meetings that could be emails, interruptions, and tasks that expand to fill the time available — a phenomenon sometimes called Parkinson’s Law. Faced with a compressed week, organisations scrutinised their practices, shortening meetings, reducing unnecessary communication and introducing periods of uninterrupted focus. Rested employees, moreover, may work more effectively and make fewer errors.
+
+Historical precedent offers some support. When working hours fell from sixty or more per week in the nineteenth century to around forty in the twentieth, critics predicted economic disaster. Instead, productivity continued to rise, partly because shorter hours reduced fatigue and accidents.
+
+Sceptics, however, urge caution. The companies participating in trials were self-selected; they chose to take part, presumably because they believed the model could suit them, and may not be representative of the wider economy. Many were small and office-based. It is far from clear how a four-day week could be implemented in sectors such as healthcare, education, retail or manufacturing, where output depends directly on hours of staffed coverage. In such sectors, reducing hours without reducing pay may simply require hiring more staff, raising costs considerably.
+
+There are also questions about measurement. Productivity in knowledge work is notoriously difficult to quantify, and much of the evidence relies on self-reports from employees and managers who have an interest in the trial’s success. Some critics suggest that the benefits may partly reflect a novelty effect that could fade over time.
+
+Different models have emerged in response. Some organisations offer a compressed week, with the same total hours spread over four days; others stagger days off among employees so that services remain available five or more days a week.
+
+Whether the four-day week becomes as standard as the weekend did in the twentieth century remains uncertain. But the trials have reopened a question that seemed long settled: how much of our lives should work occupy?
+? What were the conditions of the 2022 British trial? => Four days at 80% pay | *About 80% of hours for 100% pay while maintaining productivity | Five days with longer breaks | Three days a week
+? What did most participating companies decide afterwards? => To return to five days | *To continue with the arrangement | To reduce pay | To close
+? What is Parkinson’s Law? => A law limiting working hours | *Tasks expand to fill the time available | Rested workers make more errors | Productivity always rises
+? What historical precedent is mentioned? => Longer hours increased output | *When hours fell to around forty, productivity continued to rise | The weekend was abolished | Factories closed
+? What is one reason for scepticism about the trials? => They were too long | *Participating companies were self-selected and possibly unrepresentative | They were government-run | Employees were unpaid
+? Why may sectors like healthcare find it difficult? => Workers don’t want it | *Output depends on staffed coverage, so more staff would be needed | They already work four days | They have no meetings
+? What question does the conclusion say the trials have reopened? => How to pay workers | *How much of our lives work should occupy | Whether weekends are needed | How to measure profits
+
+@reading C-the-stranger-on-the-train | The stranger on the night train
+The night train from Vienna to Venice left at a quarter to ten, and by the time it had shaken itself free of the city’s suburbs, Clara had begun to regret her choice of carriage. She had booked a couchette — six narrow bunks in a cramped compartment — out of a romantic notion inherited from old films, and had imagined herself drifting off to sleep as the Alps slid past in the moonlight. Instead, she found herself sharing the compartment with a single other passenger: an elderly man in a tweed jacket who sat upright by the window, a closed book on his knees, and who had not said a word since she entered.
+
+She tried to read. She tried to sleep. Around midnight, as the train stopped at a small station whose name she could not make out, the old man spoke.
+
+“You are going to Venice for the first time,” he said. It was not a question. His English was precise, with an accent she could not place.
+
+She admitted that she was. He nodded slowly, as though this confirmed something. Then, without preamble, he began to talk — about a journey he had made on this same line in 1956, as a young man, with nothing but a borrowed coat and an address scrawled on a scrap of paper. He had been leaving Hungary after the uprising, he said; he had not known whether he would ever be allowed to return. In Venice, he had spent three days waiting for a woman who had promised to meet him at the foot of the Rialto Bridge.
+
+“Did she come?” Clara asked.
+
+He was silent for a long moment. The train was climbing now; through the window, she could see the dark shapes of mountains against a sky crowded with stars.
+
+“On the fourth day,” he said, “I stopped waiting and took a train to Paris. I married someone else. I had a good life. Children, grandchildren. My wife died last year.” He looked at the book on his knees. “Last month, I received a letter. It had been forwarded through three addresses. She had come, you see. On the fifth day.”
+
+Clara did not know what to say. Eventually, she asked whether he was going to see her.
+
+He smiled — the first time she had seen him do so. “She is eighty-nine,” he said. “I am ninety-one. We have agreed to meet at the foot of the Rialto Bridge, at noon. This time I have told her I will wait as long as necessary.”
+
+In the morning, as the train crossed the long causeway into Venice, the lagoon silver in the early light, Clara watched him straighten his tie in the reflection of the window. She did not follow him when they arrived. But at noon, unable to stop herself, she walked to the Rialto Bridge and stood at a distance among the crowds of tourists.
+
+She saw them before they saw each other.
+? Why had Clara booked a couchette? => It was cheapest | *Out of a romantic notion from old films | Her friend recommended it | There were no other seats
+? Why had the old man left Hungary in 1956? => For work | *After the uprising | To study | For his health
+? What happened in Venice in 1956? => He met the woman | *He waited three days and then left for Paris | He was arrested | He married her
+? What did the letter he received reveal? => The woman had died | *She had come on the fifth day | She had never intended to come | She lived in Paris
+? What has the old man promised this time? => To come early | *To wait as long as necessary | To bring flowers | To leave after an hour
+? How old are the two of them now? => Sixty and sixty-five | *Eighty-nine and ninety-one | Seventy-five and eighty | We don’t know
+? What does the final sentence suggest? => They did not meet | *Clara witnessed their reunion | Clara got lost | The bridge was closed
+
+@reading C-the-science-of-awe | The science of awe
+Standing at the edge of the Grand Canyon, gazing up at a night sky crowded with stars, listening to a soaring piece of music or witnessing an act of extraordinary courage, people often report an emotion that is difficult to describe: a sense of being in the presence of something vast that transcends their current understanding of the world. Psychologists call this emotion awe, and over the past two decades it has become the subject of a flourishing field of research.
+
+In an influential paper published in 2003, the psychologists Dacher Keltner and Jonathan Haidt proposed that awe involves two central features. The first is perceived vastness — something experienced as immensely large in size, number, complexity or significance. The second is a need for accommodation: the experience challenges our existing mental structures, prompting us to revise our understanding to incorporate it. This combination, they argued, explains why awe can be both exhilarating and unsettling.
+
+Research has since identified a range of effects. One of the most consistent is what has been called the “small self”. In experiments, participants who have just experienced awe — for instance, by watching footage of natural wonders or standing among towering trees — tend to describe themselves as smaller and less significant, and to draw themselves smaller when asked to sketch themselves. Far from being depressing, this diminished sense of self appears to have positive consequences. People who feel awe tend to become more generous, more cooperative and more inclined to help others. In one study, participants who had gazed up at a grove of tall eucalyptus trees for a minute were more likely to help a stranger who had dropped some pens than those who had looked at a tall building.
+
+Awe may also benefit health and well-being. Some studies have associated frequent experiences of awe with lower levels of inflammatory markers in the body, although causal relationships remain to be established. Other research suggests that awe can reduce rumination and the preoccupation with everyday worries, and may even alter the perception of time, making people feel that they have more of it.
+
+Interestingly, awe need not require grand landscapes or extraordinary events. Keltner’s research, drawing on accounts from people in many countries, found that one of the most common sources of awe is “moral beauty”: witnessing the kindness, courage or virtue of other people. Others include music, art, collective rituals and moments of insight.
+
+Some researchers have expressed concern that modern life offers fewer opportunities for awe: people spend more time indoors, in cities with limited views of the night sky, absorbed in screens. Programmes have experimented with “awe walks”, in which participants are encouraged to approach familiar surroundings with fresh, childlike curiosity. One study found that older adults who took such walks weekly reported more positive emotions than those who walked normally.
+
+Awe, it seems, is not merely a luxury of the fortunate traveller but a resource available, with a little attention, in everyday life.
+? What two central features of awe did Keltner and Haidt propose? => Fear and joy | *Perceived vastness and a need for accommodation | Beauty and silence | Size and colour
+? What is the “small self” effect? => Feeling physically weak | *Feeling smaller and less significant after awe | Having low self-esteem | Losing weight
+? What positive consequence does the “small self” appear to have? => People become more competitive | *People become more generous and cooperative | People feel depressed | People work harder
+? What did the eucalyptus tree study find? => Nobody helped | *Those who looked at tall trees were more likely to help a stranger | Buildings inspired more help | Trees caused anxiety
+? What is one of the most common sources of awe, according to Keltner? => Expensive travel | *Moral beauty, such as witnessing kindness or courage | Television | Shopping
+? What concern do some researchers express about modern life? => It offers too much awe | *It may offer fewer opportunities for awe | Awe is dangerous | Cities are too beautiful
+? What are “awe walks”? => Walks in famous places only | *Walks approaching familiar surroundings with fresh curiosity | Fast walks for exercise | Group walking competitions
+
+@reading C-the-economics-of-attention-in-cities | Gentrification: renewal or displacement?
+In 1964, the British sociologist Ruth Glass coined the term “gentrification” to describe a process she observed in London. Working-class districts were being “invaded” by middle-class newcomers who bought and renovated shabby Victorian houses. Once this process began, she noted, it continued rapidly until most of the original working-class residents had been displaced and the social character of the district transformed. Six decades later, the word has become one of the most contested terms in urban debate.
+
+The process typically follows a recognisable pattern. A neighbourhood with low property prices — often near a city centre, with attractive older buildings — attracts artists, students and others with limited incomes but high cultural capital. Independent cafés, galleries and shops open, and the area acquires a reputation for being vibrant and creative. This in turn draws more affluent residents and investors. Property prices and rents rise, often sharply. Long-standing residents, particularly tenants, may find themselves unable to afford to stay, and the businesses that served them close or are replaced.
+
+Supporters of urban regeneration emphasise its benefits. Investment can improve housing quality, reduce crime and bring new amenities, jobs and tax revenue to neglected neighbourhoods. Some research suggests that displacement is less widespread than commonly assumed; a number of studies in American cities have found that residents of gentrifying neighbourhoods are not significantly more likely to move than residents of similar areas that are not gentrifying, and that some original residents benefit from improved services and rising property values, particularly if they own their homes.
+
+Critics, however, argue that such studies may underestimate displacement, which can occur gradually and indirectly — through rising living costs, the loss of community networks and institutions, or a sense of no longer belonging in one’s own neighbourhood. They point out that the benefits of rising property values accrue mainly to owners, while renters bear the costs. Gentrification has also frequently followed lines of race and ethnicity, with predominantly minority communities displaced by wealthier, predominantly white newcomers, intensifying existing inequalities.
+
+The role of public policy is central to the debate. Gentrification is not merely the result of individual choices; it is shaped by decisions about zoning, investment in transport, tax incentives and the provision of social housing. Some cities have sought to mitigate displacement through rent stabilisation, community land trusts — in which land is held collectively to keep housing permanently affordable — and requirements for new developments to include affordable units.
+
+Underlying these disputes is a fundamental question: who is a city for? Neighbourhoods inevitably change; the challenge is to ensure that improvement does not come at the expense of the people who made those neighbourhoods home.
+? Who coined the term “gentrification”? => A London mayor | *The sociologist Ruth Glass | An American economist | A property developer
+? Who typically arrives first in a gentrifying neighbourhood? => Wealthy investors | *Artists, students and others with limited incomes but high cultural capital | Large corporations | Tourists
+? What have some studies found about displacement? => It is universal | *It may be less widespread than commonly assumed | It never happens | It only affects owners
+? Why do critics say studies may underestimate displacement? => They are too recent | *Displacement can occur gradually and indirectly | They only study owners | They are biased towards renters
+? Who mainly benefits from rising property values? => Renters | *Owners | Shopkeepers | Artists
+? What is a community land trust? => A government bank | *Land held collectively to keep housing permanently affordable | A type of mortgage | A protest group
+? What fundamental question underlies the debate? => How to build faster | *Who is a city for? | How to attract tourists | Whether cities should grow

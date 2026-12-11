@@ -1,0 +1,168 @@
+@file B/r05
+
+@reading B-the-wrong-train | The wrong train
+Emma had been looking forward to the job interview for weeks. It was for a position at a design agency in Edinburgh, and she had prepared everything: her portfolio, her answers, even the grey jacket she would wear. The interview was at eleven o’clock. Her train from Newcastle left at 8.15 and would arrive at 9.45, giving her plenty of time.
+
+She arrived at the station early, bought a coffee and found platform 4. A train was waiting, so she got on, sat by the window and opened her notes. She was so busy reading that she didn’t notice the announcement. It was only when the conductor checked her ticket that she realised something was wrong.
+
+“This ticket’s for Edinburgh,” he said. “This train is going to London.”
+
+Emma felt sick. The train had already left, and the next stop was York — in completely the wrong direction. She got off at York, nearly in tears, and checked the timetable. The earliest train to Edinburgh would arrive at 12.30.
+
+She called the agency, expecting the worst. A woman called Fiona answered. Emma explained what had happened, her voice shaking. There was a short pause. Then Fiona laughed. “Don’t worry,” she said. “Last year I got on a train to Glasgow instead of Aberdeen. Come at two.”
+
+Emma arrived at the agency just before two, out of breath. The interview went well — perhaps because she had already experienced the worst part of the day and had nothing left to be nervous about. At the end, Fiona smiled. “Anyone who can stay this calm after a morning like yours,” she said, “will cope fine with our clients.”
+
+Emma got the job. She now checks the destination on every train twice.
+? What was Emma going to Edinburgh for? => A holiday | *A job interview | A wedding | A course
+? Why didn’t she notice she was on the wrong train? => She was asleep | *She was busy reading her notes | She was on the phone | The train had no signs
+? Where was the train actually going? => Glasgow | *London | Aberdeen | Manchester
+? How did Fiona react to Emma’s call? => She cancelled the interview | *She laughed and told her a similar story | She was angry | She didn’t answer
+? Why might the interview have gone well? => Emma had studied more | *She had already lived through the worst part of the day | Fiona was her friend | The questions were easy
+? What did Fiona say about Emma at the end? => She should be more careful | *Her calmness would help with clients | She was too late | She needed more experience
+? What habit does Emma have now? => She drives to work | *She checks train destinations twice | She arrives three hours early | She never takes trains
+
+@reading B-the-psychology-of-queues | The psychology of waiting in line
+Most of us spend a surprising amount of our lives waiting in queues — at supermarkets, airports, banks and theme parks. Researchers who study waiting have discovered that how long we wait is often less important than how the wait feels.
+
+One famous example comes from an airport in Houston. Passengers complained constantly about long waits at baggage reclaim. The airport hired more staff, reducing the average wait to eight minutes, which was normal for the industry. But the complaints continued. Then someone noticed that passengers walked only one minute from the plane to the baggage area and then stood waiting for seven minutes. The airport moved the arrival gates further away, so passengers had to walk for six minutes. The total time was the same, but the complaints almost disappeared.
+
+The lesson is that unoccupied time feels longer than occupied time. This is why many lifts have mirrors next to them: people looking at themselves don’t notice the wait. Theme parks entertain people in queues with videos and decorations, and some restaurants give waiting customers menus to read.
+
+Uncertainty also makes waiting worse. A wait of unknown length feels much longer than one we can predict. That is why many bus stops now show the time until the next bus, and why theme parks display estimated waiting times — often slightly longer than the real wait, so visitors are pleasantly surprised.
+
+Fairness matters too. People become very angry if someone pushes in, even if it only adds a few seconds to their wait. Many banks and post offices have switched to a single queue feeding several counters, rather than separate lines. It isn’t necessarily faster, but nobody feels that the queue next to them is moving more quickly.
+
+Understanding these ideas won’t make queues disappear. But it may explain why some waits drive us crazy while others hardly bother us at all.
+? According to researchers, what matters more than how long we wait? => How many people are waiting | *How the wait feels | The time of day | The weather
+? What did the Houston airport do that finally stopped complaints? => Hired more staff | *Made passengers walk further to baggage reclaim | Gave free coffee | Opened a new terminal
+? Why are mirrors placed next to lifts? => For safety | *So people don’t notice the wait | To make the space look bigger | For decoration only
+? Why do theme parks show slightly longer waiting times? => To reduce the number of visitors | *So visitors are pleasantly surprised | By mistake | To sell more tickets
+? Why does uncertainty make waiting worse? => People get hungry | *A wait of unknown length feels longer | People can’t sit down | It is more expensive
+? Why have banks switched to a single queue? => It is much faster | *Nobody feels that another line is moving faster | It needs fewer staff | It is required by law
+? What is the main idea of the text? => Queues should be banned | *Our experience of waiting depends on psychology | Airports are badly managed | Waiting is good for us
+
+@reading B-a-village-without-cars | A town without cars
+In the Spanish city of Pontevedra, something strange happens when you walk through the centre: you hear birds, footsteps and conversations, but almost no engines. Since 1999, the city has removed most cars from its historic centre, and the change has transformed daily life.
+
+The decision was taken by the newly elected mayor, Miguel Anxo Fernández Lores. At the time, the centre was full of traffic jams, parked cars and pollution. Many young families were moving out to the suburbs. The mayor believed that streets should be designed for people, not vehicles. Within a month of his election, he had pedestrianised the old town.
+
+The rules are simple. Cars can enter the centre only to deliver goods, to access private garages or to carry people with reduced mobility, and they can only stop for a maximum of fifteen minutes. Free car parks were built at the edge of the centre, and most destinations can be reached on foot in under twenty-five minutes. Maps at street corners show walking times instead of distances.
+
+The results have been impressive. Carbon dioxide emissions fell by around two thirds. Between 2011 and 2018, there were no deaths caused by traffic in the city. Children walk to school alone again, and the population of the centre has grown, while that of similar Spanish cities has fallen. Many shops, which originally feared they would lose customers, now report better business.
+
+Not everyone was happy at first. Some business owners protested, and drivers complained about the inconvenience. But the mayor has been re-elected several times, which suggests that most residents now support the policy.
+
+Pontevedra is a relatively small city of about eighty thousand people, and critics argue that the model cannot easily be copied by huge cities. Still, planners from around the world now visit to study what has been done.
+? When did Pontevedra start removing cars from its centre? => In 1989 | *In 1999 | In 2011 | In 2018
+? Why were young families leaving the centre before the change? => Houses were too expensive | *It was full of traffic and pollution | There were no schools | They found jobs elsewhere
+? Under the rules, how long can cars stop in the centre? => One hour | *Fifteen minutes | All day | They cannot stop
+? What do street maps show? => Distances in kilometres | *Walking times | Car parks only | Bus routes
+? Which result is mentioned? => More traffic accidents | *A large fall in CO2 emissions | Fewer shops | A smaller population
+? What suggests that most residents support the policy? => A survey | *The mayor has been re-elected several times | Shops are protesting | Drivers are happy
+? What do critics say? => The policy is too expensive | *It may not work in very large cities | It has increased pollution | The mayor is unpopular
+
+@reading B-the-forgotten-scientist | The woman who photographed DNA
+In 1962, three men — James Watson, Francis Crick and Maurice Wilkins — won the Nobel Prize for discovering the structure of DNA, the molecule that carries genetic information. One name was missing from the stage: Rosalind Franklin. Yet without her work, their discovery might not have been possible.
+
+Franklin was a brilliant British chemist who specialised in X-ray crystallography, a technique that uses X-rays to reveal the structure of molecules. In 1951, she joined King’s College London to work on DNA. Over the next year, she produced extremely clear X-ray images, including one known as “Photograph 51”, which strongly suggested that DNA had a double helix shape — like a twisted ladder.
+
+Her relationship with her colleague Wilkins was difficult. There had been a misunderstanding about who was in charge of the research, and the two hardly spoke. In early 1953, without Franklin’s knowledge, Wilkins showed Photograph 51 to Watson, who was working at Cambridge with Crick. Watson later wrote that when he saw the image, “my mouth fell open.” Crick and Watson also saw a report containing Franklin’s measurements. Within weeks, they had built their famous model of DNA.
+
+Franklin moved to another university and did important research on viruses. Sadly, she died of cancer in 1958, at the age of only thirty-seven. As the Nobel Prize is not awarded after death, she could not have shared it in 1962 — but many historians believe she was never given fair credit while she was alive.
+
+Today, her contribution is widely recognised. Schools, research centres and even a Mars rover have been named after her. Her story is often used to discuss how women scientists have been treated, and how important it is to give credit honestly.
+? What did Watson, Crick and Wilkins win the Nobel Prize for? => Discovering X-rays | *Discovering the structure of DNA | Studying viruses | Building a Mars rover
+? What was Franklin’s specialism? => Biology | *X-ray crystallography | Medicine | Physics teaching
+? What did “Photograph 51” suggest? => DNA was a single line | *DNA had a double helix shape | DNA didn’t exist | DNA was a virus
+? How did Watson see the photograph? => Franklin sent it to him | *Wilkins showed it without Franklin knowing | He found it in a library | It was published in a newspaper
+? Why couldn’t Franklin share the Nobel Prize in 1962? => She was not a scientist | *She had died, and the prize is not given after death | She refused it | She worked in the wrong country
+? What did Franklin research after leaving King’s College? => Plants | *Viruses | Rocks | Stars
+? Why is her story often discussed today? => To show how DNA works | *To discuss how women scientists have been treated | To criticise Nobel Prizes for medicine | To explain cancer
+
+@reading B-sharing-economy | Renting a stranger’s home
+Fifteen years ago, the idea of sleeping in a stranger’s spare bedroom while on holiday would have seemed strange to most people. Today, millions of travellers do it every night. Home-sharing platforms have changed the way we travel — and, critics say, the cities we travel to.
+
+For travellers, the advantages are clear. Renting an apartment is often cheaper than a hotel, especially for families or groups. Guests can cook their own meals, stay in residential neighbourhoods and live, as the advertisements say, “like a local.” For hosts, renting out a room or a whole flat can provide valuable extra income.
+
+The problems began when the activity grew from people renting spare rooms into a large business. In popular cities such as Barcelona, Lisbon and Amsterdam, investors bought entire buildings and turned them into holiday rentals, because they could earn much more from tourists than from long-term tenants. As a result, fewer homes were available for local residents, and rents rose sharply.
+
+Residents also complained about noise. In some historic neighbourhoods, the population changed completely: bakeries and hardware shops were replaced by souvenir shops and bike rentals, and neighbours were replaced by a constant flow of suitcases. “I don’t know who lives next door anymore,” one Lisbon resident said. “It changes every three days.”
+
+Many cities have responded with rules. Amsterdam limits whole-home rentals to thirty nights a year. Barcelona requires a licence and has fined platforms for advertising illegal flats. New York has introduced strict registration requirements that have dramatically reduced the number of short-term rentals.
+
+The debate is not simple. Tourism brings money and jobs, and many ordinary hosts depend on the income. The challenge for cities is to find a balance between welcoming visitors and remaining places where people can actually afford to live.
+? What is one advantage for travellers? => Free breakfast | *It is often cheaper than a hotel | Daily cleaning | Guaranteed quality
+? How did home-sharing become a problem? => Guests were rude | *Investors bought whole buildings for holiday rentals | Hosts stopped paying taxes | Hotels closed
+? What happened to rents in popular cities? => They fell | *They rose sharply | They stayed the same | They were frozen
+? What did the Lisbon resident complain about? => High prices | *Not knowing who lives next door | Dirty streets | Lack of tourists
+? What rule has Amsterdam introduced? => A total ban | *Whole-home rentals limited to thirty nights a year | Only hotels allowed | A tourist tax only
+? Why is the debate “not simple”? => Nobody uses the platforms | *Tourism brings money and many hosts need the income | Cities don’t want rules | Hotels are cheaper
+? What is the main challenge for cities? => Attracting more tourists | *Balancing tourism with affordable housing | Building more hotels | Closing the platforms
+
+@reading B-a-letter-to-my-younger-self | A letter to my younger self
+Dear seventeen-year-old me,
+
+I know you are reading this in your bedroom, worrying. You are worried about your exams, about whether people at school like you, and about what you are going to do with your life. I am writing from twenty years in the future to tell you a few things I wish someone had told me.
+
+First, the exams matter, but not as much as you think. You will not get the grade you want in chemistry, and you will cry about it for a whole weekend. But it will not ruin your life. In fact, it will push you towards a different university course, which you will love.
+
+Second, stop trying so hard to be like everyone else. You spend hours choosing the right clothes and pretending to like music you don’t enjoy. The friends you will keep for the next twenty years are the ones who like you when you stop pretending. You haven’t met most of them yet.
+
+Third, call Grandpa more often. You think there will always be time. There won’t be as much as you imagine. Ask him about his life — write down his stories. One day you will wish you could remember exactly how he told them.
+
+Fourth, be kinder to your body. Sleep more. Walk more. You don’t need to look like the people in magazines; they don’t look like that either.
+
+Finally, don’t be so afraid of making mistakes. Almost every good thing that has happened to me came after a mistake, a wrong turn or a moment of failure. You will survive all of them.
+
+You are going to be fine. Better than fine, actually.
+
+With love,
+Your older self
+? Who is the letter written to? => A friend | *The writer’s younger self | A teacher | A grandchild
+? What does the writer say about the chemistry exam? => They will get a top grade | *Failing it will lead to a course they love | It will ruin their life | They will refuse to take it
+? What does the writer say about friends? => Keep your school friends | *Lasting friends will like you when you stop pretending | Friends are not important | Choose friends with the same clothes
+? Why should the younger self call Grandpa more often? => He is lonely | *There will be less time than they imagine | He has money | He is ill now
+? What advice is given about the body? => Join a gym | *Sleep and walk more and stop comparing yourself to magazines | Eat less | Ignore health
+? What does the writer say about mistakes? => Avoid them at all costs | *Good things often came after mistakes | They are always serious | They should be hidden
+? What is the general tone of the letter? => Angry | *Warm and reassuring | Sad and regretful | Formal
+
+@reading B-the-art-of-saying-no | Learning to say no
+Do you find it difficult to say no? Perhaps a colleague asks you to take on an extra project when you are already overloaded, or a friend asks for a favour you don’t have time for. You agree, and then spend the next week feeling stressed and resentful. If this sounds familiar, you are not alone.
+
+Psychologists say that many people struggle to refuse requests because they want to be liked and fear upsetting others. Some worry that saying no will make them seem lazy or unhelpful. Others simply find it uncomfortable to deal with the other person’s disappointment.
+
+The problem is that saying yes to everything has a cost. If you agree to every request, you have less time and energy for your own priorities. Your work may suffer because you are trying to do too much. And over time, you may start to resent the people you are helping.
+
+Fortunately, saying no is a skill that can be practised. Experts suggest some simple techniques. First, don’t answer immediately. Saying “Let me check my diary and get back to you” gives you time to think. Second, be clear and polite, without long explanations. “I’m sorry, I can’t take that on at the moment” is enough. The more excuses you give, the more the other person may try to argue.
+
+Third, offer an alternative if you want to. “I can’t do it this week, but I could help next Tuesday” shows goodwill without overloading you. Finally, remember that you are refusing the request, not rejecting the person.
+
+Most people react better than we expect. In fact, research suggests that we greatly overestimate how upset others will be when we say no. Many even respect us more for being honest about our limits.
+? Why do many people find it hard to say no? => They are lazy | *They want to be liked and fear upsetting others | They have too much time | They don’t understand the request
+? What is one cost of always saying yes? => You earn less | *You have less time for your own priorities | You lose your job | You become more popular
+? What is the first technique suggested? => Say no immediately | *Don’t answer immediately | Ignore the request | Ask someone else
+? Why should you avoid giving many excuses? => It takes too long | *The other person may try to argue | It is impolite | Nobody believes them
+? What does offering an alternative show? => Weakness | *Goodwill | Anger | Confusion
+? What does research suggest about people’s reactions? => They are usually very upset | *We overestimate how upset they will be | They never accept a no | They stop being friends
+? What is the purpose of the text? => To criticise helpful people | *To give advice on refusing requests | To describe a psychology experiment | To explain workplace laws
+
+@reading B-the-glass-frog | Discovering new species
+It may seem that, in the twenty-first century, every animal on Earth has already been discovered. In fact, scientists describe around eighteen thousand new species every year. Most are insects, but each year also brings new frogs, fish, birds and even mammals.
+
+In 2015, a team of researchers in the rainforests of Costa Rica found a tiny frog with an extraordinary feature: its skin was so transparent that you could see its heart beating. The glass frog, as it was named, is only about two centimetres long. It lives in trees above streams and was probably overlooked for so long because of its size and its habit of staying very still during the day.
+
+Many new species are found not in the wild but in museum collections. Scientists using modern DNA techniques sometimes discover that specimens collected decades ago, which were thought to belong to one species, actually belong to two or three. In 2013, a mammal called the olinguito — a small, furry relative of the raccoon — was identified this way after its skin had been sitting in a museum drawer for years.
+
+The deep ocean is another rich source. Less than a quarter of the ocean floor has been mapped in detail, and expeditions using remote-controlled submarines regularly discover creatures that nobody has ever seen before.
+
+Scientists warn, however, that we are losing species faster than we can describe them. Habitat destruction, pollution and climate change mean that many animals may disappear before we even know they existed. Some estimates suggest that eighty per cent of the world’s species have not yet been identified.
+
+For researchers, each discovery is a reminder of how much we still have to learn about our own planet — and how much we could lose.
+? How many new species are described each year? => About 1,800 | *About 18,000 | About 180,000 | Very few
+? What is extraordinary about the glass frog? => It can fly | *You can see its heart through its skin | It is very large | It lives underwater
+? Why was the glass frog overlooked for so long? => It lives underground | *It is tiny and stays still during the day | It only appears at night | It is poisonous
+? How was the olinguito identified? => In the rainforest | *From a skin in a museum collection | By a child | In the ocean
+? How much of the ocean floor has been mapped in detail? => Most of it | *Less than a quarter | Half | All of it
+? Why are scientists worried? => There are too many species | *Species are disappearing faster than they can be described | Museums are closing | DNA techniques don’t work
+? What proportion of species may still be unidentified, according to some estimates? => Ten per cent | *Eighty per cent | Fifty per cent | One per cent

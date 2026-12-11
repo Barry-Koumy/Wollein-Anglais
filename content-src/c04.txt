@@ -1,0 +1,462 @@
+@unit C 21
+@summary Use linking verbs (be, seem, appear, become, get, grow, turn, prove, remain) followed by adjectives or noun phrases.
+## Linking verbs + adjective
+Linking verbs connect the subject with a complement that describes it. They are followed by an adjective, not an adverb. Some describe a state (be, seem, appear, look, remain, stay, keep); others describe change (become, get, grow, turn, go, come).
+T: State | Change
+T: She seemed upset. | The weather turned cold.
+T: He remained calm. | Prices are getting higher.
+T: Stay still! | The milk has gone sour.
+E: He grew more and more impatient.
+E: Her dream came true.
+E: Prove can mean “turn out to be”: The task proved (to be) impossible.
+## Seem, appear + to be / to-infinitive
+After seem and appear we can use to be before adjectives and nouns; to be is often needed before noun phrases that classify. We can also use other infinitives, and it seems / appears that…
+E: She seems (to be) happy in her new job.
+E: He appears to be a reliable person.
+E: The company appears to have lost a lot of money.
+E: It seems that nobody saw the accident.
+## Become, get, go, turn, grow
+Become is more formal than get. Go is used for changes for the worse and colours (go bald, go mad, go red). Turn is used for colours and ages (turn 40). Grow suggests a gradual change (grow old).
+E: It’s getting dark.
+E: He became famous overnight.
+E: My father went grey in his forties.
+E: The leaves are turning brown.
+
+### gap: Complete with an appropriate linking verb in the correct form (seem, become, get, go, turn, grow, remain, prove).
+The music was so loud that he ___ deaf in one ear. => went
+Please ___ seated until the plane has stopped. => remain | stay
+It’s ___ colder. Let’s go in. => getting
+She ___ a doctor after seven years of study. => became
+The new plan ___ to be a great success. => proved | turned out
+He ___ 30 last week. => turned
+You ___ worried. Is everything all right? => seem | look
+As he ___ older, he became wiser. => grew | got
+Her face ___ red with embarrassment. => went | turned
+The situation ___ unchanged for months. => remained
+
+### choice: Choose the more appropriate option.
+She looked very ___ when she heard the news. => sadly | *sad | sadness | saddened by
+The weather turned ___ in the afternoon. => coldly | *cold | colder than | coldness
+He ___ bald at a young age. => became to | *went | got to | turned to
+The fish smells ___. Don’t eat it. => badly | *bad | worse than | badness
+The plan appears ___ failed. => to be | *to have | having | of having
+It ___ that the shop has closed. => seems to | *seems | is seeming | appears to be
+
+### correct: Correct the mistake in each sentence.
+She seemed very happily. => She seemed very happy.
+He became angrily when I told him. => He became angry when I told him.
+The milk has turned sourly. => The milk has turned sour.
+It appears that he to be lying. => It appears that he is lying. | He appears to be lying.
+She got a famous actress. => She became a famous actress.
+
+### transform: Rewrite using the word in brackets.
+It seems that she is ill. (She seems…) => She seems to be ill.
+The task was more difficult than expected in the end. (proved) => The task proved more difficult than expected. | The task proved to be more difficult than expected.
+His hair became grey. (went) => His hair went grey. | He went grey.
+It appears that they have left. (They appear…) => They appear to have left.
+
+### order: Put the words in the correct order.
+The / leaves / are / turning / red.
+She / remained / calm / during / the crisis.
+It’s / getting / late, / let’s / go.
+He / seems / to / be / a nice man.
+
+### match: Match the sentence halves.
+As the evening went on, => the guests grew tired.
+Their dream of a house by the sea => finally came true.
+The rumour proved => to be false.
+She went pale => when she saw the letter.
+Despite the noise, => the baby stayed asleep.
+
+@unit C 22
+@summary Form passives in all tenses and with modals, and form passives of phrasal and prepositional verbs.
+## Passive forms in all tenses
+The passive is formed with the appropriate form of be + past participle. Continuous passives use being.
+T: Tense | Passive
+T: present simple / continuous | is made / is being made
+T: past simple / continuous | was made / was being made
+T: present perfect / past perfect | has been made / had been made
+T: future / modal | will be made / should be made
+T: modal perfect | must have been made / could have been made
+E: The bridge is being repaired. (now)
+E: The results will have been published by then.
+E: The window must have been left open.
+## Multi-word verbs in the passive
+With phrasal verbs and prepositional verbs, the particle or preposition stays after the verb in the passive.
+E: The meeting has been put off until next week.
+E: The children are well looked after.
+E: This problem needs to be dealt with immediately.
+E: He was laughed at by the other kids.
+E: Note: only verbs with an object (transitive) can be made passive: The accident happened. (not was happened)
+
+### gap: Complete with the passive form of the verb in brackets.
+The new hospital ___ (build) at the moment. => is being built
+The letter ___ (send) yesterday. => was sent
+Thousands of trees ___ (plant) since 2010. => have been planted
+The work ___ (finish) by tomorrow. => will be finished | will have been finished
+The car ___ (should / service) every year. => should be serviced
+The match ___ (call off) because of the rain. => was called off | has been called off
+When I got there, the room ___ (still / clean). => was still being cleaned
+The documents must ___ (steal) during the night. => have been stolen
+Small children need to ___ (look after) all the time. => be looked after
+By 6 p.m. all the tickets ___ (sell). => had been sold
+
+### choice: Choose the correct passive form.
+The road ___ for two weeks now. => is closed since | *has been closed | was being closed | had been closing
+The suspect ___ by police at the moment. => is questioned | *is being questioned | has questioning | is questioning
+The problem should ___ immediately. => be dealt | *be dealt with | dealt with | being dealt
+The accident ___ at 6 p.m. => was happened | *happened | has been happened | was happening by
+The report might ___ already. => be finished | *have been finished | been finished | have finished being
+The concert ___ until next month. => has put off | *has been put off | has been put | is putting off
+
+### correct: Correct the mistake in each sentence.
+The house is building at the moment. => The house is being built at the moment.
+The problem was dealt yesterday. => The problem was dealt with yesterday.
+The accident was happened last night. => The accident happened last night.
+The letter should have be sent yesterday. => The letter should have been sent yesterday.
+The children were looked by their grandmother. => The children were looked after by their grandmother.
+
+### transform: Rewrite in the passive, without mentioning the agent.
+They are repairing my car. => My car is being repaired.
+Someone has stolen my wallet. => My wallet has been stolen.
+They will have finished the bridge by May. => The bridge will have been finished by May.
+They put off the meeting. => The meeting was put off.
+
+### order: Put the words in the correct order.
+The / house / is / being / painted.
+The / issue / must / be / dealt with.
+The / letter / should / have / been sent.
+He / was / looked / up / to by everyone.
+
+### match: Match the sentence halves.
+The patients are being => seen by a specialist.
+The keys must have been => left in the car.
+The old factory will be => turned into flats.
+The plan was turned => down by the committee.
+By the time we arrived, the food had been => eaten.
+
+@unit C 23
+@summary Use passive -ing forms (being + past participle) and passive infinitives (to be done, to have been done).
+## Passive -ing forms
+After verbs, prepositions and as subjects, we use being + past participle for a passive -ing form. Having been + past participle is the perfect passive -ing form.
+E: I hate being told what to do.
+E: She was upset about not being invited.
+E: Being chosen for the team was a great honour.
+E: Having been warned about the weather, we took warm clothes.
+E: Verbs often followed by being + participle: avoid, deny, enjoy, hate, like, mind, remember, risk.
+## Passive infinitives
+After verbs, adjectives and nouns, we use to be + past participle. To have been + past participle refers to the past.
+T: Active infinitive | Passive infinitive
+T: I want to tell you something. | I want to be told the truth.
+T: She expects to win. | She expects to be chosen.
+T: He appears to have stolen it. | It appears to have been stolen.
+E: The windows need to be cleaned. / The windows need cleaning. (need + -ing has a passive meaning)
+E: There’s a lot of work to be done.
+E: He is said to have been seen in Paris.
+
+### gap: Complete with a passive -ing form or passive infinitive of the verb in brackets.
+I don’t like ___ (laugh at). => being laughed at
+She hopes ___ (promote) next year. => to be promoted
+He denied ___ (involve) in the crime. => being involved | having been involved
+The car needs ___ (wash). => to be washed | washing
+There are still three rooms ___ (paint). => to be painted
+I remember ___ (take) to the zoo as a child. => being taken
+The painting is believed ___ (steal) in 1990. => to have been stolen
+___ (give) the job was the best day of my life. => Being given
+She was angry about ___ (not / invite). => not being invited
+The house seems ___ (abandon) years ago. => to have been abandoned
+
+### choice: Choose the correct option.
+I can’t stand ___ while I’m working. => interrupting | *being interrupted | to interrupt | interrupted
+The building is expected ___ next year. => completing | *to be completed | to complete | being complete
+He hates ___ what to do. => telling | *being told | to tell | told
+The letter appears ___ by mistake. => to send | *to have been sent | being sent | to have sent
+These documents need ___ by Friday. => sign | *to be signed | to sign | being signing
+She avoided ___ by the press. => photographing | *being photographed | to be photographed | photographed
+
+### correct: Correct the mistake in each sentence.
+I don’t like to being criticised. => I don’t like being criticised. | I don’t like to be criticised.
+The report is expected to publish tomorrow. => The report is expected to be published tomorrow.
+He denied to be involved. => He denied being involved. | He denied having been involved.
+The vase seems to have broken by the cat. => The vase seems to have been broken by the cat.
+After been arrested, he was taken to the station. => After being arrested, he was taken to the station. | After having been arrested, he was taken to the station.
+
+### transform: Rewrite using a passive -ing form or infinitive.
+I don’t want people to disturb me. (I don’t want to be…) => I don’t want to be disturbed.
+She remembers that her grandmother took her to the beach. (She remembers being…) => She remembers being taken to the beach by her grandmother.
+People say the castle was built in 1200. (The castle is said…) => The castle is said to have been built in 1200.
+Someone must clean these windows. (These windows need…) => These windows need to be cleaned. | These windows need cleaning.
+
+### order: Put the words in the correct order.
+I / hate / being / kept / waiting.
+The / work / has / to / be done today.
+He / seems / to / have / been forgotten.
+She / enjoys / being / looked / after.
+
+### match: Match the sentence halves.
+Nobody likes being => made a fool of.
+The thief is thought => to have been caught.
+There are still some questions => to be answered.
+Having been told the news, => she sat down in shock.
+The garden needs => to be watered every evening.
+
+@unit C 24
+@summary Choose the passive to change focus, keep the topic, avoid an unknown or obvious agent, or sound formal; decide when to include by + agent.
+## Why use the passive?
+We use the passive when the action or the person/thing affected is more important than who does it, when the agent is unknown or obvious, or to sound impersonal in formal and scientific writing.
+E: My bike has been stolen. (agent unknown)
+E: The suspect was arrested last night. (obviously by the police)
+E: The samples were heated to 100°C. (scientific report)
+E: Mistakes were made. (impersonal — avoids blame)
+## Information flow and the agent
+In English we usually start a sentence with known information and end it with new information. The passive can help keep the topic at the start. We include by + agent when it is new or important information.
+T: Active (new info at start) | Passive (topic kept, agent at end)
+T: Leonardo da Vinci painted the Mona Lisa. | The Mona Lisa is in the Louvre. It was painted by Leonardo da Vinci.
+T: A dog attacked the postman. | The postman was attacked by a dog.
+E: We don’t include vague agents: by someone, by people.
+## Get-passive
+In informal English, get + past participle is often used for unplanned or unwelcome events, or for things that happen to people.
+E: He got injured playing football.
+E: Our car got stolen last night.
+E: She got promoted last month.
+
+### gap: Complete with the active or passive form of the verb in brackets.
+My grandmother ___ (bear) in 1940. => was born
+The first telephone ___ (invent) by Alexander Graham Bell. => was invented
+The thief ___ (catch) and taken to the police station. => was caught
+Penicillin ___ (discover) by Alexander Fleming in 1928. => was discovered
+Dozens of people ___ (injure) in the accident. => were injured | have been injured
+Shakespeare ___ (write) “Romeo and Juliet”. => wrote
+He ___ (get / sack) for being late every day. => got sacked
+The water ___ (heat) until it boils. => is heated
+This castle ___ (build) in the 12th century. => was built
+The new manager ___ (start) work on Monday. => starts | will start | is starting
+
+### choice: Choose the more natural continuation.
+I love this song. ___ => A famous band wrote it in 1975. | *It was written in 1975 by a famous band. | 1975 wrote it a famous band. | A famous band was written it in 1975.
+Here’s the report. ___ => The marketing team prepared it. | *It was prepared by the marketing team. | The marketing team was prepared it. | It prepared the marketing team.
+___ last night. Nobody knows who did it. => Someone broke the window | *The window was broken | The window broke someone | The window was breaking
+The patient ___ yesterday. => operated | *was operated on | was operated | operated on
+He ___ in a fight last week. => got hurting | *got hurt | was hurting | got hurted
+English ___ in many countries. => speaks | *is spoken | is speaking | spoken
+
+### correct: Correct the mistake in each sentence.
+The window was broken by someone last night. (vague agent) => The window was broken last night.
+My bag was stole on the train. => My bag was stolen on the train.
+The suspect was arrested by the police yesterday. (obvious agent) => The suspect was arrested yesterday.
+She got promote last year. => She got promoted last year.
+The museum is visiting by millions of people every year. => The museum is visited by millions of people every year.
+
+### transform: Rewrite in the passive, including the agent only if it is important.
+A falling tree killed two people. => Two people were killed by a falling tree.
+Somebody has cleaned the office. => The office has been cleaned.
+J.K. Rowling wrote the Harry Potter books. => The Harry Potter books were written by J.K. Rowling.
+People grow coffee in Brazil. => Coffee is grown in Brazil.
+
+### order: Put the words in the correct order.
+The / car / got / damaged / in the storm.
+This / bridge / was / designed / by a woman.
+The / samples / were / tested / in a laboratory.
+Mistakes / were / made / by / the management.
+
+### match: Match the sentence halves.
+The Eiffel Tower was designed => by Gustave Eiffel’s company.
+The results will be announced => at the end of the week.
+He got stopped => by the police for speeding.
+The mixture is then stirred => for five minutes.
+The suspect was released => without charge.
+
+@unit C 25
+@summary Report beliefs and opinions with passive structures: it is believed that…, he is said to be…, she is thought to have….
+## It + passive + that-clause
+With reporting verbs such as believe, consider, expect, know, report, say, think, understand, we can use it + passive + that-clause. This is common in news and formal writing.
+E: It is said that the house is haunted.
+E: It is believed that the fire started in the kitchen.
+E: It was reported that thousands of people had been evacuated.
+E: It is expected that the minister will resign.
+## Subject + passive + to-infinitive
+We can also make the person or thing the subject: subject + passive + to-infinitive. For present situations use to + infinitive; for ongoing actions to be + -ing; for past events to have + past participle.
+T: Time | Structure
+T: present state | He is said to be very rich.
+T: action in progress | She is thought to be working abroad.
+T: past event | The thieves are believed to have escaped by car.
+E: With there: There are thought to be over 100 people trapped.
+E: Some verbs are only used in one pattern: It is assumed that… (rarely He is assumed to…); He is rumoured to be… (rarely It is rumoured that…).
+
+### gap: Complete using the verb in brackets in a passive reporting structure.
+The singer ___ (say) to be planning a new tour. => is said
+It ___ (believe) that the painting is a fake. => is believed
+The prisoner ___ (think) to have escaped through the window. => is thought
+It ___ (report) yesterday that the company was in trouble. => was reported
+She is known ___ (be) an excellent teacher. => to be
+The ship is believed ___ (sink) in 1850. => to have sunk
+There ___ (think) to be more than 500 species of bird on the island. => are thought
+The minister is expected ___ (announce) new measures tomorrow. => to announce
+The fire is thought ___ (start) in the kitchen. => to have started
+He is reported ___ (live) in South America at the moment. => to be living
+
+### choice: Choose the correct option.
+The castle is said ___ by a ghost. => to haunt | *to be haunted | being haunted | that it is haunted
+It ___ that he left the country. => is believed to | *is believed | believes | is believing
+The robbers are thought ___ the country. => to leave | *to have left | having left | to be left
+Over 50 people ___ to have been injured. => are reporting | *are reported | report | reported that
+She is believed ___ on a new novel. => to work it | *to be working | working | to have work
+It ___ that prices will rise. => expects | *is expected | is expecting | expected to
+
+### correct: Correct the mistake in each sentence.
+He is said that he is very rich. => He is said to be very rich. | It is said that he is very rich.
+It is believed the minister to resign. => It is believed that the minister will resign. | The minister is believed to be resigning.
+The thief is thought to escape last night. => The thief is thought to have escaped last night.
+There is believed to be many problems. => There are believed to be many problems.
+She is known being a great cook. => She is known to be a great cook.
+
+### transform: Rewrite using the structure given.
+People say that he is a genius. (He is said…) => He is said to be a genius.
+People believe that the plane crashed into the sea. (The plane is believed…) => The plane is believed to have crashed into the sea.
+Everyone knows that she speaks five languages. (It is known…) => It is known that she speaks five languages.
+Reporters think the actor is getting married. (The actor is thought…) => The actor is thought to be getting married.
+
+### order: Put the words in the correct order.
+It / is / thought / that / he lied.
+She / is / said / to / be very kind.
+They / are / believed / to / have left.
+There / are / thought / to be / many victims.
+
+### match: Match the sentence halves.
+The president is expected => to arrive tomorrow.
+It is widely believed => that the economy will recover.
+The ancient city is thought => to have been destroyed by an earthquake.
+The suspect is said => to be hiding in the mountains.
+It has been reported => that the airport will close.
+
+@unit C 26
+@summary Form wh-questions correctly, including subject and object questions with who, which, what, and questions with whom, whose, how and prepositions.
+## Subject and object questions
+When who, what or which is the subject, there is no auxiliary do and the word order is the same as in a statement. When it is the object, we use an auxiliary and question word order.
+T: Subject question | Object question
+T: Who called you? (Someone called you.) | Who did you call? (You called someone.)
+T: What happened? | What did you say?
+T: Which team won? | Which team did you support?
+E: Whose car is blocking the road? (subject)
+E: Whose car did you borrow? (object)
+## Whom, prepositions and how
+Whom is formal and used as an object, especially after prepositions. In informal English, the preposition goes at the end and we use who. How combines with adjectives and adverbs: how long, how often, how far, how much.
+E: Who did you give it to? (informal)
+E: To whom did you give it? (formal)
+E: What are you looking at?
+E: Who is this present for?
+E: How long does it take to get there?
+E: Which vs what: which for a limited choice, what for a general question: Which colour do you prefer, red or blue? / What colour is your car?
+
+### gap: Complete the questions.
+___ broke the window? Nobody saw it happen. => Who
+Who ___ you see at the party? => did
+What ___ to your car? It’s badly damaged. => happened
+___ bag is this? It was left on the bus. => Whose
+To ___ should I address the letter? => whom
+Who are you waiting ___? => for
+___ of these two jackets do you prefer? => Which
+___ often do you go to the gym? => How
+What are you talking ___? => about
+Who ___ the most goals last season? => scored
+
+### choice: Choose the correct question.
+Which question is correct? => Who did tell you about the party? | *Who told you about the party? | Who you told about the party? | Who did told you about the party?
+Which question is correct? => What did happen next? | *What happened next? | What was happened next? | What happens it next?
+Which question is correct? => With who did you go? | *Who did you go with? | Who you went with? | With whom you went?
+Which question is correct? => Whose is this phone? | *Whose phone is this? | Whose this phone is? | Who’s phone is this?
+Which question is correct? => What you are looking for? | *What are you looking for? | For what you are looking? | What looking for are you?
+Which question is correct? => How much costs it? | *How much does it cost? | How much it costs? | How much does it costs?
+
+### correct: Correct the mistake in each question.
+Who did invent the telephone? => Who invented the telephone?
+What did happen to your arm? => What happened to your arm?
+Who you are talking to? => Who are you talking to?
+Whom told you that? => Who told you that?
+Who this umbrella belongs to? => Who does this umbrella belong to? | Whose umbrella is this?
+
+### transform: Write a question about the underlined information (in brackets).
+(Sara) called the police. => Who called the police?
+She called (the police). => Who did she call?
+They were arguing (about money). => What were they arguing about?
+I sent the parcel (to my brother). => Who did you send the parcel to? | To whom did you send the parcel?
+
+### order: Put the words in the correct order.
+Who / are / you / going / with?
+What / made / you / change your mind?
+Whose / idea / was / it?
+How / long / have / you / lived here?
+
+### match: Match the questions and answers.
+Who wrote this letter? => My lawyer did.
+Who did you write to? => To my lawyer.
+What caused the delay? => A problem with the engine.
+Whose coat is this? => It’s Anna’s.
+Which bus goes to the centre? => The number 12.
+
+@unit C 27
+@summary Use negative questions for surprise, criticism and expecting agreement; echo questions; and questions with that-clauses and do you think.
+## Negative questions
+Negative questions can express surprise, annoyance or criticism, or show that we expect the answer yes. Formal: Do you not…? Informal: Don’t you…?
+E: Haven’t you finished yet? (surprise / impatience)
+E: Didn’t I tell you to be careful? (criticism)
+E: Isn’t it a beautiful day? (expecting agreement)
+E: Why don’t we eat out tonight? (suggestion)
+E: Answers: “Didn’t you like the film?” “No, I didn’t.” (= I didn’t like it) / “Yes, I did.” (= I liked it)
+## Echo questions
+Echo questions repeat part of what someone said, to show interest, surprise or that we didn’t hear clearly. They often use rising intonation and a question word in the place of missing information.
+E: “I’ve just won the lottery.” “You’ve what?”
+E: “She’s moving to Peru.” “She’s moving where?”
+E: “I met the President.” “Did you?” (interest)
+## Questions with that-clauses and indirect questions
+With think, believe, suppose, imagine, the question word comes first: What do you think…? In indirect questions (Do you know…, Can you tell me…), we use statement word order.
+T: Question word + do you think | Indirect question
+T: Where do you think she is? | Do you know where she is?
+T: Who do you suppose won? | Can you tell me who won?
+E: Not: Do you think where she is? / Do you know where is she?
+
+### gap: Complete the questions.
+___ you hear the alarm? It was really loud! (negative) => Didn’t
+“I’ve bought a horse.” “You’ve bought a ___?” => what
+Where do you ___ he’s gone? => think | suppose | imagine
+Can you tell me where the station ___? => is
+___ it a lovely view? (negative, expecting yes) => Isn’t
+Why ___ we take a taxi? It’s quicker. => don’t
+Do you know what time the shop ___? => opens | closes
+Who do you think ___ win the election? => will
+“We’re getting married!” “You’re ___ married?” => getting
+Do you remember where I ___ my keys? => put | left
+
+### choice: Choose the correct question.
+Which question is correct? => Do you think who will win? | *Who do you think will win? | Who you think will win? | Who do you think does win will?
+Which question is correct? => Do you know where does she live? | *Do you know where she lives? | Do you know where lives she? | Where do you know she lives?
+Which question is correct? => Aren’t you hungry not? | *Aren’t you hungry? | Not are you hungry? | Are you not hungry not?
+Which question is correct? => Can you tell me what time is it? | *Can you tell me what time it is? | Can you tell me what is the time? | What time can you tell me it is?
+Which question is correct? => What do you suppose did happen? | *What do you suppose happened? | Do you suppose what happened? | What you suppose happened?
+Which question is correct? => Why you don’t come with us? | *Why don’t you come with us? | Why not you come with us? | Why don’t come you with us?
+
+### correct: Correct the mistake in each question.
+Do you think where he went? => Where do you think he went?
+Could you tell me where is the bank? => Could you tell me where the bank is?
+Do you know what time does the film start? => Do you know what time the film starts?
+Why you don’t ask him? => Why don’t you ask him?
+Who do you think did win the prize? => Who do you think won the prize?
+
+### transform: Rewrite as an indirect question beginning with the words in brackets.
+Where is the nearest pharmacy? (Could you tell me…) => Could you tell me where the nearest pharmacy is?
+What time does the train leave? (Do you know…) => Do you know what time the train leaves?
+Who will be the next manager? (Who do you think…) => Who do you think will be the next manager?
+Why did she leave? (I wonder…) => I wonder why she left.
+
+### order: Put the words in the correct order.
+Don’t / you / like / it?
+Where / do / you / think / she is?
+Do / you / know / who / he is?
+Isn’t / it / a / lovely / day?
+
+### match: Match the sentence halves.
+Haven’t you finished => your homework yet?
+“I’m going to Antarctica.” => “You’re going where?”
+Do you know how much => this costs?
+Who do you think => is the best player?
+Why don’t you => take a day off?

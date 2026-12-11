@@ -1,0 +1,384 @@
+@unit C 60
+@summary Use reflexive pronouns for emphasis (I did it myself), after prepositions, and in special expressions; know when not to use them.
+## Emphatic use
+Reflexive pronouns can emphasise the subject or object: “that person and nobody else”, or “without help”. In this use they are not essential to the sentence and can go after the noun or at the end.
+E: The president himself opened the exhibition.
+E: I built the shed myself. (without help)
+E: The hotel itself was lovely, but the area was noisy.
+E: Did you cut your hair yourself?
+## After prepositions
+After a preposition we use a reflexive pronoun when it refers to the subject, but an object pronoun after prepositions of place and after with meaning “accompanied by”.
+T: Reflexive (refers to subject) | Object pronoun (place / with)
+T: She talks to herself. | She put her bag beside her.
+T: He’s very proud of himself. | I didn’t have any money with me.
+T: Look after yourself! | He closed the door behind him.
+## Special expressions; verbs without reflexives
+Common expressions: by myself (alone), help yourself, enjoy yourself, make yourself at home, behave yourself, (all) to myself (not shared), be yourself. Some verbs that are reflexive in other languages are not reflexive in English: relax, concentrate, feel, meet, wake up, get dressed, worry (but: hurt yourself, introduce yourself).
+E: I had the whole house to myself.
+E: Help yourselves to drinks.
+E: Just relax. (not relax yourself)
+
+### gap: Complete with a reflexive pronoun or an object pronoun.
+I’d like to speak to the manager ___. => himself | herself
+She looked around ___ but saw nobody. => her
+Did you make this cake ___? => yourself | yourselves
+They had the beach all to ___. => themselves
+He took his little brother with ___. => him
+Make ___ at home. => yourself | yourselves
+We enjoyed ___ at the festival. => ourselves
+The film ___ was boring, but the music was great. => itself
+She’s always talking to ___. => herself
+The teacher ___ didn’t know the answer! => himself | herself
+
+### choice: Choose the correct option.
+I can’t concentrate ___ today. => myself | *– | me | on myself
+He put the box down next to ___. => himself | *him | he | his self
+The children behaved ___ very well. => them | *themselves | theirselves | themself
+She lives by ___. => her | *herself | hers | her own self
+The Queen ___ came to visit. => itself | *herself | her | she
+Don’t worry ___. It’ll be fine. => yourself | *– | you | to yourself
+
+### correct: Correct the mistake in each sentence.
+I need to relax myself after work. => I need to relax after work.
+He closed the door behind himself. => He closed the door behind him.
+They enjoyed theirselves at the party. => They enjoyed themselves at the party.
+Please help you to some coffee. => Please help yourself to some coffee. | Please help yourselves to some coffee.
+She hurt her while playing tennis. => She hurt herself while playing tennis.
+
+### transform: Rewrite using a reflexive pronoun for emphasis or the expression in brackets.
+Nobody helped me paint the room. => I painted the room myself.
+The director, not an assistant, called me. => The director himself called me. | The director herself called me.
+I didn’t have to share the room with anyone. (to myself) => I had the room to myself.
+She was alone at the cinema. (by herself) => She went to the cinema by herself.
+
+### order: Put the words in the correct order.
+I / had / the / flat / to myself.
+The / mayor / herself / opened / the park.
+Did / you / enjoy / yourselves?
+He / took / an / umbrella / with him.
+
+### match: Match the sentence halves.
+The idea itself is good, => but it will be expensive.
+I don’t trust anyone. => I’ll do it myself.
+She had the whole office => to herself on Friday.
+Please make yourselves => at home.
+He looked behind him => and saw a dog following.
+
+@unit C 61
+@summary Use one and ones to avoid repeating a countable noun, and know when one cannot be used (uncountable nouns, after possessives).
+## One and ones
+We use one (singular) and ones (plural) instead of repeating a countable noun, often after an adjective, after this/that/which, or with the.
+E: I don’t like this shirt. I prefer the blue one.
+E: “Which cakes do you want?” “The ones with chocolate.”
+E: My phone is old. I need a new one.
+E: Which one is yours?
+## When we don’t use one
+We don’t use one/ones with uncountable nouns, directly after possessives (my, your, Tom’s), or after numbers without an adjective. After these, we leave out the noun or use a possessive pronoun.
+T: Not possible | Use instead
+T: I like white wine, not red one. | I like white wine, not red.
+T: This is my car, not your one. | This is my car, not yours.
+T: I bought three ones. | I bought three.
+E: After these/those, we often omit ones: I prefer these (ones).
+E: One can also mean “people in general” in formal English: One should always be polite.
+
+### gap: Complete with one, ones or – (no word: type – or 0).
+These shoes are too small. I need bigger ___. => ones
+“Which pen do you want?” “The red ___.” => one
+I prefer brown bread to white ___. => – | - | 0 | x
+My laptop is broken, so I’m buying a new ___. => one
+This isn’t my coat. Mine is the long ___. => one
+I have two cats and Anna has three ___. => – | - | 0 | x
+The old houses are more beautiful than the new ___. => ones
+Do you want this cup or that ___? => one
+I don’t want cold coffee. I want hot ___. => – | - | 0 | x
+Which ___ are yours, the black boots or the brown? => ones
+
+### choice: Choose the correct option.
+I don’t like this hat. I prefer the green ___. => ones | *one | – | it
+These grapes are sweeter than the ___ we bought yesterday. => one | *ones | it | them one
+This is my bike, and that’s ___. => Tom’s one | *Tom’s | Tom one | one of Tom
+I need some advice. Can you give me some good ___? => one | *– | ones | advices
+I’ve got three brothers, and she’s got two ___. => ones | *– | one | of ones
+___ should always tell the truth. (formal, general) => You one | *One | Ones | A one
+
+### correct: Correct the mistake in each sentence.
+I prefer red wine to white one. => I prefer red wine to white.
+This book is my one. => This book is mine.
+I have two dogs and my sister has three ones. => I have two dogs and my sister has three.
+These apples are nicer than that ones. => These apples are nicer than those ones. | These apples are nicer than those.
+I don’t want this jacket, I want the other. => I don’t want this jacket, I want the other one.
+
+### transform: Rewrite using one or ones to avoid repetition.
+I don’t like these trousers. I prefer those trousers. => I prefer those ones. | I prefer those.
+My car is old. I need a new car. => I need a new one.
+Which bag is yours? The black bag? => The black one?
+I like the large rooms better than the small rooms. => I like the large rooms better than the small ones.
+
+### order: Put the words in the correct order.
+I’ll / take / the / blue / one.
+Which / ones / do / you / want?
+This / one / is / better.
+I / prefer / the / ones / on the left.
+
+### match: Match the questions and answers.
+Which cup is yours? => The one with flowers on it.
+Do you want a big box or a small one? => A small one, please.
+Which shoes should I wear? => The black ones.
+Is this your umbrella? => No, mine’s the red one.
+Have you got any stamps? => Yes, I’ve got some first-class ones.
+
+@unit C 62
+@summary Use so and not to replace a that-clause after think, hope, expect, believe, suppose, and I’m afraid.
+## So after verbs of thinking
+After verbs like think, believe, expect, hope, imagine, suppose, guess and I’m afraid, we can use so instead of repeating a that-clause in a positive answer.
+E: “Is it going to rain?” “I think so.”
+E: “Will she come?” “I hope so.”
+E: “Has he forgotten?” “I’m afraid so.”
+E: We don’t use so after know or be sure: “Is it true?” “I know.” / “I’m sure.”
+## Negative forms
+For negatives, there are two patterns. With think, believe, expect, imagine, suppose, we usually say I don’t think so. With hope and be afraid, we say I hope not / I’m afraid not.
+T: Pattern | Example
+T: don’t + verb + so | “Is it far?” “I don’t think so.”
+T: verb + not | “Will it rain?” “I hope not.”
+T: verb + not (formal) | “Will it rain?” “I believe not.”
+T: be afraid + not | “Is there any milk?” “I’m afraid not.”
+E: So can come first for emphasis or after say / tell: So I hear. / So I’ve been told. / “He’s leaving.” “So he said.”
+E: So + auxiliary + subject = also: I’m tired, and so is Tom. / So do I.
+
+### gap: Complete with so or not.
+“Will you be late tonight?” “I don’t think ___.” => so
+“Is the shop open on Sundays?” “I believe ___.” => so
+“Did you fail the exam?” “I hope ___!” => not
+“Is there any more coffee?” “I’m afraid ___.” => not
+“Is Paul coming?” “I expect ___.” => so
+“Will the flight be delayed?” “I hope ___.” => not
+“Has she got the job?” “I think ___. She looked happy.” => so
+“Is it going to snow?” “I don’t imagine ___.” => so
+“They’re getting divorced.” “___ I’ve heard.” => So
+“Do we have to pay?” “I’m afraid ___. Ten euros each.” => so
+
+### choice: Choose the correct option.
+“Will it hurt?” “I hope ___.” => no | *not | so not | don’t
+“Is Ana at home?” “I ___ so.” => not think | *think | thinking | thought not
+“Are we lost?” “I’m afraid ___.” => yes | *so | it | that
+“Will he win?” “I don’t ___.” => think it | *think so | think not | thinking so
+“Is it true?” “I ___.” => know so | *know | knowing it | know that so
+“Is the museum free?” “I ___ not.” => don’t believe | *believe | believing | believed so
+
+### correct: Correct the mistake in each sentence.
+“Will she pass?” “I hope it.” => “Will she pass?” “I hope so.”
+“Is it raining?” “I think not so.” => “Is it raining?” “I don’t think so.” | “Is it raining?” “I think not.”
+“Did you lose?” “I’m afraid yes.” => “Did you lose?” “I’m afraid so.”
+“Will it be cold?” “I don’t hope so.” => “Will it be cold?” “I hope not.”
+“Is it correct?” “I know so.” => “Is it correct?” “I know.”
+
+### transform: Answer using the word in brackets + so or not.
+“Is he coming to the party?” (think — positive) => I think so.
+“Will it rain tomorrow?” (hope — negative) => I hope not.
+“Is there any cake left?” (afraid — negative) => I’m afraid not.
+“Will the train be on time?” (expect — positive) => I expect so.
+
+### order: Put the words in the correct order.
+I / don’t / think / so.
+I’m / afraid / not.
+I / suppose / so.
+So / I’ve / been / told.
+
+### match: Match the questions and answers.
+“Are you coming to the wedding?” => “I hope so — if I can get time off.”
+“Is it going to be expensive?” => “I’m afraid so.”
+“Is there a bus after midnight?” => “I don’t think so.”
+“Will it rain on Saturday?” => “I hope not — it’s our barbecue.”
+“Has the parcel arrived?” => “I believe so. Check the kitchen.”
+
+@unit C 63
+@summary Use do so, do it and do that to replace verb phrases, and such to refer back to a type of thing or person.
+## Do so, do it, do that
+To avoid repeating a verb phrase, we can use do so (formal), do it or do that. Do it and do that usually refer to a specific, deliberate action; do that adds emphasis or contrast.
+T: Form | Example
+T: do so (formal) | The police asked him to stop the car, and he did so.
+T: do it | “I need to fix the tap.” “I’ll do it for you.”
+T: do that | “He shouted at the teacher.” “Why did he do that?”
+E: Do so is mostly used with actions, not states: I like jazz, and so does she. (not and she does so)
+E: After modals and to, we can use do so: She promised to call, but she didn’t do so.
+## Such
+Such (= like this / of this type) refers back to a type of thing or person already mentioned. Such + a/an + singular noun; such + plural or uncountable noun. In formal English, such can be used alone: Such is life.
+E: I didn’t say anything rude. I would never say such a thing.
+E: The museum has paintings, sculptures and other such works.
+E: Such behaviour is unacceptable.
+E: As such = in that role / in the exact sense: He is the manager and, as such, he is responsible.
+E: Such as introduces examples: fruits such as apples and pears.
+
+### gap: Complete with do so, do it, do that or such.
+I asked him to leave, and he finally ___. => did so | did it
+“Who broke the window?” “Tom ___.” => did it
+I’ve never heard ___ a ridiculous story. => such
+You can apply online. If you wish to ___, visit our website. => do so
+“She called me a liar!” “Why would she ___?” => do that
+There’s no ___ thing as a free lunch. => such
+Please hand in your forms. Those who have not ___ must do so today. => done so
+I love sports ___ as tennis and golf. => such
+___ was the noise that we couldn’t sleep. => Such
+I’ll tidy the kitchen. Don’t worry, I’ll ___. => do it
+
+### choice: Choose the correct option.
+I wanted to apologise but didn’t have the chance to ___. => so | *do so | such | make so
+I’ve never seen ___ beautiful flowers. => such a | *such | so | so much
+Who would ___ a terrible thing? => do so | *do such | do it so | so do
+He’s a doctor and, ___, he must keep secrets. => such | *as such | such as | so such
+She was asked to resign, but she refused to ___. => so | *do so | do such | make so
+I like animals ___ cats and dogs. => as such | *such as | so as | such
+
+### correct: Correct the mistake in each sentence.
+I’ve never seen a such big house. => I’ve never seen such a big house.
+He promised to help, but he didn’t make so. => He promised to help, but he didn’t do so.
+I like jazz and she does so. => I like jazz and so does she.
+Such like behaviour is not allowed. => Such behaviour is not allowed.
+I enjoy sports such like swimming. => I enjoy sports such as swimming.
+
+### transform: Rewrite using do so or such.
+You may leave early if you want to leave early. (do so) => You may leave early if you want to do so. | You may leave early if you wish to do so.
+I would never say a thing like that. (such) => I would never say such a thing.
+Behaviour of this kind will not be tolerated. (Such) => Such behaviour will not be tolerated.
+They asked me to sign it, and I signed it. (did so) => They asked me to sign it, and I did so.
+
+### order: Put the words in the correct order.
+I’d / never / do / such / a thing.
+He / was / told / to stop, / and he did so.
+Such / is / life.
+Why / did / you / do / that?
+
+### match: Match the sentence halves.
+Students may use dictionaries, => but they are not required to do so.
+I would never tell such => a lie.
+She is the team leader and, as such, => she has to make the decisions.
+“Someone painted the wall red.” => “Who would do that?”
+I like spicy dishes such as => curry and chilli.
+
+@unit C 64
+@summary Leave out words after auxiliary verbs to avoid repetition (I haven’t finished, but I will), including in short answers and with be and have.
+## Ellipsis after auxiliaries
+We can leave out a verb phrase after an auxiliary (be, have, do, can, will, should, etc.) when the meaning is clear from what was said before.
+E: “Have you finished?” “No, but I will soon.” (= will finish)
+E: I can’t swim, but my sister can.
+E: She said she would call me, and she did.
+E: “Are you coming?” “Yes, I am.”
+E: If there are two auxiliaries, we can keep one or both: “Has the parcel been sent?” “Yes, it has (been).”
+## Be and have
+After be as a main verb, we keep be. When the second clause has a different tense, we change the auxiliary or keep be/been.
+T: Full form | With ellipsis
+T: I was tired, and Tom was tired too. | I was tired, and so was Tom.
+T: She isn’t ready, but I am ready. | She isn’t ready, but I am.
+T: I haven’t seen it, but I would like to see it. | I haven’t seen it, but I’d like to.
+E: After modals, be can be kept or omitted: “Is he angry?” “He might be.”
+E: In comparisons: He works harder than I do. / She’s taller than her brother is.
+
+### gap: Complete with a suitable auxiliary verb.
+I don’t like coffee, but my husband ___. => does
+“Have you been to Japan?” “No, but my brother ___.” => has
+She can play the guitar, and her brother ___ too. => can
+“Are you hungry?” “Yes, I ___.” => am
+He said he would help, but he ___. => didn’t | did not | hasn’t
+I’ve never been skiing, but my sister ___. => has
+“Will you be at the party?” “I might ___.” => be
+She speaks French better than I ___. => do
+“Did you lock the door?” “Yes, I ___.” => did
+“Is it raining?” “It ___ be. Take an umbrella.” => may | might | could
+
+### choice: Choose the correct option.
+I haven’t read the book yet, but I ___ soon. => will read it it | *will | am | will to
+“Can you help me?” “Of course I ___.” => help | *can | do | will help
+He isn’t at home, but his wife ___. => does | *is | has | at home
+I wanted to call you, and I ___. => have called | *did | did call to | did it call
+“Has the letter arrived?” “Yes, it ___.” => did | *has | arrived | does
+She works longer hours than I ___. => work it | *do | am | did work
+
+### correct: Correct the mistake in each sentence.
+I don’t eat meat, but my brother eats. => I don’t eat meat, but my brother does.
+“Is she coming?” “Yes, she comes.” => “Is she coming?” “Yes, she is.”
+She can’t drive, but I can drive it. => She can’t drive, but I can.
+“Did you finish?” “Yes, I finished it did.” => “Did you finish?” “Yes, I did.”
+He has never been to Paris, but I been. => He has never been to Paris, but I have.
+
+### transform: Rewrite to avoid repeating the verb phrase.
+I haven’t finished my essay, but I will finish it tomorrow. => I haven’t finished my essay, but I will tomorrow.
+She can speak Russian, and her mother can speak Russian too. => She can speak Russian, and so can her mother. | She can speak Russian, and her mother can too.
+He didn’t pass, but his friend passed. => He didn’t pass, but his friend did.
+I’m not going to the party, but my sister is going to the party. => I’m not going to the party, but my sister is.
+
+### order: Put the words in the correct order.
+I / can’t / dance, / but / she can.
+He / said / he’d / come, / and he did.
+“Are / you / ready?” / “Yes, / I am.”
+She / runs / faster / than / I do.
+
+### match: Match the sentence halves.
+I don’t smoke, => but my parents do.
+She hasn’t called yet, => but she will.
+“Is he a doctor?” => “I think he is.”
+I wanted to go, => but I couldn’t.
+He earns more than => his boss does.
+
+@unit C 65
+@summary Leave out the verb after to when the meaning is clear (I’d like to), and know when to keep to and when to drop it.
+## Leaving out the infinitive after to
+To avoid repetition, we can use to alone instead of the full to-infinitive, after verbs like want, like, love, hate, hope, try, need, have, be going, used, ought.
+E: “Are you coming to the party?” “I’d love to.”
+E: I didn’t want to go, but I had to.
+E: You can borrow my car if you need to.
+E: She doesn’t work as hard as she used to.
+E: We keep be and have (as main verbs): “Are you a member?” “No, but I’d like to be.” / “Have you got a car?” “No, but I’d like to have one.”
+## Leaving out to altogether
+After want and like in clauses with if, when, what, where, as, we can leave out to completely. After some verbs (agree, promise, refuse, start, try) and adjectives (afraid, happy, willing) we can also leave out the whole to-infinitive.
+T: Keep to | Leave out to
+T: I’d like to. (would like) | Do whatever you like.
+T: I don’t want to. | Come when you want.
+T: He promised to. | He promised. (also possible)
+E: Not: I’d like. (would like needs to)
+E: “Can you help?” “I’ll try.” / “I’ll try to.”
+
+### gap: Complete with to or – (no word: type – or 0).
+“Would you like to come?” “Yes, I’d love ___.” => to
+You can stay as long as you want ___. => – | - | 0 | x | to
+I don’t smoke now, but I used ___. => to
+“Are you going to apply?” “I hope ___.” => to | – | - | 0
+I didn’t want to tell him, but I had ___. => to
+Take as many as you like ___. => – | - | 0 | x
+“Are you a vegetarian?” “No, but I’d like ___ be.” => to
+“Can you finish by Friday?” “I’ll try ___.” => to | – | - | 0
+She wanted to come, but she wasn’t able ___. => to
+Sit wherever you like ___. => – | - | 0 | x
+
+### choice: Choose the correct option.
+“Do you want to dance?” “I’d ___.” => love | *love to | love it | loving
+I meant to call, but I forgot ___. => it | *to | – | to it
+“Are you rich?” “No, but I’d like to ___.” => – | *be | being | to be
+You don’t have to come if you don’t ___. => want | *want to | want it | wanting
+“Did you go?” “No, I wasn’t allowed ___.” => – | *to | it | so
+Leave whenever you ___. => like to it | *like | like it to | to like
+
+### correct: Correct the mistake in each sentence.
+“Will you come?” “I’d like.” => “Will you come?” “I’d like to.”
+I wanted to go, but I couldn’t to. => I wanted to go, but I couldn’t.
+“Are you a teacher?” “No, but I’d like to.” => “Are you a teacher?” “No, but I’d like to be.”
+I don’t go out much now, but I used. => I don’t go out much now, but I used to.
+Do whatever you like to it. => Do whatever you like.
+
+### transform: Rewrite to avoid repeating the verb.
+I didn’t want to work late, but I had to work late. => I didn’t want to work late, but I had to.
+“Will you help me?” “I’d be happy to help you.” => I’d be happy to.
+You can use my phone if you need to use my phone. => You can use my phone if you need to.
+She doesn’t play tennis now, but she used to play tennis. => She doesn’t play tennis now, but she used to.
+
+### order: Put the words in the correct order.
+I’d / love / to.
+You / don’t / have / to.
+Come / whenever / you / like.
+I / tried / to, / but / I couldn’t.
+
+### match: Match the sentence halves.
+“Are you coming to the beach?” => “I’d love to.”
+I don’t want to go, => but I have to.
+Have another biscuit => if you want.
+He doesn’t visit as often => as he used to.
+“Is she a doctor?” => “No, but she’s training to be.”

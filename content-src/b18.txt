@@ -1,0 +1,521 @@
+@unit B 121
+@summary Use at for clock times and festivals, on for days and dates, in for longer periods; know when no preposition is used.
+## At, on, in
+We use at for times of the day and some fixed expressions, on for days and dates, and in for longer periods such as months, years, seasons and centuries.
+T: at | on | in
+T: at 6 o’clock / at midnight | on Monday / on 3 May | in April / in 2020
+T: at night / at the weekend | on my birthday | in summer / in the 1990s
+T: at Christmas / at the moment | on Christmas Day | in the morning / in the evening
+E: I’ll see you at 10.
+E: The shop is closed on Sundays.
+E: She was born in 1998.
+E: We say on Friday morning, on Sunday evening (day + part of the day).
+## No preposition; in = after a period
+We don’t use at/on/in before last, next, this, every, today, tomorrow, yesterday. In + period can mean “after/at the end of” a period in the future.
+E: I’ll see you next Friday. (not on next Friday)
+E: They got married last June.
+E: The train leaves in ten minutes. (ten minutes from now)
+E: I learned to drive in four weeks. (how long it took)
+
+### gap: Complete with at, on, in, or – (no preposition: type – or 0).
+The meeting is ___ 3 p.m. => at
+I was born ___ 15 March. => on
+We often go skiing ___ winter. => in
+What are you doing ___ the weekend? => at | on
+I’ll call you ___ next week. => – | - | 0 | x
+She doesn’t like driving ___ night. => at
+The film starts ___ five minutes. => in
+They moved here ___ 2016. => in
+We have a party ___ New Year’s Eve. => on
+I saw him ___ yesterday afternoon. => – | - | 0 | x
+
+### choice: Choose the correct option.
+I usually get up ___ 7 o’clock. => in | *at | on | –
+We’re going away ___ August. => at | *in | on | –
+My birthday is ___ Friday. => in | *on | at | –
+I’ll see you ___ tomorrow. => on | *– | at | in
+The phone rang ___ the middle of the night. => at | *in | on | –
+He was busy ___ the moment. => in | *at | on | –
+
+### correct: Correct the mistake in each sentence.
+I’ll see you on next Monday. => I’ll see you next Monday.
+She was born at 1995. => She was born in 1995.
+We have English in Tuesday. => We have English on Tuesday.
+The shop opens on 9 o’clock. => The shop opens at 9 o’clock.
+I always feel tired in night. => I always feel tired at night.
+
+### transform: Rewrite using the word in brackets.
+The bus will come ten minutes from now. (in) => The bus will come in ten minutes.
+Our holiday starts on 1 July. That’s in the summer. (in summer) => Our holiday starts in summer.
+I go swimming every Saturday morning. (on) => I go swimming on Saturday mornings.
+The concert finishes at 11 tonight. (at) => The concert finishes at 11 o’clock tonight. | The concert finishes at 11 tonight.
+
+### order: Put the words in the correct order.
+I’ll / meet / you / at / noon.
+She / started / work / in / 2019.
+We / met / on / a / rainy Tuesday.
+See / you / next / week.
+
+### match: Match the sentence halves.
+The film starts => at 8 o’clock.
+Our anniversary is => on 12 June.
+The castle was built => in the 14th century.
+I’ll be ready => in five minutes.
+We usually go away => at Easter.
+
+@unit B 122
+@summary Distinguish on time (punctual) and in time (early enough), at the end (of) and in the end (finally).
+## On time and in time
+On time = punctual, at the planned time. In time (for something / to do something) = soon enough, not too late. Just in time = almost too late.
+T: on time | in time
+T: The train left on time. (at 9.30 as planned) | We got to the station in time for the train.
+T: Please be on time tomorrow. | I got home in time to see the match.
+E: We arrived just in time — the doors were closing.
+E: The opposite of in time is too late: I got there too late.
+## At the end and in the end
+At the end (of something) = at the time when something ends. In the end = finally, after a long time or a lot of discussion.
+T: at the end (of) | in the end
+T: at the end of the film | We didn’t know where to go. In the end, we stayed at home.
+T: at the end of the month | In the end, everything was fine.
+E: The opposite of at the end (of) is at the beginning (of).
+E: The opposite of in the end is at first.
+
+### gap: Complete with on, in or at.
+The plane took off exactly ___ time. => on
+Will we be home ___ time for dinner? => in
+I’ll pay you ___ the end of the month. => at
+We argued for hours, but ___ the end we agreed. => in
+The bus is never ___ time. It’s always late. => on
+We got to the cinema just ___ time to see the start. => in
+There’s a surprise ___ the end of the story. => at
+___ the end, he decided not to buy the car. => In
+She always arrives ___ time for work. => on
+I hope the parcel arrives ___ time for her birthday. => in
+
+### choice: Choose the correct option.
+The meeting started exactly ___. => in time | *on time | at time | at the end
+We got to the airport ___ to catch our flight. => on time | *in time | at time | in the time
+Write your name ___ of the page. => in the end | *at the end | on the end | at end
+We couldn’t decide where to eat. ___ we got a pizza. => At the end | *In the end | On the end | At end
+The concert ended ___ 11 p.m. => in | *at | on | in the end
+I got to the shop just ___ — it was closing. => on time | *in time | at time | at the time
+
+### correct: Correct the mistake in each sentence.
+The train left at time. => The train left on time.
+We got home on time for the start of the film. => We got home in time for the start of the film.
+In the end of the lesson, we had a test. => At the end of the lesson, we had a test.
+At the end, she found her keys in her bag. (finally) => In the end, she found her keys in her bag.
+I’ll see you in the end of the week. => I’ll see you at the end of the week.
+
+### transform: Rewrite using the expression in brackets.
+After a long discussion, we finally chose the blue one. (in the end) => In the end, we chose the blue one.
+The game finished at 9 as planned. (on time) => The game finished on time.
+We arrived early enough to get good seats. (in time) => We arrived in time to get good seats.
+The hero dies when the book finishes. (at the end of) => The hero dies at the end of the book.
+
+### order: Put the words in the correct order.
+Please / try / to / be / on time.
+In / the / end, / we / stayed home.
+We / got / there / just / in time.
+Pay / at / the / end / of the meal.
+
+### match: Match the sentence halves.
+At first I didn’t like the city, => but in the end I loved it.
+The flight arrived => on time, despite the weather.
+We arrived in time => to say goodbye.
+There’s a party => at the end of the course.
+We ran and got to the station => just in time.
+
+@unit B 123
+@summary Use in for places inside an area, at for points, and on for surfaces.
+## In
+We use in when something is inside a three-dimensional space or an area with limits: a room, a building, a box, a garden, a city, a country, water.
+E: There’s nobody in the room.
+E: She’s swimming in the pool.
+E: They live in a small town in Portugal.
+E: We say in a line / in a row / in a queue / in a picture / in a mirror.
+## At and on
+At is used for a point, a position: at the bus stop, at the door, at the traffic lights, at the top/bottom of. On is used for a surface: on the table, on the wall, on the floor, on the ceiling, on a page.
+T: in | at | on
+T: in the kitchen | at the door | on the wall
+T: in the garden | at the bus stop | on the floor
+T: in the water | at the top of the page | on page 12
+E: There’s a spider on the ceiling.
+E: Turn left at the traffic lights.
+E: Write your name at the top of the page.
+
+### gap: Complete with in, at or on.
+Who is that woman standing ___ the door? => at
+There are some nice pictures ___ the wall. => on
+There’s no milk ___ the fridge. => in
+I’ll meet you ___ the bus stop. => at
+The keys are ___ the table. => on
+The children are playing ___ the garden. => in
+Look at the photo ___ page 24. => on
+Turn right ___ the end of the road. => at
+There were lots of fish ___ the river. => in
+I saw myself ___ the mirror. => in
+
+### choice: Choose the correct option.
+There’s a fly ___ the ceiling. => in | *on | at | into
+She’s waiting ___ the traffic lights. => on | *at | in | to
+The money is ___ my wallet. => on | *in | at | to
+Please sign your name ___ the bottom of the form. => in | *at | on | by
+Who is the man ___ this photo? => on | *in | at | of
+I stood ___ a long queue. => on | *in | at | by
+
+### correct: Correct the mistake in each sentence.
+There’s a picture in the wall. => There’s a picture on the wall.
+She’s waiting on the bus stop. => She’s waiting at the bus stop.
+My phone is at my bag. => My phone is in my bag.
+The answer is in page 10. => The answer is on page 10.
+The cat is sleeping in the floor. => The cat is sleeping on the floor.
+
+### transform: Complete the second sentence so it means the same.
+The lamp hangs from the ceiling. (The lamp is…) => The lamp is on the ceiling.
+The car is inside the garage. (The car is…) => The car is in the garage.
+Tom is standing by the entrance. (Tom is…) => Tom is at the entrance. | Tom is at the door.
+Her name is written at the top of the list. (Her name is…) => Her name is at the top of the list.
+
+### order: Put the words in the correct order.
+The / cups / are / in / the cupboard.
+There’s / a / clock / on / the wall.
+Wait / for / me / at / the corner.
+They / were / swimming / in / the sea.
+
+### match: Match the sentence halves.
+There’s a mark => on your shirt.
+He was standing => at the window.
+The children were playing => in the park.
+Your glasses are => on your head!
+We stood => in a long queue.
+
+@unit B 124
+@summary Use in, at and on with places such as in bed, at home, on a bus, at the station, and in/on with transport.
+## Common expressions with in
+Many everyday places and situations use in. Learn them as fixed expressions.
+E: in bed / in hospital / in prison
+E: in the sky / in the world / in the country(side)
+E: in a newspaper / in a book / in a letter
+E: in the front / back of a car
+E: in a car / in a taxi
+## Common expressions with at and on
+We use at for places where an activity happens, and on for most public transport and for floors and sides.
+T: at | on
+T: at home / at work / at school / at university | on a bus / on a train / on a plane / on a ship
+T: at the station / at the airport | on a bike / on a horse / on foot
+T: at a party / at a concert / at a conference | on the left / on the right
+T: at the top / at the bottom | on the ground floor / on the first floor
+E: I’m at home this evening.
+E: He works on the second floor.
+E: We sat at the back of the room. / in the back row.
+E: Cars and taxis: in. Buses, trains, planes, bikes: on.
+
+### gap: Complete with in, at or on.
+My sister is ___ hospital with a broken leg. => in
+I’ll be ___ work until six. => at
+We met ___ a party last year. => at
+She lives ___ the third floor. => on
+Did you see the article ___ the newspaper? => in
+I went to school ___ foot. => on
+Let’s get ___ the bus. => on
+He’s still ___ bed. => in
+I’ll pick you up ___ the airport. => at
+They sat ___ the back of the taxi. => in
+
+### choice: Choose the correct option.
+I was ___ a train when you called. => in | *on | at | by
+There was nobody ___ home. => in | *at | on | to
+She got ___ the car and drove away. => on | *in | at | into the on
+The office is ___ the left. => in | *on | at | by
+He spent two years ___ prison. => at | *in | on | into
+We stayed ___ the station for an hour. => on | *at | in a | by
+
+### correct: Correct the mistake in each sentence.
+I left my umbrella in the bus. => I left my umbrella on the bus.
+She is at bed with flu. => She is in bed with flu.
+We met on a concert. => We met at a concert.
+They live at the fourth floor. => They live on the fourth floor.
+He is on hospital. => He is in hospital.
+
+### transform: Rewrite using in, at or on.
+She is a student at a university. (She is…) => She is at university.
+He travels to work by bus. (He goes to work…) => He goes to work on the bus. | He goes to work on a bus.
+We walked there. (We went…) => We went on foot.
+The bathroom is the first door to the right. (The bathroom is…) => The bathroom is on the right.
+
+### order: Put the words in the correct order.
+I / read / it / in / a magazine.
+She / works / on / the top floor.
+There / were / lots / of / people / at the concert.
+He / fell / asleep / on / the train.
+
+### match: Match the sentence halves.
+She’s been ill => in bed all week.
+I’ll meet you => at the station.
+Our flat is => on the ground floor.
+We came here => on foot.
+I read about it => in the paper.
+
+@unit B 125
+@summary Use in / at / on with buildings, towns and addresses: at the cinema, in the cinema, in London, at an event.
+## At or in a building?
+We usually use at when we say where an event happens or where something is as a meeting point (at the cinema, at the theatre, at the restaurant). We use in when we mean inside the building.
+T: at (event / place in general) | in (inside the building)
+T: We were at the cinema last night. | It was cold in the cinema.
+T: I’ll meet you at the hotel. | There’s a swimming pool in the hotel.
+T: She works at the hospital. | She’s in hospital. (as a patient)
+E: We say at somebody’s house: I was at Sarah’s house / at Sarah’s.
+## Towns and addresses
+We use in for towns, cities and countries. We use at for a stop on a journey. We use on for a street (British English) and at for a full address with a number.
+E: She lives in Manchester.
+E: Does this train stop at York?
+E: They live on Park Road.
+E: They live at 21 Park Road.
+E: Arrive in a city/country; arrive at a building or event: We arrived in Paris. / We arrived at the hotel.
+
+### gap: Complete with in, at or on.
+They live ___ Berlin. => in
+We arrived ___ the airport at 5 a.m. => at
+I stayed ___ my aunt’s house last night. => at
+Our office is ___ 15 King Street. => at
+They live ___ King Street. => on | in
+We arrived ___ Japan on Monday. => in
+The train doesn’t stop ___ Oxford. => at
+I was ___ the theatre last night. => at
+It was very hot ___ the theatre. => in
+She’s studying ___ Oxford University. => at
+
+### choice: Choose the correct option.
+We arrived ___ Madrid at midnight. => at | *in | to | on
+When did you arrive ___ the hotel? => in | *at | to | on
+I met him ___ a friend’s house. => in | *at | on | to
+The plane stopped ___ Dubai. => in a | *at | on | to
+She lives ___ 8 Green Lane. => in | *at | on | to
+There are 200 rooms ___ the hotel. => at | *in | on | to
+
+### correct: Correct the mistake in each sentence.
+We arrived to London last night. => We arrived in London last night.
+I was in Tom’s last night. => I was at Tom’s last night.
+She lives in 12 High Street. => She lives at 12 High Street.
+We arrived in the station late. => We arrived at the station late.
+They live at Spain. => They live in Spain.
+
+### transform: Rewrite using the word in brackets.
+We got to Rome on Friday. (arrived) => We arrived in Rome on Friday.
+We got to the museum at ten. (arrived) => We arrived at the museum at ten.
+Her home address is 5 Elm Road. (lives at) => She lives at 5 Elm Road.
+I spent the evening at my parents’ home. (at my parents’) => I spent the evening at my parents’.
+
+### order: Put the words in the correct order.
+We / arrived / in / Lisbon / on Monday.
+She’s / at / a / friend’s / house.
+They / live / on / a / busy street.
+Does / the / bus / stop / at the airport?
+
+### match: Match the sentence halves.
+We had dinner => at a lovely restaurant.
+The music was very loud => in the restaurant.
+They arrived => in Australia last week.
+I’ll see you => at the station.
+He grew up => in a small village.
+
+@unit B 126
+@summary Use to for movement towards a place, at/in for position, and into for movement from outside to inside.
+## To, at and in
+We go / come / travel / fly / walk to a place or event. We are / stay / work / study at or in a place. We don’t say go to home (go home).
+T: Movement (to) | Position (at / in)
+T: I’m going to the bank. | I’m at the bank.
+T: She went to Italy. | She’s in Italy.
+T: We walked to the park. | We sat in the park.
+E: Go home / come home / get home (no to).
+E: Get to = arrive at: What time did you get to the office?
+E: Been to = visited: I’ve been to Japan twice.
+## Into and out of
+Into = movement from outside to inside. Out of = movement from inside to outside. With some verbs (put, go, get) we can also use in.
+E: She walked into the room.
+E: He got into the car. / He got out of the car.
+E: Put the money in/into your wallet.
+E: Get on / off a bus, train, plane.
+E: Into can also mean “hit”: The car crashed into a tree.
+
+### gap: Complete with to, at, in, into or – (no preposition: type – or 0).
+I’m going ___ the supermarket. => to
+She’s ___ the supermarket now. => at | in
+What time did you get ___ home? => – | - | 0 | x
+He jumped ___ the swimming pool. => into | in
+Have you ever been ___ Mexico? => to
+We arrived ___ the cinema too late. => at
+She walked ___ the office and sat down. => into
+I went ___ bed early last night. => to
+Put the eggs ___ the fridge. => in | into
+The bus crashed ___ a wall. => into
+
+### choice: Choose the correct option.
+I’m going ___ home now. => to | *– | at | into
+We drove ___ Scotland for our holiday. => at | *to | in | into
+She jumped ___ the water. => at | *into | to | on
+He’s been ___ China many times. => in | *to | at | into
+Get ___ the car, quick! => on | *into | to | at
+I’ll see you ___ the restaurant. => to | *at | into | –
+
+### correct: Correct the mistake in each sentence.
+I go to home at five. => I go home at five.
+She went at the doctor’s yesterday. => She went to the doctor’s yesterday.
+He came in to the kitchen. => He came into the kitchen.
+I have been in London twice. (visited) => I have been to London twice.
+We arrived to the hotel late. => We arrived at the hotel late.
+
+### transform: Rewrite using into or out of.
+He opened the door and went in the house. => He went into the house.
+She left the room. (She walked…) => She walked out of the room.
+He climbed in the taxi. (He got…) => He got into the taxi.
+The bird flew from inside the cage. (The bird flew…) => The bird flew out of the cage.
+
+### order: Put the words in the correct order.
+She / walked / into / the / room.
+I’ve / never / been / to / Africa.
+We / got / home / very / late.
+He / fell / into / the river.
+
+### match: Match the sentence halves.
+I went => to the dentist yesterday.
+She’s => at the dentist right now.
+He got => out of the car.
+The thief broke => into the house.
+We flew => to Paris for the weekend.
+
+@unit B 127
+@summary Learn other common uses of in, on and at: in the rain, on holiday, at 100 km an hour, on TV, in pencil.
+## In
+In is used for weather, languages, materials for writing, feelings and opinions.
+T: Expression | Example
+T: in the rain / in the sun / in the shade | We walked in the rain.
+T: in a language / in pen / in pencil | Write it in ink.
+T: in love (with) / in a hurry | She’s in love with him.
+T: in my opinion | In my opinion, it’s a mistake.
+E: We say in + colour/clothes: the man in the black coat.
+## On
+On is used for holidays and trips, media and communication, and some states or situations.
+T: Expression | Example
+T: on holiday / on business / on a trip | She’s on holiday in Greece.
+T: on TV / on the radio / on the phone / on the internet | I saw it on TV.
+T: on fire / on purpose / on strike / on a diet | The building is on fire.
+E: Did you do that on purpose? (deliberately)
+## At
+At is used with speeds, temperatures, ages and some fixed expressions.
+E: The train travelled at 200 km an hour.
+E: Water boils at 100 degrees.
+E: He left school at 16. (at the age of 16)
+E: at first / at last / at once / at war / at risk
+
+### gap: Complete with in, on or at.
+Don’t sit ___ the sun too long. => in
+I heard the news ___ the radio. => on
+The car was going ___ 150 km an hour. => at
+They’re ___ holiday in Spain. => on
+Please write ___ pen, not pencil. => in
+She broke the vase ___ purpose. => on
+He became a father ___ 25. => at
+They were ___ love with each other. => in
+The workers are ___ strike again. => on
+___ my opinion, the film was too long. => In
+
+### choice: Choose the correct option.
+I can’t talk now. I’m ___ a hurry. => on | *in | at | by
+She’s ___ the phone with her mum. => in | *on | at | by
+Look! That house is ___ fire! => in | *on | at | by
+Water freezes ___ 0 degrees. => on | *at | in | by
+He’s travelling ___ business. => in | *on | at | by
+Who’s the girl ___ the red dress? => on | *in | at | with
+
+### correct: Correct the mistake in each sentence.
+I saw it in TV. => I saw it on TV.
+We went to Italy in holiday. => We went to Italy on holiday.
+She learned to read in the age of four. => She learned to read at the age of four.
+He did it in purpose. => He did it on purpose.
+It’s written on French. => It’s written in French.
+
+### transform: Rewrite using the expression in brackets.
+He didn’t do it by accident. (on purpose) => He did it on purpose.
+She started university when she was 18. (at 18) => She started university at 18.
+The book was written using a pencil. (in pencil) => The book was written in pencil.
+The workers have stopped work as a protest. (on strike) => The workers are on strike.
+
+### order: Put the words in the correct order.
+She / is / on / a / diet.
+We / walked / home / in / the rain.
+I / saw / it / on / the internet.
+He / drove / at / 90 / miles an hour.
+
+### match: Match the sentence halves.
+I’m sorry, I didn’t do it => on purpose.
+She left school => at 17.
+We sat => in the shade.
+They met while they were => on holiday.
+The forest is => on fire.
+
+@unit B 128
+@summary Use by for means of transport (by car), the agent of a passive (by Picasso), by + -ing, and by = next to / not later than.
+## By + transport and communication
+We use by + noun without an article for transport and communication: by car, by train, by bus, by plane, by bike, by email, by post, by phone, by credit card. But we say on foot. With a/the/my we use in or on.
+T: by + no article | with an article
+T: by car | in my car / in a taxi
+T: by bus / by train | on the bus / on the 8.15 train
+T: by credit card | with my credit card
+E: We came by train.
+E: Can I pay by card?
+## By for authorship, by + -ing, by = next to
+By is used for the agent in passive sentences and to say who wrote/painted/made something. By + -ing says how somebody does something. By also means “next to” and “passing”.
+E: This picture was painted by Monet.
+E: a novel by Tolstoy
+E: You can improve your English by reading more.
+E: Come and sit by me. (next to me)
+E: By also shows a difference: Prices went up by 10%.
+E: By + time = not later than: Please reply by Friday.
+
+### gap: Complete with by, on, in or with.
+We travelled to Rome ___ plane. => by
+I’ll send it to you ___ email. => by
+She goes to school ___ foot. => on
+We went to the airport ___ my brother’s car. => in
+“Hamlet” was written ___ Shakespeare. => by
+You can save money ___ cooking at home. => by
+Can I pay ___ my credit card? => with | by
+They sat ___ the fire to keep warm. => by
+Prices have increased ___ 5%. => by
+We went to the city centre ___ the bus. => on
+
+### choice: Choose the correct option.
+Did you come ___ taxi? => with | *by | on | in the
+I go to work ___ bike. => with | *by | in | on the
+We went there ___ foot. => by | *on | with | in
+This song is ___ The Beatles. => from | *by | of the | with
+She learned Spanish ___ watching films. => with | *by | from | for
+We came ___ John’s car. => by | *in | with | on
+
+### correct: Correct the mistake in each sentence.
+I came here by the bus. => I came here by bus. | I came here on the bus.
+They travelled by foot. => They travelled on foot.
+This book was written from a famous journalist. => This book was written by a famous journalist.
+We went to the beach by my car. => We went to the beach in my car.
+You can learn a lot by watch documentaries. => You can learn a lot by watching documentaries.
+
+### transform: Rewrite using by.
+Picasso painted this picture. (This picture was…) => This picture was painted by Picasso.
+I paid using cash. (I paid…) => I paid by cash. | I paid in cash.
+He got fit because he ran every day. (He got fit by…) => He got fit by running every day.
+The price rose from 100 to 120 euros. (The price rose by…) => The price rose by 20 euros. | The price rose by 20%.
+
+### order: Put the words in the correct order.
+I / sent / the / documents / by post.
+We / crossed / the / river / by boat.
+She / relaxes / by / listening / to music.
+This / opera / is / by / Verdi.
+
+### match: Match the sentence halves.
+You can contact us => by phone or email.
+This film was directed => by Steven Spielberg.
+She lost weight => by eating less sugar.
+We went to the coast => in my dad’s car.
+I usually go to work => on foot.

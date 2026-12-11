@@ -1,0 +1,458 @@
+@unit C 88
+@summary Use prepositions of position and movement precisely: above/over, below/under, across/through/along, beside/besides, opposite, among, onto, into.
+## Position
+Above and below mean higher or lower than something, without touching. Over and under can mean directly above or below, often touching or covering. Opposite = facing; beside = next to (besides = in addition to).
+T: Preposition | Example
+T: above / below | The temperature is below zero. / Our flat is above a shop.
+T: over / under | She put a blanket over the baby. / The cat is under the table.
+T: opposite | The bank is opposite the station.
+T: beside / next to | Come and sit beside me.
+E: Over also means “more than”: over 100 people. Above is used with measurements on a scale: above average.
+## Movement
+Across = from one side to the other of a flat surface or line. Through = from one side to the other of a 3D space (forest, tunnel, crowd). Along = following a line (road, river). Onto / into = movement to a surface / inside.
+T: Preposition | Example
+T: across | We swam across the river.
+T: through | The train went through a tunnel.
+T: along | We walked along the beach.
+T: into / onto | She jumped into the pool. / The cat jumped onto the roof.
+T: past | We drove past the old castle.
+E: Out of / off are the opposites of into / onto.
+
+### gap: Complete with a suitable preposition.
+The plane flew ___ the clouds. => above | over
+We walked ___ the forest for hours. => through
+The temperature fell ___ freezing last night. => below
+She hid the key ___ the doormat. => under | beneath
+They swam ___ the lake to the other side. => across
+We cycled ___ the river bank. => along
+The cat jumped ___ the table. => onto | on
+The post office is ___ the supermarket, on the other side of the street. => opposite
+There were ___ 500 people at the concert. => over
+___ English, she speaks French and Arabic. => Besides
+
+### choice: Choose the correct option.
+We drove ___ the tunnel. => across | *through | along | over
+Put a blanket ___ the sofa to protect it. => above | *over | below | through
+The village is 500 metres ___ sea level. => over | *above | on | across
+He walked ___ the street to the café on the other side. => along | *across | through | into
+She jumped ___ the swimming pool. => onto | *into | on | at
+We walked ___ the bank without stopping. => through | *past | into | onto
+
+### correct: Correct the mistake in each sentence.
+We walked across the forest. => We walked through the forest.
+Beside English, he speaks German. => Besides English, he speaks German.
+The temperature is under zero. => The temperature is below zero.
+The cat jumped into the roof. => The cat jumped onto the roof.
+They walked through the river bank. => They walked along the river bank.
+
+### transform: Rewrite using the preposition in brackets.
+The café is on the other side of the street, facing the bank. (opposite) => The café is opposite the bank.
+More than 200 people came. (over) => Over 200 people came.
+We walked from one side of the park to the other. (across) => We walked across the park.
+We followed the coast on foot. (along) => We walked along the coast.
+
+### order: Put the words in the correct order.
+We / walked / along / the / beach.
+The / train / went / through / a tunnel.
+She / swam / across / the / river.
+The / shop / is / opposite / the bank.
+
+### match: Match the sentence halves.
+The bridge goes over => the river.
+We drove through => the city centre.
+The helicopter hovered above => the building.
+She walked past => me without saying hello.
+The dog jumped out of => the car.
+
+@unit C 89
+@summary Distinguish between (separate individual items, usually two) and among (part of a group or mass), with fixed uses.
+## Between and among
+We use between when we see people or things as separate individuals, usually two, but also more when they are clearly separate. We use among when we see them as part of a group or mass, without considering individuals.
+T: between | among
+T: The house is between the bank and the school. | The house is hidden among the trees.
+T: Switzerland is between France, Germany, Italy and Austria. | She was among the best students in the class.
+T: Divide the money between the two of you. | Divide the money among the whole team.
+E: Among = one of: Paris is among the most beautiful cities in the world.
+E: Among is also used for “in a group”: There was disagreement among the members.
+## Fixed uses of between
+We always use between for differences, relationships, choices and agreements, and for time and numbers.
+E: What’s the difference between a frog and a toad?
+E: There’s a strong relationship between diet and health.
+E: The museum is closed between 1 and 2 p.m.
+E: The price is between 50 and 60 euros.
+E: Between you and me (= secretly), I think she’s wrong.
+E: Amongst is a less common, more formal form of among.
+
+### gap: Complete with between or among.
+The ball landed ___ the two goalposts. => between
+She found the letter ___ a pile of old papers. => among | amongst
+What’s the difference ___ these two words? => between
+The shop is closed ___ 12 and 1 o’clock. => between
+He was ___ the first people to arrive. => among | amongst
+There’s a lot of anger ___ the workers. => among | amongst
+The treaty ___ the three countries was signed yesterday. => between
+I sat ___ my mother and my sister. => between
+The money was shared ___ all the villagers. => among | amongst | between
+___ you and me, I don’t like the new boss. => Between
+
+### choice: Choose the correct option.
+Luxembourg is situated ___ France, Germany and Belgium. => among | *between | through | amongst all
+The cottage was hidden ___ the trees. => between | *among | along | through
+Choose ___ the red and the blue one. => among | *between | from among | amongst
+Unemployment is high ___ young people. => between | *among | along | across
+There’s a close link ___ smoking and cancer. => among | *between | amongst | along
+She is ___ the best doctors in the country. => between | *among | along | through
+
+### correct: Correct the mistake in each sentence.
+The child was standing among his parents. => The child was standing between his parents.
+What is the difference among the two plans? => What is the difference between the two plans?
+The village is between the mountains, hidden away. => The village is among the mountains, hidden away.
+She is between the most famous singers in the world. => She is among the most famous singers in the world.
+The meeting is among 2 and 4 p.m. => The meeting is between 2 and 4 p.m.
+
+### transform: Rewrite using between or among.
+She is one of the top students. (among) => She is among the top students.
+The bank is on one side of me and the school on the other. (between) => I am between the bank and the school.
+The price is somewhere from 20 to 30 euros. (between) => The price is between 20 and 30 euros.
+Many voters are unhappy. (among) => There is unhappiness among voters. | There is a lot of unhappiness among voters.
+
+### order: Put the words in the correct order.
+She / sat / between / her / two sons.
+He / was / among / the / survivors.
+The / shop / is / closed / between 1 and 2.
+There’s / a / link / between / sleep and health.
+
+### match: Match the sentence halves.
+The town lies between => two large lakes.
+I found my ring among => the sand on the beach.
+There is great excitement among => the fans.
+You have to choose between => the cake and the ice cream.
+This secret is just between => you and me.
+
+@unit C 90
+@summary Use prepositions of time: in, during, over, throughout, for, by, until, within, and the difference between during and in, over and throughout.
+## In, during, over, throughout
+During + noun says when something happens (at some point or all the time in a period). In is similar but used for periods like months, years and the morning. Over = during a period, often with change or a series of actions. Throughout = from beginning to end, all the time.
+T: Preposition | Example
+T: during | I fell asleep during the film.
+T: in | It happened in the summer of 2010.
+T: over | Over the last ten years, prices have doubled.
+T: throughout | It rained throughout the day.
+E: During is used with an event (during the meeting) more than in. We say in the night or during the night.
+## Within, for, by, until
+Within = before the end of a period. For = duration. By = no later than. Until = up to a time, then stops. Since = from a point in the past until now.
+E: Please reply within seven days.
+E: We stayed for two weeks.
+E: The report must be finished by Friday.
+E: The shop is open until 10 p.m.
+E: Over and during with holidays: What did you do over/during the holidays?
+
+### gap: Complete with in, during, over, throughout, within, for, by or until.
+The phone rang ___ dinner. => during
+___ the past few years, the city has changed a lot. => Over | In | During
+She was nervous ___ the whole interview. => throughout | during
+The parcel will be delivered ___ 48 hours. => within | in
+I’ve lived here ___ ten years. => for
+I need the report ___ Monday at the latest. => by
+The museum is open ___ 6 p.m. => until | till
+It snowed ___ the night. => during | in | throughout
+He worked ___ the summer to pay for his studies. => during | throughout | over
+The museum was built ___ 1890. => in
+
+### choice: Choose the correct option.
+I woke up twice ___ the night. => over | *during | for | by
+Sales have risen ___ the last decade. => during the | *over | since | by
+Please complete the form ___ ten days. => until | *within | since | during
+It rained ___ the whole holiday. => in | *throughout | by | within
+She has been ill ___ a week. => since | *for | during | by
+You must arrive ___ 9 o’clock. => until | *by | within | since
+
+### correct: Correct the mistake in each sentence.
+I stayed in London during three weeks. => I stayed in London for three weeks.
+Please finish the work until Friday. => Please finish the work by Friday.
+The shop is open by midnight. => The shop is open until midnight.
+I slept for the film. => I slept during the film.
+She has lived here since five years. => She has lived here for five years.
+
+### transform: Rewrite using the preposition in brackets.
+It rained from the start of the day to the end. (throughout) => It rained throughout the day.
+You must reply in less than a week. (within) => You must reply within a week.
+In the last five years, the company has grown. (Over) => Over the last five years, the company has grown.
+The deadline is no later than 5 p.m. (by) => The deadline is by 5 p.m. | The work must be done by 5 p.m.
+
+### order: Put the words in the correct order.
+It / snowed / throughout / the / night.
+Please / reply / within / three / days.
+Over / the / years, / we / became friends.
+I / fell / asleep / during / the lecture.
+
+### match: Match the sentence halves.
+The baby cried => throughout the flight.
+The refund will be paid => within 14 days.
+Over the past century, => life expectancy has increased greatly.
+Someone called => during the meeting.
+I’ll be in the office => until six.
+
+@unit C 91
+@summary Talk about exceptions with except, except for, apart from, but, other than, and know the differences in position and use.
+## Except and except for
+Except and except for mean “not including”. After general words (all, every, no, everybody, nothing, anything), we can use except or except for. At the start of a sentence, or when there is no general word before, we use except for.
+T: except / except for | except for only
+T: Everyone came except (for) Tom. | Except for Tom, everyone came.
+T: I eat everything except (for) fish. | The story is true, except for the ending.
+E: Except + preposition / clause / infinitive: I go everywhere by bike except in winter. / I know nothing except that he’s ill.
+E: But (= except) after all, every, no, nothing, anybody, and in questions: Nobody but Tom knew.
+## Apart from, other than, besides
+Apart from (aside from) can mean “except” or “in addition to”, depending on context. Besides normally means “in addition to”. Other than is often used after negatives.
+T: Expression | Meaning | Example
+T: apart from | except | Apart from the rain, it was a great day.
+T: apart from | in addition to | Apart from French, she speaks Arabic.
+T: besides | in addition to | Besides being clever, he’s very kind.
+T: other than | except (often negative) | I have no choice other than to resign.
+
+### gap: Complete with except, except for, but, apart from, besides or other than.
+Everyone passed the exam ___ Jack. => except | except for | but | apart from
+___ the weather, it was a wonderful trip. => Apart from | Except for
+I have no option ___ to accept. => other than | but
+___ English, she also speaks Japanese. => Besides | Apart from | As well as
+The shop is open every day ___ Sunday. => except | except for | but | apart from
+Nobody ___ me knows the password. => but | except | apart from | other than
+___ a few spelling mistakes, your essay is excellent. => Apart from | Except for
+He does nothing ___ watch TV. => but | except
+___ being expensive, the hotel was also dirty. => Besides | Apart from
+I don’t want anything ___ a cup of tea. => except | but | other than | apart from
+
+### choice: Choose the correct option.
+___ the ending, I loved the film. => Except | *Except for | Besides of | But
+I like all vegetables ___ cabbage. => besides | *except | without | out
+She knows no one here ___ her sister. => besides of | *but | except of | apart
+___ playing the piano, she also sings. => Except for | *Besides | Except | But
+I can’t do anything ___ wait. => except for | *but | apart | besides of
+___ being late, he forgot the tickets. (in addition) => Except | *Apart from | Except for | But for
+
+### correct: Correct the mistake in each sentence.
+Except the rain, we had a great day. => Except for the rain, we had a great day. | Apart from the rain, we had a great day.
+Besides of English, he speaks Spanish. => Besides English, he speaks Spanish.
+Nobody came except of my mother. => Nobody came except my mother. | Nobody came except for my mother.
+I have no choice other to leave. => I have no choice other than to leave.
+Apart of the price, it’s a good car. => Apart from the price, it’s a good car.
+
+### transform: Rewrite using the words in brackets.
+All the students came, but Tom didn’t. (except) => All the students came except Tom. | All the students came except for Tom.
+The book was good. Only the ending was bad. (Apart from) => Apart from the ending, the book was good.
+He is clever and he is also funny. (Besides) => Besides being clever, he is funny.
+I have only one option: to wait. (other than) => I have no option other than to wait.
+
+### order: Put the words in the correct order.
+Everyone / came / except / for / Anna.
+Apart / from / that, / it / was perfect.
+Nobody / but / you / knows / this.
+Besides / tennis, / she / plays / golf.
+
+### match: Match the sentence halves.
+The restaurant is open every day => except Monday.
+Apart from a few minor problems, => the event was a success.
+Besides being a doctor, => she is also a talented painter.
+There was nothing we could do => but wait.
+I have no plans => other than to relax.
+
+@unit C 92
+@summary Learn verbs followed by particular prepositions and verbs with object + preposition: accuse of, approve of, consist of, insist on, object to, prevent from, result in/from.
+## Verb + preposition
+Many verbs are followed by a particular preposition before an object. If a verb follows the preposition, it is in the -ing form.
+T: Preposition | Verbs
+T: of | approve of, consist of, dream of, think of
+T: on | depend on, insist on, rely on, concentrate on, comment on
+T: to | object to, refer to, respond to, adapt to, belong to
+T: from | recover from, suffer from, benefit from, result from
+T: in | result in, succeed in, specialise in, believe in, invest in
+T: with | cope with, deal with, agree with, interfere with
+E: She insisted on paying.
+E: I object to being treated like a child.
+E: The accident resulted from a mechanical failure. / The failure resulted in an accident.
+## Verb + object + preposition
+Some verbs take an object followed by a preposition.
+T: Pattern | Example
+T: accuse somebody of | They accused him of lying.
+T: blame somebody for / blame something on | She blamed me for the delay. / She blamed the delay on me.
+T: prevent / stop somebody from | The rain prevented us from going out.
+T: congratulate somebody on | We congratulated her on her success.
+T: protect somebody from / against | Sunscreen protects you from the sun.
+T: remind somebody of / about | You remind me of my brother.
+
+### gap: Complete with the correct preposition.
+My parents don’t approve ___ my new boyfriend. => of
+The team consists ___ eleven players. => of
+I object ___ paying for something I didn’t order. => to
+She succeeded ___ finding a new job. => in
+The storm prevented us ___ leaving. => from
+They accused him ___ stealing the car. => of
+We congratulated her ___ passing her exams. => on
+The flood resulted ___ heavy damage. => in
+He blamed the accident ___ the weather. => on
+It’s hard to cope ___ so much stress. => with
+
+### choice: Choose the correct option.
+He insisted ___ paying for the meal. => to | *on | in | for
+She suffers ___ terrible headaches. => of | *from | with | by
+Success depends ___ hard work. => of | *on | from | in
+The police accused her ___ fraud. => for | *of | with | about
+The disease resulted ___ poor hygiene. => in | *from | to | on
+I can’t concentrate ___ my work. => in | *on | at | to
+
+### correct: Correct the mistake in each sentence.
+He insisted to pay the bill. => He insisted on paying the bill.
+The rain prevented us to go out. => The rain prevented us from going out.
+I object to be treated like this. => I object to being treated like this.
+She blamed me of the mistake. => She blamed me for the mistake. | She blamed the mistake on me.
+The book consists in ten chapters. => The book consists of ten chapters.
+
+### transform: Rewrite using the verb in brackets.
+“You stole the money!” they said to him. (accused) => They accused him of stealing the money.
+The fog stopped the plane from landing. (prevented) => The fog prevented the plane from landing.
+“Well done on your new job!” I said to her. (congratulated) => I congratulated her on her new job.
+The fire was caused by a cigarette. (resulted from) => The fire resulted from a cigarette.
+
+### order: Put the words in the correct order.
+She / insisted / on / paying / the bill.
+The / course / consists / of / six modules.
+They / accused / him / of / cheating.
+Nothing / can / prevent / us / from winning.
+
+### match: Match the sentence halves.
+Children benefit => from regular exercise.
+The meeting resulted => in a new agreement.
+I strongly object => to being called a liar.
+She specialises => in children’s literature.
+He has never recovered => from the shock.
+
+@unit C 93
+@summary Learn nouns followed by particular prepositions: increase in, demand for, cause of, effect on, solution to, attitude towards, lack of, advantage of/over.
+## Noun + preposition
+Many nouns are followed by a particular preposition. Some nouns related to verbs take a different preposition from the verb (or no preposition): discuss something → a discussion about something; affect → effect on.
+T: Preposition | Nouns
+T: in | increase, rise, decrease, fall, change, interest, decline
+T: for | demand, need, reason, cure, respect, admiration, responsibility
+T: of | cause, lack, example, knowledge, advantage, fear, awareness
+T: on | effect, influence, impact, ban, tax, attack, emphasis
+T: to | solution, answer, key, reaction, threat, damage, approach
+T: with / between | contact, problem, relationship (with) / difference, link (between)
+E: There has been a sharp increase in crime.
+E: The lack of rain is causing problems.
+E: The new law will have a big impact on small businesses.
+## Same noun, different prepositions
+Some nouns can take different prepositions with different meanings.
+E: an advantage of the plan (a good point of it) / an advantage over competitors (something that makes you better)
+E: an attitude to / towards something
+E: a rise in prices / a rise of 5% (the amount)
+E: a cheque for 100 euros (the amount) / a demand for cheaper housing
+
+### gap: Complete with the correct preposition.
+There has been a dramatic rise ___ the cost of living. => in
+Scientists are looking for a cure ___ the disease. => for
+What was the cause ___ the fire? => of
+Smoking has a negative effect ___ your health. => on
+There’s no easy solution ___ this problem. => to
+The main advantage ___ the new system is its speed. => of
+His attitude ___ his colleagues is very negative. => to | towards
+There is a growing demand ___ organic food. => for
+The government has put a ban ___ smoking in public places. => on
+Prices have gone up by an increase ___ 10%. => of
+
+### choice: Choose the correct option.
+There is a lack ___ affordable housing. => in | *of | for | on
+Climate change is a serious threat ___ wildlife. => for | *to | on | of
+What is the reason ___ the delay? => of | *for | about | to
+I have a lot of respect ___ my teacher. => to | *for | of | on
+Our team has an advantage ___ the others. => of | *over | to | for
+The war had a terrible impact ___ the economy. => in | *on | to | for
+
+### correct: Correct the mistake in each sentence.
+There has been an increase of crime in the area. => There has been an increase in crime in the area.
+The medicine had an immediate effect in him. => The medicine had an immediate effect on him.
+We need a solution for this problem. => We need a solution to this problem.
+What is the reason of his anger? => What is the reason for his anger?
+There’s a big demand of nurses. => There’s a big demand for nurses.
+
+### transform: Rewrite using the noun in brackets.
+Prices have risen sharply. (rise) => There has been a sharp rise in prices.
+We don’t have enough money. (lack) => There is a lack of money. | We have a lack of money.
+Pollution affects health badly. (effect) => Pollution has a bad effect on health.
+Why did you leave? (reason) => What was your reason for leaving? | What was the reason for leaving?
+
+### order: Put the words in the correct order.
+There / is / a / lack / of evidence.
+What / is / the / cause / of the problem?
+This / has / a / huge / impact / on sales.
+There’s / no / answer / to / that question.
+
+### match: Match the sentence halves.
+There has been a sharp fall => in unemployment.
+The key => to success is hard work.
+She has a great knowledge => of ancient history.
+There’s a strong link => between diet and health.
+The new tax => on sugar will start in May.
+
+@unit C 94
+@summary Know word order with two- and three-word verbs: separable and inseparable phrasal verbs, pronoun position, and three-part verbs (look forward to).
+## Separable phrasal verbs
+With most transitive phrasal verbs (verb + adverb particle), a noun object can go before or after the particle, but a pronoun object must go before it. Long objects usually go after the particle.
+T: Noun object | Pronoun object
+T: Turn off the light. / Turn the light off. | Turn it off. (not turn off it)
+T: She brought up three children. / She brought three children up. | She brought them up.
+T: Fill in the form. / Fill the form in. | Fill it in.
+E: Long object at the end: Please fill in all the forms that you received yesterday.
+## Inseparable and three-part verbs
+Prepositional verbs (verb + preposition) cannot be separated: the object always follows the preposition. Three-part verbs (verb + adverb + preposition) are also inseparable.
+T: Inseparable two-part verbs | Three-part verbs
+T: look after the children / look after them | look forward to the holiday / look forward to it
+T: get over an illness / get over it | put up with the noise / put up with it
+T: come across an old photo / come across it | run out of money / run out of it
+E: Some three-part verbs take an object after the verb as well: put something down to (= explain by), let somebody in on (a secret).
+E: Intransitive phrasal verbs have no object: The plane took off. / The car broke down.
+
+### gap: Complete the sentences with the pronoun in the correct position.
+This music is too loud. Please turn ___ down. (it) => it
+I can’t find my glasses. Can you help me look ___? (for them) => for them
+Here’s the form. Please fill ___ in. (it) => it
+The children are tired. Could you look ___? (after them) => after them
+I’m looking forward ___ seeing you. (to) => to
+He’s very rude, but I put up ___ him. (with) => with
+These are your toys. Pick ___ up! (them) => them
+That’s my coat. Can you hand ___ to me? (it) => it
+I’ve run ___ sugar. Can you lend me some? (out of) => out of
+She’s ill, but she’ll soon get ___ it. (over) => over
+
+### choice: Choose the correct option.
+I wrote the number down, but then I threw ___. => away it | *it away | it off | out it
+Who looks ___ when you’re at work? => them after | *after them | them after them | after
+I came ___ an old letter in the attic. => across it | *across | it across | over
+Put ___ — it’s cold. => on your coat it | *your coat on | your coat in | on coat
+We’ve run out ___ milk. => from | *of | with | for
+I’m looking forward ___ the weekend. => for | *to | at | on
+
+### correct: Correct the word order.
+Can you switch off it, please? => Can you switch it off, please?
+I looked the children after all day. => I looked after the children all day.
+I’ll pick up you at eight. => I’ll pick you up at eight.
+I can’t put with up this noise. => I can’t put up with this noise.
+She brought up them alone. => She brought them up alone.
+
+### transform: Replace the noun with a pronoun (it / them / him / her).
+Turn off the TV. => Turn it off.
+I’ll look after your cat. => I’ll look after it.
+She gave back the books. => She gave them back.
+We’re looking forward to the party. => We’re looking forward to it.
+
+### order: Put the words in the correct order.
+Please / turn / it / down.
+I / can’t / put / up / with him.
+She / looked / after / them / well.
+I’m / looking / forward / to / it.
+
+### match: Match the sentence halves.
+If you don’t know the word, => look it up in the dictionary.
+I’ve been ill, but I’m getting => over it now.
+We’ve run out => of petrol.
+I found these old photos — => I came across them in a box.
+I can’t stand the noise any more. => I won’t put up with it.

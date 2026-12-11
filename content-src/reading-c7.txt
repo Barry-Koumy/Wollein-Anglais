@@ -1,0 +1,135 @@
+@file C/r08
+
+@reading C-the-nudge | Nudging behaviour
+In the men’s toilets at Amsterdam’s Schiphol Airport, a small image of a housefly was etched into each urinal. The idea was simple: given something to aim at, men would make less mess. According to the airport’s management, spillage fell considerably. The fly has since become the emblematic example of what the economist Richard Thaler and the legal scholar Cass Sunstein called a “nudge”.
+
+In their 2008 book of that name, Thaler and Sunstein defined a nudge as any aspect of the “choice architecture” — the way options are presented — that alters people’s behaviour in a predictable way without forbidding any options or significantly changing economic incentives. Placing fruit at eye level in a school canteen is a nudge; banning junk food is not.
+
+The approach draws on decades of research in behavioural economics showing that people deviate systematically from the rational agents of traditional economic theory. We are influenced by defaults, procrastinate, overweight immediate rewards and are swayed by what others do. Rather than lamenting these tendencies, nudge advocates propose harnessing them to help people make choices that, by their own standards, improve their lives.
+
+The most celebrated application concerns pension savings. When employees must actively opt in to a workplace pension scheme, many never get round to it. When enrolment is automatic, with the option to opt out, participation rates soar — in some cases from below half to over ninety per cent. Similarly, countries where citizens are presumed to consent to organ donation unless they register an objection tend to have far higher registration rates than those requiring people to opt in.
+
+Governments embraced the idea enthusiastically. In 2010, the United Kingdom established a Behavioural Insights Team, informally known as the “Nudge Unit”, which tested interventions such as rewording tax letters to mention that most people in the recipient’s area had already paid. Payment rates rose measurably. Dozens of countries have since established similar units.
+
+Critics have raised several concerns. Some regard nudging as paternalistic and manipulative: who decides which choices are better, and is it legitimate for governments to exploit psychological biases, however benign their intentions? Thaler and Sunstein describe their approach as “libertarian paternalism”, insisting that freedom of choice is preserved. Opponents reply that influence operating below conscious awareness is not easily reconciled with respect for autonomy.
+
+Others question the effectiveness of nudges. A large analysis published in 2022 suggested that, once publication bias was taken into account, the average effect of many nudges might be considerably smaller than previously believed. Some researchers warn that the focus on individual behaviour can distract from structural reforms — such as regulation or taxation — that might achieve far greater change.
+
+Nudges, it seems, are neither a panacea nor a sinister conspiracy, but one tool among many.
+? What was the purpose of the fly in Schiphol’s urinals? => Decoration | *To give men something to aim at and reduce spillage | To attract insects | To advertise
+? According to Thaler and Sunstein, what is a nudge? => A ban on harmful products | *A change in how options are presented that alters behaviour without forbidding options | A tax | A financial reward
+? Which example is NOT a nudge? => Fruit at eye level | Automatic pension enrolment | Rewording tax letters | *Banning junk food
+? What happened when pension enrolment became automatic? => Participation fell | *Participation rates soared | Nothing changed | Employees complained
+? What did the UK Nudge Unit find with tax letters? => People paid less | *Mentioning that neighbours had paid increased payment rates | Letters were ignored | People moved away
+? What do critics mean by calling nudging manipulative? => It is illegal | *It influences people below conscious awareness, questioning autonomy | It costs too much | It only affects the rich
+? What did the 2022 analysis suggest? => Nudges are extremely powerful | *Average effects may be smaller once publication bias is considered | Nudges are harmful | Nudges should replace regulation
+
+@reading C-the-octopus-mind | Other minds: the octopus
+In aquariums around the world, octopuses have acquired a reputation as escape artists. There are accounts of octopuses squeezing through impossibly small gaps, unscrewing jar lids from the inside, short-circuiting lights by squirting water at them and making nocturnal raids on neighbouring tanks to eat fish, before returning to their own enclosures. Such stories, some anecdotal and some well documented, point to a remarkable fact: one of the most intelligent creatures on Earth belongs to a lineage that diverged from our own more than half a billion years ago.
+
+The octopus is a mollusc, a relative of snails and clams. Its intelligence therefore evolved entirely independently of that of mammals and birds. As the philosopher Peter Godfrey-Smith has observed, encountering an octopus may be the closest we can come to meeting an intelligent alien.
+
+The architecture of the octopus nervous system is strikingly different from ours. An octopus possesses around five hundred million neurons — comparable to a dog — but roughly two-thirds of them are located not in its central brain but in its eight arms. Each arm appears capable of a degree of independent control: severed arms continue to reach for and grasp objects. This distributed arrangement raises intriguing questions about the nature of octopus experience. Does the animal have a single unified perspective, or something more like a federation of semi-autonomous agents?
+
+Octopuses exhibit behaviours widely regarded as markers of sophisticated cognition. They solve puzzles, navigate mazes and use tools; veined octopuses have been filmed carrying coconut shells across the seabed to use as portable shelters. In laboratory settings, individuals have been observed to recognise particular human keepers, sometimes treating them differently according to how they have been treated, occasionally squirting water at people they dislike.
+
+Their skin is equally astonishing. Octopuses can change colour and texture in a fraction of a second, camouflaging themselves against coral, sand or rock. Remarkably, they appear to accomplish this despite being, as far as we can tell, colour-blind. Some researchers have suggested that light-sensitive proteins in the skin itself may play a role.
+
+Perhaps the greatest puzzle is the octopus’s brief lifespan. Most species live only one or two years, and many die shortly after reproducing. Why invest so heavily in a large, costly brain if one’s life is so short? One hypothesis holds that the loss of a protective shell during evolution exposed octopuses to a dangerous world in which flexible, intelligent behaviour became essential for survival.
+
+Growing recognition of octopus sentience has had practical consequences. In 2021, a review commissioned by the UK government concluded that octopuses can experience pain, leading to their inclusion in animal welfare legislation — and raising difficult questions about proposals to farm them commercially.
+? Why is octopus intelligence remarkable from an evolutionary perspective? => Octopuses are mammals | *It evolved independently of mammals and birds | Octopuses are related to dogs | It evolved recently
+? Where are about two-thirds of an octopus’s neurons located? => In its central brain | *In its arms | In its skin | In its eyes
+? What question does the distributed nervous system raise? => How octopuses breathe | *Whether octopus experience is unified or more like a federation | How fast octopuses swim | Why octopuses have eight arms
+? What tool use is mentioned? => Using sticks to catch fish | *Carrying coconut shells as portable shelters | Opening doors | Building nests
+? What is surprising about octopus camouflage? => It is slow | *Octopuses appear to be colour-blind | It only works on sand | It requires light
+? Which hypothesis explains the octopus’s large brain despite its short life? => It lives in cold water | *Loss of a protective shell made intelligent behaviour essential for survival | It needs to learn languages | It lives in groups
+? What was a consequence of the 2021 UK review? => Octopus farming was encouraged | *Octopuses were included in animal welfare legislation | Octopuses were banned from aquariums | Research stopped
+
+@reading C-the-myth-of-multitasking | The myth of multitasking
+Responding to emails during a meeting, scrolling through messages while watching television, listening to a podcast while writing a report: for many people, multitasking has become a way of life, even a point of pride. Yet cognitive scientists have accumulated substantial evidence that what we call multitasking is, in most cases, something rather different — and considerably less efficient than we believe.
+
+For tasks that require conscious attention, the brain does not genuinely perform two activities simultaneously. Instead, it switches rapidly between them. Each switch carries a cost: the mind must disengage from one set of goals and rules and reconfigure itself for another. These “switch costs” may amount to only fractions of a second each time, but they accumulate, and research suggests that frequent switching can significantly increase the time needed to complete tasks and the number of errors made.
+
+There are exceptions. Highly practised, automatic activities can often be combined with others: an experienced driver can hold a conversation on a familiar road, and most people can walk while talking. However, performance deteriorates sharply when demands increase. Studies have shown that drivers talking on mobile phones — even hands-free — react more slowly and are more likely to miss important visual information, a phenomenon called “inattentional blindness”.
+
+A particularly intriguing study conducted at Stanford University in 2009 compared people who habitually engaged in heavy media multitasking with those who did so rarely. Contrary to expectations, the heavy multitaskers performed worse on tests of task switching, apparently because they were more easily distracted by irrelevant information. The researchers suggested that chronic multitasking might impair the ability to filter out distractions, although subsequent studies have produced mixed results and the direction of causation remains unclear.
+
+Interruptions present a related problem. Research on office workers has found that, after being interrupted, people may take many minutes to return fully to their original task. Moreover, the mere expectation of interruption — knowing that a notification might arrive at any moment — appears to fragment attention.
+
+Why, then, does multitasking remain so prevalent? Part of the answer may be that it feels productive. Switching between tasks provides a stream of small novelties and accomplishments, generating a sense of busyness. People also tend to overestimate their own multitasking ability; ironically, those who multitask most often are frequently the least skilled at it.
+
+Practical recommendations follow naturally from this research: batching similar tasks together, silencing notifications during periods of focused work, and scheduling specific times for checking messages. Such practices may feel less dynamic, but they are likely to produce better work in less time.
+? What does the brain usually do when we “multitask” on attention-demanding tasks? => Performs both simultaneously | *Switches rapidly between them | Stops one task completely | Uses different hemispheres
+? What are “switch costs”? => Money lost | *Time and errors resulting from switching between tasks | The price of devices | Fatigue from sleeping badly
+? When can activities often be combined successfully? => When both are new | *When one is highly practised and automatic | Never | When both are difficult
+? What did the 2009 Stanford study find about heavy media multitaskers? => They were better at switching | *They performed worse, apparently being more easily distracted | They were more intelligent | They were less stressed
+? What is said about the direction of causation? => It is clear that multitasking causes distraction | *It remains unclear | Distraction causes intelligence | It has been proven
+? Why might multitasking feel productive? => It actually is | *It provides a stream of novelties and a sense of busyness | It saves time | Employers reward it
+? Which recommendation is given? => Multitask more often | *Silence notifications during focused work | Work longer hours | Use more devices
+
+@reading C-the-forgers-of-history | The forged diaries
+In April 1983, the German magazine Stern announced a sensational discovery: sixty volumes of Adolf Hitler’s private diaries, apparently rescued from a plane crash at the end of the Second World War and hidden for decades in East Germany. The magazine had paid millions of marks for them. Newspapers around the world competed for serialisation rights, and the British historian Hugh Trevor-Roper, a renowned authority on the Nazi era, initially declared them authentic.
+
+Within two weeks, the diaries had been exposed as crude forgeries. Forensic analysis by the West German federal archives revealed that the paper, binding and glue contained materials that had not been manufactured until after the war. The ink was found to be too recent. The texts themselves were riddled with historical errors, many copied from a published collection of Hitler’s speeches. Even the initials on the cover were wrong: the forger had apparently used a gothic letter “F” instead of “A”.
+
+The forger was Konrad Kujau, a dealer in Nazi memorabilia with a history of petty fraud, who had written the diaries himself over a period of years. Both he and the Stern journalist who had acquired them, Gerd Heidemann, were later convicted and imprisoned. Heidemann, it emerged, had kept a substantial portion of the money.
+
+How could experienced journalists and a distinguished historian have been deceived by forgeries that, in retrospect, seem so transparent? Several factors contributed. The magazine, eager for a world exclusive, kept the project secret even from its own senior editors, preventing scrutiny. Verification was limited and rushed; handwriting comparisons were conducted using documents that had themselves been supplied by Kujau and were also forged. Trevor-Roper was shown the diaries hurriedly in a Swiss bank vault and was reportedly impressed by their sheer volume — surely, he reasoned, no forger could produce so much material.
+
+Perhaps most importantly, the people involved wanted the diaries to be genuine. The prospect of a historic scoop, and the enormous sums already invested, created powerful incentives to believe. Psychologists would recognise elements of confirmation bias — the tendency to seek out and favour information that supports what we already wish to believe — and of the sunk cost fallacy.
+
+The scandal damaged Stern’s reputation for years and severely tarnished Trevor-Roper’s, although he retracted his endorsement once doubts emerged. It has since become a classic case study in journalism ethics.
+
+Its lessons remain pertinent in an age when fabricated documents, images and videos can be produced with unprecedented ease. Extraordinary claims, as the saying goes, require extraordinary evidence — and the more we want something to be true, the more carefully we should check it.
+? What did Stern claim to have discovered? => Hitler’s letters | *Sixty volumes of Hitler’s private diaries | Hidden Nazi gold | A secret film
+? What did forensic analysis reveal about the materials? => They were from the 1930s | *They contained materials manufactured after the war | They were perfectly authentic | They came from East Germany
+? Who wrote the diaries? => Hugh Trevor-Roper | *Konrad Kujau | Gerd Heidemann | Hitler
+? Why were handwriting comparisons misleading? => They were done by amateurs | *The comparison documents had also been forged by Kujau | The handwriting was illegible | There were none
+? Why was Trevor-Roper reportedly impressed? => By the quality of the paper | *By the sheer volume of material | By the price paid | By Kujau’s honesty
+? Which psychological tendency is mentioned? => Loss aversion only | *Confirmation bias | Multitasking | Short-term memory loss
+? What lesson does the writer draw for today? => Historians are unreliable | *The more we want something to be true, the more carefully we should check | Magazines should not publish history | Forgery is impossible today
+
+@reading C-the-measure-of-time | Who invented the weekend?
+Of all the units by which we measure time, the week is perhaps the most curious. Days, months and years correspond, at least approximately, to astronomical phenomena: the rotation of the Earth, the cycle of the Moon and the orbit around the Sun. The seven-day week corresponds to nothing in nature. It is a purely human invention — and the weekend, its most cherished component, is a much more recent one.
+
+The seven-day cycle is generally traced to ancient Mesopotamia, where the number seven had special significance, possibly linked to the seven celestial bodies visible to the naked eye: the Sun, the Moon, Mercury, Venus, Mars, Jupiter and Saturn. It was adopted and given religious meaning in Jewish tradition, with the Sabbath as a day of rest, and later spread through Christianity and Islam. The names of the days in many European languages still preserve the planetary associations: Saturday is Saturn’s day, while Sunday and Monday honour the Sun and Moon.
+
+Other cultures organised time differently. Ancient Egypt used ten-day weeks, and the Romans for a time followed an eight-day market cycle. After the French Revolution, the new republican government introduced a ten-day week, partly to diminish the influence of the Church; it proved deeply unpopular, not least because workers now had only one day of rest in ten rather than one in seven, and it was abandoned after little more than a decade. The Soviet Union experimented with five- and six-day weeks in the 1930s, with similar lack of success.
+
+For most of history, ordinary working people enjoyed at most one day of rest per week, usually for religious reasons. The two-day weekend emerged in industrial Britain during the nineteenth century, initially through a custom known as “Saint Monday”, in which many workers simply failed to turn up on Mondays, recovering from Sunday’s festivities. Employers, seeking more regular attendance, gradually conceded a half-day holiday on Saturday afternoons in exchange for reliable work on Mondays.
+
+The full two-day weekend became widespread in the twentieth century, propelled by trade union campaigns. In the United States, the industrialist Henry Ford adopted a five-day, forty-hour week for his factory workers in 1926, reasoning in part that workers with more leisure time would buy more consumer goods, including cars.
+
+Today, some companies and governments are experimenting with a four-day working week, reporting improvements in well-being without loss of productivity in several trials. If such arrangements spread, future historians may regard the two-day weekend as merely one stage in the long and contested history of how societies divide time between work and rest.
+? Why is the week described as “curious”? => It is the longest unit | *It corresponds to nothing in nature | It was invented recently | It varies in length
+? What may explain the significance of seven in Mesopotamia? => Seven rivers | *Seven celestial bodies visible to the naked eye | Seven kings | Seven seasons
+? Why was the French revolutionary ten-day week unpopular? => It was too short | *Workers had fewer rest days | It was religious | It was confusing to count
+? What was “Saint Monday”? => A religious holiday | *A custom of workers not turning up on Mondays | A Soviet reform | A Roman festival
+? How did the Saturday half-holiday emerge? => Through religious law | *Employers conceded it in exchange for reliable Monday attendance | Through a revolution | It was always there
+? Why did Henry Ford adopt a five-day week, partly? => To reduce production | *Workers with more leisure would buy more goods, including cars | A law required it | To close his factories
+? What does the final paragraph suggest? => The weekend is permanent | *The two-day weekend may be just one stage in a changing history | Four-day weeks always fail | Weekends will disappear
+
+@reading C-the-reluctant-heir | The reluctant heir
+When the solicitor’s letter arrived informing Daniel that his great-uncle Edmund had left him a bookshop in a small Yorkshire market town, his first instinct was to sell it as quickly as possible. He was thirty-four, worked in digital marketing in Manchester and had met his great-uncle perhaps three times, the last occasion being a funeral at which the old man had said nothing to him beyond a gruff observation about the weather.
+
+He drove over one grey Saturday in March, intending to meet an estate agent and be home by teatime. The shop occupied a narrow, crooked building on a cobbled lane, its window so crowded with faded paperbacks that almost no light penetrated the interior. Inside, the smell of old paper and dust was overwhelming. Books rose from floor to ceiling on shelves that leaned at alarming angles; more were stacked in precarious towers on the floor, the stairs and the counter.
+
+The estate agent was brisk and unsentimental. The building had potential, she said, though it would need gutting. Developers would be interested. Daniel nodded, relieved.
+
+It was while waiting for her to finish measuring the upstairs rooms that he noticed the ledger. It lay on the counter, a thick, cloth-bound book in which Edmund had recorded, in meticulous copperplate handwriting, not merely sales but notes on customers. “Mrs Abbott — widowed, lonely, likes Trollope, put aside the new Barsetshire edition.” “Young Kieran from the estate — can’t afford to pay, keen on astronomy, lend him Sagan.” “Girl who cries in the poetry section on Thursdays — leave her be, offer tea.”
+
+Daniel read on, the estate agent’s footsteps creaking overhead. Page after page revealed a man he had never known: attentive, kind, quietly involved in the lives of dozens of people who had wandered in from the rain. Some entries were decades old. Others dated from the final weeks before Edmund’s death.
+
+The last entry, written in a noticeably shakier hand, read simply: “Daniel — Margaret’s grandson. Works with computers, I gather. Probably sell. Can’t blame him. But I hope he reads this first.”
+
+Daniel did not meet the developers. He spent that spring commuting at weekends, clearing dust, mending shelves and, gradually, learning the names in the ledger. Mrs Abbott still came in on Tuesdays. Kieran, now a physics student, returned the Sagan with an apology eleven years overdue.
+
+By autumn, Daniel had handed in his notice. The shop is still crowded and slightly chaotic, and it still loses money in some months. But on the counter lies a new ledger, and the handwriting in it, though less elegant than Edmund’s, is unmistakably his own.
+? What was Daniel’s first intention regarding the bookshop? => To run it himself | *To sell it as quickly as possible | To give it to charity | To live in it
+? How well did Daniel know his great-uncle? => Very well | *Barely, having met him about three times | They were close friends | They worked together
+? What did the estate agent suggest about the building? => It was worthless | *It had potential but would need gutting, and developers would be interested | It should remain a bookshop | It was too small
+? What did the ledger reveal about Edmund? => He was a poor businessman | *He was attentive and kind, involved in many customers’ lives | He kept no records | He disliked customers
+? What did the last entry in the ledger show? => Edmund wanted Daniel to sell | *Edmund expected Daniel might sell but hoped he would read the ledger first | Edmund didn’t know Daniel | Edmund left instructions for developers
+? What did Kieran do? => He bought the shop | *He returned a borrowed book eleven years late | He became a bookseller | He met the developers
+? What does the new ledger at the end symbolise? => Daniel’s marketing skills | *Daniel continuing Edmund’s attentive relationship with customers | The shop’s financial success | Edmund’s return

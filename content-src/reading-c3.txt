@@ -1,0 +1,129 @@
+@file C/r04
+
+@reading C-the-cartographer | The cartographer’s daughter
+My father made maps for a living, though by the time I was old enough to understand what that meant, the profession he had trained for was already disappearing. He had learned his craft in the 1970s, when maps were still drawn by hand — coastlines traced with fine-nibbed pens, contour lines inked with a patience that seemed to me, as a child, almost supernatural. By the time I left school, satellites and software had rendered most of that skill obsolete.
+
+He never complained, at least not to me. He adapted, learning to use the new programs with the dogged thoroughness he applied to everything, and he spent the last fifteen years of his career correcting digital maps that had been generated automatically and were, as he put it, “confidently wrong”. A road that existed only on paper. A footpath that had been ploughed over decades earlier. A village whose name had been misspelled by someone who had never been there.
+
+What I remember most vividly, though, are the Sunday walks. Every week, whatever the weather, he would take me into the hills behind our town with an old paper map in a plastic sleeve. He refused to let me look at it until I had first tried to describe where we were. “Don’t look down,” he would say. “Look around. The land tells you everything, if you listen.” I would point, uncertainly, at a ridge or a stream, and he would nod or gently correct me. Only then would we unfold the map together and compare the world with its representation.
+
+I did not appreciate these lessons at the time. I was a teenager, and I would much rather have been asleep. It was only years later, living in a city where I navigated entirely by the blue dot on my phone, that I realised what he had been trying to give me. I could get anywhere, yet I had no idea where I was. I moved through streets as though through a series of disconnected rooms, never grasping how they fitted together.
+
+After he died, I found his old drawing instruments in a wooden box in the attic, along with dozens of hand-drawn maps of places I had never heard of — invented islands, imaginary cities, coastlines that existed nowhere. He had been making them, it seemed, for his own pleasure, long after anyone stopped paying him to draw.
+
+Last spring, I took my own daughter into the hills. I left my phone in the car. I handed her his old map in its plastic sleeve, and before she could open it, I heard myself say: “Don’t look down. Look around.”
+? What happened to the father’s profession? => It became more popular | *It was largely made obsolete by satellites and software | It was banned | It became better paid
+? What does “confidently wrong” suggest about automatic maps? => They were always accurate | *They contained errors presented as fact | They were very detailed | They were hand-drawn
+? Why did the father refuse to let the narrator look at the map at first? => He wanted to keep it clean | *He wanted the narrator to read the landscape first | The map was secret | It was too dark
+? How did the narrator feel about the Sunday walks as a teenager? => Enthusiastic | *Unappreciative and would rather have slept | Afraid | Proud
+? What did the narrator realise while living in the city? => Phones are unreliable | *They could reach places without understanding where they were | Cities have no maps | They preferred paper maps
+? What did the narrator find in the attic? => Unpaid bills | *Hand-drawn maps of imaginary places | Satellite photos | Letters to the narrator
+? What does the ending suggest? => The narrator rejects the father’s values | *The narrator is passing on the father’s lesson | The daughter got lost | The narrator sold the maps
+
+@reading C-universal-basic-income | Universal basic income: utopia or necessity?
+The idea is disarmingly simple: every citizen receives a regular cash payment from the state, unconditionally, regardless of income or employment status. Universal basic income, or UBI, has been proposed in various forms for centuries, from the sixteenth-century humanist Thomas More to the economist Milton Friedman. In recent years, however, it has moved from the margins of political debate towards its mainstream, propelled by anxieties about automation, inequality and the inadequacy of existing welfare systems.
+
+Proponents advance a range of arguments, some of which appeal to opposite ends of the political spectrum. For many on the left, UBI promises to eliminate poverty, strengthen workers’ bargaining power and recognise the value of unpaid labour such as caring for children or elderly relatives. For some libertarians, it offers a way to replace complex, intrusive and costly welfare bureaucracies with a single transparent payment, respecting individuals’ freedom to spend money as they see fit. Technologists in Silicon Valley have embraced the idea as a potential response to large-scale job losses caused by artificial intelligence.
+
+Critics raise several objections. The most immediate concerns cost. A payment generous enough to live on, provided to every adult, would require enormous public expenditure, implying either substantial tax increases or the dismantling of other services. Conversely, a payment small enough to be affordable might be insufficient to achieve its stated aims and could leave vulnerable people worse off if it replaced targeted benefits. A second objection is moral: why, critics ask, should the wealthy receive money they do not need, and why should people receive support without any expectation of contributing to society? A third concerns work incentives. Might people simply stop working?
+
+Evidence from pilot schemes has helped to inform, though not settle, the debate. A two-year experiment in Finland, which provided unemployed people with a monthly payment regardless of whether they found work, found little effect on employment but significant improvements in recipients’ well-being, trust and confidence. Programmes in Kenya, where a charity has provided long-term payments to entire villages, have reported increased investment in small businesses and livestock. Studies of earlier experiments in Canada and the United States found only modest reductions in working hours, often concentrated among new mothers and teenagers who stayed longer in education.
+
+Sceptics note, however, that time-limited pilots cannot capture the long-term behavioural and economic effects of a permanent, nationwide policy, nor its consequences for inflation and public finances.
+
+The debate over UBI ultimately reflects deeper questions about the nature of work, the role of the state and what a society owes its members. Whether or not it is ever implemented in full, it has forced policymakers to reconsider assumptions that once seemed self-evident.
+? What is universal basic income? => A benefit for unemployed people only | *A regular unconditional payment to every citizen | A tax on the wealthy | A minimum wage
+? Why do some libertarians support UBI? => It increases government control | *It could replace complex welfare bureaucracies with a single payment | It raises taxes | It eliminates work
+? Which is a cost-related objection to UBI? => It is too cheap | *A generous payment would require huge expenditure | It would reduce taxes | It costs nothing
+? What did the Finnish experiment find? => Employment rose sharply | *Little effect on employment but improvements in well-being | People stopped working | It was cancelled
+? What happened in the Kenyan programmes? => Villages became poorer | *There was increased investment in businesses and livestock | People moved to cities | Payments stopped
+? Who tended to reduce their working hours in North American experiments? => Business owners | *New mothers and teenagers staying in education | Retired people | Everyone equally
+? What limitation of pilot schemes do sceptics point out? => They are too expensive | *They cannot capture long-term, nationwide effects | They are too large | They have no results
+
+@reading C-the-invention-of-childhood | The invention of childhood
+Is childhood a natural, universal stage of human life, or a cultural construction that varies across time and place? In 1960, the French historian Philippe Ariès provoked a long-running controversy by arguing, in effect, that childhood as we understand it was a relatively recent invention.
+
+Drawing on medieval paintings, diaries and other documents, Ariès contended that in medieval Europe children were treated essentially as small adults once they had passed infancy. Paintings depicted them in adult clothing, with adult proportions; they worked alongside adults, played the same games and were exposed to the same entertainments. According to Ariès, the modern idea of childhood as a distinct, protected phase of life, characterised by innocence and requiring special education, emerged gradually between the sixteenth and eighteenth centuries, particularly among the middle classes.
+
+Ariès’s thesis was enormously influential, but it has been heavily criticised by subsequent historians. Critics argued that he relied too heavily on artistic conventions, which did not necessarily reflect reality; medieval painters, after all, depicted many things symbolically rather than realistically. Other historians unearthed considerable evidence that medieval parents loved their children, grieved deeply when they died and recognised distinct stages of development. Medieval laws, medical texts and toys all suggest an awareness that children had particular needs and capacities.
+
+Nonetheless, Ariès’s broader insight — that ideas about childhood are shaped by historical circumstances — has endured. The nineteenth and twentieth centuries witnessed dramatic changes in how children were viewed in Western societies. Campaigners fought to remove children from factories and mines, and compulsory schooling gradually extended the period of dependence. The sociologist Viviana Zelizer described this transformation as a shift from the “economically useful” child, valued for the labour they contributed, to the “economically useless but emotionally priceless” child.
+
+Contemporary debates suggest that conceptions of childhood continue to evolve. Some commentators lament the “disappearance of childhood”, arguing that exposure to adult media and commercial pressures is eroding children’s innocence. Others worry about the opposite trend: that children today are overprotected, with diminishing opportunities for independent play and risk-taking. The distance from home that children are allowed to roam unsupervised has shrunk dramatically over a few generations.
+
+Around the world, the experience of childhood also varies widely. In many countries, children continue to make substantial economic contributions to their families, and the boundaries between childhood and adulthood are drawn differently.
+
+Ariès may have overstated his case, but he succeeded in turning childhood into a subject of historical inquiry, demonstrating that even the most seemingly natural aspects of human life have a history.
+? What did Ariès argue about medieval Europe? => Childhood was highly protected | *Children were treated as small adults after infancy | Children did not work | Children were educated separately
+? What evidence did Ariès draw on? => Interviews | *Paintings, diaries and documents | Archaeology only | Government statistics
+? What was one criticism of Ariès’s use of paintings? => They were fake | *Artistic conventions did not necessarily reflect reality | They were too modern | There were too few
+? What evidence did other historians find? => Medieval parents did not care about children | *Medieval parents loved their children and recognised developmental stages | Children had no toys | Childhood did not exist
+? How did Zelizer describe the shift in how children were viewed? => From emotionally valuable to economically useful | *From economically useful to emotionally priceless | From protected to exploited | From educated to uneducated
+? What contrasting concern do some modern commentators express? => Children work too much | *Children today may be overprotected | Children have too much freedom | Children are too independent
+? What does the writer conclude about Ariès? => He was entirely correct | *He overstated his case but made childhood a subject of historical inquiry | He was entirely wrong | He should be ignored
+
+@reading C-the-attention-economy | The battle for your attention
+Economists have long been concerned with the allocation of scarce resources. In 1971, the Nobel laureate Herbert Simon made a prescient observation: “A wealth of information creates a poverty of attention.” Half a century later, his insight has become the foundation of what is now widely called the “attention economy”, in which human attention is the scarce commodity for which companies fiercely compete.
+
+The business model of many of the world’s most valuable technology companies rests on this competition. Services such as social media platforms and video-sharing sites are typically free to use; revenue comes instead from advertisers who pay to reach users. The longer users remain engaged, the more advertisements they see and the more data they generate, which in turn enables more precisely targeted advertising. Engagement thus becomes the paramount metric, and products are relentlessly optimised to maximise it.
+
+Critics, including several former employees of technology firms, argue that this optimisation exploits well-documented vulnerabilities in human psychology. Infinite scrolling removes natural stopping points. Notifications, often coloured red to convey urgency, interrupt other activities. “Variable rewards” — the unpredictable arrival of likes, messages or interesting content — operate on the same principle as slot machines, encouraging compulsive checking. Autoplay features ensure that one video seamlessly follows another.
+
+The consequences, critics contend, extend beyond wasted time. Fragmented attention may impair our capacity for sustained concentration. Algorithms that prioritise engagement may disproportionately amplify content that provokes strong emotions, such as outrage, contributing to political polarisation and the spread of misinformation. Researchers have also investigated links between heavy social media use and anxiety or depression among adolescents, although the strength and direction of these associations remain hotly debated.
+
+Technology companies dispute some of these characterisations. They point out that their products connect billions of people, provide access to information and entertainment, and support countless small businesses. Several have introduced features allowing users to monitor their screen time, mute notifications or set daily limits.
+
+Some observers argue that individual self-discipline is an inadequate response to systems engineered by teams of designers and data scientists. They call for regulatory interventions, such as restrictions on manipulative design features, particularly for children, or alternative business models that do not depend on capturing attention. Others advocate a cultural shift, encouraging people to reclaim their attention through practices such as digital sabbaths.
+
+What is clear is that attention, once taken largely for granted, has become one of the defining political and ethical questions of the digital age. As the writer Jenny Odell has suggested, deciding what we pay attention to is, in a very real sense, deciding how we live our lives.
+? What did Herbert Simon mean by “a wealth of information creates a poverty of attention”? => Information is expensive | *Abundant information makes attention scarce | People are becoming less intelligent | Information should be limited
+? How do many free platforms make money? => Charging users | *Selling advertising based on user engagement | Government funding | Donations
+? Why are “variable rewards” compared to slot machines? => They involve money | *Their unpredictability encourages compulsive checking | They are illegal | They are always rewarding
+? According to critics, what kind of content might algorithms amplify? => Educational content | *Content provoking strong emotions such as outrage | Only advertisements | Old content
+? How are the links between social media and adolescent anxiety described? => Proven and strong | *Hotly debated | Non-existent | Irrelevant
+? Why do some observers say individual self-discipline is inadequate? => People are lazy | *Systems are engineered by expert teams to capture attention | Self-discipline is impossible | Regulation already exists
+? What does Jenny Odell suggest? => Attention is unimportant | *Choosing what to attend to is choosing how we live | We should stop using technology | Attention can be bought
+
+@reading C-the-orchid-thief | Obsession in the swamp
+There is a particular kind of person who, upon encountering a thing of extraordinary beauty or rarity, is seized not by admiration but by an overwhelming urge to possess it. Collectors of rare plants have long exemplified this impulse, and few plants have inspired such fevered devotion as the orchid.
+
+During the nineteenth century, Victorian Britain was gripped by what contemporaries called “orchidelirium”. Wealthy enthusiasts dispatched professional plant hunters to the jungles of South America, Asia and Africa in search of new species, often at enormous risk. Many hunters succumbed to disease, accidents or violence; others were reported to have stripped entire hillsides of orchids, sometimes destroying the remaining plants so that rival collectors could not obtain them. A single rare specimen might sell at auction for a sum equivalent to many thousands of pounds today.
+
+Why orchids? Part of the answer lies in their astonishing diversity. The orchid family is one of the largest groups of flowering plants, with perhaps twenty-eight thousand species, and they exhibit an extraordinary range of shapes, colours and scents. Many have evolved elaborate strategies to attract pollinators: some mimic the appearance and scent of female insects so convincingly that males attempt to mate with them, transferring pollen in the process. Charles Darwin was so fascinated by such adaptations that he devoted an entire book to the subject.
+
+Orchids also possess a seductive elusiveness. Some species flower only rarely, unpredictably or for a few days at a time. A number grow exclusively in specific, remote habitats, and some have been seen only a handful of times since their discovery. For the collector, rarity itself becomes a source of value, independent of any intrinsic beauty.
+
+The obsession has not disappeared. Today, the illegal trade in wild orchids remains a significant threat to many species, despite international agreements restricting their commercial export. Investigators have documented rare specimens being smuggled across borders and sold through online marketplaces. Conservationists face a painful irony: the very rarity that makes a species desirable to collectors accelerates its decline, which in turn makes it rarer and more coveted still.
+
+Yet the story is not wholly bleak. Advances in laboratory propagation now allow many orchids to be grown in large numbers from seed or tissue samples, making once-rare varieties widely affordable and reducing pressure on wild populations. Supermarket orchids, which would have astonished a Victorian collector, are descendants of this technological revolution.
+
+Perhaps the deepest lesson of orchidelirium concerns human nature itself: our tendency to value things less for what they are than for how difficult they are to obtain.
+? What was “orchidelirium”? => A disease caused by orchids | *A Victorian craze for collecting orchids | A type of orchid | A scientific study
+? What did some plant hunters reportedly do? => Plant new orchids | *Strip hillsides and destroy remaining plants | Protect orchids from collectors | Refuse to sell orchids
+? How do some orchids attract pollinators? => By producing honey | *By mimicking female insects | By changing colour daily | By growing very tall
+? What is meant by orchids’ “seductive elusiveness”? => They are poisonous | *Their rarity and unpredictable flowering make them desirable | They grow everywhere | They are easy to find
+? What painful irony do conservationists face? => Protected orchids grow too fast | *Rarity makes species more desirable, which accelerates their decline | Laws increase trade | Collectors help conservation
+? How has laboratory propagation helped? => It created new diseases | *It made many orchids affordable and reduced pressure on wild populations | It banned orchid sales | It made orchids rarer
+? What is the “deepest lesson” mentioned at the end? => Orchids are overrated | *Humans often value things for their difficulty of acquisition | Collecting is always wrong | Science solves everything
+
+@reading C-the-ship-of-theseus | The ship of Theseus
+According to an ancient Greek legend recorded by the historian Plutarch, the Athenians preserved the ship in which the hero Theseus had returned from Crete. Over the years, as its wooden planks decayed, they were replaced one by one with new timber, until eventually no original part remained. Philosophers have argued ever since over a deceptively simple question: was it still the same ship?
+
+The puzzle is more than an idle curiosity. It goes to the heart of how we understand identity — the conditions under which something remains itself despite change. One intuitive answer is that the ship persists because the replacement was gradual and continuous; at no point did it cease to function as a ship, and its form and purpose remained intact. Another answer insists that identity depends on material composition; once every original plank has been replaced, the ship is, strictly speaking, a replica.
+
+The seventeenth-century philosopher Thomas Hobbes added a further twist. Suppose, he proposed, that someone had collected all the discarded original planks and reassembled them into a ship. Which vessel would then be the true ship of Theseus: the continuously repaired one in the harbour, or the reconstructed one made of the original materials? Both seem to have a legitimate claim, yet it appears absurd to say that there are now two ships of Theseus.
+
+The paradox acquires particular resonance when applied to living beings. The cells of the human body are continuously renewed; many are replaced over a matter of days, weeks or years, although some, including most neurons, persist throughout life. If our material substance is constantly changing, what grounds our sense of being the same person over time? Many philosophers, following John Locke, have located personal identity not in the body but in psychological continuity — chains of memory, personality and intention connecting our past and present selves.
+
+This answer, however, raises its own difficulties. If identity depends on memory, does a person suffering from severe amnesia become someone else? And what of thought experiments involving hypothetical teleportation, in which a person is scanned, destroyed and reconstructed elsewhere from new materials? Would the resulting individual be the same person, or merely a perfect copy?
+
+The puzzle also has practical implications. Restoration of historic buildings, ownership of companies whose staff and assets change completely, and even the legal identity of sports teams that relocate all raise variations of the same question.
+
+Some philosophers conclude that identity is not a deep metaphysical fact waiting to be discovered, but a matter of convention: we decide what counts as “the same” according to our purposes. On this view, the question of whether the ship remained the same may have no single correct answer — only more or less useful ones.
+? What is the central question of the ship of Theseus? => Who built the ship | *Whether a ship remains the same after all its parts are replaced | How fast the ship sailed | Where the ship was kept
+? Which answer relies on gradual, continuous replacement? => The material composition view | *The view that the ship persists through continuity of form and function | Hobbes’s view | The conventional view
+? What twist did Hobbes add? => The ship sank | *The original planks were reassembled into a second ship | The ship was renamed | The ship was burned
+? Where did Locke locate personal identity? => In the body | *In psychological continuity such as memory | In the soul only | In legal documents
+? What difficulty does the memory-based view face? => It is too simple | *It raises questions about amnesia and teleportation | It ignores the mind | It applies only to ships
+? Which practical example is NOT mentioned? => Restoring historic buildings | Companies whose staff change | Sports teams that relocate | *Translating novels
+? What do some philosophers ultimately conclude? => Identity is a deep fact | *Identity may be a matter of convention depending on our purposes | The ship was definitely different | Identity does not exist

@@ -1,0 +1,394 @@
+@unit B 76
+@summary Use the + singular noun for a type of animal or invention, the + adjective for groups of people, and the + nationality words.
+## The + singular noun for a type
+We can use the + singular countable noun to talk about a type of animal, plant or machine in general, especially in scientific or formal writing. We also say the + musical instrument when we play it.
+E: The tiger is in danger of extinction. (= tigers in general)
+E: Who invented the telephone?
+E: The smartphone has changed our lives.
+E: Can you play the guitar?
+## The + adjective for groups of people
+We use the + adjective (without a noun) to talk about groups of people: the rich, the poor, the young, the old, the elderly, the sick, the homeless, the unemployed, the disabled. The meaning is plural.
+T: Expression | Meaning
+T: the rich | rich people
+T: the unemployed | people without jobs
+T: the elderly | old people
+E: The rich are getting richer.
+E: We should do more to help the homeless.
+## The + nationality
+For nationality adjectives ending in -sh, -ch, -ese, -ss we use the + adjective to mean the people: the French, the British, the Chinese, the Swiss. Others use a plural noun: the Brazilians, the Italians, the Turks.
+E: The Japanese are famous for their technology.
+E: The Mexicans celebrate the Day of the Dead.
+
+### gap: Complete with the + a word from the brackets.
+___ (rich) don’t always pay enough tax. => The rich
+Can you play ___ (piano)? => the piano
+___ (whale) is the largest animal in the world. => The whale
+The government should help ___ (poor). => the poor
+___ (French) are famous for their cheese. => The French
+Who invented ___ (wheel)? => the wheel
+This organisation helps ___ (homeless). => the homeless
+___ (elderly) often feel lonely. => The elderly
+___ (Swiss) have four official languages. => The Swiss
+___ (computer) has changed the way we work. => The computer
+
+### choice: Choose the correct option.
+___ are getting poorer. => Poors | *The poor | The poors | Poor
+She plays ___ in an orchestra. => violin | *the violin | a violin music | violins the
+___ is a very intelligent animal. => Dolphin | *The dolphin | A dolphins | Dolphins the
+___ love football. => The Brazilian | *The Brazilians | Brazilian | The Brazil
+We need more facilities for ___. => disabled | *the disabled | the disableds | disabled people the
+___ drink a lot of tea. => English | *The English | The Englishes | Englishmans
+
+### correct: Correct the mistake in each sentence.
+The rich is very powerful. => The rich are very powerful.
+My brother plays drums in a band. => My brother plays the drums in a band.
+The unemployeds need help. => The unemployed need help.
+Who invented camera? => Who invented the camera?
+The Chinese is very hard-working. => The Chinese are very hard-working.
+
+### transform: Rewrite using the + adjective.
+Young people often have different values. => The young often have different values.
+Sick people need care. => The sick need care.
+People without jobs are looking for work. => The unemployed are looking for work.
+People from Spain eat dinner late. => The Spanish eat dinner late.
+
+### order: Put the words in the correct order.
+The / cheetah / is / very / fast.
+Who / invented / the / light bulb?
+The / old / deserve / respect.
+The / Dutch / love / cycling.
+
+### match: Match the groups with their meanings.
+the homeless => people without a place to live
+the elderly => old people
+the injured => people who have been hurt
+the unemployed => people without a job
+the wealthy => people with a lot of money
+
+@unit B 77
+@summary Learn when to use the with names of people, places, continents, countries, lakes and mountains.
+## Names without the
+We don’t normally use the with names of people, most places, continents, countries, states, cities, streets, single mountains, islands and lakes.
+T: Type | Example
+T: continents | Africa, Asia, Europe
+T: countries / states | France, Japan, Texas
+T: cities / towns | Rome, Cairo
+T: mountains / islands / lakes | Everest, Sicily, Lake Geneva
+E: Mount Fuji is in Japan.
+E: We spent a week in Corsica.
+## Names with the
+We use the with names that include republic, kingdom, states, union; with plural names; and with the names of oceans, seas, rivers, canals, deserts and mountain ranges, and groups of islands.
+T: Type | Example
+T: republic, kingdom, states | the Czech Republic, the United Kingdom, the USA
+T: plural names | the Netherlands, the Philippines
+T: oceans, seas, rivers, canals | the Atlantic, the Mediterranean, the Nile, the Panama Canal
+T: deserts, mountain ranges, island groups | the Sahara, the Alps, the Canary Islands
+E: We sailed across the Pacific.
+E: Places with of usually take the: the north of England, the Gulf of Mexico.
+
+### gap: Complete with the or – (no article: type – or 0).
+___ Nile is the longest river in Africa. => The
+She was born in ___ Canada. => – | - | 0 | x
+We went skiing in ___ Alps. => the
+___ Mount Everest is in ___ Himalayas. => – | - | 0 | x ; the
+They live in ___ United States. => the
+___ Lake Victoria is in East Africa. => – | - | 0 | x
+We flew over ___ Atlantic Ocean. => the
+I’ve never been to ___ Asia. => – | - | 0 | x
+___ Sahara is the largest hot desert. => The
+She’s from ___ Philippines. => the
+
+### choice: Choose the correct option.
+Have you ever been to ___ Italy? => the | *– | a | an
+___ Mediterranean Sea is warm in summer. => – | *The | A | An
+They climbed ___ Kilimanjaro. => the | *– | a | an
+We visited ___ Netherlands last year. => – | *the | a | an
+Paris is in ___ north of France. => – | *the | a | an
+___ Amazon flows through Brazil. => – | *The | A | An
+
+### correct: Correct the mistake in each sentence.
+I’d love to visit the Japan. => I’d love to visit Japan.
+We swam in Pacific. => We swam in the Pacific.
+She lives in the United Kingdom of England. => She lives in the United Kingdom. | She lives in England.
+They went hiking in Rocky Mountains. => They went hiking in the Rocky Mountains.
+The Lake Como is beautiful. => Lake Como is beautiful.
+
+### transform: Rewrite with the correct use of the.
+We went to Canary Islands. => We went to the Canary Islands.
+Thames flows through London. => The Thames flows through London.
+She is from the Brazil. => She is from Brazil.
+He crossed Sahara by camel. => He crossed the Sahara by camel.
+
+### order: Put the words in the correct order.
+The / Danube / flows / through / Vienna.
+We / went / climbing / in / the Andes.
+Lake Titicaca / is / in / South America.
+She / lives / in / the Czech Republic.
+
+### match: Match the names with the type of place.
+the Andes => a mountain range
+the Gobi => a desert
+the Seine => a river
+the Bahamas => a group of islands
+the Indian Ocean => an ocean
+
+@unit B 78
+@summary Learn the rules for streets, buildings, shops, hotels, universities and organisations with and without the.
+## Streets, squares, airports, stations
+Most streets, roads, squares and parks have no the. Many airports, stations, universities and buildings named after a person or place also have no the.
+E: The shop is in Oxford Street.
+E: We met in Central Park.
+E: Our flight leaves from Heathrow Airport.
+E: She studied at Cambridge University.
+## Buildings, hotels, museums, theatres
+Hotels, restaurants, pubs, cinemas, theatres, museums and galleries usually have the: the Ritz, the Odeon, the British Museum, the Louvre. Names with of take the: the Tower of London, the University of Oxford, the Bank of England.
+T: With the | Without the
+T: the Hilton (hotel) | Victoria Station
+T: the Prado (museum) | Madison Square
+T: the National Theatre | Edinburgh Castle
+T: the University of Tokyo | Tokyo University
+E: Shops and companies named after people use ’s and no the: McDonald’s, Harrods.
+## Newspapers and organisations
+Newspapers and many organisations take the: the Guardian, the United Nations, the European Union, the BBC. Some use no article: Amnesty International, Oxfam.
+E: I read about it in the Times.
+E: She works for the World Health Organization.
+
+### gap: Complete with the or – (no article: type – or 0).
+We stayed at ___ Grand Hotel. => the
+The bus goes along ___ Park Road. => – | - | 0 | x
+I’ve never visited ___ Louvre. => the
+She works at ___ University of Lisbon. => the
+Let’s meet outside ___ Central Station. => – | - | 0 | x
+They had lunch at ___ McDonald’s. => – | - | 0 | x
+Have you been to ___ Tate Modern? => the
+He reads ___ New York Times every day. => the
+We walked across ___ Trafalgar Square. => – | - | 0 | x
+___ European Union has 27 member states. => The
+
+### choice: Choose the correct option.
+We flew from ___ Gatwick Airport. => the | *– | a | an
+The concert is at ___ Royal Albert Hall. => – | *the | a | an
+She studied at ___ Harvard University. => the | *– | a | an
+I bought a shirt at ___ Marks & Spencer. => the | *– | a | an
+Have you visited ___ Tower of London? => – | *the | a | an
+He works for ___ United Nations. => – | *the | a | an
+
+### correct: Correct the mistake in each sentence.
+We had dinner at the Luigi’s. => We had dinner at Luigi’s.
+They live in the Baker Street. => They live in Baker Street.
+I visited British Museum. => I visited the British Museum.
+She studied at the Oxford University. => She studied at Oxford University. | She studied at the University of Oxford.
+Let’s meet at Hilton. => Let’s meet at the Hilton.
+
+### transform: Rewrite using the University of… or …University as indicated.
+She studies at Edinburgh University. (the University of…) => She studies at the University of Edinburgh.
+He works at the University of Leeds. (…University) => He works at Leeds University.
+They teach at Bristol University. (the University of…) => They teach at the University of Bristol.
+I graduated from the University of Toronto. (…University) => I graduated from Toronto University.
+
+### order: Put the words in the correct order.
+We / went / to / the / Science Museum.
+The / hotel / is / in / Queen Street.
+She / works / for / the / BBC.
+They / met / at / Waterloo Station.
+
+### match: Match the names with the type of place.
+the Odeon => a cinema
+the Ritz => a hotel
+the Prado => a museum
+Hyde Park => a park
+Heathrow => an airport
+
+@unit B 79
+@summary Learn nouns that are always plural (trousers, scissors), nouns ending in -s that are singular (news, maths), and group nouns.
+## Plural nouns and pairs
+Some nouns are only plural and take a plural verb: trousers, jeans, shorts, glasses, scissors, pyjamas, tights. To count them we say a pair of. Others: clothes, goods, belongings, outskirts, stairs.
+E: My jeans are too tight. (not My jeans is)
+E: I need a new pair of glasses.
+E: Where are the scissors?
+E: Police and people are plural: The police are coming. / Many people were there.
+## Singular nouns ending in -s
+News is uncountable and singular. Subjects like mathematics, physics, economics, athletics and gymnastics are singular. Some nouns have the same singular and plural form: a means / two means, a species, a series, sheep, fish.
+T: Noun | Verb
+T: news | The news is on at nine.
+T: maths / physics | Maths is my favourite subject.
+T: a series / species | This series is very popular.
+E: Group nouns (team, family, government, company) can take a singular or plural verb in British English: The team is/are playing well.
+## Numbers and amounts
+We use a singular verb with a sum of money, a distance or a period of time.
+E: Fifty euros is too much for a T-shirt.
+E: Three kilometres isn’t far to walk.
+
+### gap: Complete with is or are.
+My new glasses ___ very expensive. => are
+The news ___ really surprising. => is
+Physics ___ a difficult subject. => is
+The police ___ looking for a missing man. => are
+These trousers ___ too long for me. => are
+Twenty minutes ___ a long time to wait. => is
+Where ___ my scissors? => are
+A new species of bird ___ been discovered. => has
+The people next door ___ very friendly. => are
+Economics ___ what she studies. => is
+
+### choice: Choose the correct option.
+I need ___ new jeans. => a | *some | an | one
+The news ___ not good. => are | *is | were | have
+How many ___ are there in the field? => sheeps | *sheep | sheepes | a sheep
+Where ___ my pyjamas? => is | *are | was | has
+Athletics ___ my favourite sport. => are | *is | were | have been
+I bought ___ of shorts. => a shorts | *a pair | one | some pair
+
+### correct: Correct the mistake in each sentence.
+My trousers is dirty. => My trousers are dirty.
+The news are on TV now. => The news is on TV now.
+I need a new scissor. => I need some new scissors. | I need a new pair of scissors.
+Mathematics are hard. => Mathematics is hard.
+The police is coming. => The police are coming.
+
+### transform: Rewrite using a pair of.
+I bought new jeans. => I bought a new pair of jeans.
+She needs glasses for reading. => She needs a pair of glasses for reading.
+Can you lend me some scissors? => Can you lend me a pair of scissors?
+He packed two shorts. => He packed two pairs of shorts.
+
+### order: Put the words in the correct order.
+The / news / is / very / bad.
+I / need / a / pair / of sunglasses.
+Ten euros / is / not / enough.
+My / clothes / are / in the bag.
+
+### match: Match the sentence halves.
+Gymnastics => is a very popular sport.
+My headphones => are broken.
+The stairs => are very steep.
+A hundred kilometres => is a long way to cycle.
+The goods => were delivered yesterday.
+
+@unit B 80
+@summary Use noun + noun combinations (a bus driver, a tennis ball, a two-hour journey) where the first noun works like an adjective.
+## Noun + noun
+We often use two nouns together. The first noun describes the second, like an adjective. The first noun is usually singular.
+T: Noun + noun | Meaning
+T: a bus driver | a person who drives a bus
+T: a coffee cup | a cup for coffee
+T: a city centre | the centre of a city
+T: a car door | the door of a car
+T: a toothbrush | a brush for teeth (singular tooth)
+E: Do you have a phone charger?
+E: I need some kitchen scissors.
+E: Sometimes there are three nouns: a car park ticket, a winter sports holiday.
+## Numbers + noun
+When a number and a noun come before another noun, the noun is singular and the words are joined with a hyphen.
+E: a ten-pound note (not a ten-pounds note)
+E: a two-hour journey
+E: a five-year-old girl
+E: But: The journey took two hours. / The girl is five years old.
+
+### gap: Write the noun + noun combination.
+a person who drives a taxi → a ___ => taxi driver
+a ticket for the train → a ___ => train ticket
+a shop that sells shoes → a ___ => shoe shop
+a station for buses → a ___ => bus station
+a race of five kilometres → a ___ race => five-kilometre | five-kilometer | 5-kilometre
+a holiday that lasts two weeks → a ___ holiday => two-week
+a boy who is ten years old → a ___ boy => ten-year-old
+the key of the house → the ___ => house key | door key
+a cup for tea → a ___ => teacup | tea cup
+a match of football → a ___ => football match
+
+### choice: Choose the correct option.
+I need to buy a ___. => shoes shop | *shoe shop | shop shoes | shop of shoes
+It was a ___ flight. => three-hours | *three-hour | three hours | three hour’s
+She’s a ___ girl. => six-years-old | *six-year-old | six years old | six-year-olds
+Where’s the ___? => key of the car | *car key | cars key | key car
+We stayed in a ___ hotel. => five-stars | *five-star | five star’s | five stars
+He’s a ___ teacher. => maths’s | *maths | math’s | of maths
+
+### correct: Correct the mistake in each sentence.
+I have a twenty-euros note. => I have a twenty-euro note.
+She works in a shop of books. => She works in a bookshop. | She works in a book shop.
+It was a ten-minutes walk. => It was a ten-minute walk.
+My brother is a drivers bus. => My brother is a bus driver.
+We took a three-weeks holiday. => We took a three-week holiday.
+
+### transform: Rewrite using a number + noun combination.
+The walk took twenty minutes. It was… => It was a twenty-minute walk.
+The film lasted two hours. It was… => It was a two-hour film.
+The building has ten floors. It’s… => It’s a ten-floor building. | It’s a ten-storey building.
+Her daughter is three years old. She has… => She has a three-year-old daughter.
+
+### order: Put the words in the correct order.
+Where / is / the / bus / stop?
+It’s / a / four-hour / drive.
+I / lost / my / phone / charger.
+She / has / a / two-year-old / son.
+
+### match: Match the parts to make noun + noun combinations.
+traffic => lights
+credit => card
+birthday => party
+road => sign
+alarm => clock
+
+@unit B 81
+@summary Use ’s for people and animals (my sister’s car) and of for things (the end of the film); learn some special uses.
+## ’s for people and animals
+We normally use ’s for people and animals. After a plural ending in -s we add only an apostrophe.
+T: Form | Example
+T: singular + ’s | my sister’s car, the dog’s bowl
+T: plural in -s + ’ | my parents’ house, the students’ books
+T: irregular plural + ’s | the children’s toys, women’s clothes
+E: Is this Daniel’s phone?
+E: We can use ’s without a noun: “Whose coat is this?” “It’s Kate’s.” / I’m staying at my aunt’s. (= house)
+## Of for things
+For things, ideas and places we normally use of: the end of the street, the title of the book, the roof of the house. We can use ’s with organisations and places, and with time expressions.
+E: the name of the hotel (not the hotel’s name — possible, but of is more usual)
+E: the government’s decision / the city’s population
+E: yesterday’s newspaper / next week’s meeting / a day’s work / two weeks’ holiday
+
+### gap: Complete using ’s, ’ or of.
+This is my ___ (brother) bedroom. => brother’s | brother's
+The ___ (girls) changing room is on the left. => girls’ | girls'
+I don’t know the name ___ this song. => of
+The ___ (children) toys are everywhere. => children’s | children's
+Have you read ___ (today) newspaper? => today’s | today's
+We had a ___ (week) holiday in May. => week’s | week's
+I spent the night at my ___ (grandmother). => grandmother’s | grandmother's
+The beginning ___ the film was boring. => of
+My ___ (parents) car is very old. => parents’ | parents'
+It was a long ___ (day) work. => day’s | day's
+
+### choice: Choose the correct option.
+This is ___ office. => the boss | *the boss’s | the bosses | of the boss’
+Where is ___? => the car’s key | *the key of the car | the car key’s | key of car’s
+We visited ___ house. => my parent’s two | *my parents’ | my parents’s | my parentes
+The ___ department is on the second floor. => womens | *women’s | womens’ | woman’s’
+I read about it in ___ paper. => yesterday | *yesterday’s | yesterdays | of yesterday’s
+The ___ is very high. => table’s leg | *price of the flat | flat price’s | price’s flat
+
+### correct: Correct the mistake in each sentence.
+This is the car of my father. => This is my father’s car.
+The roof’s house is red. => The roof of the house is red.
+The childrens’ room is upstairs. => The children’s room is upstairs.
+I’m going to the doctor’s’ tomorrow. => I’m going to the doctor’s tomorrow.
+My brothers’s car is new. (one brother) => My brother’s car is new.
+
+### transform: Rewrite using ’s or of.
+the dress that belongs to Maria => Maria’s dress
+the end that the meeting had => the end of the meeting
+the toys that the dogs have => the dogs’ toys
+the newspaper from yesterday => yesterday’s newspaper
+
+### order: Put the words in the correct order.
+This / is / my / sister’s / bike.
+I / didn’t / see / the / end / of the film.
+We / stayed / at / my / cousin’s.
+It’s / ten / minutes’ / walk / from here.
+
+### match: Match the sentence halves.
+I don’t remember the name => of the restaurant.
+That isn’t my coat; => it’s Ben’s.
+The students’ results => were excellent.
+It’s just an hour’s drive => from the airport.
+The president’s speech => was very long.

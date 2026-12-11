@@ -1,0 +1,578 @@
+@unit C 79
+@summary Use adverbial clauses of time with when, while, as, as soon as, once, until, by the time, before, after, since, and tense choice in them.
+## Time conjunctions
+Time clauses tell us when something happens. We use present tenses (not will) for future meaning. The present perfect stresses that one action will be completed before the other.
+T: Conjunction | Example
+T: as soon as / once | I’ll call you as soon as I arrive. / Once you’ve paid, you can go in.
+T: until / till | Wait here until I come back.
+T: by the time | By the time we get there, the shop will have closed.
+T: before / after | I’ll check the tickets before we leave.
+T: since | I’ve known her since we were children.
+E: Hardly / No sooner / Scarcely… than/when (formal): No sooner had I sat down than the phone rang.
+## When, while, as
+When is used for single events and periods. While emphasises duration (often with continuous tenses). As can mean “at the same time” or show gradual change, or mean “because”.
+E: When I was young, I lived in Lisbon.
+E: While I was waiting, I read a magazine.
+E: As the sun rose, the birds began to sing.
+E: As I got older, I became more patient. (gradual change)
+E: Just as = exactly when: Just as I was leaving, the phone rang.
+
+### gap: Complete with a suitable time conjunction (as soon as, once, until, by the time, while, since, as, before, after, when).
+I’ll phone you ___ I get to the hotel. => as soon as | when | once
+Don’t start ___ everyone has arrived. => until | before
+___ we arrived, the film had already started. => By the time | When
+She read a book ___ she was waiting for the bus. => while | as
+I haven’t seen him ___ he moved to Berlin. => since
+___ the years passed, she grew more confident. => As
+Brush your teeth ___ you go to bed. => before
+___ you’ve learned the basics, it’s easy. => Once | When | After
+I’ll stay here ___ the rain stops. => until | till
+___ finishing school, he travelled for a year. => After
+
+### choice: Choose the correct option.
+I’ll tell her ___ I see her. => until | *as soon as | since | by
+We waited ___ midnight. => by | *until | by the time | since
+___ you get this letter, I’ll be in Australia. => Until | *By the time | Since | While
+I’ve lived here ___ 2015. => for | *since | until | by
+___ I was cooking, the doorbell rang. => Until | *While | By the time | Since
+I’ll wait until he ___. => will come | *comes | came | will have come
+
+### correct: Correct the mistake in each sentence.
+I’ll call you when I will arrive. => I’ll call you when I arrive.
+Wait here until I will come back. => Wait here until I come back.
+By the time we arrived, the party finished. => By the time we arrived, the party had finished.
+I have known her since three years. => I have known her for three years.
+As soon as I will finish, I’ll help you. => As soon as I finish, I’ll help you. | As soon as I’ve finished, I’ll help you.
+
+### transform: Join the sentences using the conjunction in brackets.
+I’ll finish this. Then I’ll go home. (as soon as) => As soon as I finish this, I’ll go home. | I’ll go home as soon as I finish this. | I’ll go home as soon as I’ve finished this.
+We got to the station. The train had already left. (By the time) => By the time we got to the station, the train had already left.
+She was walking home. She saw an accident. (While) => While she was walking home, she saw an accident.
+I sat down. Immediately the phone rang. (No sooner) => No sooner had I sat down than the phone rang.
+
+### order: Put the words in the correct order.
+I’ll / wait / until / you’re / ready.
+Once / you’ve / signed, / you / can start.
+As / it / got / darker, / it got colder.
+I’ll / text / you / as soon as / I land.
+
+### match: Match the sentence halves.
+By the time the police arrived, => the thieves had escaped.
+Just as I was falling asleep, => the alarm went off.
+Once you’ve tried it, => you’ll love it.
+I’ve felt much better => since I started yoga.
+Keep stirring the sauce => until it thickens.
+
+@unit C 80
+@summary Give reasons with as, because, since, for, with and seeing that, and choose the right one for the context and register.
+## Because, as and since
+Because puts emphasis on the reason, often new information, and usually comes after the main clause. As and since are used when the reason is already known or less important, and usually come at the beginning. As and since are more formal than because.
+T: Conjunction | Typical use
+T: because | I’m late because the bus broke down. (new, important reason)
+T: as / since | As it’s raining, let’s stay in. (known reason)
+T: because of + noun | We stayed in because of the rain.
+E: Because can answer a why-question alone: “Why are you late?” “Because I missed the bus.”
+E: Not as/since alone: “Why…?” “As I missed the bus.” is wrong.
+## For, with and seeing that
+For (= because) is formal and literary and always follows the main clause. With + noun + -ing/adjective gives a reason in a compact way. Seeing (that) and now (that) are informal.
+E: He felt tired, for he had worked all night. (literary)
+E: With prices rising so fast, many families are struggling.
+E: With the children at school, I have more time.
+E: Seeing that you’re here, you can help me.
+E: Now that I have a car, I can visit you more often.
+
+### gap: Complete with because, as, since, for, with or because of.
+I stayed at home ___ I felt ill. => because | as | since
+___ you’re not busy, could you help me? => As | Since | Seeing that
+The match was cancelled ___ the snow. => because of | due to
+___ the shops closed, there was nowhere to buy food. => With
+She left early, ___ she had a long journey ahead. (literary) => for
+“Why did you leave?” “___ I was bored.” => Because
+___ it was late, we took a taxi. => As | Since | Because
+___ that I live closer, I can visit more often. => Now
+I couldn’t sleep ___ the noise. => because of
+___ everyone was tired, we decided to stop. => As | Since | Because
+
+### choice: Choose the correct option.
+“Why are you so happy?” “___ I passed my test!” => As | *Because | Since | For
+We didn’t go out ___ the weather. => because | *because of | as | since
+___ the exams starting next week, students are stressed. => Because | *With | As | Since
+He couldn’t pay, ___ he had lost his wallet. (literary, after main clause) => with | *for | because of | due
+___ you’re going to the shop, can you get me some milk? => Because of | *Since | With | For
+I bought it ___ it was cheap. => because of | *because | with | for of
+
+### correct: Correct the mistake in each sentence.
+I was late because of I missed the bus. => I was late because I missed the bus. | I was late because of missing the bus.
+“Why did she cry?” “As she was sad.” => “Why did she cry?” “Because she was sad.”
+For it was raining, we stayed in. => As it was raining, we stayed in. | Since it was raining, we stayed in.
+With the prices rise, life is difficult. => With prices rising, life is difficult.
+We cancelled the trip because the bad weather. => We cancelled the trip because of the bad weather.
+
+### transform: Rewrite using the word in brackets.
+The flight was delayed because there was fog. (because of) => The flight was delayed because of the fog. | The flight was delayed because of fog.
+As the children were asleep, we watched a film. (With) => With the children asleep, we watched a film.
+You’re here, so you can help me. (Since) => Since you’re here, you can help me.
+I have a car now, so I can drive to work. (Now that) => Now that I have a car, I can drive to work.
+
+### order: Put the words in the correct order.
+As / it / was / late, / we left.
+I’m / tired / because / I / worked all night.
+With / the / exams / over, / we can relax.
+Since / you / asked, / I’ll tell you.
+
+### match: Match the sentence halves.
+As it was a holiday, => the banks were closed.
+I’m learning Spanish => because I want to live in Madrid.
+With so many people unemployed, => the government is under pressure.
+Since you’re so clever, => why don’t you do it?
+The match was postponed => because of the storm.
+
+@unit C 81
+@summary Express purpose with to, in order to, so as to, so that, and result with so, so… that, such… that, and with the result that.
+## Purpose
+To-infinitive is the most common way to express purpose. In order to and so as to are more formal and are used especially in negatives (in order not to, so as not to). So that + clause is used when the subject changes or with modals (can, could, will, would).
+T: Structure | Example
+T: to + infinitive | I went out to buy some milk.
+T: in order (not) to | We left early in order to avoid the traffic.
+T: so as (not) to | I whispered so as not to wake the baby.
+T: so that + modal | I’ll leave the key so that you can get in.
+E: Not: I whispered for not waking the baby. / I came here for study.
+E: For + noun can express purpose: We stopped for lunch. / This knife is for cutting bread.
+## Result
+So + clause gives a result. So + adjective/adverb + that and such (a/an) + adjective + noun + that give a result with emphasis. With the result that is formal.
+E: It was raining, so we stayed in.
+E: The film was so boring that I fell asleep.
+E: It was such a boring film that I fell asleep.
+E: The bridge collapsed, with the result that the town was cut off.
+
+### gap: Complete with to, in order to, so as not to, so that, so or such.
+I went to the bank ___ get some money. => to | in order to
+I spoke quietly ___ wake anyone. => so as not to | in order not to
+She saved money ___ she could buy a car. => so that
+The test was ___ difficult that nobody passed. => so
+It was ___ a long journey that we stopped twice. => such
+I was tired, ___ I went to bed. => so
+He took notes ___ he wouldn’t forget anything. => so that
+We left early ___ to miss the train. => so as not | in order not
+She studied hard ___ pass the exam. => to | in order to | so as to
+They were ___ good friends that they shared everything. => such
+
+### choice: Choose the correct option.
+I came here ___ English. => for study | *to study | for studying | so as study
+Turn the music down ___ I can sleep. => to | *so that | in order to | so as
+We took a taxi ___ be late. => so that not | *so as not to | for not | to not to
+He spoke ___ quickly that I couldn’t understand. => such | *so | such a | too
+It was ___ terrible weather that we stayed in. => so | *such | such a | so a
+I wrote it down ___ I wouldn’t forget. => in order to | *so that | so as | for to
+
+### correct: Correct the mistake in each sentence.
+I went to Spain for learn Spanish. => I went to Spain to learn Spanish.
+We left early for not miss the bus. => We left early so as not to miss the bus. | We left early in order not to miss the bus.
+It was so a good film that I watched it twice. => It was such a good film that I watched it twice.
+She worked hard so that to get promoted. => She worked hard so that she would get promoted. | She worked hard to get promoted.
+The coffee was such hot that I couldn’t drink it. => The coffee was so hot that I couldn’t drink it.
+
+### transform: Rewrite using the words in brackets.
+I set an alarm because I didn’t want to oversleep. (so as not to) => I set an alarm so as not to oversleep.
+I’ll give you my number. Then you can call me. (so that) => I’ll give you my number so that you can call me.
+The house was very old. It was falling down. (so… that) => The house was so old that it was falling down.
+He’s a very kind man. Everyone likes him. (such… that) => He’s such a kind man that everyone likes him.
+
+### order: Put the words in the correct order.
+I / left / early / to / avoid the traffic.
+She / whispered / so as / not / to wake him.
+It / was / such / a / hot day.
+I’ll / write / it / down / so that I remember.
+
+### match: Match the sentence halves.
+She went to the market => to buy some vegetables.
+I’ll leave the door open => so that you can get in.
+He was so tired => that he fell asleep at his desk.
+We spoke quietly => so as not to disturb anyone.
+It was such a lovely day => that we went to the beach.
+
+@unit C 82
+@summary Express contrast with although, even though, though, even if, while, whereas, but, however, and despite / in spite of.
+## Although, even though, though
+Although and even though introduce a fact that contrasts with the main clause. Even though is stronger. Though is less formal and can go at the end of a sentence (= however).
+E: Although she was ill, she went to work.
+E: Even though I’d set an alarm, I overslept.
+E: It was a great holiday. The hotel was noisy, though.
+E: Much as + clause (formal): Much as I like him, I can’t agree with him.
+## Even if vs even though
+Even if introduces a condition (it doesn’t matter whether it is true). Even though introduces a fact.
+T: even though (fact) | even if (condition)
+T: Even though it’s raining, we’ll go out. (It is raining.) | Even if it rains, we’ll go out. (It may rain or not.)
+T: Even though he apologised, I’m still angry. | Even if he apologises, I won’t forgive him.
+## While and whereas
+While and whereas compare two contrasting facts. While can also mean “although” at the start of a sentence.
+E: My sister loves sport, whereas I prefer reading.
+E: While I understand your point, I don’t agree.
+E: Despite / in spite of + noun or -ing; however and nevertheless start a new sentence: It was expensive. However, it was worth it.
+
+### gap: Complete with although, even if, even though, though, whereas or despite.
+___ she’s very rich, she lives simply. => Although | Even though | Though
+I’ll finish this ___ it takes all night. => even if
+Tom likes cities, ___ his wife prefers the countryside. => whereas | while
+We went out ___ the rain. => despite | in spite of
+The food was good. The service was slow, ___. => though
+___ I had studied hard, I failed the test. => Although | Even though | Though
+___ you don’t like it, you have to do it. => Even if | Although | Even though
+She’s very shy, ___ her brother is very outgoing. => whereas | while
+___ being tired, he went to the gym. => Despite | In spite of
+___ I like her, I don’t trust her. => Although | Much as | While | Though
+
+### choice: Choose the correct option.
+___ it may rain, we’ll still have the picnic. => Even though | *Even if | Despite | Whereas
+___ he worked hard, he didn’t get promoted. => Even if | *Even though | Despite | In spite
+I liked the film. It was too long, ___. => although | *though | whereas | despite
+___ the cost, they bought the house. => Although | *Despite | Even though | Whereas
+I’m tall, ___ my brother is short. => even if | *whereas | despite | though of
+She went to work ___ feeling ill. => although | *in spite of | even though | whereas
+
+### correct: Correct the mistake in each sentence.
+Despite it was raining, we went out. => Although it was raining, we went out. | Despite the rain, we went out.
+Even if I was tired, I finished the work. (I was tired) => Even though I was tired, I finished the work.
+Although of the traffic, we arrived on time. => Despite the traffic, we arrived on time. | In spite of the traffic, we arrived on time.
+Whereas the rain, we went out. => Despite the rain, we went out. | In spite of the rain, we went out.
+In spite she was young, she was very wise. => Although she was young, she was very wise. | In spite of being young, she was very wise.
+
+### transform: Rewrite using the words in brackets.
+It was cold, but we swam. (Even though) => Even though it was cold, we swam.
+He has a lot of money, but he isn’t happy. (Despite) => Despite having a lot of money, he isn’t happy. | Despite his money, he isn’t happy.
+It doesn’t matter if you apologise; I won’t forgive you. (Even if) => Even if you apologise, I won’t forgive you.
+I enjoy hot weather. My husband hates it. (whereas) => I enjoy hot weather, whereas my husband hates it.
+
+### order: Put the words in the correct order.
+Even / though / I / was / tired, / I went out.
+I’ll / go / even / if / it snows.
+She / likes / tea, / whereas / I like coffee.
+Despite / the / noise, / she / slept well.
+
+### match: Match the sentence halves.
+Even though he’s 90, => he still drives.
+Even if you hate the job, => stay until you find another.
+Some people love winter, => whereas others hate it.
+Despite the bad reviews, => the film was a big success.
+Much as I’d like to help, => I really don’t have time.
+
+@unit C 83
+@summary Use real and hypothetical conditionals, including mixed conditionals and variations with modals, imperatives and continuous forms.
+## Real and hypothetical conditions
+Real conditions are possible or likely (present tense in the if-clause). Hypothetical conditions are imaginary or unlikely (past tense for the present/future; past perfect for the past).
+T: Type | Example
+T: real (present / future) | If you heat ice, it melts. / If it rains, we’ll stay in.
+T: hypothetical present / future | If I had more time, I would learn Japanese.
+T: hypothetical past | If we had left earlier, we wouldn’t have missed the train.
+E: Modals and imperatives in real conditionals: If you’re tired, go to bed. / If he’s at home, he might answer.
+E: Continuous forms: If you’re going to the shop, buy some milk. / If I weren’t working, I’d come.
+## Mixed conditionals
+We can mix time references: a past condition with a present result, or a present condition with a past result.
+T: Mixed type | Example
+T: past condition → present result | If I had taken the job, I would be rich now.
+T: present condition → past result | If I weren’t so shy, I would have spoken to her.
+E: Were is used for all persons in formal style: If I were you… / If she were here…
+E: Will in if-clauses is possible for willingness or results: If you will help me, I’ll be grateful. (= if you are willing)
+
+### gap: Complete with the correct form of the verb in brackets.
+If you ___ (mix) red and blue, you get purple. => mix
+If it ___ (rain) tomorrow, we’ll cancel the picnic. => rains
+If I ___ (have) a car, I would drive to work. => had
+If she ___ (study) harder, she would have passed. => had studied | ’d studied
+If I had won the lottery, I ___ (be) rich now. => would be | ’d be
+If he ___ (not / be) so lazy, he would have finished. => weren’t | wasn’t | were not | was not
+If I ___ (be) you, I’d apologise. => were | was
+If you ___ (go) out, take an umbrella. => ’re going | are going | go
+If we ___ (leave) earlier, we wouldn’t be stuck in traffic now. => had left | ’d left
+If she calls, ___ (tell) her I’m out. => tell
+
+### choice: Choose the correct option.
+If I ___ more money, I would travel the world. => have | *had | would have | will have
+If you ___ me, I would have helped you. => asked | *had asked | would ask | have asked
+If I had gone to bed earlier, I ___ so tired now. => wouldn’t have been | *wouldn’t be | won’t be | hadn’t been
+If water reaches 100°C, it ___. => would boil | *boils | boiled | will have boiled
+If she weren’t afraid of flying, she ___ to Japan last year. => would go | *would have gone | went | had gone
+If you ___ hungry, there’s food in the fridge. => would be | *are | were | had been
+
+### correct: Correct the mistake in each sentence.
+If I would have time, I would help you. => If I had time, I would help you.
+If she had known, she would tell me. => If she had known, she would have told me.
+If it will rain, we’ll stay at home. => If it rains, we’ll stay at home.
+If I was you, I’d take the job. (formal) => If I were you, I’d take the job.
+If I had taken the medicine, I would have felt better now. => If I had taken the medicine, I would feel better now.
+
+### transform: Rewrite using a conditional.
+I don’t have a garden, so I can’t grow vegetables. => If I had a garden, I could grow vegetables. | If I had a garden, I would grow vegetables.
+She didn’t take the job, so she isn’t living in Paris now. => If she had taken the job, she would be living in Paris now. | If she had taken the job, she would live in Paris now.
+We missed the bus because we left late. => If we hadn’t left late, we wouldn’t have missed the bus. | If we had left earlier, we wouldn’t have missed the bus.
+I’m not tall, so I didn’t become a basketball player. => If I were tall, I would have become a basketball player. | If I was tall, I would have become a basketball player.
+
+### order: Put the words in the correct order.
+If / I / were / you, / I’d stay.
+If / it / rains, / we’ll / stay in.
+If / I’d / known, / I’d / have come.
+If / you’re / tired, / go / to bed.
+
+### match: Match the sentence halves.
+If I had more free time, => I would take up painting.
+If you press this button, => the machine starts.
+If we had booked earlier, => we would have got a better price.
+If I hadn’t met you, => I wouldn’t be so happy now.
+If you see Tom, => tell him to call me.
+
+@unit C 84
+@summary Use if… should, if… happen to, if… were to, and if it weren’t / hadn’t been for to talk about unlikely conditions and dependence.
+## Unlikely conditions: should, happen to, were to
+If… should, if… happen to and if… were to make a condition seem less likely or more tentative. If… should can be inverted in formal style (Should you…).
+T: Structure | Example
+T: if… should | If you should see Anna, tell her I called.
+T: inverted should | Should you need any help, please contact us.
+T: if… happen to | If you happen to be in town, drop in.
+T: if… were to | If the company were to close, 500 jobs would be lost.
+E: Were to is often used for imaginary or unpleasant future situations, and in formal style can be inverted: Were the company to close… (formal)
+## If it weren’t for / if it hadn’t been for
+If it weren’t / wasn’t for + noun = without this (present situation). If it hadn’t been for + noun = without this (past situation). But for + noun is a formal alternative.
+E: If it weren’t for my parents, I couldn’t afford university.
+E: If it hadn’t been for the rain, we would have won.
+E: But for your help, I would have failed. (formal)
+E: Inverted: Had it not been for the rain, we would have won.
+
+### gap: Complete the sentences.
+If you ___ to see Mark, give him my regards. => happen
+___ you require further assistance, please call us. => Should
+If the government ___ to raise taxes, people would protest. => were
+If it ___ for my teacher, I would never have studied art. => hadn’t been | had not been
+If it ___ for the noise, this would be a perfect flat. => weren’t | wasn’t | were not | was not
+___ for your advice, I would have made a terrible mistake. => But
+If you ___ change your mind, let me know. => should | happen to
+___ it not been for the doctor, she would have died. => Had
+If I ___ to win the lottery, I would give half to charity. => were
+If anyone ___ ask, I’m in a meeting. => should | happens to
+
+### choice: Choose the correct option.
+___ you have any questions, don’t hesitate to ask. => Would | *Should | Were | Had
+If it ___ for the traffic, we’d be there by now. => wouldn’t be | *weren’t | hadn’t been | isn’t
+If it ___ for her help, I would have failed. => weren’t | *hadn’t been | wasn’t | isn’t
+If you ___ to find my wallet, please call me. => should | *happen | were | had
+___ the plan to fail, we would lose everything. => Should | *Were | Had | If
+___ your support, we couldn’t have done it. => Had | *But for | Were it | Should
+
+### correct: Correct the mistake in each sentence.
+If it wasn’t for the storm yesterday, we would have gone sailing. => If it hadn’t been for the storm yesterday, we would have gone sailing.
+Should you will need help, call me. => Should you need help, call me.
+If you happen see her, say hello. => If you happen to see her, say hello.
+Were the president resign, there would be an election. => Were the president to resign, there would be an election.
+Had it not for the map, we would have got lost. => Had it not been for the map, we would have got lost.
+
+### transform: Rewrite using the structure in brackets.
+If you need anything, please ask. (Should) => Should you need anything, please ask.
+Without your help, I would have failed. (If it hadn’t been for) => If it hadn’t been for your help, I would have failed.
+Without the internet, my job would be impossible. (If it weren’t for) => If it weren’t for the internet, my job would be impossible.
+If the bridge collapsed, the town would be cut off. (were to) => If the bridge were to collapse, the town would be cut off.
+
+### order: Put the words in the correct order.
+Should / you / need / help, / call us.
+If / it / weren’t / for / you, / I’d be lost.
+If / you / happen / to / see him, / say hi.
+Had / it / not / been / for the rain, / we’d have won.
+
+### match: Match the sentence halves.
+Should you wish to cancel, => please contact us 24 hours in advance.
+If it weren’t for my glasses, => I couldn’t read a thing.
+If it hadn’t been for the seat belt, => he would have been killed.
+If you happen to pass a post office, => could you buy me some stamps?
+If the sea level were to rise by a metre, => many cities would be flooded.
+
+@unit C 85
+@summary Give advice with If I were you, and talk about imaginary situations with imagine, suppose, supposing, what if, and wish / if only.
+## If I were you; imaginary situations
+If I were you (or I’d… if I were you) is a common way to give advice. Imagine, suppose, supposing and what if introduce imaginary situations; they are followed by a present tense (real possibility) or a past tense (less likely).
+E: If I were you, I’d accept the offer.
+E: I wouldn’t worry if I were you.
+E: Suppose you won the lottery. What would you do?
+E: Supposing it rains, what will we do?
+E: What if he finds out?
+E: Imagine (that) he were to win the election! (formal, unlikely)
+## Wish and if only
+Wish / if only + past simple expresses regret about the present; + past perfect, regret about the past; + would, annoyance or a wish for change in somebody else’s behaviour.
+T: Time | Example
+T: present | I wish I had more time. / If only I knew the answer.
+T: past | I wish I hadn’t said that.
+T: future change / annoyance | I wish you would stop interrupting.
+E: We don’t use wish + would about ourselves: I wish I could swim. (not I wish I would swim)
+E: It’s (high) time + past simple: It’s time we went home.
+E: I’d rather + past simple: I’d rather you didn’t smoke here.
+
+### gap: Complete with the correct form of the verb in brackets.
+If I ___ (be) you, I’d see a doctor. => were | was
+I wish I ___ (have) a bigger flat. => had
+If only I ___ (not / eat) so much last night! => hadn’t eaten | had not eaten
+I wish you ___ (stop) making that noise. => would stop
+Suppose you ___ (lose) your job. What would you do? => lost
+It’s time we ___ (leave). => left
+I’d rather you ___ (not / tell) anyone. => didn’t tell | did not tell
+I wish I ___ (can) speak French. => could
+What ___ the train is late? => if
+Supposing you ___ (meet) a famous actor, what would you say? => met
+
+### choice: Choose the correct option.
+I wish I ___ to the party. It sounds like it was fun. => went | *had gone | would go | have gone
+If only it ___ raining! => stops | *would stop | stopped it | will stop
+It’s high time you ___ a job. => get | *got | will get | getting
+I wish I ___ taller. => would be | *were | am | have been
+I’d rather you ___ here. => don’t smoke | *didn’t smoke | won’t smoke | not smoke
+___ if we get lost? => Suppose | *What | Imagine | Wish
+
+### correct: Correct the mistake in each sentence.
+I wish I would be rich. => I wish I were rich. | I wish I was rich.
+If I am you, I would call her. => If I were you, I would call her. | If I was you, I would call her.
+I wish I didn’t say that yesterday. => I wish I hadn’t said that yesterday.
+It’s time we go home. => It’s time we went home.
+I’d rather you don’t come. => I’d rather you didn’t come.
+
+### transform: Rewrite using the words in brackets.
+I’m sorry I don’t know the answer. (I wish) => I wish I knew the answer.
+I regret buying this car. (If only) => If only I hadn’t bought this car.
+My advice is to take a break. (If I were you) => If I were you, I’d take a break. | If I were you, I would take a break.
+Please stop complaining — it annoys me. (I wish you would) => I wish you would stop complaining.
+
+### order: Put the words in the correct order.
+If / I / were / you, / I’d go.
+I / wish / I / had / more money.
+It’s / time / we / went / home.
+What / if / she / doesn’t come?
+
+### match: Match the sentence halves.
+If I were you, => I’d apologise immediately.
+I wish I hadn’t => eaten that last piece of cake.
+I wish you would => listen to me for once.
+Suppose you could live anywhere — => where would you choose?
+It’s high time => the government did something.
+
+@unit C 86
+@summary Use if… not and unless correctly, and choose between if and whether in indirect questions and after prepositions.
+## If… not and unless
+Unless means “except if” and is often similar to if… not. But we use if… not, not unless, when the result is caused by something not happening, or with feelings (I’ll be surprised if…), and in hypothetical past conditions.
+T: unless (= except if) | if… not only
+T: I’ll go unless it rains. | I’ll be surprised if she doesn’t come.
+T: Unless you hurry, you’ll miss it. | If I hadn’t met you, I’d be lonely. (not Unless I had met you)
+E: Unless is not used in questions: What will you do if she doesn’t agree? (not unless she agrees)
+E: Provided (that), as long as, on condition that = only if: You can borrow it as long as you return it.
+## If or whether?
+In indirect yes/no questions, if and whether are both possible. Only whether is used after prepositions, before to-infinitives, before or not directly, and as the subject at the start of a sentence.
+T: Only whether | Example
+T: after prepositions | It depends on whether he agrees.
+T: before to-infinitive | I can’t decide whether to go.
+T: directly before or not | I don’t know whether or not she’ll come.
+T: subject at the start | Whether he’ll win is uncertain.
+
+### gap: Complete with if, unless or whether.
+I won’t come ___ you invite me. => unless
+I’d be very surprised ___ he didn’t win. => if
+I’m not sure ___ to accept the job. => whether
+It depends on ___ the weather is good. => whether
+___ you hurry, you’ll miss the bus. => Unless
+I don’t know ___ or not she’s coming. => whether
+What will you do ___ you don’t get the job? => if
+___ he’s guilty is for the jury to decide. => Whether
+You can stay ___ you don’t make a mess. => if | as long as
+I asked her ___ she wanted a drink. => if | whether
+
+### choice: Choose the correct option.
+I can’t decide ___ to buy it. => if | *whether | unless | that
+We’ll go to the beach ___ it rains. => if | *unless | whether | provided
+It depends on ___ we have enough money. => if | *whether | unless | that
+I’ll be angry ___ you don’t tell me the truth. => unless | *if | whether | provided
+I’ll be upset ___ you don’t call me. => unless | *if | whether | provided
+___ you work hard, you won’t succeed. => If | *Unless | Whether | Provided
+
+### correct: Correct the mistake in each sentence.
+Unless I hadn’t seen the car, I would have crossed the road. => If I hadn’t seen the car, I would have crossed the road.
+I don’t know if to call her. => I don’t know whether to call her.
+It depends on if he agrees. => It depends on whether he agrees.
+I’ll be disappointed unless she comes. => I’ll be disappointed if she doesn’t come.
+Unless you don’t study, you won’t pass. => Unless you study, you won’t pass.
+
+### transform: Rewrite using unless or whether.
+If you don’t leave now, you’ll be late. (Unless) => Unless you leave now, you’ll be late.
+I can’t decide: should I go or stay? (whether to) => I can’t decide whether to go or stay.
+We don’t know if he’ll agree. That’s the question. (Whether…) => Whether he’ll agree is the question.
+I won’t sign it if you don’t pay me first. (unless) => I won’t sign it unless you pay me first.
+
+### order: Put the words in the correct order.
+I / won’t / go / unless / you come.
+I / wonder / whether / she / knows.
+It / depends / on / whether / it rains.
+I’m / not / sure / whether / to stay.
+
+### match: Match the sentence halves.
+Don’t call me => unless it’s an emergency.
+I couldn’t decide => whether to laugh or cry.
+I’ll be amazed => if he doesn’t pass.
+Whether we win or lose => doesn’t matter.
+You can borrow my car => as long as you drive carefully.
+
+@unit C 87
+@summary Connect ideas within and between sentences with linking words: however, nevertheless, therefore, moreover, in addition, on the other hand, as a result, consequently.
+## Linking within and between sentences
+Conjunctions (and, but, so, although, because) join clauses within one sentence. Sentence connectors (however, therefore, moreover) link ideas between sentences or clauses. They are usually followed by a comma and often preceded by a full stop or semicolon.
+T: Meaning | Within a sentence | Between sentences
+T: contrast | but, although, while | However, Nevertheless, On the other hand
+T: result | so | Therefore, As a result, Consequently
+T: addition | and | Moreover, Furthermore, In addition, What is more
+T: sequence | and then | First, Then, Finally, Subsequently
+E: The hotel was expensive. However, it was very comfortable.
+E: He didn’t study; as a result, he failed.
+E: Not: However the hotel was expensive, it was comfortable. (use Although)
+## Register and position
+Moreover, furthermore, consequently and nevertheless are formal. Besides, anyway and what’s more are informal. Connectors can go at the start, in mid position or at the end.
+E: The plan, however, has some problems.
+E: It was late. Besides, I was tired.
+E: Even so (= despite that): It was raining. Even so, we went out.
+E: On the contrary contradicts a statement; on the other hand gives a contrasting point: “Is it cheap?” “On the contrary, it’s very expensive.”
+
+### gap: Complete with a suitable linking word (however, therefore, moreover, as a result, on the other hand, besides, nevertheless, in addition, on the contrary, although).
+The car is old. ___, it still runs well. => However | Nevertheless | Even so
+He broke the rules; ___, he was suspended. => as a result | therefore | consequently
+The job pays well. ___, it offers good training. => Moreover | In addition | Furthermore
+Living in the city is exciting. ___, it can be very expensive. => On the other hand | However
+I don’t want to go out. ___, it’s too late. => Besides | Anyway
+“Are you tired?” “___, I feel full of energy!” => On the contrary
+The evidence was weak. ___, he was found guilty. => Nevertheless | However | Even so
+The product is cheap; ___, many people buy it. => therefore | as a result | consequently
+___ it was cold, we went swimming. => Although | Though | Even though
+The course is free. ___, all materials are provided. => In addition | Moreover | Furthermore | What’s more
+
+### choice: Choose the correct option.
+___ it rained, we enjoyed the trip. => However | *Although | Nevertheless | Therefore
+The road was blocked. ___, we had to turn back. => However | *Therefore | Moreover | Although
+I don’t like the flat. ___, it’s too far from work. => Therefore | *Besides | However | On the contrary
+She’s talented. ___, she works very hard. => However | *Moreover | Therefore | Nevertheless
+“Was the film boring?” “___, it was thrilling!” => On the other hand | *On the contrary | Besides | Moreover
+Prices rose. ___, sales fell. => Moreover | *As a result | Although | Besides
+
+### correct: Correct the mistake in each sentence.
+However it was late, we kept working. => Although it was late, we kept working.
+He was ill. Therefore, he went to work anyway. => He was ill. Nevertheless, he went to work anyway. | He was ill. However, he went to work anyway.
+The hotel was cheap. Although, it was clean. => The hotel was cheap. However, it was clean.
+I like the job, moreover the pay is low. => I like the job, but the pay is low. | I like the job. However, the pay is low.
+She didn’t study. Although, she passed. => She didn’t study. However, she passed. | She didn’t study. Nevertheless, she passed.
+
+### transform: Rewrite using the linking word in brackets.
+The flight was cancelled, so we stayed another night. (As a result) => The flight was cancelled. As a result, we stayed another night.
+The plan is cheap and it’s also quick. (Moreover) => The plan is cheap. Moreover, it’s quick.
+He apologised, but I was still angry. (Nevertheless) => He apologised. Nevertheless, I was still angry.
+The house is big, but it’s far from the city. (On the other hand) => The house is big. On the other hand, it’s far from the city.
+
+### order: Put the words in the correct order.
+It / was / expensive. / However, / it was worth it.
+He / was / late; / as / a result, / he missed the start.
+The / job / is / hard. / Moreover, / it’s badly paid.
+It / rained. / Even / so, / we went out.
+
+### match: Match the sentence halves.
+The tickets were expensive. => Nevertheless, the concert was sold out.
+She didn’t pay the bill. => Consequently, her electricity was cut off.
+The flat is small. => On the other hand, it’s very central.
+The company is growing fast. => In addition, it is opening new offices abroad.
+“Was he angry?” => “On the contrary, he was delighted.”

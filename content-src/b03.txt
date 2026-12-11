@@ -1,0 +1,379 @@
+@unit B 13
+@summary Choose the present perfect when the time is up to now and the past simple when the time is finished.
+## Connection with now or finished time?
+Use the present perfect when the action is connected with now or when no time is given. Use the past simple when the action belongs to a finished time (yesterday, last week, in 2015, when I was young).
+T: Present perfect | Past simple
+T: I’ve lost my keys. (I still can’t find them.) | I lost my keys last week. (finished time)
+T: Tom has gone to Canada. (He is there now.) | Tom went to Canada, but he came back.
+T: Have you seen Kate? (recently) | Did you see Kate at the party?
+E: The plane has landed. (news, now)
+E: The plane landed at 6.15. (time given)
+## Do not use the present perfect with a finished time
+We cannot use the present perfect with a finished time expression or with questions beginning with when…?
+E: I saw that film yesterday. (not I’ve seen that film yesterday)
+E: When did they leave? (not When have they left?)
+E: Shakespeare wrote many plays. (He is dead: his life is finished.)
+E: My sister has written three books. (She is alive and may write more.)
+
+### gap: Put the verb into the present perfect or past simple.
+I ___ (lose) my phone. Can you help me find it? => have lost | ’ve lost | 've lost
+I ___ (lose) my phone last week, but I found it again. => lost
+Mozart ___ (compose) over 600 works. => composed
+___ you ___ (see) Maria yesterday? => Did ; see
+Look! Somebody ___ (break) the window. => has broken | ’s broken
+We ___ (go) to Egypt in 2019. => went
+“Where’s Paul?” “He ___ (go) out.” => has gone | ’s gone
+When ___ the accident ___ (happen)? => did ; happen
+My grandfather ___ (work) in a mine all his life. He died in 1990. => worked
+I ___ (not / finish) my essay. I’m still writing it. => haven’t finished | have not finished | haven't finished
+
+### choice: Choose the correct option.
+I ___ in Paris last year. => have been | *was | ’ve gone | am
+Picasso ___ thousands of paintings. => has painted | *painted | paints | has been painting
+“Is Lucy here?” “No, she ___ out ten minutes ago.” => has gone | *went | has been | goes
+___ the new Bond film? Is it good? => Did you see | *Have you seen | Do you see | Were you seeing
+The train ___ at 8.05 this morning. => has left | *left | leaves | is left
+I ___ my keys. I can’t get in. => lost | *’ve lost | ’m losing | lose
+
+### correct: Correct the mistake in each sentence.
+I’ve seen him yesterday. => I saw him yesterday.
+When have you bought that car? => When did you buy that car?
+Einstein has developed the theory of relativity. => Einstein developed the theory of relativity.
+Did you ever eat snails? => Have you ever eaten snails?
+I’ve finished university in 2018. => I finished university in 2018.
+
+### transform: Rewrite using the time expression in brackets and the correct tense.
+I have had a sandwich. (an hour ago) => I had a sandwich an hour ago.
+She’s moved house. (last month) => She moved house last month.
+They have arrived. (at 6 o’clock) => They arrived at 6 o’clock.
+We have met before. (in 2020) => We met in 2020.
+
+### order: Put the words in the correct order.
+I / have / never / tried / skiing.
+When / did / you / finish / university?
+She / has / just / passed / her exam.
+We / visited / my uncle / last weekend.
+
+### match: Match the sentence halves.
+I’ve broken my arm, => so I can’t play tennis.
+I broke my arm => when I was ten.
+They’ve gone on holiday, => so their house is empty.
+They went on holiday => in August.
+He’s lived here => for many years.
+
+@unit B 14
+@summary Use the present perfect with time periods that continue to now (today, this year) and the past simple with finished periods.
+## Unfinished and finished periods
+With today, this morning, this week, this year we can use the present perfect if the period is not finished, and the past simple if it is finished.
+T: Present perfect (period not finished) | Past simple (period finished)
+T: I’ve drunk four coffees today. | I drank four coffees yesterday.
+T: Have you had a holiday this year? | Did you have a holiday last year?
+T: I haven’t seen Tom this morning. (It is still morning.) | I didn’t see Tom this morning. (It is now afternoon.)
+E: It has been very cold this winter. (winter is not over)
+E: It was very cold last winter.
+## Life experience and the present perfect with numbers
+We use the present perfect to talk about the number of times something has happened up to now. If the person is dead or the period is finished, use the past simple.
+E: Daniel has run five marathons. (He is still running.)
+E: My grandmother ran five marathons. (She is no longer alive.)
+E: I’ve read that book three times.
+E: Have you ever been in a hot-air balloon? — Yes, I went in one last year.
+
+### gap: Put the verb into the present perfect or past simple.
+I ___ (not / see) Kate this week. Is she ill? => haven’t seen | have not seen | haven't seen
+I ___ (not / see) Kate last week. => didn’t see | did not see | didn't see
+How many matches ___ the team ___ (win) this season? => has ; won
+We ___ (have) a lot of rain last month. => had
+I ___ (be) to Morocco three times. => have been | ’ve been | 've been
+My great-grandfather ___ (travel) all over the world. => travelled | traveled
+___ you ___ (speak) to the manager this morning? It’s only 10 a.m. => Have ; spoken
+It’s 6 p.m. ___ you ___ (speak) to the manager this morning? => Did ; speak
+She ___ (write) four books so far. => has written | ’s written
+The weather ___ (be) terrible this summer. => has been | ’s been
+
+### choice: Choose the correct option.
+I ___ much this week — I’m too busy. => didn’t sleep | *haven’t slept | don’t sleep | wasn’t sleeping
+Last year we ___ to Turkey. => have been | *went | have gone | were going
+It’s 8 p.m. I ___ a lot of work today. => did | *’ve done | do | was doing
+My uncle ___ the guitar for fifty years. He died last year. => has played | *played | plays | has been playing
+___ a holiday this year? => Did you have | *Have you had | Do you have | Were you having
+I ___ my parents twice last month. => have visited | *visited | visit | ’ve been visiting
+
+### correct: Correct the mistake in each sentence.
+I have seen a great film last night. => I saw a great film last night.
+Did you see my sister today? She was looking for you. It’s only 11 a.m. => Have you seen my sister today? She was looking for you. It’s only 11 a.m.
+She has died in 1998. => She died in 1998.
+We have had a test last Monday. => We had a test last Monday.
+I didn’t have any messages this week so far. => I haven’t had any messages this week so far. | I have not had any messages this week so far.
+
+### transform: Answer with the present perfect and the number given.
+How many times have you been to New York? (twice) => I have been to New York twice. | I’ve been to New York twice.
+How many cakes has she made today? (three) => She has made three cakes today. | She’s made three cakes today.
+How many films have you seen this month? (five) => I have seen five films this month. | I’ve seen five films this month.
+How many emails have you written this morning? (ten) => I have written ten emails this morning. | I’ve written ten emails this morning.
+
+### order: Put the words in the correct order.
+I / haven’t / done / much / today.
+Did / you / enjoy / your holiday / last year?
+She’s / visited / Japan / three times.
+It / rained / a lot / last week.
+
+### match: Match the questions and answers.
+Have you seen Tom today? => No, not yet. I’ll call him later.
+Did you see Tom yesterday? => Yes, at the gym.
+How many times have you flown? => About twenty times.
+Did your grandfather fly a lot? => Yes, he was a pilot.
+Has it been a good year for you? => Yes, so far it’s been great.
+
+@unit B 15
+@summary Use the past perfect (had + past participle) for something that happened before another past event.
+## Form
+The past perfect is had + past participle for all persons: I had (I’d) finished, she hadn’t left, had you seen…?
+E: When I got to the station, the train had left.
+E: I didn’t recognise him. He had changed a lot.
+E: Had you met Sarah before the party?
+## Use: the earlier past
+When we are already talking about the past, we use the past perfect to go back to an earlier time.
+T: Past simple only (one after the other) | Past perfect (earlier)
+T: When we arrived, the film started. (We arrived, then it started.) | When we arrived, the film had started. (It started before we arrived.)
+T: Ken left when I came in. | Ken had left when I came in.
+E: The house was very quiet. Everybody had gone to bed.
+E: I wasn’t hungry because I’d just eaten.
+## The past perfect with experience
+The past perfect also expresses experience up to a past time: it is the past of the present perfect.
+E: It was the first time I had flown in a plane.
+E: She had never seen the sea before she was twenty.
+E: Present perfect: I’ve never seen a whale. → Past perfect: I had never seen a whale until that day.
+
+### gap: Complete with the past perfect of the verb in brackets.
+When I got home, my brother ___ (already / eat) all the pizza. => had already eaten | ’d already eaten
+I couldn’t get in because I ___ (lose) my key. => had lost | ’d lost | 'd lost
+She was nervous because she ___ (never / speak) in public before. => had never spoken | ’d never spoken
+We ___ (not / book) a table, so we couldn’t get in. => hadn’t booked | had not booked | hadn't booked
+___ you ___ (finish) your work when the manager arrived? => Had ; finished
+By the time the police arrived, the thieves ___ (escape). => had escaped | ’d escaped
+It was the first time I ___ (drive) a car abroad. => had driven | ’d driven | 'd driven
+The concert ___ (start) when we got there, so we missed the first song. => had started
+He told me he ___ (not / receive) my email. => hadn’t received | had not received | hadn't received
+I recognised her at once. I ___ (meet) her before. => had met | ’d met | 'd met
+
+### choice: Choose the correct option.
+When I arrived at the party, Anna ___ home. She left at ten. => went | *had gone | has gone | goes
+I ___ the book before, so I knew the ending. => read | *had read | have read | was reading
+She was sad because her cat ___. => died | *had died | has died | was dying
+The shops ___ by the time we got to town. => closed | *had closed | have closed | close
+When I saw him, I ___ to him. => had waved | *waved | have waved | was waved
+He ___ in a restaurant before he became a teacher. => has worked | *had worked | works | was work
+
+### correct: Correct the mistake in each sentence.
+When we got to the cinema, the film already started. => When we got to the cinema, the film had already started.
+I had went to bed before you called. => I had gone to bed before you called. | I’d gone to bed before you called.
+She didn’t want to see the film because she has seen it before. => She didn’t want to see the film because she had seen it before. | She didn’t want to see the film because she’d seen it before.
+They hadn’t never been to Spain before. => They had never been to Spain before. | They’d never been to Spain before.
+I was tired because I have worked all day. => I was tired because I had worked all day. | I was tired because I’d worked all day.
+
+### transform: Join the two sentences with when and the past perfect.
+The film started. Then we arrived. => When we arrived, the film had started.
+The guests left. Then I got there. => When I got there, the guests had left.
+The rain stopped. Then we went out. => When we went out, the rain had stopped.
+She finished her homework. Then her parents came home. => When her parents came home, she had finished her homework.
+
+### order: Put the words in the correct order.
+I / had / never / seen / snow / before.
+By the time / we / arrived, / the shop / had / closed.
+Had / you / met / him / before?
+She / realised / she / had / forgotten / her passport.
+
+### match: Match the sentence halves.
+The streets were wet => because it had rained in the night.
+He couldn’t pay => because he had left his wallet at home.
+I didn’t know anyone => because I hadn’t been there before.
+She felt sick => because she had eaten too much.
+We were late => because we had missed the bus.
+
+@unit B 16
+@summary Use the past perfect continuous (had been + -ing) for an activity that was going on for some time before a past moment.
+## Form and use
+The past perfect continuous is had been + verb-ing. We use it for an activity that continued for a period up to a moment in the past, or had just stopped, often with a visible result.
+E: Her eyes were red. She had been crying.
+E: When I arrived, they had been waiting for an hour.
+E: The ground was wet. It had been raining.
+## Compare with other forms
+It is the past of the present perfect continuous. Compare it with the past continuous (in progress at a moment) and the past perfect simple (completed).
+T: Form | Example
+T: Present perfect continuous | I’m tired. I’ve been running.
+T: Past perfect continuous | I was tired. I’d been running.
+T: Past continuous | I was running when I fell. (in progress)
+T: Past perfect simple | I had run 10 km by 8 a.m. (completed result)
+E: We had been playing for half an hour when it started to rain.
+E: State verbs use the simple form: I had known him for years. (not had been knowing)
+
+### gap: Complete with the past perfect continuous.
+I was out of breath because I ___ (run). => had been running | ’d been running | 'd been running
+They ___ (drive) for six hours when they finally stopped. => had been driving | ’d been driving
+Her hands were dirty because she ___ (work) in the garden. => had been working | ’d been working
+How long ___ you ___ (wait) when the bus came? => had ; been waiting
+We ___ (not / sleep) for long when the baby woke us. => hadn’t been sleeping | had not been sleeping | hadn't been sleeping
+He was tired because he ___ (study) all night. => had been studying | ’d been studying
+The road was flooded. It ___ (rain) for days. => had been raining
+She ___ (live) in Spain for ten years before she moved to Italy. => had been living | ’d been living
+I ___ (try) to call you all morning, but you didn’t answer. => had been trying | ’d been trying | 'd been trying
+
+### choice: Choose the correct option.
+He was sweating because he ___ football. => was playing | *had been playing | has been playing | had played
+When I met him, I ___ him for years. => had been knowing | *had known | was knowing | have known
+We ___ for two hours when the car broke down. => were driving | *had been driving | have driven | drove
+The kitchen was a mess. The kids ___. => cooked | *had been cooking | have been cooking | cook
+I ___ TV when the phone rang. => had been watched | *was watching | have watched | watch
+By midnight she ___ five chapters. => had been writing | *had written | was writing | has written
+
+### correct: Correct the mistake in each sentence.
+She was tired because she had be working all day. => She was tired because she had been working all day. | She was tired because she’d been working all day.
+We had been knowing each other for years. => We had known each other for years. | We’d known each other for years.
+His eyes were red. He has been crying. => His eyes were red. He had been crying. | His eyes were red. He’d been crying.
+They had been wait for hours when the train arrived. => They had been waiting for hours when the train arrived. | They’d been waiting for hours when the train arrived.
+I had been finish my work when he called. => I had finished my work when he called. | I’d finished my work when he called.
+
+### transform: Explain the situation with the past perfect continuous.
+The grass was wet. (it / rain) => It had been raining. | It’d been raining.
+He was out of breath. (he / run) => He had been running. | He’d been running.
+She had a headache. (she / look / at a screen / all day) => She had been looking at a screen all day. | She’d been looking at a screen all day.
+They were very hungry. (they / walk / for hours) => They had been walking for hours. | They’d been walking for hours.
+
+### order: Put the words in the correct order.
+We / had / been / waiting / for ages.
+How / long / had / you / been / working / there?
+She / had / been / crying / all night.
+They / had / been / arguing / before I arrived.
+
+### match: Match the situations with the explanations.
+The streets were white. => It had been snowing.
+He had a sunburn. => He had been lying in the sun.
+The floor was wet. => Someone had been washing it.
+She knew the city well. => She had been living there for years.
+I was very tired. => I had been working since dawn.
+
+@unit B 17
+@summary Use have or have got for possession, relationships and illness, and have (not have got) for actions like have breakfast.
+## Have and have got
+For possession, family, illnesses and appointments we can use have or have got. They mean the same. Have got is more informal and common in British English. In the past, use had (not had got).
+T: have | have got
+T: I have a car. / Do you have a car? / I don’t have a car. | I’ve got a car. / Have you got a car? / I haven’t got a car.
+T: She has a cold. / Does she have…? | She’s got a cold. / Has she got…?
+E: We’ve got a meeting at three.
+E: Do you have any brothers or sisters?
+E: When I was young, I had a bike. (not had got)
+## Have for actions
+We use have (not have got) for many actions and experiences: have breakfast/lunch, have a shower/bath, have a party, have a good time, have a look, have a baby, have a rest, have a chat. In this meaning, it can be continuous and uses do/does/did.
+E: I usually have lunch at one.
+E: We’re having a party on Saturday.
+E: Did you have a good weekend?
+E: She’s having a baby in June.
+
+### gap: Complete with the correct form of have or have got.
+___ you got a minute? I need to talk to you. => Have
+We ___ (not / have) a garden, but we’ve got a balcony. => don’t have | do not have | don't have
+She ___ a bad headache this morning. => has | ’s got | has got
+I usually ___ a shower before breakfast. => have
+What time do you ___ dinner? => have
+They ___ a wonderful time at the festival last week. => had
+I ___ (not / got) any money on me. => haven’t got | have not got | haven't got
+___ your sister have any children? => Does
+We ___ a party next Saturday. Can you come? => are having | ’re having
+When I was a child, I ___ a dog called Max. => had
+
+### choice: Choose the correct option.
+I ___ breakfast at 7 every morning. => have got | *have | ’ve got | am having got
+___ a pen I can borrow? => Do you got | *Have you got | Are you having | Has you got
+We ___ a great time — thanks for inviting us! => have got | *had | had got | got
+She ___ long hair when she was at school. => had got | *had | has got | was having
+“Where’s Ana?” “She ___ a bath.” => has | has got | *’s having | have
+He ___ a car, so he takes the bus. => hasn’t | *doesn’t have | don’t have | isn’t having
+
+### correct: Correct the mistake in each sentence.
+I have got a shower every morning. => I have a shower every morning.
+Do you have got any pets? => Have you got any pets? | Do you have any pets?
+She hasn’t a sister. => She hasn’t got a sister. | She doesn’t have a sister.
+We had got a lovely holiday last year. => We had a lovely holiday last year.
+Did you got a good time? => Did you have a good time?
+
+### transform: Rewrite with have got.
+Do you have a car? => Have you got a car?
+She doesn’t have any time. => She hasn’t got any time. | She has not got any time.
+They have two cats. => They’ve got two cats. | They have got two cats.
+Does he have a job? => Has he got a job?
+
+### order: Put the words in the correct order.
+Have / you / got / any / brothers?
+We’re / having / a / barbecue / tomorrow.
+I / didn’t / have / time / to call you.
+She / has / got / a very bad cold.
+
+### match: Match the expressions.
+have a look => look at something
+have a rest => relax for a while
+have a chat => talk informally
+have a go => try something
+have a word with someone => speak to someone briefly
+
+@unit B 18
+@summary Use used to + base verb for past habits and states that are no longer true.
+## Used to do
+Used to + base verb describes something that happened regularly or was true in the past but is not true now.
+T: Positive | Negative | Question
+T: I used to smoke. | I didn’t use to smoke. | Did you use to smoke?
+E: I used to play the violin, but I stopped years ago.
+E: There used to be a cinema here. Now it’s a supermarket.
+E: She used to have very long hair.
+E: Did you use to live in the city centre?
+## Points to remember
+Used to only exists in the past; for the present, use the present simple. Used to is for repeated actions and states, not single events. Don’t confuse used to do (past habit) with be used to doing (be familiar with — see unit 61).
+E: I used to go to the gym. Now I go swimming. (not I use to go swimming)
+E: I went to Rome last year. (single event, not used to go)
+E: Would can also describe repeated past actions: Every summer we would go to the lake.
+E: But we use only used to for states: I used to have a cat. (not would have)
+
+### gap: Complete with used to or didn’t use to and the verb in brackets.
+I ___ (live) in Madrid, but now I live in Seville. => used to live
+She ___ (like) vegetables, but now she loves them. => didn’t use to like | did not use to like | didn't use to like
+There ___ (be) a lot of trees here. => used to be
+___ you ___ (play) football at school? => Did ; use to play
+We ___ (go) camping every summer when I was a child. => used to go
+He ___ (not / wear) glasses. They’re new. => didn’t use to wear | did not use to wear | didn't use to wear
+My grandparents ___ (have) a farm. => used to have
+This street ___ (be) very quiet. Now it’s full of traffic. => used to be
+I ___ (be) afraid of the dark. => used to be
+Where ___ you ___ (live) before you came here? => did ; use to live
+
+### choice: Choose the correct option.
+I ___ in a bank, but now I’m a teacher. => use to work | *used to work | used to working | was used to work
+Did you ___ walk to school? => used to | *use to | using to | uses to
+She ___ to Paris last month. => used to go | *went | use to go | used go
+There ___ to be a castle on that hill. => use | *used | uses | using
+He ___ coffee, but now he drinks it every day. => used to drink | *didn’t use to drink | doesn’t use to drink | not used to drink
+Now I ___ to work by bike. => use to go | *go | used to go | am used go
+
+### correct: Correct the mistake in each sentence.
+I use to live in London when I was young. => I used to live in London when I was young.
+Did you used to have long hair? => Did you use to have long hair?
+She used to going to the beach every day. => She used to go to the beach every day.
+We didn’t used to have a car. => We didn’t use to have a car. | We did not use to have a car.
+I use to drink a lot of tea now. => I drink a lot of tea now.
+
+### transform: Rewrite the sentences with used to.
+When I was young, I played the piano. I don’t now. => I used to play the piano.
+He was very shy as a child. He isn’t now. => He used to be very shy.
+In the past there were no cars here. => There didn’t use to be any cars here. | There used to be no cars here.
+She had a red bike when she was a child. => She used to have a red bike.
+
+### order: Put the words in the correct order.
+I / used / to / be / a vegetarian.
+Did / you / use / to / climb / trees?
+We / didn’t / use / to / have / a TV.
+There / used / to / be / a bakery / here.
+
+### match: Match the sentence halves.
+I used to be shy, => but now I’m very confident.
+He used to smoke, => but he gave up in 2010.
+They didn’t use to like each other, => but now they’re best friends.
+There used to be a factory here, => but it closed years ago.
+We used to live in the country, => but now we live in town.

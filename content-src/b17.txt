@@ -1,0 +1,501 @@
+@unit B 113
+@summary Express contrast with although, though, even though (+ clause) and in spite of, despite (+ noun or -ing).
+## Although, though, even though
+After although / even though we use a subject + verb. Even though is stronger. Though can also come at the end of a sentence in informal speech (= however).
+E: Although it rained, we enjoyed the trip.
+E: Even though he was tired, he couldn’t sleep.
+E: The hotel was nice. The food wasn’t great, though.
+## In spite of and despite
+After in spite of / despite we use a noun, a pronoun or -ing (not a clause). Despite has no of. We can say in spite of the fact (that) + clause.
+T: + clause | + noun / -ing
+T: Although it rained, we went out. | In spite of the rain, we went out.
+T: Although she was ill, she came. | Despite being ill, she came.
+T: Although he is rich, he’s unhappy. | Despite the fact that he is rich, he’s unhappy.
+E: In spite of / despite is not followed by of in despite: despite the weather (not despite of)
+E: Compare with but: It rained, but we went out.
+
+### gap: Complete with although, in spite of or despite.
+___ the traffic, we arrived on time. => In spite of | Despite
+___ it was late, she kept working. => Although | Even though | Though
+We enjoyed the holiday ___ the bad weather. => in spite of | despite
+___ being very tired, I couldn’t sleep. => Despite | In spite of
+I went to work ___ I felt ill. => although | even though | though
+She passed the exam ___ not studying much. => despite | in spite of
+___ he’s 80, he still runs every day. => Although | Even though | Though
+They lost the match ___ playing well. => despite | in spite of
+___ the fact that it was cold, we swam. => Despite | In spite of
+The film was good. It was a bit long, ___. => though
+
+### choice: Choose the correct option.
+___ the rain, the match continued. => Although | *Despite | Even though | Despite of
+___ she is young, she is very wise. => In spite of | *Although | Despite | In spite
+He went out ___ having a cold. => although | *in spite of | even though | despite of
+___ it was expensive, I bought it. => Despite | *Even though | In spite of | Despite of
+I didn’t get the job ___ my qualifications. => although | *in spite of | though | even
+___ working hard, he didn’t pass. => Although | *Despite | Even though | Though
+
+### correct: Correct the mistake in each sentence.
+Despite of the weather, we went out. => Despite the weather, we went out. | In spite of the weather, we went out.
+Although the rain, we played tennis. => Although it was raining, we played tennis. | Despite the rain, we played tennis.
+In spite of she was tired, she went to the party. => Although she was tired, she went to the party. | In spite of being tired, she went to the party.
+Even though of the noise, I slept well. => Despite the noise, I slept well. | In spite of the noise, I slept well.
+Despite he is rich, he is not happy. => Although he is rich, he is not happy. | Despite being rich, he is not happy.
+
+### transform: Rewrite using the words in brackets.
+Although it was cold, we went for a walk. (in spite of) => In spite of the cold, we went for a walk.
+Although he was injured, he finished the race. (despite being) => Despite being injured, he finished the race.
+She went to work despite feeling ill. (although) => She went to work although she felt ill. | Although she felt ill, she went to work.
+In spite of the noise, the baby slept. (even though) => Even though it was noisy, the baby slept. | The baby slept even though it was noisy.
+
+### order: Put the words in the correct order.
+Despite / the / rain, / we / had fun.
+Although / I / was / tired, / I went out.
+In spite / of / his age, / he’s very fit.
+She / smiled / even though / she / was sad.
+
+### match: Match the sentence halves.
+Although the hotel was expensive, => the rooms were small.
+Despite the delay, => we arrived in time.
+Even though I set an alarm, => I overslept.
+In spite of feeling nervous, => she gave a great speech.
+I liked the film. => The ending was a bit sad, though.
+
+@unit B 114
+@summary Use in case to talk about doing something as a precaution because something might happen.
+## In case
+We do something in case something happens = because it might happen. After in case we use the present for the future. We use in case + past for past situations.
+E: Take an umbrella in case it rains.
+E: I’ll write down the address in case I forget it.
+E: I took my phone charger in case my battery died.
+E: In case is different from if: Take an umbrella in case it rains (do it now). / Take an umbrella if it rains (only if it is raining).
+## In case of
+In case of + noun is used mainly on signs and notices, meaning “if there is…”. Just in case = as a precaution, without a clause.
+T: Structure | Example
+T: in case + clause | Leave a key in case you get locked out.
+T: in case of + noun | In case of fire, use the stairs.
+T: just in case | I don’t think it’ll rain, but I’ll take a coat just in case.
+
+### gap: Complete with in case or if.
+I’ll take some sandwiches ___ we get hungry. => in case
+Call me ___ you need any help. => if
+Write down my number ___ you lose your phone. => in case
+___ of emergency, break the glass. => In case
+I bought extra bread ___ friends come for dinner. => in case
+We’ll stay at home ___ it rains. (only when it rains) => if
+Take your passport ___ they ask for ID. => in case
+I’ll give you my email ___ you have any questions later. => in case
+I’ll lend you some money ___ you need it. (you need it now? I’ll give it) => if
+I always carry a map, just ___ case. => in
+
+### choice: Choose the correct option.
+Take a jumper ___ it gets cold. => if | *in case | in case of | unless
+___ fire, do not use the lift. => In case | *In case of | If | Just in case
+I’ll take my phone ___ I need to call you. => in case of | *in case | if not | unless
+I don’t think we’ll need it, but bring it ___. => if | *just in case | in case of | unless
+I made a copy of the file ___ the computer crashed. => if | *in case | in case of | unless
+We’ll start without him ___ he’s late. => in case of | *if | just in case | in case if
+
+### correct: Correct the mistake in each sentence.
+Take an umbrella in case it will rain. => Take an umbrella in case it rains.
+In case fire, call 112. => In case of fire, call 112.
+I took a book in case of I got bored. => I took a book in case I got bored.
+I’ll buy more milk in case if we run out. => I’ll buy more milk in case we run out.
+Bring some money just in case of. => Bring some money just in case.
+
+### transform: Rewrite using in case.
+It might rain, so take a coat. => Take a coat in case it rains.
+You might get hungry. Take some food. => Take some food in case you get hungry.
+I might forget, so I’ll write it down. => I’ll write it down in case I forget.
+The shops might be closed, so I bought food yesterday. => I bought food yesterday in case the shops were closed.
+
+### order: Put the words in the correct order.
+Take / some / water / in case / you get thirsty.
+In case / of / emergency, / call this number.
+I’ll / bring / a / coat / just in case.
+She / left / early / in case / the roads were busy.
+
+### match: Match the sentence halves.
+Take a torch => in case it gets dark.
+I saved the document => in case the computer crashed.
+In case of fire, => leave the building immediately.
+Keep this number => in case you need a taxi.
+Buy two tickets => in case Sam wants to come.
+
+@unit B 115
+@summary Use unless (= except if), and as long as / provided (that) / providing (that) (= only if) to talk about conditions.
+## Unless
+Unless = except if / if… not. We use the present tense for the future after unless.
+E: Don’t tell her unless she asks. (= if she doesn’t ask)
+E: I’ll be there at 8 unless my train is late.
+E: You can’t go in unless you have a ticket.
+T: if… not | unless
+T: We’ll be late if we don’t hurry. | We’ll be late unless we hurry.
+T: I won’t go if you don’t come. | I won’t go unless you come.
+## As long as, provided, providing
+As long as / so long as / provided (that) / providing (that) all mean “if” or “on condition that”. They emphasise that the condition is necessary.
+E: You can borrow my car as long as you drive carefully.
+E: I’ll come provided that I finish work early.
+E: Providing the weather is good, we’ll have a picnic.
+E: Do not use will after these words: as long as you are careful (not you will be).
+
+### gap: Complete with unless or as long as / provided.
+I won’t go ___ you come with me. => unless
+You can stay ___ you’re quiet. => as long as | provided | providing | so long as
+We’ll have the party outside ___ it rains. => unless
+You’ll pass ___ you work hard. => as long as | provided | providing | if
+Don’t call me ___ it’s urgent. => unless
+I don’t mind lending you money ___ you pay me back. => as long as | provided | providing
+___ the train is late, we’ll be there by six. => Unless
+You can’t park here ___ you have a permit. => unless
+I’ll do it ___ you help me. => as long as | provided | providing | if
+The dog won’t bite ___ you annoy it. => unless
+
+### choice: Choose the correct option.
+I’ll go ___ it rains. => as long as | *unless | provided | in case of
+You can come ___ you behave yourself. => unless | *as long as | in case | even if
+___ you hurry, you’ll miss the bus. => As long as | *Unless | Provided | If
+I’ll lend you the book ___ you give it back. => unless | *provided | in case | although
+We won’t start ___ everyone is here. => as long as | *unless | provided | providing
+She’ll help you ___ you ask her nicely. => unless | *as long as | in spite of | despite
+
+### correct: Correct the mistake in each sentence.
+I won’t come unless you won’t invite me. => I won’t come unless you invite me.
+You can go out as long as you will be home by ten. => You can go out as long as you are home by ten. | You can go out as long as you’re home by ten.
+Unless you don’t study, you won’t pass. => Unless you study, you won’t pass.
+Provided it will be sunny, we’ll go to the beach. => Provided it is sunny, we’ll go to the beach. | Provided it’s sunny, we’ll go to the beach.
+I’ll be angry unless you don’t tell me the truth. => I’ll be angry unless you tell me the truth.
+
+### transform: Rewrite using unless.
+If you don’t hurry, you’ll be late. => Unless you hurry, you’ll be late. | You’ll be late unless you hurry.
+If it doesn’t rain, we’ll eat outside. => Unless it rains, we’ll eat outside. | We’ll eat outside unless it rains.
+You can’t come in if you don’t have a ticket. => You can’t come in unless you have a ticket.
+I won’t call you if I don’t need help. => I won’t call you unless I need help.
+
+### order: Put the words in the correct order.
+I’ll / come / unless / I’m busy.
+You / can / go / as long as / you’re careful.
+Unless / you / try, / you won’t know.
+Provided / we / leave now, / we’ll be on time.
+
+### match: Match the sentence halves.
+We’ll play tennis tomorrow => unless it rains.
+You can use my laptop => as long as you’re careful with it.
+I won’t tell anyone => unless you want me to.
+Provided the price is right, => we’ll buy the house.
+The plants will die => unless you water them.
+
+@unit B 116
+@summary Use as for two things happening at the same time (as I walked…) and as meaning “because”.
+## As = at the same time
+As + clause can mean that two things happened at the same time. It is often used with continuous or simple forms for short and long actions.
+E: As I was walking home, it started to rain.
+E: She smiled as she opened the present.
+E: As the day went on, it got hotter. (gradual change)
+E: Compare with when: I was walking home when it started to rain.
+## As = because
+As can also mean because, often at the beginning of the sentence and when the reason is already known.
+T: Use | Example
+T: as (time) | As I left the house, I saw my neighbour.
+T: as (reason) | As it was late, we took a taxi.
+T: since (reason) | Since you’re here, can you help me?
+E: As I didn’t have any money, I couldn’t buy lunch.
+E: We can’t go out as the weather is terrible.
+
+### gap: Complete with as.
+___ I was getting out of the car, I dropped my keys. => As
+I phoned her ___ I wanted to apologise. => as | because | since
+___ it was raining, we stayed in. => As | Because | Since
+The audience cheered ___ the band came on stage. => as | when
+___ the evening went on, more people arrived. => As
+She waved ___ the train left the station. => as
+___ you’re hungry, I’ll make you a sandwich. => As | Since | Because
+I saw an accident ___ I was driving to work. => as | while | when
+___ he’s the oldest, he makes the decisions. => As | Since | Because
+They arrived ___ we were leaving. => as | just as | while | when
+
+### choice: Choose the correct option.
+___ I was cooking, the phone rang. => Because | *As | Since | Unless
+___ it’s your birthday, I’ll pay. => Although | *As | Unless | Despite
+He looked back ___ he walked away. => since | *as | because | unless
+___ the sun went down, it got cooler. => Because of | *As | Since | Despite
+I didn’t go out ___ I was tired. => despite | *as | although | unless
+She sang ___ she worked. => because | *as | since | despite
+
+### correct: Correct the mistake in each sentence.
+As I walked home, it was starting to rain. => As I was walking home, it started to rain. | As I walked home, it started to rain.
+As it raining, we stayed in. => As it was raining, we stayed in.
+As of the noise, I couldn’t sleep. => Because of the noise, I couldn’t sleep. | As it was noisy, I couldn’t sleep.
+She smiled as she was opening the door. She opened it once and smiled at that moment. => She smiled as she opened the door. She opened it once and smiled at that moment.
+As I didn’t had time, I didn’t call. => As I didn’t have time, I didn’t call.
+
+### transform: Join the sentences using as.
+It was late. We went home. => As it was late, we went home. | We went home as it was late.
+I was leaving the office. My boss called me. => As I was leaving the office, my boss called me.
+She doesn’t speak French. I translated for her. => As she doesn’t speak French, I translated for her.
+The train left. We arrived at the platform. => As we arrived at the platform, the train left. | The train left as we arrived at the platform.
+
+### order: Put the words in the correct order.
+As / I / was / leaving, / it started to snow.
+As / it’s / late, / let’s / go home.
+She / cried / as / she / read the letter.
+As / time / went / by, / we became friends.
+
+### match: Match the sentence halves.
+As I was crossing the road, => a car nearly hit me.
+As it was a holiday, => the shops were closed.
+As the plane took off, => she closed her eyes.
+As I don’t know the way, => I’ll use my phone.
+As the weeks passed, => he became more confident.
+
+@unit B 117
+@summary Use like + noun/pronoun for similarity and as + noun for a role or job; as + clause for “in the same way”.
+## Like = similar to
+Like is a preposition, so it is followed by a noun, pronoun or -ing. It means “similar to” or “for example”.
+E: She looks like her mother.
+E: What a lovely house! It’s like a palace.
+E: I enjoy outdoor sports like cycling and climbing.
+E: Don’t talk like that!
+## As = in the role of
+As + noun means “in the role of”, “in the position of” — it describes a real job or function.
+T: like (similar, not real) | as (real role)
+T: He talks like a teacher. (He isn’t one.) | He works as a teacher. (He is one.)
+T: The room was like an oven. | We used the room as an office.
+E: As a child, I lived in Ireland. (when I was a child)
+## As + clause
+As (conjunction) + subject + verb means “in the same way”. In informal English like is also used, but as is more correct. Some fixed expressions: as usual, as I said, as you know, such as.
+E: Do it as I showed you.
+E: As usual, he was late.
+E: As you know, the meeting has been cancelled.
+
+### gap: Complete with like or as.
+She works ___ a nurse in a hospital. => as
+Your perfume smells ___ roses. => like
+___ a teenager, I wanted to be a pilot. => As
+He sings ___ an angel. => like
+___ usual, she arrived late. => As
+We used the old box ___ a table. => as
+I don’t like cities ___ London — they’re too big. => like
+Do exactly ___ I say. => as
+That sounds ___ a good idea. => like
+___ you know, I’m leaving next month. => As
+
+### choice: Choose the correct option.
+She looks ___ a film star. => as | *like | as if | such
+He got a job ___ a waiter. => like | *as | as if | for
+___ I said, the shop is closed. => Like | *As | As if | Such
+It was ___ a dream. => as | *like | as if | so
+I worked ___ a tour guide last summer. => like | *as | such as | so
+I love fruit ___ mangoes and pineapples. => as | *like | as if | so as
+
+### correct: Correct the mistake in each sentence.
+She works like a manager in a bank. => She works as a manager in a bank.
+He behaves as a child. (He is an adult.) => He behaves like a child.
+Like I told you, we’re closing early. => As I told you, we’re closing early.
+Like usual, he forgot his keys. => As usual, he forgot his keys.
+It feels as a holiday. => It feels like a holiday.
+
+### transform: Rewrite using like or as.
+He is a doctor by profession. (He works…) => He works as a doctor.
+She is similar to her father. (She looks…) => She looks like her father.
+When I was a student, I lived in Paris. (As…) => As a student, I lived in Paris.
+The room was very hot — similar to a sauna. (The room was…) => The room was like a sauna.
+
+### order: Put the words in the correct order.
+He / works / as / a / chef.
+It / tastes / like / chicken.
+As / usual, / she / was / late.
+Do / it / as / I / showed you.
+
+### match: Match the sentence halves.
+She works => as a translator.
+You look => like your brother.
+As a child, => he was very shy.
+I love sports => like tennis and golf.
+As I said before, => this is very important.
+
+@unit B 118
+@summary Use as if / as though to say how somebody or something looks, sounds or feels, and how somebody does something.
+## Look, sound, feel as if
+We use as if / as though after look, sound, feel, seem, smell, taste to say how something seems. Like is also used in informal English.
+E: You look as if you’ve seen a ghost.
+E: It sounds as if they’re having a party.
+E: It looks like it’s going to rain. (informal)
+E: I feel as though I’m going to faint.
+## How somebody does something
+As if can describe the way somebody does something. When the situation is not real, we use a past tense (often were for all persons).
+T: Real possibility | Unreal situation
+T: He looks as if he’s tired. (Maybe he is.) | He talks as if he knew everything. (He doesn’t.)
+T: It looks as if it’s going to snow. | She acts as if she were the boss. (She isn’t.)
+E: He ran as if his life depended on it.
+E: Don’t look at me as if I’m crazy!
+
+### gap: Complete with as if and the correct form of the verb in brackets.
+You look ___ you ___ (not / sleep) for days. => as if | as though ; haven’t slept | have not slept
+It sounds ___ someone is crying. => as if | as though | like
+She behaves as if she ___ (be) the owner. (She isn’t.) => were | was
+He talks as if he ___ (know) everything. (He doesn’t.) => knew
+It looks ___ it’s going to rain. => as if | as though | like
+I feel as if I ___ (run) a marathon. I’m so tired! => had run | ’d run | have run
+They looked at me ___ I was mad. => as if | as though | like
+It smells as if something ___ (burn). => is burning | ’s burning
+She spoke to me as if I ___ (be) a child. => were | was
+You sound as if you ___ (have) a cold. => have | ’ve got | have got
+
+### choice: Choose the correct option.
+He looks ___ he needs a holiday. => as | *as if | like as | as like
+She acts as if she ___ rich, but she isn’t. => is | *were | will be | has been
+It sounds ___ you had a great time. => as | *as if | as though if | such as
+I felt ___ I was floating. => like as | *as though | as | so that
+He ran ___ a tiger was chasing him. => like as | *as if | as | so
+You look as if you ___ a ghost. => see | *’ve seen | will see | are seeing
+
+### correct: Correct the mistake in each sentence.
+She looks as she is tired. => She looks as if she is tired. | She looks as if she’s tired. | She looks like she is tired.
+He talks as if he is the king. (He isn’t.) => He talks as if he were the king. | He talks as if he was the king.
+It sounds as if it rains outside. => It sounds as if it’s raining outside. | It sounds as if it is raining outside.
+I feel like as I’m dreaming. => I feel as if I’m dreaming. | I feel like I’m dreaming. | I feel as though I’m dreaming.
+You look as if you didn’t slept. => You look as if you didn’t sleep. | You look as if you haven’t slept.
+
+### transform: Rewrite using as if.
+Maybe it’s going to rain. That’s how it looks. (It looks…) => It looks as if it’s going to rain. | It looks as if it is going to rain.
+He seems to be very angry. (He sounds…) => He sounds as if he’s very angry. | He sounds as if he is very angry.
+She isn’t the boss, but she behaves like one. (She behaves…) => She behaves as if she were the boss. | She behaves as if she was the boss.
+I think I’m going to be sick. (I feel…) => I feel as if I’m going to be sick. | I feel as if I am going to be sick.
+
+### order: Put the words in the correct order.
+You / look / as if / you’re / worried.
+It / sounds / as though / they’re / arguing.
+He / acts / as if / he / owned / the place.
+I / feel / as if / I’ve / known you for years.
+
+### match: Match the sentence halves.
+You look as if => you need a rest.
+It smells as if => someone’s baking bread.
+He spends money as if => he were a millionaire.
+It looks as if => it’s going to snow.
+She treats me as if => I were her servant.
+
+@unit B 119
+@summary Use during + noun (when), for + period (how long) and while + clause.
+## During and for
+During + noun says when something happens. For + a period of time says how long it lasts.
+T: during (when?) | for (how long?)
+T: I fell asleep during the film. | I slept for two hours.
+T: It rained during the night. | It rained for three days.
+T: We met during our holiday. | We stayed for a week.
+E: We cannot use during with a period of time: for two weeks (not during two weeks)
+## During and while
+During is a preposition (+ noun). While is a conjunction (+ subject + verb). After while we use the present for the future.
+T: during + noun | while + clause
+T: during the meeting | while we were having the meeting
+T: during my stay | while I was staying there
+E: Somebody called while you were out.
+E: I’ll cook while you tidy up.
+E: While can also show contrast: While I like the city, I prefer the countryside.
+
+### gap: Complete with during, for or while.
+I lived in Spain ___ three years. => for
+The phone rang ___ the night. => during | in
+She fell asleep ___ she was reading. => while
+We visited many museums ___ our trip to Paris. => during | on
+I’ll wait here ___ you do the shopping. => while
+He has been ill ___ a long time. => for
+Don’t talk ___ the exam. => during
+I met my wife ___ I was working in Rome. => while | when
+It snowed ___ two days without stopping. => for
+Please switch off your phones ___ the performance. => during
+
+### choice: Choose the correct option.
+I was on holiday ___ two weeks. => during | *for | while | since
+___ the lesson, the fire alarm went off. => While | *During | For | Since
+Someone stole my bag ___ I was asleep. => during | *while | for | since
+I woke up three times ___ the night. => for | *during | while | since
+I’ll read a book ___ you’re in the shower. => during | *while | for | since
+She worked as a waitress ___ the summer. => while | *during | for | since
+
+### correct: Correct the mistake in each sentence.
+I stayed in London during two weeks. => I stayed in London for two weeks.
+During I was in the bath, the doorbell rang. => While I was in the bath, the doorbell rang.
+I lost my phone while the concert. => I lost my phone during the concert.
+We talked for the dinner. => We talked during dinner. | We talked during the dinner.
+She cooked during I set the table. => She cooked while I set the table.
+
+### transform: Rewrite using during.
+While we were on holiday, the weather was great. => During our holiday, the weather was great. | During the holiday, the weather was great.
+While the film was on, my phone rang. => During the film, my phone rang.
+While I was at university, I learned Spanish. => During my time at university, I learned Spanish. | During university, I learned Spanish.
+While the meeting was happening, nobody spoke. => During the meeting, nobody spoke.
+
+### order: Put the words in the correct order.
+I / slept / for / ten / hours.
+It / rained / during / the night.
+She / called / while / I / was out.
+We / waited / for / ages.
+
+### match: Match the sentence halves.
+I read a magazine => while I was waiting.
+We went swimming every day => during our holiday.
+They lived abroad => for five years.
+Don’t use your phone => during the meeting.
+She looked after the kids => while I was at work.
+
+@unit B 120
+@summary Use by (= not later than) and until (= up to a time), and by the time + clause.
+## By and until
+By + time = not later than; something will happen at or before that time. Until (or till) = continuing up to a time, then stopping.
+T: by (deadline) | until (continuing up to)
+T: Please finish the report by Friday. | I’ll be at work until 6.
+T: I’ll be home by 7. (at 7 or earlier) | I’ll wait until 7. (and then stop)
+T: The letter should arrive by Monday. | The shop is open until midnight.
+E: Not… until = not before: I didn’t get home until midnight.
+## By the time
+By the time + clause = at or before the moment something happens. We often use the past perfect or future perfect in the other clause.
+E: By the time we arrived, the film had started.
+E: By the time you get this letter, I will have left.
+E: By then = by that time: The party starts at 9. By then I’ll be ready.
+
+### gap: Complete with by or until.
+You need to hand in your essay ___ Friday. => by
+I’ll stay here ___ the rain stops. => until | till
+The shop is open ___ 10 p.m. => until | till
+I’ll be back ___ six at the latest. => by
+We waited ___ midnight, but she didn’t come. => until | till
+Can you reply ___ tomorrow morning? => by
+I didn’t start learning English ___ I was 20. => until | till
+___ the time we got to the station, the train had left. => By
+I’ll be at the office ___ 5, then I’ll go home. => until | till
+I need the money ___ the end of the month. => by
+
+### choice: Choose the correct option.
+Please pay the bill ___ the 15th. => until | *by | till | for
+I’ll wait for you ___ 9 o’clock. => by | *until | by the time | in
+___ the time she called, I had already left. => Until | *By | Since | For
+The museum is closed ___ further notice. => by | *until | for | at
+He didn’t go to bed ___ 3 a.m. => by | *until | for | since
+I should be finished ___ then. => until | *by | till | at
+
+### correct: Correct the mistake in each sentence.
+I must finish this until Monday. => I must finish this by Monday.
+I’ll wait for you by six o’clock. => I’ll wait for you until six o’clock. | I’ll wait for you till six o’clock.
+Until the time we arrived, they had eaten. => By the time we arrived, they had eaten.
+I didn’t know the truth by yesterday. => I didn’t know the truth until yesterday.
+The report must be ready till 5 p.m. => The report must be ready by 5 p.m.
+
+### transform: Rewrite using by the time.
+We arrived. Everyone had gone home before that. => By the time we arrived, everyone had gone home.
+You’ll get home. I’ll have cooked dinner before that. => By the time you get home, I’ll have cooked dinner. | By the time you get home, I will have cooked dinner.
+The police came. The thief had escaped before that. => By the time the police came, the thief had escaped.
+I finished the book. It was very late by then. => By the time I finished the book, it was very late.
+
+### order: Put the words in the correct order.
+I’ll / be / home / by / ten.
+We / stayed / until / the end.
+By / the time / we / got there, / it was dark.
+She / didn’t / call / until / Friday.
+
+### match: Match the sentence halves.
+The tickets must be booked => by the end of the week.
+We danced => until the sun came up.
+By the time I woke up, => everyone had left.
+I can’t give you an answer => until tomorrow.
+The work should be done => by next Monday.

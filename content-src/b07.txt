@@ -1,0 +1,580 @@
+@unit B 38
+@summary Compare if I do (a real possibility) with if I did (an imagined, unlikely or unreal situation).
+## If I do… (real possibility)
+We use if + present simple … will for things that are possible and that we think may really happen.
+E: If it rains this afternoon, we’ll stay at home.
+E: If you don’t hurry, you’ll miss the bus.
+E: I’ll lend you the money if you need it.
+## If I did… (imagined situation)
+We use if + past simple … would for situations that are imaginary or unlikely. The past form does not refer to the past: it shows that the situation is not real.
+T: Real possibility | Imagined situation
+T: If I find a job, I’ll buy a car. (I’m looking for a job.) | If I found a million euros, I’d buy a house. (unlikely)
+T: If we take a taxi, we’ll be on time. | If we had a car, we wouldn’t need taxis. (We don’t have one.)
+E: What would you do if you lost your passport?
+E: If I were rich, I’d travel the world. (were is possible for all persons)
+E: We do not normally use would in the if-part: If I knew, I would tell you. (not If I would know)
+
+### gap: Put the verbs into the correct form.
+If you ___ (study) hard, you’ll pass the exam. => study
+If I ___ (have) more time, I’d learn the piano. => had
+I ___ (call) you if I hear any news. => will call | ’ll call | 'll call
+If he ___ (be) taller, he could be a model. => were | was
+What ___ you ___ (do) if you saw a ghost? => would ; do
+If we ___ (not / leave) now, we’ll be late. => don’t leave | do not leave | don't leave
+I ___ (not / do) that if I were you. => wouldn’t do | would not do | wouldn't do
+If it ___ (not / be) so expensive, I’d buy it. => weren’t | wasn’t | were not | was not
+If you ___ (heat) ice, it melts. => heat
+She ___ (be) angry if she finds out. => will be | ’ll be
+
+### choice: Choose the correct option.
+If I ___ the answer, I would tell you. => know | *knew | would know | had know
+If it ___ tomorrow, we’ll have a barbecue. => will be sunny | *is sunny | was sunny | would be sunny
+I ___ that job if they offered it to me. => will take | *would take | take | took
+If I ___ you, I’d apologise. => am | *were | would be | be
+What will you do if you ___ the train? => would miss | *miss | missed | will miss
+If people ___ more, the world would be healthier. => will walk | *walked | walk | would walk
+
+### correct: Correct the mistake in each sentence.
+If I would have a car, I would drive to work. => If I had a car, I would drive to work. | If I had a car, I’d drive to work.
+If it will rain, we’ll stay inside. => If it rains, we’ll stay inside. | If it rains, we will stay inside.
+I would help you if I can. => I would help you if I could. | I’d help you if I could.
+If she knew, she will tell us. => If she knew, she would tell us. | If she knew, she’d tell us.
+If I am you, I would accept. => If I were you, I would accept. | If I were you, I’d accept.
+
+### transform: Rewrite as an imagined situation with if + past.
+I don’t have a garden, so I can’t grow vegetables. => If I had a garden, I could grow vegetables. | If I had a garden, I would grow vegetables.
+He doesn’t speak English, so he can’t get the job. => If he spoke English, he could get the job. | If he spoke English, he would get the job.
+We don’t live near the sea, so we don’t swim often. => If we lived near the sea, we would swim often. | If we lived near the sea, we’d swim often. | If we lived near the sea, we would swim more often.
+I’m not tall, so I can’t reach the shelf. => If I were tall, I could reach the shelf. | If I was tall, I could reach the shelf.
+
+### order: Put the words in the correct order.
+If / I / were / you, / I’d / say sorry.
+What / would / you / do / if / you / won?
+If / it’s / sunny, / we’ll / go out.
+I’d / buy / it / if / it / were cheaper.
+
+### match: Match the sentence halves.
+If you press this button, => the machine will start.
+If I won the lottery, => I’d give up work.
+If you see Ana, => tell her to call me.
+If I knew her number, => I would call her.
+If we leave now, => we’ll catch the train.
+
+@unit B 39
+@summary Use if + past and I wish + past to talk about present situations that are not real.
+## If I knew… = I don’t know
+In if-sentences about the present, the past form shows the situation is not true now.
+E: If I knew his address, I would send him an invitation. (I don’t know it.)
+E: If she had more money, she would buy a new car. (She doesn’t have much.)
+E: It would be nice if the weather were better.
+## I wish I knew…
+We use I wish + past simple for a present situation that we would like to be different. After wish we can use were instead of was. I wish I could = I would like to be able to.
+T: Reality | Wish
+T: I don’t know the answer. | I wish I knew the answer.
+T: I can’t swim. | I wish I could swim.
+T: It’s raining. | I wish it weren’t raining. / I wish it wasn’t raining.
+T: I live in a small flat. | I wish I lived in a bigger flat.
+E: I wish you were here.
+E: Do not use would for your own situation: I wish I had a car. (not I wish I would have)
+
+### gap: Complete with the correct form of the verb in brackets.
+I wish I ___ (have) a brother. => had
+If I ___ (know) the answer, I’d tell you. => knew
+I wish I ___ (can) speak Italian. => could
+I wish it ___ (be) the weekend. => were | was
+If you ___ (live) closer, we could see each other more often. => lived
+I wish I ___ (not / have to) work today. => didn’t have to | did not have to | didn't have to
+I wish we ___ (not / live) in such a noisy street. => didn’t live | did not live | didn't live
+If he ___ (be) more patient, he’d be a good teacher. => were | was
+I wish you ___ (be) here with us. => were | was
+If I ___ (not / be) so tired, I’d come out with you. => weren’t | wasn’t | were not | was not
+
+### choice: Choose the correct option.
+I wish I ___ the guitar. => can play | *could play | would play | play
+If I ___ more time, I would help you. => have | *had | would have | will have
+I wish my flat ___ bigger. => is | *were | would be | be
+I wish I ___ so much work to do. => don’t have | *didn’t have | won’t have | haven’t
+If she ___ how to drive, she could get the job. => knows | *knew | would know | had known
+I wish I ___ where my keys are. => know | *knew | would know | known
+
+### correct: Correct the mistake in each sentence.
+I wish I would have a car. => I wish I had a car.
+If I would know, I would tell you. => If I knew, I would tell you. | If I knew, I’d tell you.
+I wish I can come to your party. => I wish I could come to your party.
+I wish it is summer. => I wish it were summer. | I wish it was summer.
+If I have wings, I would fly. => If I had wings, I would fly. | If I had wings, I’d fly.
+
+### transform: Write a sentence with I wish.
+I don’t speak Chinese. => I wish I spoke Chinese. | I wish I could speak Chinese.
+I can’t play tennis. => I wish I could play tennis.
+I’m not on holiday. => I wish I were on holiday. | I wish I was on holiday.
+I have to get up early tomorrow. => I wish I didn’t have to get up early tomorrow.
+
+### order: Put the words in the correct order.
+I / wish / I / knew / the answer.
+If / I / had / a car, / I’d drive.
+I / wish / I / could / stay longer.
+I / wish / it / weren’t / so cold.
+
+### match: Match the realities with the wishes.
+I don’t have a garden. => I wish I had a garden.
+I can’t dance. => I wish I could dance.
+It’s Monday. => I wish it were Saturday.
+I’m always tired. => I wish I had more energy.
+My job is boring. => I wish my job were more interesting.
+
+@unit B 40
+@summary Use if + past perfect and I wish + past perfect to talk about imagined situations in the past.
+## If I had known… (third conditional)
+To talk about something that did not happen in the past, we use if + had + past participle, and would / could / might have + past participle in the other part.
+E: If I had known you were in hospital, I would have visited you. (I didn’t know.)
+E: If she hadn’t missed the bus, she wouldn’t have been late.
+E: We might have won if we had trained harder.
+E: Do not use would have in the if-part: If I had seen you… (not If I would have seen you)
+## I wish I had known…
+I wish + past perfect is used to express regret about the past. If only… is similar but stronger.
+T: What happened | Regret
+T: I didn’t study. | I wish I had studied.
+T: I said something stupid. | I wish I hadn’t said that.
+T: We went by car. | If only we had taken the train!
+E: I wish I had listened to your advice.
+E: Note: I wish I could have gone = I wanted to go but it was impossible.
+
+### gap: Complete with the correct form of the verb in brackets.
+If I ___ (know) about the party, I would have come. => had known | ’d known
+If you had told me, I ___ (help) you. => would have helped | ’d have helped
+I wish I ___ (not / eat) so much. I feel sick. => hadn’t eaten | had not eaten | hadn't eaten
+She ___ (not / fail) the exam if she had studied. => wouldn’t have failed | would not have failed | wouldn't have failed
+If we ___ (leave) earlier, we wouldn’t have missed the plane. => had left | ’d left
+I wish I ___ (go) to university. => had gone | ’d gone
+If he ___ (not / drive) so fast, he wouldn’t have crashed. => hadn’t driven | had not driven | hadn't driven
+What ___ you ___ (do) if you had lost your passport? => would ; have done
+I wish you ___ (tell) me the truth. => had told | ’d told
+If it ___ (not / rain), we would have gone to the beach. => hadn’t rained | had not rained | hadn't rained
+
+### choice: Choose the correct option.
+If I ___ the ad, I wouldn’t have applied. => didn’t see | *hadn’t seen | wouldn’t have seen | haven’t seen
+If you had asked, I ___ you a lift. => would give | *would have given | had given | will give
+I wish I ___ that car. It was a mistake. => didn’t buy | *hadn’t bought | wouldn’t buy | don’t buy
+If she had been more careful, she ___ her phone. => wouldn’t lose | *wouldn’t have lost | hadn’t lost | won’t lose
+If only I ___ harder at school! => studied | *had studied | would study | have studied
+We ___ the match if our best player hadn’t been injured. => would win | *might have won | had won | will win
+
+### correct: Correct the mistake in each sentence.
+If I would have known, I would have come. => If I had known, I would have come. | If I’d known, I would have come.
+I wish I didn’t say that yesterday. => I wish I hadn’t said that yesterday. | I wish I had not said that yesterday.
+If she had studied, she would pass. (She didn’t pass.) => If she had studied, she would have passed.
+If we had took a map, we wouldn’t have got lost. => If we had taken a map, we wouldn’t have got lost.
+I wish I have seen the film. => I wish I had seen the film.
+
+### transform: Write a sentence with if + past perfect.
+I didn’t know you were ill, so I didn’t visit you. => If I had known you were ill, I would have visited you.
+She didn’t hear the alarm, so she was late. => If she had heard the alarm, she wouldn’t have been late. | If she had heard the alarm, she would not have been late.
+We didn’t book, so we didn’t get a table. => If we had booked, we would have got a table. | If we had booked, we would have gotten a table.
+He wasn’t careful, so he fell. => If he had been careful, he wouldn’t have fallen. | If he had been careful, he would not have fallen.
+
+### order: Put the words in the correct order.
+If / I’d / known, / I’d / have / helped.
+I / wish / I / hadn’t / lost / it.
+What / would / you / have / done?
+If only / we / had / left / earlier!
+
+### match: Match the sentence halves.
+If I had seen the sign, => I would have stopped.
+If you had told me earlier, => I could have helped.
+I wish I had taken a photo. => It was a beautiful view.
+If she hadn’t gone to that party, => she wouldn’t have met her husband.
+If only I hadn’t sent => that angry email!
+
+@unit B 41
+@summary Use wish with the past simple, past perfect and would to talk about different kinds of wishes.
+## Three patterns with wish
+Wish can be followed by three different structures, depending on whether we talk about the present, the past, or something we want someone to change.
+T: Pattern | Use | Example
+T: wish + past simple | present situation we want to be different | I wish I had more money.
+T: wish + past perfect | regret about the past | I wish I had saved more money.
+T: wish + would | we want someone or something to change; often a complaint | I wish you would stop talking.
+E: I wish I lived in the country.
+E: I wish I hadn’t sold my old guitar.
+E: I wish the bus would come.
+## Wish and hope; wish + would
+We use hope (not wish) for things that are possible in the future: I hope you pass the exam. We can wish somebody something: I wish you luck. We cannot use I wish I would…, but I wish I could… is fine. Wish + would is not used for things that cannot change: I wish he were taller (not would be).
+E: I hope it doesn’t rain tomorrow. (possible)
+E: I wish it would stop raining. (I want it to stop.)
+E: We wish you a happy new year.
+E: I wish you wouldn’t leave your shoes in the hall. (a complaint)
+
+### gap: Complete with the correct form of the verb in brackets.
+I wish I ___ (be) better at maths. => were | was
+I wish you ___ (stop) biting your nails. => would stop
+I wish I ___ (not / spend) all my money yesterday. => hadn’t spent | had not spent | hadn't spent
+I wish my neighbours ___ (be) quieter. => were | would be
+I hope you ___ (have) a great holiday. => have
+I wish I ___ (see) the concert last night. Everyone says it was fantastic. => had seen | ’d seen
+I wish it ___ (stop) snowing. => would stop
+I wish I ___ (can) remember her name. => could
+I wish we ___ (not / have to) go home. => didn’t have to | did not have to | didn't have to
+I wish you ___ (not / leave) your clothes on the floor. => wouldn’t leave | would not leave | wouldn't leave
+
+### choice: Choose the correct option.
+I ___ you get the job. => wish | *hope | want | would
+I wish I ___ to the party last night. => went | *had gone | would go | have gone
+I wish he ___ so loudly. It’s annoying. => doesn’t talk | *wouldn’t talk | hadn’t talked | won’t talk
+I wish I ___ taller. => would be | *were | had been | am
+I wish I ___ the answer to this question. => would know | *knew | know | will know
+We ___ you a merry Christmas. => hope | *wish | want | like
+
+### correct: Correct the mistake in each sentence.
+I wish I would be rich. => I wish I were rich. | I wish I was rich.
+I wish you pass your test tomorrow. => I hope you pass your test tomorrow.
+I wish I didn’t lose my phone last week. => I wish I hadn’t lost my phone last week. | I wish I had not lost my phone last week.
+I wish you will stop shouting. => I wish you would stop shouting.
+I wish I can drive. => I wish I could drive.
+
+### transform: Write a sentence with wish.
+I’m sorry I didn’t go to the meeting. => I wish I had gone to the meeting. | I wish I’d gone to the meeting.
+It’s annoying that you always interrupt me. => I wish you wouldn’t interrupt me. | I wish you would stop interrupting me.
+It’s a pity I don’t live near my family. => I wish I lived near my family.
+I regret telling him my secret. => I wish I hadn’t told him my secret. | I wish I had not told him my secret.
+
+### order: Put the words in the correct order.
+I / wish / you / would / listen to me.
+I / hope / you / feel / better soon.
+I / wish / I / had / studied harder.
+I / wish / I / weren’t / so busy.
+
+### match: Match the sentence halves.
+I wish you would => turn the TV down.
+I hope => the weather is good tomorrow.
+I wish I had => booked a better hotel.
+I wish I lived => closer to work.
+I wish you a => happy birthday.
+
+@unit B 42
+@summary Form the passive with be + past participle (is done, was done) and use it when the action is more important than who does it.
+## Form and use
+The passive is be + past participle. We use it when we don’t know or don’t care who does the action, or when it is obvious. If we want to say who does it, we use by.
+T: Active | Passive
+T: Someone cleans the office every day. | The office is cleaned every day.
+T: Someone stole my bike yesterday. | My bike was stolen yesterday.
+T: Marie Curie discovered radium. | Radium was discovered by Marie Curie.
+E: Butter is made from milk.
+E: The castle was built in the 13th century.
+E: How is this word pronounced?
+## Present simple and past simple passive
+The verb be shows the tense; the past participle stays the same. Questions and negatives are made with be, not do.
+T: Tense | Passive form | Example
+T: present simple | am/is/are + done | English is spoken all over the world.
+T: past simple | was/were + done | We were invited to the wedding.
+T: negative | isn’t/wasn’t + done | The letter wasn’t sent.
+T: question | is/was… done? | Where was the film made?
+E: Many accidents are caused by careless driving.
+E: I was born in 1999. (not I am born)
+
+### gap: Complete with the present simple or past simple passive.
+Rice ___ (grow) in many Asian countries. => is grown
+The Mona Lisa ___ (paint) by Leonardo da Vinci. => was painted
+These cars ___ (make) in Japan. => are made
+When ___ the bridge ___ (build)? => was ; built
+I ___ (bear) in a small town. => was born
+The windows ___ (clean) every week. => are cleaned
+The match ___ (cancel) because of the rain. => was cancelled | was canceled
+How ___ your name ___ (spell)? => is ; spelt | spelled
+The thieves ___ (not / catch). => weren’t caught | were not caught | weren't caught
+Visitors ___ (ask) not to take photos. => are asked
+
+### choice: Choose the correct option.
+The letters ___ yesterday. => sent | *were sent | are sent | was sent
+This house ___ in 1880. => built | *was built | is built | has built
+Cheese ___ from milk. => makes | *is made | made | was make
+My phone ___ last night. => stole | *was stolen | is stolen | was stole
+Where ___ these shoes made? => are | *were | did | was
+The office ___ every evening. => cleans | *is cleaned | cleaned | is clean
+
+### correct: Correct the mistake in each sentence.
+The museum was build in 1920. => The museum was built in 1920.
+English speaks in many countries. => English is spoken in many countries.
+I am born in Paris. => I was born in Paris.
+The car was repair yesterday. => The car was repaired yesterday.
+These photos was taken by my father. => These photos were taken by my father.
+
+### transform: Rewrite the sentences in the passive.
+Someone stole my wallet. => My wallet was stolen.
+They grow coffee in Brazil. => Coffee is grown in Brazil.
+Picasso painted this picture. => This picture was painted by Picasso.
+They don’t allow dogs in the shop. => Dogs aren’t allowed in the shop. | Dogs are not allowed in the shop.
+
+### order: Put the words in the correct order.
+The book / was / written / in 1950.
+These cakes / are / made / by hand.
+Where / was / your car / found?
+The meeting / was / postponed / until Friday.
+
+### match: Match the subjects with the passive sentences.
+Paper => is made from wood.
+The telephone => was invented by Bell.
+Spanish => is spoken in Mexico.
+The pyramids => were built thousands of years ago.
+Champagne => is produced in France.
+
+@unit B 43
+@summary Form the passive after modals and with be done, been done and being done.
+## Infinitive passive: be done
+After modal verbs (will, can, must, should, might…) and after going to, have to, want to, etc. we use be + past participle.
+T: Active | Passive
+T: They will finish the work soon. | The work will be finished soon.
+T: You must clean the room. | The room must be cleaned.
+T: Someone should tell him. | He should be told.
+E: The problem can be solved easily.
+E: This form has to be signed.
+## Perfect passive: have been done
+After modal verbs + have, and in the present perfect / past perfect, we use been + past participle.
+E: The road has been repaired.
+E: My car had been stolen.
+E: The letter should have been sent yesterday.
+E: The window might have been broken by the wind.
+## -ing passive: being done
+After verbs like enjoy, avoid, hate, and after prepositions, we use being + past participle. In the continuous tenses we also use being.
+E: I don’t like being told what to do.
+E: She hates being photographed.
+E: The house is being painted at the moment.
+E: We were being followed.
+
+### gap: Complete with be, been or being + past participle of the verb in brackets.
+This letter must ___ (send) today. => be sent
+The car has ___ (repair). You can collect it. => been repaired
+I don’t like ___ (laugh) at. => being laughed
+The new hospital will ___ (open) next year. => be opened
+The road is ___ (build) at the moment. => being built
+The tickets should have ___ (book) weeks ago. => been booked
+Nobody enjoys ___ (criticise). => being criticised | being criticized
+This room needs to ___ (clean). => be cleaned
+Our flight has ___ (cancel). => been cancelled | been canceled
+I think we are ___ (follow). => being followed
+
+### choice: Choose the correct option.
+The problem can ___ quickly. => solve | *be solved | been solved | being solved
+The documents have ___. => be signed | *been signed | being signed | signing
+She avoided ___ by the photographers. => be seen | *being seen | been seen | seen
+The house is ___ at the moment. => painting | *being painted | been painted | be painted
+The meeting might have ___. => be cancelled | *been cancelled | being cancelled | cancel
+The rubbish has to ___ out every Monday. => take | *be taken | being taken | been taken
+
+### correct: Correct the mistake in each sentence.
+The work will be finish tomorrow. => The work will be finished tomorrow.
+The bill has be paid. => The bill has been paid.
+I hate be told what to do. => I hate being told what to do.
+The house is been cleaned now. => The house is being cleaned now.
+This should have been do yesterday. => This should have been done yesterday.
+
+### transform: Rewrite in the passive.
+They will build a new school next year. => A new school will be built next year.
+Someone has broken the window. => The window has been broken.
+You must not leave bags here. => Bags must not be left here. | Bags mustn’t be left here.
+They are repairing the bridge. => The bridge is being repaired.
+
+### order: Put the words in the correct order.
+The results / will / be / announced / tomorrow.
+My bike / has / been / stolen / again.
+I / don’t / like / being / interrupted.
+The road / is / being / repaired.
+
+### match: Match the sentence halves.
+The decision has => been made.
+Applications must => be received by Friday.
+The children love => being read to.
+The new bridge is => being built now.
+The mistake should have => been noticed earlier.
+
+@unit B 44
+@summary Make passives from verbs with two objects, use get + past participle, and form the passive with born and continuous tenses.
+## Verbs with two objects
+Some verbs (give, send, offer, show, tell, ask, pay, teach, promise) can have two objects. Either object can become the subject of a passive sentence; the person is more usual.
+T: Active | Passive (person) | Passive (thing)
+T: They gave me a present. | I was given a present. | A present was given to me.
+T: They offered her the job. | She was offered the job. | The job was offered to her.
+E: We were shown the new office.
+E: Have you been told about the change?
+## I was born / get + past participle
+We say I was born (not I am born). We can use get instead of be in the passive for things that happen by accident or unexpectedly, mainly in informal speech: get hurt, get damaged, get stolen, get paid, get invited, get married.
+E: Where were you born?
+E: He got injured in the match.
+E: I don’t get paid very much.
+E: Did you get invited to the party?
+## Continuous passive
+Present continuous: is being done. Past continuous: was being done.
+E: The carpet is being cleaned.
+E: I felt I was being watched.
+
+### gap: Complete with a passive form of the verb in brackets.
+I ___ (give) a lovely present for my birthday. => was given
+She ___ (offer) a job in London last week. => was offered
+We ___ (not / tell) about the delay. => weren’t told | were not told | weren't told
+He ___ (get / injure) playing rugby. => got injured
+Where ___ you ___ (bear)? => were ; born
+The students ___ (teach) by a native speaker this year. => are being taught | are taught
+They ___ (get / marry) last summer. => got married
+I ___ (pay) twice a month. => am paid | get paid | ’m paid
+The children ___ (show) how to make bread. => were shown
+Our car ___ (get / steal) while we were on holiday. => got stolen
+
+### choice: Choose the correct option.
+I ___ a bonus last year. => gave | *was given | was give | given
+Be careful or you’ll ___ hurt. => be getting | *get | got | getting
+She ___ in 1995. => is born | *was born | born | has born
+The hotel ___ at the moment, so it’s closed. => is renovating | *is being renovated | renovates | was renovated by
+We ___ to the wedding. => didn’t get invite | *didn’t get invited | didn’t invited | weren’t invite
+He ___ a new phone by his parents. => was bought for | *was bought | bought | has bought
+
+### correct: Correct the mistake in each sentence.
+I am born in Lyon. => I was born in Lyon.
+She was offer a better salary. => She was offered a better salary.
+He got hurt badly when he was fell. => He got hurt badly when he fell.
+We were showed the way by a policeman. => We were shown the way by a policeman.
+The room is been cleaned right now. => The room is being cleaned right now.
+
+### transform: Rewrite with the person as subject.
+They sent me an invitation. => I was sent an invitation.
+Someone told us the news. => We were told the news.
+They paid her 500 euros. => She was paid 500 euros.
+They asked him a difficult question. => He was asked a difficult question.
+
+### order: Put the words in the correct order.
+I / was / given / a second chance.
+Where / were / you / born?
+He / got / caught / by the police.
+We / were / offered / free tickets.
+
+### match: Match the sentence halves.
+Many houses got => damaged in the storm.
+I was told => to wait outside.
+She got => married in June.
+The winners were given => a gold medal.
+My grandfather was born => in a small village.
+
+@unit B 45
+@summary Use it is said that…, he is said to… and be supposed to for reporting what people say or believe, and for what is expected.
+## It is said that… / He is said to…
+With verbs like say, believe, think, know, report, expect, consider, we can use two passive structures.
+T: Structure | Example
+T: It is said that + clause | It is said that he is very rich.
+T: Subject + is said to + infinitive | He is said to be very rich.
+T: Subject + is said to have + past participle (past) | He is said to have made his money in oil.
+E: It is believed that the painting is a fake. → The painting is believed to be a fake.
+E: It is thought that two people were injured. → Two people are thought to have been injured.
+E: It is expected that prices will rise. → Prices are expected to rise.
+## Be supposed to
+Be supposed to can mean “it is said” (He is supposed to be a good cook). It also means what is intended, arranged or expected, often when this is different from what happens. Not supposed to = not allowed.
+E: The film is supposed to be very funny.
+E: The train was supposed to arrive at 9, but it was late.
+E: You’re not supposed to park here.
+E: What are we supposed to do now?
+
+### gap: Complete the sentences.
+It is said that the castle ___ haunted. => is
+The castle is said ___ haunted. => to be
+The thief is believed ___ escaped through the window. => to have
+It ___ expected that the economy will grow. => is
+He is thought ___ (be) about 90 years old. => to be
+The meeting ___ supposed to start at ten, but it started late. => was
+You’re not ___ to smoke in here. => supposed
+The new restaurant is supposed ___ (be) excellent. => to be
+The company is reported ___ (make) a loss last year. => to have made
+It is known ___ she was born in Ireland. => that
+
+### choice: Choose the correct option.
+The president is expected ___ a speech tomorrow. => give | *to give | giving | to have given
+It ___ that the fire was started deliberately. => says | *is believed | believes | is believed to
+She is said ___ in China for many years. => to live there | *to have lived | living | lived
+You ___ use your phone during the exam. => are supposed to not | *are not supposed to | not supposed | supposed not
+I was supposed ___ Kate yesterday, but I forgot. => calling | *to call | to have call | call
+The suspects are thought ___ the country. => to leave yesterday | *to have left | have left | leaving
+
+### correct: Correct the mistake in each sentence.
+It says that he is a genius. => It is said that he is a genius.
+He is said be very generous. => He is said to be very generous.
+They are believed to escaped last night. => They are believed to have escaped last night.
+You are supposed not to eat in the library. => You aren’t supposed to eat in the library. | You are not supposed to eat in the library.
+She supposed to be here at 8. => She is supposed to be here at 8. | She’s supposed to be here at 8. | She was supposed to be here at 8.
+
+### transform: Rewrite beginning with the subject given.
+It is said that the hotel is very expensive. — The hotel… => The hotel is said to be very expensive.
+It is believed that the robbers stole a car. — The robbers… => The robbers are believed to have stolen a car.
+It is expected that the minister will resign. — The minister… => The minister is expected to resign.
+It is reported that two people were hurt. — Two people… => Two people are reported to have been hurt.
+
+### order: Put the words in the correct order.
+The house / is / said / to / be / haunted.
+You’re / not / supposed / to / park here.
+He / is / believed / to / have / left the country.
+It / is / expected / that / prices / will rise.
+
+### match: Match the sentence halves.
+This restaurant is supposed to => be the best in town.
+The bus was supposed to => arrive ten minutes ago.
+The painting is believed to => be worth millions.
+The fire is thought to => have started in the kitchen.
+You aren’t supposed to => walk on the grass.
+
+@unit B 46
+@summary Use have something done (or get something done) when someone else does a job for us, and for unpleasant things that happen to us.
+## Have something done
+Have + object + past participle means we arrange for somebody else to do something for us, often a service we pay for. Get something done means the same and is more informal.
+T: Structure | Example
+T: have + object + past participle | I had my hair cut yesterday.
+T: get + object + past participle | We’re getting the kitchen painted.
+T: question | Where do you have your car serviced?
+E: Compare: I cut my hair. (I did it myself.) / I had my hair cut. (Someone did it for me.)
+E: How often do you have your eyes tested?
+E: We need to get the roof repaired.
+## Have something done = something bad happened
+Have something done can also be used when something happens to somebody or their belongings, usually something unpleasant.
+E: She had her phone stolen on the bus.
+E: He had his nose broken in a fight.
+E: We had our flight cancelled.
+
+### gap: Complete with have/get something done in the correct form.
+I ___ my car ___ (service) last week. => had | got ; serviced
+We’re ___ a new kitchen ___ (fit) next month. => having | getting ; fitted
+Where do you ___ your hair ___ (cut)? => have | get ; cut
+She ___ her bag ___ (steal) at the station. => had ; stolen
+You should ___ your eyes ___ (test). => have | get ; tested
+I need to ___ this jacket ___ (clean). => have | get ; cleaned
+They ___ their house ___ (paint) at the moment. => are having | are getting ; painted
+He ___ his passport ___ (renew) yesterday. => had | got ; renewed
+Have you ever ___ your photo ___ (take) by a professional? => had ; taken
+We ___ our windows ___ (break) by vandals. => had ; broken
+
+### choice: Choose the correct option.
+I ___ my teeth checked twice a year. => am | *have | do | make
+She’s going to have her ears ___. => pierce | *pierced | piercing | to pierce
+We had our car ___ while we were on holiday. => steal | *stolen | stole | to steal
+Where did you ___ your nails done? => make | *get | do | be
+I didn’t repair the roof myself. I ___. => had repaired it | *had it repaired | repaired it had | it had repaired
+He’s ___ his house rebuilt after the fire. => having to | *having | had to | making
+
+### correct: Correct the mistake in each sentence.
+I had cut my hair at the hairdresser’s. => I had my hair cut at the hairdresser’s.
+We are having painted the house. => We are having the house painted.
+She had her purse steal. => She had her purse stolen.
+Where do you get repaired your shoes? => Where do you get your shoes repaired?
+I must have my car to wash. => I must have my car washed.
+
+### transform: Rewrite using have something done.
+A mechanic repaired my car. => I had my car repaired.
+Someone stole his wallet. => He had his wallet stolen.
+A photographer will take our wedding photos. => We will have our wedding photos taken.
+A painter is painting our flat. => We are having our flat painted. | We’re having our flat painted.
+
+### order: Put the words in the correct order.
+I / had / my hair / cut / yesterday.
+We’re / getting / the roof / fixed.
+She / had / her bike / stolen.
+When / did / you / have / it / done?
+
+### match: Match the sentence halves.
+I’m going to the dentist => to have a tooth taken out.
+The car is making a strange noise. => I need to get it checked.
+She had her bag stolen => while she was on the train.
+We had a swimming pool => built in the garden.
+He had his ankle broken => during the match.

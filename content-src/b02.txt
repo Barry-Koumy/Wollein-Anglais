@@ -1,0 +1,388 @@
+@unit B 7
+@summary Use the present perfect (have/has + past participle) for past actions that have a result or connection now.
+## Form
+The present perfect is have/has + past participle (worked, finished, gone, seen, done…).
+T: Positive | Negative | Question
+T: I/we/you/they have (’ve) lost | I haven’t lost | Have you lost…?
+T: he/she/it has (’s) lost | she hasn’t lost | Has he lost…?
+E: I’ve lost my keys. (I don’t have them now.)
+E: Has the post arrived?
+E: They haven’t decided yet.
+## Past action, present result
+We use the present perfect when we think about a past action and its connection with now. We don’t say exactly when it happened. It is common for news and new information.
+E: Somebody has broken the window. (It is broken now.)
+E: The police have arrested two men in connection with the robbery.
+E: Look! It’s stopped raining.
+E: Have you heard? Emma has got a new job.
+## Gone or been?
+He has gone to Spain = he is there now or on his way. He has been to Spain = he went there and has come back.
+E: “Where’s Ana?” “She’s gone to the shop.”
+E: I’ve been to the shop. I bought some milk.
+
+### gap: Complete with the present perfect of the verb in brackets.
+Oh no! I ___ (forget) my password again. => have forgotten | ’ve forgotten | 've forgotten
+The price of petrol ___ (go up) a lot. => has gone up | ’s gone up
+___ you ___ (finish) your homework? => Have ; finished
+They ___ (not / arrive) yet. => haven’t arrived | have not arrived | haven't arrived
+Somebody ___ (take) my umbrella. => has taken | ’s taken
+I ___ (cut) my finger. It’s bleeding. => have cut | ’ve cut | 've cut
+___ Mark ___ (call) you back? => Has ; called
+Scientists ___ (discover) a new species of frog. => have discovered | ’ve discovered
+We ___ (not / see) the new film. => haven’t seen | have not seen | haven't seen
+Look! Someone ___ (park) in front of our garage. => has parked | ’s parked
+
+### choice: Choose the correct option.
+“Is Tom here?” “No, he ___ home.” => has been | *has gone | goes | is gone
+I can’t walk. I ___ my ankle. => *’ve hurt | hurt | ’m hurting | had hurt
+___ you ever ___ to Mexico? => Did / been | *Have / been | Have / gone | Are / been
+The company ___ 200 new workers. => *has employed | have employed | employ | is employed
+Sorry, I ___ your name. => forget | *’ve forgotten | ’m forgetting | have forget
+She ___ her bike, so she’s walking to work. => *’s sold | sell | has sell | is sold
+
+### correct: Correct the mistake in each sentence.
+I have lose my glasses. => I have lost my glasses. | I’ve lost my glasses.
+Have you finish the report? => Have you finished the report?
+She has went to the bank. => She has gone to the bank. | She’s gone to the bank.
+They hasn’t replied to my message. => They haven’t replied to my message. | They have not replied to my message.
+Where are my keys? Somebody took them! I can’t find them. => Where are my keys? Somebody has taken them! I can’t find them. | Where are my keys? Somebody’s taken them! I can’t find them.
+
+### transform: Write a sentence with the present perfect to explain the situation.
+Tom had long hair. Now it is short. (cut) => Tom has cut his hair. | Tom’s cut his hair.
+The bus fare was 2 euros. Now it is 3 euros. (go up) => The bus fare has gone up. | The bus fare’s gone up.
+Sara was in Rome. Now she is home. (come back) => Sara has come back. | Sara’s come back.
+I had a phone. Now I can’t find it. (lose) => I have lost my phone. | I’ve lost my phone.
+
+### order: Put the words in the correct order.
+Have / you / seen / my glasses?
+The weather / has / changed / a lot.
+I / haven’t / heard / from Mia.
+Somebody / has / eaten / all the biscuits.
+
+### match: Match the sentences with what they mean.
+He’s gone to Japan. => He is in Japan now.
+He’s been to Japan. => He visited it and came back.
+I’ve lost my wallet. => I don’t have it now.
+The shop has closed. => It isn’t open now.
+She’s painted the kitchen. => The kitchen looks different now.
+
+@unit B 8
+@summary Use the present perfect with ever, never, just, already, yet and with periods of time up to now.
+## Experience: ever and never
+We use the present perfect to talk about experiences in our life up to now: ever in questions, never in negatives. It’s the first time… is followed by the present perfect.
+E: Have you ever eaten octopus?
+E: I’ve never been in a helicopter.
+E: This is the first time I’ve driven on the left.
+E: She’s read all of his novels.
+## Just, already and yet
+Just = a short time ago. Already = sooner than expected. Yet = until now (in questions and negatives, at the end).
+T: Word | Position | Example
+T: just | before the participle | I’ve just had lunch.
+T: already | before the participle | They’ve already left.
+T: yet | end of the sentence | Have you finished yet? / I haven’t finished yet.
+E: “Do you want something to eat?” “No thanks, I’ve just eaten.”
+## Unfinished periods
+We use the present perfect with periods of time that continue up to now: today, this week, this year, recently, lately, so far.
+E: I haven’t seen Paul this week.
+E: Have you been busy recently?
+E: We’ve sold 300 tickets so far.
+
+### gap: Complete with the present perfect and the word in brackets.
+I ___ (never / ride) a horse. => have never ridden | ’ve never ridden | 've never ridden
+___ you ___ (ever / be) to Iceland? => Have ; ever been
+The film ___ (just / start). Sit down! => has just started | ’s just started
+I ___ (already / tell) you twice! => have already told | ’ve already told | 've already told
+Have you booked the hotel ___? => yet
+We ___ (not / decide) where to go yet. => haven’t decided | have not decided | haven't decided
+It’s the first time I ___ (see) snow. => have seen | ’ve seen | 've seen
+How many cups of coffee ___ you ___ (have) today? => have ; had
+She ___ (not / call) me recently. => hasn’t called | has not called | hasn't called
+“Where’s Max?” “He ___ (just / go) out.” => has just gone | ’s just gone
+
+### choice: Choose the correct option.
+Have you ___ played golf? => yet | *ever | already | just
+I haven’t done the shopping ___. => already | just | *yet | ever
+“Is Kate here?” “No, she’s ___ left.” => yet | *just | ever | still
+This is the first time I ___ a speech. => give | gave | *’ve given | am giving
+We’ve ___ visited that museum. Let’s go somewhere else. => yet | *already | ever | still
+I ___ him this month. => didn’t see | *haven’t seen | don’t see | wasn’t seen
+
+### correct: Correct the mistake in each sentence.
+I have never went to Africa. => I have never been to Africa. | I’ve never been to Africa.
+Have you finished already the report? => Have you already finished the report?
+She has yet seen the film. => She hasn’t seen the film yet. | She has not seen the film yet.
+It’s the first time I eat sushi. => It’s the first time I’ve eaten sushi. | It’s the first time I have eaten sushi.
+I just have had breakfast. => I have just had breakfast. | I’ve just had breakfast.
+
+### transform: Rewrite using the word in brackets.
+I haven’t done it before. (never) => I have never done it before. | I’ve never done it before.
+They went out a moment ago. (just) => They have just gone out. | They’ve just gone out.
+Is the letter written? (yet) => Have you written the letter yet?
+She did the washing-up earlier than I expected. (already) => She has already done the washing-up. | She’s already done the washing-up.
+
+### order: Put the words in the correct order.
+Have / you / ever / been / to India?
+I / have / just / sent / you an email.
+We / haven’t / heard / the results / yet.
+He / has / already / spent / all his money.
+
+### match: Match the questions and answers.
+Have you ever met a famous person? => No, never.
+Has the film started yet? => Yes, it’s just started.
+Have you done your homework? => Yes, I’ve already done it.
+Have you seen Rita this week? => No, I haven’t seen her for days.
+Is this your first visit to London? => Yes, I’ve never been here before.
+
+@unit B 9
+@summary Use the present perfect continuous (have/has been + -ing) for activities that started in the past and are still going on or have just stopped.
+## Form
+The present perfect continuous is have/has been + verb-ing.
+T: Positive | Negative | Question
+T: I/you/we/they have been waiting | I haven’t been waiting | Have you been waiting?
+T: he/she/it has been waiting | she hasn’t been waiting | Has it been raining?
+E: I’ve been waiting for you since 9 o’clock.
+E: It has been raining all day.
+## Recently stopped activity with a result now
+We use it for an activity that has been happening recently and has just stopped, often with a visible result now.
+E: “Why are your hands dirty?” “I’ve been fixing my bike.”
+E: You’re out of breath. Have you been running?
+E: Her eyes are red. She’s been crying.
+## Activity continuing up to now
+We also use it with how long, for and since for an activity that started in the past and is still continuing.
+E: How long have you been learning English?
+E: They’ve been living here for ten years.
+E: I’ve been feeling tired lately.
+
+### gap: Complete with the present perfect continuous of the verb in brackets.
+I ___ (look) for my keys for half an hour. => have been looking | ’ve been looking | 've been looking
+It ___ (snow) since this morning. => has been snowing | ’s been snowing
+How long ___ you ___ (wait)? => have ; been waiting
+She ___ (study) very hard recently. => has been studying | ’s been studying
+Why are you so tired? What ___ you ___ (do)? => have ; been doing
+We ___ (not / sleep) well lately. => haven’t been sleeping | have not been sleeping | haven't been sleeping
+They ___ (talk) on the phone for two hours! => have been talking | ’ve been talking
+The kitchen smells of onions. ___ you ___ (cook)? => Have ; been cooking
+He ___ (work) here since March. => has been working | ’s been working
+My back hurts. I ___ (garden) all morning. => have been gardening | ’ve been gardening | 've been gardening
+
+### choice: Choose the correct option.
+You look hot. ___ running? => Did you | *Have you been | Are you | Have you
+How long ___ here? => are you living | *have you been living | do you live | you have lived
+It ___ all week. The ground is very wet. => rains | *’s been raining | is raining | rained
+I ___ about you lately. => *’ve been thinking | think | thought | ’m thinking
+She ___ for that company since 2019. => works | *has been working | is working | worked
+Why is the grass wet? ___ raining? => Was it | *Has it been | Is it | Did it
+
+### correct: Correct the mistake in each sentence.
+I am waiting here since two o’clock. => I have been waiting here since two o’clock. | I’ve been waiting here since two o’clock.
+How long have you been study Spanish? => How long have you been studying Spanish?
+She has being working too hard. => She has been working too hard. | She’s been working too hard.
+They have been live in this town for years. => They have been living in this town for years. | They’ve been living in this town for years.
+Have you been wait long? => Have you been waiting long?
+
+### transform: Write a sentence with the present perfect continuous to explain the situation.
+Her eyes are red. (she / cry) => She has been crying. | She’s been crying.
+The road is wet. (it / rain) => It has been raining. | It’s been raining.
+You are covered in paint. (you / paint / the house) => You have been painting the house. | You’ve been painting the house.
+He is out of breath. (he / run) => He has been running. | He’s been running.
+
+### order: Put the words in the correct order.
+How / long / have / you / been / waiting?
+I’ve / been / trying / to call you / all day.
+We / have / been / walking / for hours.
+What / have / you / been / doing / lately?
+
+### match: Match the situations with the explanations.
+Your hands are black. => I’ve been repairing the car.
+The floor is wet. => I’ve been washing it.
+I’m exhausted. => I’ve been working since six.
+She knows a lot about birds. => She’s been studying them for years.
+The children are dirty. => They’ve been playing in the mud.
+
+@unit B 10
+@summary Compare the present perfect continuous (activity, how long) with the present perfect simple (result, how much / how many).
+## Activity or result?
+The present perfect continuous focuses on the activity itself; it may or may not be finished. The present perfect simple focuses on the completed result.
+T: Continuous (activity) | Simple (result)
+T: I’ve been painting the kitchen. (not finished?) | I’ve painted the kitchen. (it’s finished)
+T: She’s been writing emails all morning. | She’s written ten emails.
+T: How long have you been reading? | How many pages have you read?
+E: My hands are covered in paint because I’ve been painting.
+E: The kitchen looks lovely. I’ve painted it blue.
+## How long or how many?
+Use the continuous with how long, for and since for a continuing activity. Use the simple to say how much, how many or how many times.
+E: They’ve been playing tennis for two hours.
+E: They’ve played three matches today.
+E: Some verbs (know, like, believe, own…) are not used in the continuous: I’ve known her for years.
+
+### gap: Put the verb into the present perfect simple or continuous.
+I ___ (read) your book. It’s great — I’m on chapter five. => have been reading | ’ve been reading | 've been reading
+I ___ (read) your book. Here it is — thanks for lending it to me. => have read | ’ve read | 've read
+She ___ (write) three letters this morning. => has written | ’s written
+She ___ (write) letters all morning. => has been writing | ’s been writing
+How many times ___ you ___ (fail) your driving test? => have ; failed
+How long ___ you ___ (learn) to drive? => have ; been learning
+I ___ (know) Jack since we were children. => have known | ’ve known | 've known
+We ___ (walk) for hours. Can we stop? => have been walking | ’ve been walking
+They ___ (sell) 500 copies so far. => have sold | ’ve sold
+It ___ (rain) all day. => has been raining | ’s been raining
+
+### choice: Choose the correct option.
+I ___ six cups of coffee today. => ’ve been drinking | *’ve drunk | drink | ’m drinking
+Sorry I’m late. ___ long? => Have you waited | *Have you been waiting | Did you wait | Are you waiting
+I ___ this phone for three years. => ’ve been having | *’ve had | have | had been
+She ___ all her exams. She’s so happy! => ’s been passing | *’s passed | passes | is passing
+Look at your face! ___ chocolate? => Have you eaten | *Have you been eating | Did you eat | Are you eating
+He ___ to fix the TV for hours, but it still doesn’t work. => has tried | *has been trying | tries | tried
+
+### correct: Correct the mistake in each sentence.
+I’ve been knowing her for ten years. => I’ve known her for ten years. | I have known her for ten years.
+She’s been reading four books this month. => She’s read four books this month. | She has read four books this month.
+How many kilometres have you been running today? => How many kilometres have you run today?
+I’ve cleaned all morning and I’m tired. => I’ve been cleaning all morning and I’m tired. | I have been cleaning all morning and I’m tired.
+We’ve been owning this car since 2015. => We’ve owned this car since 2015. | We have owned this car since 2015.
+
+### transform: Rewrite with the word in brackets, choosing the simple or the continuous.
+Ben is still repairing the roof. He started this morning. (repair / since) => Ben has been repairing the roof since this morning. | Ben’s been repairing the roof since this morning.
+I finished the book. (read) => I have read the book. | I’ve read the book.
+Lucy started learning Chinese two years ago. She’s still learning. (for) => Lucy has been learning Chinese for two years. | Lucy’s been learning Chinese for two years.
+I made four cakes. (bake) => I have baked four cakes. | I’ve baked four cakes.
+
+### order: Put the words in the correct order.
+How / many / emails / have / you / sent?
+How / long / have / you / been / working / here?
+I’ve / been / cleaning / the house / all day.
+She’s / already / cleaned / three rooms.
+
+### match: Match the questions with the best answers.
+How long have you been driving? => For about three hours.
+How many kilometres have you driven? => About 300.
+What have you been doing? => Gardening — look at my hands!
+Have you finished the report? => Yes, I’ve just sent it.
+Have you been crying? => Yes, I’ve been watching a sad film.
+
+@unit B 11
+@summary Ask and answer how long questions with the present perfect (continuous) for situations that are still true now.
+## How long have you (been)…?
+When we talk about a situation that started in the past and continues now, we use the present perfect (continuous), not the present simple.
+T: Wrong | Right
+T: I know her for years. | I’ve known her for years.
+T: How long are you here? | How long have you been here?
+T: She works here since May. | She’s been working here since May.
+E: How long have you been waiting? — For twenty minutes.
+E: We’ve been married for fifteen years.
+E: It’s been raining since lunchtime.
+## Simple or continuous? Negatives
+Use the continuous for actions (wait, learn, work, live). Use the simple with state verbs (be, know, have, like). Live and work can take either form. In the negative, the present perfect simple says how long since something last happened.
+E: I’ve lived / I’ve been living here all my life.
+E: How long have you had this car?
+E: I haven’t seen Marco for two months. (The last time I saw him was two months ago.)
+E: She hasn’t eaten anything since yesterday.
+
+### gap: Complete the sentences.
+I ___ (know) Anna for twenty years. => have known | ’ve known | 've known
+How long ___ you ___ (be) a teacher? => have ; been
+He ___ (live) in this flat since 2018. => has lived | has been living | ’s lived | ’s been living
+They ___ (not / speak) to each other for weeks. => haven’t spoken | have not spoken | haven't spoken
+How long ___ it ___ (rain)? => has ; been raining
+We ___ (have) this dog for six years. => have had | ’ve had | 've had
+I ___ (not / have) a holiday since last summer. => haven’t had | have not had | haven't had
+How long ___ she ___ (learn) the piano? => has ; been learning
+Our neighbours ___ (be) away since Friday. => have been | ’ve been
+She ___ (wait) for this moment all her life. => has been waiting | ’s been waiting
+
+### choice: Choose the correct option.
+How long ___ in this town? => do you live | *have you lived | are you living | you live
+I ___ him since he was a baby. => know | *’ve known | ’m knowing | ’ve been knowing
+We ___ each other for ages. => don’t see | *haven’t seen | didn’t see | aren’t seeing
+How long ___ that coat? => do you have | *have you had | are you having | you have
+She ___ since she started her new diet. => doesn’t eat meat | *hasn’t eaten meat | isn’t eating meat | didn’t eat meat
+They ___ for an hour and they’re still not ready. => get ready | *’ve been getting ready | are getting ready | got ready
+
+### correct: Correct the mistake in each sentence.
+How long are you married? => How long have you been married?
+I am here since ten o’clock. => I have been here since ten o’clock. | I’ve been here since ten o’clock.
+She has this job for three years. => She has had this job for three years. | She’s had this job for three years.
+I don’t see Paul since Christmas. => I haven’t seen Paul since Christmas. | I have not seen Paul since Christmas.
+How long do you learn English? => How long have you been learning English? | How long have you learned English?
+
+### transform: Write how long questions.
+You are waiting for the bus. => How long have you been waiting for the bus?
+She knows Tom. => How long has she known Tom?
+They live in Lisbon. => How long have they lived in Lisbon? | How long have they been living in Lisbon?
+You have a motorbike. => How long have you had a motorbike?
+
+### order: Put the words in the correct order.
+How / long / have / you / known / each other?
+I / haven’t / had / a cigarette / for a year.
+She’s / been / working / here / since January.
+How / long / has / your brother / been / ill?
+
+### match: Match the sentence halves.
+I’ve known Sam => since we were at school.
+We’ve had this sofa => for ten years.
+He hasn’t phoned me => since last week.
+They’ve been playing => for two hours.
+She’s been a vet => since 2015.
+
+@unit B 12
+@summary Use for with a period of time and since with a starting point; compare when…? (past simple) with how long…? (present perfect).
+## For and since
+For + a period of time: for two hours, for ten years, for a long time, for ages. Since + the start of the period: since 8 o’clock, since Monday, since 2010, since I was a child.
+T: for | since
+T: for three days | since Tuesday
+T: for six months | since January
+T: for a long time | since I left school
+E: I’ve lived here for six years. / I’ve lived here since 2019.
+E: For can also be used with other tenses: I stayed in Rome for a week.
+## When…? and how long…?
+Use the past simple for when…? and for ago (a time in the past). Use the present perfect for how long…? up to now. We can also say It’s (= It has been) two years since…
+E: “When did you arrive?” “Two weeks ago.”
+E: “How long have you been here?” “For two weeks.”
+E: It’s three years since I last went to the theatre.
+E: It’s ages since we saw each other.
+
+### gap: Complete with for or since.
+I’ve been waiting ___ 7 o’clock. => since
+They’ve been married ___ twenty years. => for
+We haven’t had a holiday ___ ages. => for
+She’s worked here ___ she left university. => since
+I stayed in bed ___ three days when I had flu. => for
+He hasn’t eaten ___ breakfast. => since
+It’s been raining ___ hours. => for
+I’ve known her ___ we were ten. => since
+Nobody has lived in that house ___ 2015. => since
+We’ve had this TV ___ a long time. => for
+
+### choice: Choose the correct option.
+When ___ to London? => have you moved | *did you move | do you move | you moved
+I bought this jacket three years ___. => for | since | *ago | before
+How long ___ your current job? => did you have | *have you had | do you have | are you having
+It’s two years ___ I last saw her. => for | *since | ago | that
+She has been in hospital ___ Monday. => for | *since | from | ago
+They left ten minutes ___. => since | *ago | for | before
+
+### correct: Correct the mistake in each sentence.
+I have lived here since five years. => I have lived here for five years. | I’ve lived here for five years.
+When have you arrived? => When did you arrive?
+She has started the course two weeks ago. => She started the course two weeks ago.
+I’ve been waiting since twenty minutes. => I’ve been waiting for twenty minutes. | I have been waiting for twenty minutes.
+It’s a long time since I don’t see him. => It’s a long time since I saw him. | It is a long time since I saw him.
+
+### transform: Rewrite the sentence beginning with the words given.
+I last saw Lisa a year ago. — I haven’t... => I haven’t seen Lisa for a year. | I have not seen Lisa for a year.
+I last went swimming in July. — I haven’t... => I haven’t been swimming since July. | I haven’t gone swimming since July.
+They got married ten years ago. — They’ve been... => They’ve been married for ten years. | They have been married for ten years.
+I haven’t played chess for years. — It’s years since... => It’s years since I played chess.
+
+### order: Put the words in the correct order.
+When / did / you / start / your new job?
+How / long / have / you / been / a member?
+It’s / ages / since / we / went out together.
+I / haven’t / spoken / to him / since Saturday.
+
+### match: Match the questions and answers.
+When did you get here? => An hour ago.
+How long have you been here? => For about an hour.
+Since when have you been a vegetarian? => Since 2020.
+When did you last see a doctor? => Last spring.
+How long have you had a cold? => Since the weekend.

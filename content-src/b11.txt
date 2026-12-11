@@ -1,0 +1,448 @@
+@unit B 69
+@summary Understand countable nouns (a car, two cars) and uncountable nouns (water, advice), and how they work with a/an and plurals.
+## Countable and uncountable
+Countable nouns can be counted: one book, two books. They can be singular or plural. Uncountable nouns cannot be counted: we don’t use a/an with them and they have no plural.
+T: Countable | Uncountable
+T: a job, two jobs | work (not a work)
+T: a suggestion, suggestions | advice (not an advice, advices)
+T: a song, songs | music
+T: a suitcase, suitcases | luggage
+T: a fact, facts | information
+E: Can you give me some advice?
+E: I need some information about trains.
+## Using them correctly
+With a singular countable noun we need a/an/the/my etc. Uncountable nouns take a singular verb and we can use some, much, a lot of, a piece of with them.
+E: She’s an engineer. (not She’s engineer)
+E: The news is good. (not The news are)
+E: How much luggage do you have?
+E: Let me give you a piece of advice.
+E: Common uncountable nouns: accommodation, behaviour, bread, damage, furniture, homework, money, progress, research, scenery, traffic, travel, weather, work.
+
+### gap: Complete with a/an or – (no article: type – or 0).
+Do you have ___ umbrella? => an
+I need ___ help with this. => – | - | 0 | x
+She’s looking for ___ job. => a
+She’s looking for ___ work. => – | - | 0 | x
+We had ___ terrible weather on holiday. => – | - | 0 | x
+That’s ___ good idea. => a
+I’d like ___ information about the course. => – | - | 0 | x
+He gave me ___ useful suggestion. => a
+We bought ___ new furniture for the flat. => – | - | 0 | x
+Have you got ___ appointment? => an
+
+### choice: Choose the correct option.
+Can you give me some ___? => advices | *advice | an advice | advise
+The news ___ very bad. => are | *is | were | have
+How much ___ do you have? => suitcases | *luggage | luggages | bags
+We’re making good ___. => progresses | *progress | a progress | progressing
+There ___ a lot of traffic this morning. => were | *was | are | have been
+I have ___ homework to do. => many | *a lot of | a | an
+
+### correct: Correct the mistake in each sentence.
+She gave me an advice. => She gave me some advice. | She gave me a piece of advice. | She gave me advice.
+I need some informations. => I need some information.
+The furnitures are new. => The furniture is new.
+He is teacher. => He is a teacher. | He’s a teacher.
+We had a lovely weather. => We had lovely weather.
+
+### transform: Rewrite using a piece of / some.
+Give me an advice. => Give me a piece of advice. | Give me some advice.
+I have a news for you. => I have some news for you. | I have a piece of news for you.
+We bought two furnitures. => We bought two pieces of furniture.
+I want to tell you an information. => I want to tell you some information. | I want to tell you a piece of information.
+
+### order: Put the words in the correct order.
+Let / me / give / you / some advice.
+How / much / luggage / do / you have?
+The news / is / not / good.
+We / made / a lot / of progress.
+
+### match: Match the uncountable nouns with countable equivalents.
+work => a job
+luggage => a suitcase
+advice => a suggestion
+furniture => a chair
+money => a coin
+
+@unit B 70
+@summary Some nouns can be countable or uncountable with different meanings; learn common uncountable nouns that are countable in other languages.
+## Countable or uncountable: different meanings
+Many nouns can be used both ways, often with a difference in meaning.
+T: Countable | Uncountable
+T: I heard a noise. (one sound) | It’s too noisy. There’s too much noise.
+T: a paper (a newspaper) / papers (documents) | paper (material)
+T: a hair (one hair) | hair (all the hair on your head)
+T: a room (in a house) | room (= space)
+T: an experience (something that happened) | experience (knowledge)
+T: a time (an occasion) | time (minutes, hours)
+E: We had some great experiences in Peru.
+E: Do you have any experience of teaching?
+E: There’s no room in the car.
+## Food and drink
+Coffee, tea, beer, juice are usually uncountable, but a coffee = a cup of coffee. Chicken, cake, chocolate, lamb are uncountable as food but countable as items.
+E: I’d like a coffee, please. (a cup)
+E: I don’t drink coffee. (in general)
+E: We had chicken for dinner. / The farmer has twenty chickens.
+E: Would you like some cake? / She made a cake.
+
+### gap: Complete with a/an or – (no article: type – or 0).
+Can I have ___ coffee, please? (one cup) => a
+I don’t like ___ coffee. => – | - | 0 | x
+There was ___ strange noise in the night. => a
+I can’t work with so much ___ noise. => – | - | 0 | x
+Is there ___ room for one more person in the car? => – | - | 0 | x
+I’ve had ___ interesting experience today. => an
+Do you have ___ experience of working with children? => – | - | 0 | x
+She has beautiful long ___ hair. => – | - | 0 | x
+There’s ___ hair in my soup! => a
+I bought ___ paper to read on the train. => a
+
+### choice: Choose the correct option.
+I’m busy. I haven’t got much ___. => times | *time | a time | the times
+We had a great ___ in London. => times | *time | timing | the time of
+There are three ___ in the flat. => room | *rooms | roomful | roomy
+I need some ___ to write on. => papers | *paper | a paper | the papers
+Would you like ___ chocolate? => a few | *some | many | an
+She has a lot of ___ in marketing. => experiences | *experience | an experience | experienced
+
+### correct: Correct the mistake in each sentence.
+I don’t have many times today. => I don’t have much time today.
+She has a long hair. => She has long hair.
+I need a paper to print this. => I need some paper to print this. | I need paper to print this.
+There isn’t many room in this flat. => There isn’t much room in this flat.
+He has many experience in sales. => He has a lot of experience in sales. | He has much experience in sales.
+
+### transform: Rewrite with a countable noun phrase.
+I’d like some coffee in a cup. => I’d like a coffee. | I’d like a cup of coffee.
+We went to Paris three times. It was great every time. (We had…) => We had a great time every time.
+I heard something. It was a loud sound. => I heard a loud noise.
+Give me some cake — one slice. => Give me a piece of cake. | Give me a slice of cake.
+
+### order: Put the words in the correct order.
+I’d / like / two / coffees, / please.
+Do / you / have / any / experience?
+There’s / not / enough / room / here.
+We / had / a / wonderful / time.
+
+### match: Match the sentence halves.
+I had an amazing experience => swimming with dolphins.
+There’s no room => for a piano in this flat.
+I read the paper => every morning.
+Did you hear a noise => outside?
+I’ve been there => three times.
+
+@unit B 71
+@summary Use a/an with singular countable nouns to say what something is or what somebody does; use plural nouns and some for plurals.
+## A/an and singular countable nouns
+A singular countable noun needs a determiner (a, the, my…). We use a/an to say what kind of thing or person something is, including jobs.
+E: That’s a nice hat.
+E: My sister is an architect.
+E: A dog is an animal. / Dogs are animals.
+E: What a beautiful day!
+## Plurals and some
+We use plurals without an article to talk about things in general. We use some with plurals when we mean a number of things but not all or a specific number.
+T: General | Some (an amount)
+T: I love flowers. | I bought some flowers for Mum.
+T: Are oranges good for you? | There are some oranges in the fridge.
+T: Doctors work long hours. | Some doctors work at night.
+E: We don’t use some when we describe what something is: Those are beautiful flowers. (not some beautiful flowers)
+
+### gap: Complete with a/an, some or – (no article: type – or 0).
+Her father is ___ engineer. => an
+I’ve got ___ friends coming for dinner. => some
+Do you like ___ cats? => – | - | 0 | x
+What ___ lovely garden! => a
+There are ___ apples in the bowl. Help yourself. => some
+Those are ___ really nice shoes. => – | - | 0 | x
+I’ve got ___ idea! => an
+Elephants are ___ intelligent animals. => – | - | 0 | x
+He’s ___ honest person. => an
+We saw ___ interesting films at the festival. => some
+
+### choice: Choose the correct option.
+She works as ___ nurse. => – | *a | some | the one
+I need ___ new shoes. => a | *some | an | one
+I don’t like ___. => a spider | *spiders | some spiders | spider
+Are these ___ glasses? => a your | *your | the your | yours
+He is ___ university student. => an | *a | some | –
+What ___ terrible weather! => a | *– | an | some
+
+### correct: Correct the mistake in each sentence.
+My brother is doctor. => My brother is a doctor.
+I bought a new trousers. => I bought some new trousers. | I bought new trousers. | I bought a new pair of trousers.
+What a nice weather! => What nice weather!
+She has an useful phone. => She has a useful phone.
+We need a some eggs. => We need some eggs.
+
+### transform: Write what these people do, using a/an.
+Maria designs buildings. (architect) => Maria is an architect. | She is an architect.
+Tom flies planes. (pilot) => Tom is a pilot. | He is a pilot.
+Sam works in a hospital and helps doctors. (nurse) => Sam is a nurse. | He is a nurse.
+Anna teaches at a university. (lecturer) => Anna is a lecturer. | She is a lecturer.
+
+### order: Put the words in the correct order.
+My / aunt / is / an / artist.
+There / are / some / letters / for you.
+What / a / beautiful / view!
+I / don’t / like / horror films.
+
+### match: Match the sentence halves.
+A bee is => an insect.
+Carrots are => vegetables.
+My uncle is => an electrician.
+I picked some flowers => from the garden.
+What an => unusual idea!
+
+@unit B 72
+@summary Use a/an when you mention something for the first time or don’t say which one; use the when it is clear which one you mean.
+## A/an or the?
+We use a/an when we don’t say which thing or person we mean, or when we mention it for the first time. We use the when the listener knows which one we mean, because it has been mentioned or because the situation makes it clear.
+T: a/an (which one? not clear) | the (it’s clear which)
+T: I have a car and a motorbike. | The car is red. (the one I mentioned)
+T: Is there a bank near here? | Can you take me to the bank? (the one we always use)
+T: She lives in a small flat. | The flat is on the second floor.
+E: I saw a film last night. The film was about a doctor.
+E: Can you close the door, please? (the door of this room)
+## The with one obvious thing
+We use the when there is only one in the situation: the kitchen (in our house), the station (in our town), the government, the police, the floor, the ceiling.
+E: Where’s Tom? — He’s in the garden.
+E: Could you turn off the light?
+E: I’m going to the dentist tomorrow.
+
+### gap: Complete with a/an or the.
+I’ve got ___ cat and ___ dog. => a ; a
+___ cat is black and ___ dog is white. => The ; the
+Can you open ___ window? It’s hot in here. => the
+We stayed in ___ nice hotel in Lisbon. => a
+___ hotel had a beautiful pool. => The
+Is there ___ post office near here? => a
+Where’s ___ remote control? I can’t find it. => the
+She works in ___ office in the city centre. => an
+I need to go to ___ doctor. I’m not feeling well. => the | a
+He bought ___ new jacket. ___ jacket was very expensive. => a ; The
+
+### choice: Choose the correct option.
+Turn off ___ TV, please. => a | *the | – | an
+I saw ___ interesting programme yesterday. => the | *an | a | –
+We need ___ new sofa. => the | *a | an | –
+Where are ___ keys? I left them on the table. => a | *the | some | –
+I’m reading ___ book about Napoleon. => the | *a | an | –
+Did you lock ___ front door? => a | *the | an | –
+
+### correct: Correct the mistake in each sentence.
+Can you pass me a salt, please? (on the table) => Can you pass me the salt, please?
+I have the brother and a sister. => I have a brother and a sister.
+I need to go to a bank where I always go. => I need to go to the bank where I always go.
+She’s the teacher at my school. (one of many) => She’s a teacher at my school.
+I bought a dress. A dress is blue. => I bought a dress. The dress is blue.
+
+### transform: Complete the second sentence with the.
+I bought a cake. ___ cake was delicious. => The cake was delicious.
+There’s a woman at the door. ___ woman wants to speak to you. => The woman wants to speak to you.
+I took a photo. ___ photo is on my phone. => The photo is on my phone.
+We met a man in the park. ___ man was very friendly. => The man was very friendly.
+
+### order: Put the words in the correct order.
+Could / you / close / the / door?
+I’ve / got / an / idea.
+The / film / was / really / long.
+Is / there / a / chemist / near here?
+
+### match: Match the sentence halves.
+I bought a lamp and a rug. => The lamp was cheap.
+Is there a supermarket near here? => Yes, there’s one on the corner.
+Where’s the bathroom? => It’s the second door on the left.
+I need a pen. => Can I borrow yours?
+Can you feed the cat? => She’s hungry.
+
+@unit B 73
+@summary Use the with things that are unique (the sun, the world), in fixed expressions (the cinema, the sea) and with superlatives.
+## The with unique things
+We use the when there is only one of something: the sun, the moon, the world, the sky, the sea, the ground, the environment, the internet. We say a/an + adjective + noun to describe a type: a full moon, a blue sky.
+E: The sun rises in the east.
+E: We should protect the environment.
+E: There was a full moon last night.
+## Fixed expressions with and without the
+Many everyday expressions always take the, while others never do. It is best to learn them as fixed phrases.
+T: With the | Without the
+T: go to the cinema / the theatre | watch television / TV
+T: listen to the radio | have breakfast / lunch / dinner
+T: the same, the first, the last, the next (in a sequence) | next week, last month (relative to now)
+T: the beginning, the end, the top, the middle | at home, at work, by bus
+E: We had dinner and then went to the theatre.
+E: What did you do last weekend? / The next day it rained.
+E: Superlatives take the: It was the best day of my life.
+
+### gap: Complete with the or – (no article: type – or 0).
+___ moon goes round ___ earth. => The ; the
+I watched ___ TV all evening. => – | - | 0 | x
+Let’s go to ___ cinema tonight. => the
+What did you have for ___ breakfast? => – | - | 0 | x
+It was ___ best holiday I’ve ever had. => the
+I’ll see you ___ next week. => – | - | 0 | x
+She’s ___ tallest girl in the class. => the
+I heard it on ___ radio. => the
+We’re going to ___ theatre on Saturday. => the
+He reached ___ top of the mountain. => the
+
+### choice: Choose the correct option.
+Look at ___ sky! => a | *the | – | an
+We usually have ___ lunch at one. => the | *– | a | an
+I don’t watch ___ television much. => the | *– | a | an
+Have you seen ___ new film by that director? => a | *the | – | an
+She went to Paris ___ last year. => the | *– | a | in the
+It’s ___ same as before. => a | *the | – | an
+
+### correct: Correct the mistake in each sentence.
+I like watching the TV in the evening. => I like watching TV in the evening.
+We had a dinner at nine. => We had dinner at nine.
+Sun is very hot today. => The sun is very hot today.
+He is best player in the team. => He is the best player in the team. | He’s the best player in the team.
+I’ll call you the next week. => I’ll call you next week.
+
+### transform: Rewrite with the correct article.
+Let’s go to cinema. => Let’s go to the cinema.
+I love listening to radio. => I love listening to the radio.
+She is cleverest student in her year. => She is the cleverest student in her year.
+We should all protect environment. => We should all protect the environment.
+
+### order: Put the words in the correct order.
+The / earth / goes / round / the sun.
+What / did / you / have / for dinner?
+She’s / the / best / swimmer / in the club.
+We / went / to / the / theatre.
+
+### match: Match the sentence halves.
+We swam in => the sea.
+I’ll see you => next Tuesday.
+There was a beautiful => full moon.
+We sat at the back => of the cinema.
+It was the funniest film => I’ve ever seen.
+
+@unit B 74
+@summary Learn when to use the with school, hospital, prison, church, university, bed, work and home.
+## School or the school?
+With school, college, university, hospital, prison, church we don’t use the when we think of the main purpose of the place. We use the when we mean the building itself.
+T: Purpose (no the) | Building (the)
+T: Children go to school to learn. | Mum went to the school to meet the teacher.
+T: He’s in hospital. (He’s a patient.) | I went to the hospital to visit him.
+T: She was sent to prison. | Her father visited the prison.
+T: They go to church every Sunday. (to pray) | Workers repaired the church roof.
+E: My sister is at university. (She’s a student.)
+## Bed, work, home
+We say go to bed, be in bed (without the), but sit on the bed. We say go to work, be at work, start/finish work (without the). We say go home, be at home, stay at home, leave home (without to or the).
+E: I’m tired. I’m going to bed.
+E: What time do you finish work?
+E: Let’s go home. (not go to home)
+E: She left home when she was eighteen.
+E: Sea: go to sea / be at sea = as a sailor; go to the sea = to the beach area.
+
+### gap: Complete with the or – (no article: type – or 0).
+My little brother started ___ school last week. => – | - | 0 | x
+I went to ___ school to talk to my son’s teacher. => the
+She’s in ___ hospital with a broken leg. => – | - | 0 | x
+I need to go to ___ hospital to visit my aunt. => the
+It’s late. I’m going to ___ bed. => – | - | 0 | x
+What time do you go to ___ work? => – | - | 0 | x
+I usually walk ___ home. => – | - | 0 | x
+He was sent to ___ prison for five years. => – | - | 0 | x
+They go to ___ church every Sunday morning. => – | - | 0 | x
+The tourists visited ___ church in the village square. => the
+
+### choice: Choose the correct option.
+Let’s go ___. It’s late. => to home | *home | the home | at home
+She studies law at ___ university. => the | *– | a | an
+I stayed in ___ all day because I was ill. => the bed | *bed | a bed | beds
+My father goes to ___ at 7 a.m. => the work | *work | a work | works
+The workers are repairing ___ school roof. => – | *the | a | an
+He left ___ when he was seventeen. => the home | *home | to home | at home
+
+### correct: Correct the mistake in each sentence.
+I’m going to the bed now. => I’m going to bed now.
+She’s still at the school. She’s fifteen. => She’s still at school. She’s fifteen.
+Let’s go to home. => Let’s go home.
+He’s at the work until six. => He’s at work until six. | He is at work until six.
+My grandmother is in the hospital. She’s very ill. (British English) => My grandmother is in hospital. She’s very ill.
+
+### transform: Rewrite using the noun in brackets with or without the.
+She’s a student. (university) => She’s at university. | She is at university.
+He is a patient. (hospital) => He’s in hospital. | He is in hospital.
+I visited the building where my brother studies. (school) => I went to the school. | I visited the school.
+She is sleeping. (bed) => She’s in bed. | She is in bed.
+
+### order: Put the words in the correct order.
+What / time / do / you / finish work?
+She / goes / to / church / on Sundays.
+I / went / to / the / prison / to visit him.
+We / stayed / at / home / all weekend.
+
+### match: Match the sentence halves.
+I’m tired, => so I’m going to bed.
+My cousin is => at university in Edinburgh.
+He broke his leg and is now => in hospital.
+I went to the hospital => to see my friend.
+She usually gets home => at six.
+
+@unit B 75
+@summary Use no article for things in general (children, music) and the for particular things (the children in my class).
+## General meaning: no article
+When we talk about things or people in general, we use plural or uncountable nouns without the.
+E: I love music.
+E: Children learn quickly.
+E: Life is complicated.
+E: I’m afraid of dogs.
+E: Crime is a big problem in many cities.
+## Specific meaning: the
+When we mean particular things or people, we use the.
+T: General (no the) | Specific (the)
+T: I like music. | The music in this café is too loud.
+T: Children need love. | The children in my class are very noisy.
+T: Vegetables are good for you. | The vegetables in this soup are fresh.
+T: History is interesting. | The history of this town is interesting.
+E: Do you like jazz? / Did you like the jazz at the concert?
+
+### gap: Complete with the or – (no article: type – or 0).
+I don’t like ___ coffee very much. => – | - | 0 | x
+___ coffee we had at the hotel was excellent. => The
+___ dogs are friendly animals. => – | - | 0 | x
+___ dogs next door bark all night. => The
+She’s interested in ___ art. => – | - | 0 | x
+Did you enjoy ___ music at the party? => the
+___ life is too short to waste time. => – | - | 0 | x
+___ people in this town are very helpful. => The
+I’m afraid of ___ snakes. => – | - | 0 | x
+Who painted ___ pictures in this room? => the
+
+### choice: Choose the correct option.
+___ is important for everybody. => The education | *Education | An education | Educations
+___ in this restaurant is delicious. => Food | *The food | A food | Foods
+I hate ___. => the violence | *violence | a violence | violences
+___ of the Roman Empire is fascinating. => History | *The history | A history | Histories
+Do you believe in ___? => the ghosts | *ghosts | a ghosts | ghost
+___ who live next door are from Spain. => People | *The people | A people | Peoples
+
+### correct: Correct the mistake in each sentence.
+The life is beautiful. => Life is beautiful.
+I love the nature. => I love nature.
+Water in this lake is very cold. => The water in this lake is very cold.
+The cats are independent animals. (in general) => Cats are independent animals.
+I didn’t like food we had last night. => I didn’t like the food we had last night.
+
+### transform: Make the sentence specific by adding the and the phrase in brackets.
+Students are very polite. (in my class) => The students in my class are very polite.
+Music is too loud. (in this bar) => The music in this bar is too loud.
+Flowers smell lovely. (in your garden) => The flowers in your garden smell lovely.
+Food was terrible. (at the hotel) => The food at the hotel was terrible.
+
+### order: Put the words in the correct order.
+I’m / not / interested / in / politics.
+The / food / here / is / great.
+Money / doesn’t / buy / happiness.
+The / children / are / in the garden.
+
+### match: Match the sentence halves.
+I love reading => books about history.
+The books on that shelf => belong to my father.
+Water => boils at 100 °C.
+The water in this bottle => tastes strange.
+Fresh air => is good for you.

@@ -1,0 +1,385 @@
+@unit B 26
+@summary Use can, could and be able to to talk about ability and possibility in the present, past and future.
+## Can and be able to
+Can is used for ability and possibility in the present. Be able to is possible too, but less common. Can has no infinitive or -ing form, so in other tenses we use be able to.
+T: Form | Example
+T: can / can’t | I can swim. / She can’t come tonight.
+T: will be able to | I’ll be able to help you tomorrow.
+T: have been able to | I haven’t been able to sleep recently.
+T: to be able to | It’s nice to be able to relax.
+E: Can you see the mountains from your window?
+E: I used to be able to touch my toes.
+## Could and was able to
+Could is used for general ability in the past. For one particular situation where somebody managed to do something, we use was/were able to or managed to, not could. In the negative, couldn’t is possible in all cases.
+E: My grandfather could speak five languages. (general ability)
+E: The fire spread quickly, but everybody was able to escape. (one situation)
+E: We didn’t have a map, but we managed to find the hotel.
+E: I tried, but I couldn’t open the jar.
+
+### gap: Complete with can, can’t, could, couldn’t or a form of be able to.
+I ___ ride a bike when I was four. => could | was able to
+I’m sorry, I ___ come to your party on Saturday. => can’t | cannot | can't | won’t be able to
+After the operation, she ___ walk again soon. => will be able to | ’ll be able to
+I haven’t ___ contact Tom all week. => been able to
+The exam was hard, but I ___ answer most of the questions. => was able to | managed to
+I’d love ___ play the guitar. => to be able to
+My phone was dead, so I ___ call anyone. => couldn’t | could not | couldn't | wasn’t able to
+___ you hear me at the back? => Can | Could
+The door was locked, but we ___ get in through a window. => were able to | managed to
+I ___ understand people when they speak fast. => can’t | cannot | can't | am not able to
+
+### choice: Choose the correct option.
+I ___ to find a parking space after twenty minutes. => could | *managed | can | was able
+When she was young, she ___ run very fast. => *could | can | is able to | will be able to
+I hope I ___ visit you next month. => can to | *’ll be able to | could to | am able
+They ___ see the stage because of the tall man in front. => can’t | *couldn’t | weren’t able | didn’t can
+He hasn’t ___ work since his accident. => could | *been able to | can | be able
+Although the sea was rough, she ___ swim to the boat. => could | *was able to | can | is able to
+
+### correct: Correct the mistake in each sentence.
+I will can help you tomorrow. => I will be able to help you tomorrow. | I’ll be able to help you tomorrow.
+She has could swim since she was five. => She has been able to swim since she was five.
+The fire was big, but everyone could escape. => The fire was big, but everyone was able to escape. | The fire was big, but everyone managed to escape.
+I’d like to can speak Japanese. => I’d like to be able to speak Japanese. | I would like to be able to speak Japanese.
+Do you can drive? => Can you drive?
+
+### transform: Rewrite using be able to in the correct form.
+I can’t come tomorrow. => I won’t be able to come tomorrow. | I will not be able to come tomorrow.
+She managed to finish the race. => She was able to finish the race.
+He can’t sleep. It started last week. => He hasn’t been able to sleep since last week. | He has not been able to sleep since last week.
+Can you fix it? (future) => Will you be able to fix it?
+
+### order: Put the words in the correct order.
+I / wasn’t / able / to / get a ticket.
+Will / you / be / able / to come?
+She / could / read / when she was three.
+We / managed / to / reach / the top.
+
+### match: Match the sentence halves.
+I could swim => when I was five.
+I was able to swim to the shore => even though I was exhausted.
+I can’t hear you => because the music is too loud.
+I’ll be able to drive => after I pass my test.
+I haven’t been able to work => since I hurt my back.
+
+@unit B 27
+@summary Use could for possibility and suggestions now, and could have done for past possibilities that did not happen.
+## Could for possibility and suggestions
+Could can mean that something is possible now or in the future. We also use could to make suggestions and to say that something is possible but unlikely or unreal (= would be able to).
+E: “Where’s Maria?” “She could be in the library.”
+E: We could go to the beach tomorrow if it’s sunny.
+E: I’m so tired I could sleep for a week.
+E: This job is boring. I could get a better one.
+## Could have done
+Could have + past participle is used for things that were possible in the past but did not happen, and to say that something possibly happened. Couldn’t have done means it was impossible.
+T: Form | Meaning
+T: I could have gone to the party. | It was possible, but I didn’t go.
+T: You could have told me! | You didn’t tell me (criticism).
+T: He could have taken the wrong train. | Maybe he did.
+T: I couldn’t have done it without you. | It was impossible.
+E: The accident could have been much worse.
+E: Why did you take a taxi? I could have given you a lift.
+
+### gap: Complete with could or could have and the verb in brackets.
+We ___ (go) to the cinema tonight. What do you think? => could go
+I was so angry I ___ (scream). => could have screamed
+Why didn’t you ask me? I ___ (help) you. => could have helped
+“Where’s my bag?” “It ___ (be) in the car.” => could be
+She ___ (win) the race, but she fell. => could have won
+You ___ (call) me! I was worried. => could have called
+I don’t know why he’s late. He ___ (miss) the bus. => could have missed
+We ___ (not / do) it without your help. It was impossible. => couldn’t have done | could not have done | couldn't have done
+It’s a lovely day. We ___ (have) lunch outside. => could have
+The situation was dangerous. Someone ___ (get) hurt. => could have got | could have gotten
+
+### choice: Choose the correct option.
+I ___ to university, but I decided to work. => could go | *could have gone | can go | could gone
+“What shall we do?” “We ___ a walk.” => could have gone | *could go for | can have | could went
+He ___ the window — he was at work all day. => could have broken | *couldn’t have broken | can’t break | could break
+Don’t leave the knife there. Someone ___ themselves. => could have cut | *could cut | can cutting | could to cut
+The fall ___ him. He was lucky. => could kill | *could have killed | can have killed | could killed
+I ___ cry when I heard the news. I was so happy. => could have | *could | can | could to
+
+### correct: Correct the mistake in each sentence.
+You could have tell me earlier. => You could have told me earlier.
+We could went to the park tomorrow. => We could go to the park tomorrow.
+I could have came with you, but nobody asked me. => I could have come with you, but nobody asked me.
+He can have taken the wrong road. => He could have taken the wrong road.
+It could has been worse. => It could have been worse.
+
+### transform: Rewrite using could have.
+It was possible for me to buy it, but I didn’t. => I could have bought it.
+It was possible for them to win, but they lost. => They could have won.
+Maybe she forgot. => She could have forgotten.
+It was possible for you to tell me, but you didn’t. => You could have told me.
+
+### order: Put the words in the correct order.
+We / could / have / a picnic / tomorrow.
+You / could / have / asked / me first.
+It / could / have / been / much worse.
+I / couldn’t / have / done / it alone.
+
+### match: Match the sentence halves.
+Why did you walk home? => I could have picked you up.
+The test was easy. => I could have done it in my sleep.
+Don’t worry, the keys => could be in your other coat.
+If you’re bored, => we could play cards.
+You were lucky — => you could have been injured.
+
+@unit B 28
+@summary Use must when you are sure something is true and can’t when you are sure it is not true; use must have / can’t have for the past.
+## Must and can’t for deduction
+Must = I am sure this is true. Can’t = I am sure this is not true. We use them to make logical deductions from what we know.
+E: You’ve been travelling all day. You must be tired.
+E: That can’t be Tom. Tom is in Australia.
+E: She must be at home. Her car is outside.
+E: They can’t be hungry. They’ve just eaten.
+## Must have done and can’t have done
+For the past, use must have / can’t have (or couldn’t have) + past participle.
+T: Present | Past
+T: He must be asleep. | He must have been asleep.
+T: She can’t know the answer. | She can’t have known the answer.
+T: They must be lost. | They must have got lost.
+E: The ground is wet. It must have rained in the night.
+E: She walked past without speaking. She can’t have seen me.
+E: Note: mustn’t means “it is not allowed”, not deduction. For negative deduction use can’t.
+
+### gap: Complete with must, can’t, must have or can’t have.
+You’ve got three jobs? You ___ be very busy. => must
+That ___ be right. 2 + 2 is not 5. => can’t | cannot | can't
+I can’t find my wallet. I ___ left it in the shop. => must have
+He ___ finished already — he only started ten minutes ago. => can’t have | couldn’t have | cannot have
+There are lights on. Someone ___ be at home. => must
+She speaks French perfectly. She ___ lived in France. => must have
+You ___ be serious! That’s a terrible idea. => can’t | cannot | can't
+They ___ heard the doorbell. They were listening to loud music. => can’t have | couldn’t have
+The streets are white. It ___ snowed. => must have
+He ___ be more than twenty. He looks very young. => can’t | cannot | can't
+
+### choice: Choose the correct option.
+Ann looks very happy. She ___ passed her exam. => can’t have | *must have | must | mustn’t
+That ___ be John’s car. His car is blue. => mustn’t | *can’t | must | can
+The phone rang ten times. She ___ out. => can’t be | *must be | must have | can’t have
+You ___ seen her yesterday. She was in Paris. => must have | *can’t have | mustn’t have | must
+I left my bag here and now it’s gone. Somebody ___ it. => can’t have taken | *must have taken | must take | must taken
+He ___ be hungry. He’s eaten three sandwiches. => must | *can’t | mustn’t | must have
+
+### correct: Correct the mistake in each sentence.
+She mustn’t be at work. It’s Sunday. => She can’t be at work. It’s Sunday. | She cannot be at work. It’s Sunday.
+He must have forget about the meeting. => He must have forgotten about the meeting.
+They can’t had seen us. => They can’t have seen us. | They cannot have seen us.
+It must rained last night. => It must have rained last night.
+You must be very worried yesterday. => You must have been very worried yesterday.
+
+### transform: Rewrite using must, can’t, must have or can’t have.
+I’m sure she is very rich. => She must be very rich.
+I’m sure he didn’t hear you. => He can’t have heard you. | He couldn’t have heard you.
+I’m sure they lost the way. => They must have lost the way.
+I’m sure it isn’t true. => It can’t be true. | It cannot be true.
+
+### order: Put the words in the correct order.
+You / must / be / joking!
+She / can’t / have / meant / that.
+They / must / have / left / early.
+That / can’t / be / the right address.
+
+### match: Match the situations with the deductions.
+The house is dark and silent. => They must be away.
+He failed every exam. => He can’t have studied.
+Her eyes are red. => She must have been crying.
+It’s only 5 o’clock. => The shops can’t be closed yet.
+He knows all my secrets. => Someone must have told him.
+
+@unit B 29
+@summary Use may and might to say that something is possibly true now, and may have / might have for past possibility.
+## May and might: present possibility
+May and might both mean “it is possible”. They are followed by the base verb (or be + -ing). The negative is may not / might not (mightn’t).
+E: “Where’s Kate?” “She may be in the kitchen.”
+E: I’m not sure, but the answer might be wrong.
+E: He might be working late tonight.
+E: She may not know about the change. (Perhaps she doesn’t know.)
+## May have and might have: past possibility
+May/might have + past participle = it is possible that something happened.
+T: Present | Past
+T: She may be ill. | She may have been ill.
+T: He might know. | He might have known.
+T: They may not be at home. | They may not have been at home.
+E: “Why didn’t he answer?” “He might have been asleep.”
+E: I can’t find my glasses. I may have left them at work.
+## Could have, might have
+Could also expresses possibility (It could be true). But couldn’t = impossible, while might not = possibly not.
+E: She might not have got my message. (Perhaps she didn’t.)
+E: She couldn’t have got my message. (It was impossible.)
+
+### gap: Complete with may, might, may have or might have and the verb in brackets.
+Take an umbrella. It ___ (rain) later. => may rain | might rain
+I don’t know where Paul is. He ___ (be) at the gym. => may be | might be
+She didn’t reply. She ___ (not / see) my message. => may not have seen | might not have seen
+“Why is the light off?” “He ___ (go) to bed.” => may have gone | might have gone
+I’m not sure, but they ___ (not / come) tonight. => may not come | might not come
+He looks tired. He ___ (work) too hard. => may be working | might be working | may have been working | might have been working
+The museum ___ (be) closed. Let’s check first. => may be | might be
+I ___ (leave) my phone in the taxi. I can’t find it anywhere. => may have left | might have left
+She ___ (know) the answer. Ask her. => may know | might know
+
+### choice: Choose the correct option.
+“Is Tom at home?” “I don’t know. He ___ be.” => must | *might | can’t | shall
+She ___ forgotten about the meeting. => may | *might have | must | can
+I ___ go to the party. I haven’t decided. => must | *may | can’t | have to
+They ___ heard the news yet. => mustn’t have | *may not have | can have | might not
+He wasn’t at work. He ___ ill. => might be | *might have been | must be | might
+The road ___ be icy. Drive carefully. => must to | *may | might to | can
+
+### correct: Correct the mistake in each sentence.
+She might has missed the train. => She might have missed the train.
+It may to rain this afternoon. => It may rain this afternoon.
+He might not to know. => He might not know.
+They may have forget the address. => They may have forgotten the address.
+I might be went to Spain next year. => I might go to Spain next year.
+
+### transform: Rewrite using may or might (have).
+Perhaps she is at home. => She may be at home. | She might be at home.
+Perhaps he missed the bus. => He may have missed the bus. | He might have missed the bus.
+Perhaps they don’t know. => They may not know. | They might not know.
+Perhaps you left it at school. => You may have left it at school. | You might have left it at school.
+
+### order: Put the words in the correct order.
+She / might / be / sleeping.
+He / may / not / have / understood.
+We / might / need / more chairs.
+It / may / have / been / an accident.
+
+### match: Match the questions and answers.
+Why is Jo late? => She might have missed her train.
+Where are my keys? => They may be in your jacket.
+Is it going to rain? => It might. Take an umbrella.
+Why didn’t he call? => He may not have had his phone.
+Who is that man? => He might be the new manager.
+
+@unit B 30
+@summary Use may and might for possible future actions, might as well for reluctant decisions, and may/might be doing.
+## Future possibility
+We use may or might to talk about possible future actions or happenings. Might is slightly less sure. For questions about the future we usually say Do you think…? or Are you going to…?
+E: I may go to the concert tonight, but I’m not sure.
+E: Take a coat. You might need it.
+E: She might not be able to come.
+E: Do you think it will rain? (more natural than May it rain?)
+## Might as well / may as well
+We might as well do something = it is the best thing to do because there is no better alternative or it makes no difference.
+E: The bus is late. We might as well walk.
+E: There’s nothing on TV. We may as well go to bed.
+E: You’ve already paid for it, so you might as well use it.
+## May/might be + -ing and might + would
+We can use may/might be + -ing for possible future arrangements or actions in progress.
+E: I might be working tomorrow, so I can’t promise.
+E: Don’t call at 9. We may be having dinner.
+E: Compare: If I had time, I might learn Chinese. (= would perhaps)
+
+### gap: Complete with may, might, might as well or may be + -ing.
+I ___ go out tonight. I haven’t decided yet. => may | might
+There’s no point in waiting. We ___ go home. => might as well | may as well
+Don’t phone me tomorrow afternoon. I ___ (drive). => may be driving | might be driving
+Be careful. You ___ fall. => may | might
+The film is boring. We ___ switch it off. => might as well | may as well
+She ___ not come to the meeting. She’s very busy. => may | might
+I ___ see you later. I’m not sure. => may | might
+Prices ___ go up next year. => may | might
+We’ve missed the last train. We ___ get a taxi. => might as well | may as well
+They ___ (move) house next month. => may be moving | might be moving
+
+### choice: Choose the correct option.
+I ___ apply for that job. What do you think? => must | *might | can’t | will to
+The shop is closed. We ___ go home. => might well | *might as well | may to | could as well to
+She ___ be coming to the party. She hasn’t said. => must | *might | can’t | should
+Take your passport. You ___ need it. => might to | *might | may to | must
+I ___ play tennis tomorrow if my knee is better. => will to | *may | might to | can to
+He’s not sure, but he ___ be working on Saturday. => must | *may | mustn’t | might to
+
+### correct: Correct the mistake in each sentence.
+I might to go to the party. => I might go to the party.
+We may as well to start now. => We may as well start now.
+She mights come tomorrow. => She might come tomorrow.
+They may be stay with us next week. => They may be staying with us next week. | They may stay with us next week.
+You may need not a ticket. => You may not need a ticket.
+
+### transform: Rewrite using might or might as well.
+Perhaps I will go to Spain this summer. => I might go to Spain this summer.
+It’s the best thing to do — let’s take a taxi. (We…) => We might as well take a taxi. | We may as well take a taxi.
+Perhaps it won’t snow. => It might not snow. | It may not snow.
+There’s nothing else to do, so let’s watch TV. (We…) => We might as well watch TV. | We may as well watch TV.
+
+### order: Put the words in the correct order.
+We / might / as / well / leave now.
+I / may / not / be / home tonight.
+She / might / be / getting / a new job.
+You / might / need / some help.
+
+### match: Match the sentence halves.
+The restaurant is full. => We might as well go somewhere else.
+I may be late tonight, => so don’t wait for me.
+Bring your swimsuit. => We might go to the lake.
+She hasn’t decided yet. => She may study law or medicine.
+The tickets are free, => so we may as well use them.
+
+@unit B 31
+@summary Use have to and must for obligation; must often shows the speaker’s opinion, have to shows rules and facts.
+## Have to and must
+Both express obligation. Must is often used when the speaker feels it is necessary. Have to is used for rules, laws and situations that come from outside. Must has no past or future form, so we use had to and will have to.
+T: must (speaker’s feeling) | have to (external rule)
+T: I must call my mother. (I think it’s important.) | I have to wear a uniform at work. (It’s a rule.)
+T: You must come and see us. | You have to show your ID at the door.
+E: I had to work late yesterday. (not I must work)
+E: Will you have to leave early?
+E: Do you have to pay to park here? (questions and negatives use do)
+## Don’t have to and mustn’t
+Don’t have to = it is not necessary. Mustn’t = it is not allowed; it is important not to do it.
+T: don’t have to | mustn’t
+T: You don’t have to come. (but you can if you want) | You mustn’t come. (Don’t come!)
+T: We don’t have to wear a tie. | You mustn’t smoke in the building.
+E: Have got to can be used for have to in informal British English: I’ve got to go now.
+
+### gap: Complete with must, mustn’t, have to, has to, had to or don’t / doesn’t have to.
+Nurses ___ work at night sometimes. => have to
+I ___ get up early yesterday to catch a train. => had to
+You ___ tell anyone. It’s a secret! => mustn’t | must not | mustn't
+It’s Saturday, so I ___ go to work. => don’t have to | do not have to | don't have to
+She ___ wear glasses for reading. => has to
+We will ___ book a table in advance. => have to
+I ___ remember to buy bread. => must | have to
+Children under 12 ___ pay. It’s free for them. => don’t have to | do not have to | don't have to
+Did you ___ wait long? => have to
+You ___ park here. It’s a fire exit. => mustn’t | must not | mustn't | can’t
+
+### choice: Choose the correct option.
+I ___ finish this report yesterday. => must | *had to | have to | must have
+You ___ cook tonight. We’re going out to eat. => mustn’t | *don’t have to | must | have to
+You ___ touch that wire. It’s dangerous! => don’t have to | *mustn’t | haven’t to | needn’t to
+___ she have to work on Sundays? => Has | *Does | Is | Must
+We ___ wear a uniform at my school. It’s the rule. => must to | *have to | has to | had
+I ___ go now, or I’ll miss my bus. => *must | mustn’t | don’t have to | had to
+
+### correct: Correct the mistake in each sentence.
+I must to leave now. => I must leave now.
+She don’t have to work tomorrow. => She doesn’t have to work tomorrow. | She does not have to work tomorrow.
+We must wear uniforms last year. => We had to wear uniforms last year.
+Do you must work on Saturdays? => Do you have to work on Saturdays?
+He will must take a taxi. => He will have to take a taxi. | He’ll have to take a taxi.
+
+### transform: Rewrite using the words in brackets.
+It isn’t necessary for you to come. (don’t have to) => You don’t have to come. | You do not have to come.
+It was necessary for us to wait. (had to) => We had to wait.
+Don’t open this door! (mustn’t) => You mustn’t open this door. | You must not open this door.
+Is it necessary for him to pay? (have to) => Does he have to pay?
+
+### order: Put the words in the correct order.
+Do / you / have / to / work / tomorrow?
+We / had / to / leave / early.
+You / mustn’t / tell / anybody.
+She / doesn’t / have / to / get up early.
+
+### match: Match the signs and statements with their meanings.
+You mustn’t smoke here. => Smoking is not allowed.
+You don’t have to pay. => It’s free.
+You have to show a ticket. => A ticket is required.
+I had to walk home. => It was necessary yesterday.
+I must remember her birthday. => I personally think it’s important.

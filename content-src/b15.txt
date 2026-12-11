@@ -1,0 +1,454 @@
+@unit B 98
+@summary Use adjectives ending in -ed for how people feel and -ing for the thing or person that causes the feeling.
+## -ed and -ing adjectives
+Many adjectives come in pairs: bored / boring, interested / interesting, tired / tiring. The -ed adjective describes how somebody feels. The -ing adjective describes the person, thing or situation that causes the feeling.
+T: -ed (how you feel) | -ing (what causes it)
+T: I’m bored. | The film is boring.
+T: She was surprised. | The news was surprising.
+T: We were exhausted. | The journey was exhausting.
+E: I’m interested in history. History is interesting.
+E: He’s so boring! (He makes other people bored.)
+E: He’s bored. (He feels bored.)
+## Common pairs
+Other common pairs: amazed/amazing, annoyed/annoying, confused/confusing, disappointed/disappointing, embarrassed/embarrassing, excited/exciting, frightened/frightening, shocked/shocking, worried/worrying, relaxed/relaxing, satisfied/satisfying.
+E: It was an embarrassing moment. I felt really embarrassed.
+E: The instructions were confusing, so I was confused.
+
+### gap: Complete with the -ed or -ing form of the word in brackets.
+The lesson was really ___ (bore). I nearly fell asleep. => boring
+I’m ___ (interest) in learning Japanese. => interested
+It was a ___ (tire) day. I need to sleep. => tiring
+We were ___ (amaze) by the view. => amazed
+The results were very ___ (disappoint). => disappointing
+She felt ___ (embarrass) when she fell over. => embarrassed
+Horror films are ___ (frighten). => frightening
+I’m ___ (excite) about the trip. => excited
+The news about the factory is ___ (worry). => worrying
+He was ___ (confuse) by all the questions. => confused
+
+### choice: Choose the correct option.
+I was very ___ when I heard the news. => shocking | *shocked | shock | shocks
+That was a really ___ book. => interested | *interesting | interest | interests
+Are you ___? You can sit down. => tiring | *tired | tire | tires
+The film was so ___ that I left early. => bored | *boring | bore | boredom
+Yoga is very ___. => relaxed | *relaxing | relax | relaxes
+I’m ___ with my exam results. => satisfying | *satisfied | satisfy | satisfaction
+
+### correct: Correct the mistake in each sentence.
+I am very boring today. There’s nothing to do. => I am very bored today. There’s nothing to do.
+It was an excited match. => It was an exciting match.
+I’m very interesting in art. => I’m very interested in art. | I am very interested in art.
+The news was very surprised. => The news was very surprising.
+She was annoying because the bus was late. => She was annoyed because the bus was late.
+
+### transform: Rewrite using an -ed or -ing adjective.
+The film bored me. (The film was…) => The film was boring.
+The film bored me. (I was…) => I was bored.
+The noise annoys me. (The noise is…) => The noise is annoying.
+The test results surprised us. (We were…) => We were surprised.
+
+### order: Put the words in the correct order.
+I / was / really / disappointed / with the hotel.
+That / was / an / amazing / concert.
+She / felt / embarrassed / and / left.
+The / journey / was / exhausting.
+
+### match: Match the sentence halves.
+I was so frightened => that I couldn’t move.
+The lecture was so boring => that half the students fell asleep.
+We were very excited => about our holiday.
+The instructions were confusing, => so I asked for help.
+It’s a very relaxing place => to spend a weekend.
+
+@unit B 99
+@summary Put adjectives in the right order (a nice new house) and use adjectives after linking verbs (you look tired).
+## Order of adjectives
+Opinion adjectives (nice, beautiful, interesting) usually come before fact adjectives (size, age, shape, colour, origin, material, purpose).
+T: opinion | size | age | shape | colour | origin | material | noun
+T: a lovely | small | old | – | – | French | – | village
+T: a beautiful | – | new | – | red | – | silk | dress
+T: an interesting | – | – | round | – | – | wooden | table
+E: a big black cat / a nice long holiday / a tall young man
+E: We don’t normally use and between adjectives before a noun, except colours: a black and white photo.
+## Adjectives after be, look, feel, seem…
+After be, look, feel, sound, taste, smell, seem, get, become we use an adjective (not an adverb), because it describes the subject.
+E: You look tired. (not tiredly)
+E: This soup tastes delicious.
+E: Your idea sounds interesting.
+E: He seemed nervous before the exam.
+E: Compare: She looked happy. (adjective — her appearance) / She looked at me happily. (adverb — how she looked at me)
+
+### gap: Put the adjectives in brackets in the right order.
+a ___ ___ table (wooden / round) => round ; wooden
+an ___ ___ car (expensive / German) => expensive ; German
+a ___ ___ dog (black / big) => big ; black
+some ___ ___ shoes (leather / old) => old ; leather
+a ___ ___ city (Italian / beautiful) => beautiful ; Italian
+a ___ ___ girl (young / tall) => tall ; young
+This cake tastes ___ (wonderful / wonderfully). => wonderful
+You look ___ (sad / sadly). What’s wrong? => sad
+The plan sounds ___ (good / well). => good
+She felt ___ (nervous / nervously) before her interview. => nervous
+
+### choice: Choose the correct option.
+She bought a ___ dress. => silk red beautiful | *beautiful red silk | red beautiful silk | silk beautiful red
+They live in a ___ house. => white big old | *big old white | old white big | white old big
+This milk smells ___. => badly | *bad | worse | badness
+He looked ___ at the photos. => sad | *sadly | sadness | more sad
+You sound ___. Have you got a cold? => strangely | *strange | stranger | strangeness
+It’s a ___ table. => wooden lovely | *lovely wooden | lovely and wooden | wood lovely
+
+### correct: Correct the mistake in each sentence.
+She has a red new car. => She has a new red car.
+You look beautifully today. => You look beautiful today.
+It’s a wooden old box. => It’s an old wooden box.
+This tastes very nicely. => This tastes very nice.
+They live in a French lovely village. => They live in a lovely French village.
+
+### transform: Describe each thing using the adjectives in the correct order.
+a sofa: comfortable / grey / large => a comfortable large grey sofa | a large comfortable grey sofa
+a vase: Chinese / old / beautiful => a beautiful old Chinese vase
+a ring: gold / small / lovely => a lovely small gold ring | a lovely little gold ring
+a jacket: leather / black / new => a new black leather jacket
+
+### order: Put the words in the correct order.
+She / has / a / lovely / old / house.
+You / look / really / happy / today.
+It’s / a / small / plastic / bag.
+The / music / sounds / great.
+
+### match: Match the sentence halves.
+This coffee tastes => strong.
+You seem => worried about something.
+The flowers smell => lovely.
+He became => very famous.
+Your plan sounds => perfect.
+
+@unit B 100
+@summary Use adjectives to describe nouns and adverbs (often -ly) to describe verbs, adjectives and other adverbs.
+## Adjective or adverb?
+Adjectives tell us about a noun. Adverbs tell us about a verb: how something happens or how somebody does something. Many adverbs are adjective + -ly.
+T: Adjective | Adverb
+T: a quick lunch | She ate quickly.
+T: a careful driver | He drives carefully.
+T: a quiet voice | Please speak quietly.
+E: Spelling: easy → easily, gentle → gently, terrible → terribly, automatic → automatically.
+## Adverbs before adjectives and adverbs
+Adverbs can also describe adjectives and other adverbs: extremely, unusually, terribly, completely, reasonably.
+E: The hotel was reasonably cheap. (not reasonable cheap)
+E: It was terribly cold.
+E: She speaks English incredibly well.
+E: Some words ending in -ly are adjectives, not adverbs: friendly, lovely, lonely, silly, ugly. We say in a friendly way.
+
+### gap: Complete with the adjective or the adverb form of the word in brackets.
+She sings ___ (beautiful). => beautifully
+He’s a very ___ (careful) driver. => careful
+Please drive ___ (careful). => carefully
+The exam was ___ (surprising) easy. => surprisingly
+I ___ (complete) forgot your birthday. Sorry! => completely
+They spoke very ___ (quiet). => quietly
+It’s an ___ (easy) question. => easy
+I passed the test ___ (easy). => easily
+The film was ___ (extreme) long. => extremely
+She smiled at me in a ___ (friendly) way. => friendly
+
+### choice: Choose the correct option.
+He drives very ___. => dangerous | *dangerously | danger | dangerousness
+She is a ___ swimmer. => quickly | *quick | quicklier | quicker than
+The room was ___ clean. => perfect | *perfectly | perfection | perfects
+He explained it very ___. => clear | *clearly | clearer | clearness
+She looked at me ___. => angry | *angrily | anger | angrier
+It was a ___ day. => terribly | *terrible | terror | terribleness
+
+### correct: Correct the mistake in each sentence.
+He speaks English very good. => He speaks English very well.
+She works very hardly. => She works very hard.
+The bus was incredible slow. => The bus was incredibly slow.
+Walk quick! We’re late. => Walk quickly! We’re late.
+He spoke to me friendly. => He spoke to me in a friendly way.
+
+### transform: Rewrite using an adverb.
+She is a slow walker. (She walks…) => She walks slowly.
+He is a careless writer. (He writes…) => He writes carelessly.
+They are polite speakers. (They speak…) => They speak politely.
+She is a fluent speaker of Spanish. (She speaks Spanish…) => She speaks Spanish fluently.
+
+### order: Put the words in the correct order.
+She / answered / the question / correctly.
+The / test / was / unbelievably / difficult.
+He / closed / the / door / quietly.
+They / were / extremely / helpful.
+
+### match: Match the sentence halves.
+The children played => happily in the garden.
+He was seriously => injured in the accident.
+She dresses => very elegantly.
+The museum was => surprisingly empty.
+Please read the instructions => carefully.
+
+@unit B 101
+@summary Learn the adverbs well, fast, late and hard, and the difference between hard/hardly and late/lately.
+## Good and well
+Good is an adjective. Well is the adverb. But well can also be an adjective meaning “in good health”.
+E: You speak good English. / You speak English well.
+E: She’s a good singer. She sings well.
+E: “How are you?” “I’m very well, thanks.” (healthy)
+E: Well-known, well-paid, well-dressed: compound adjectives with well.
+## Fast, hard, late
+Fast, hard and late are both adjectives and adverbs (no -ly).
+T: Adjective | Adverb
+T: a fast car | He drives fast.
+T: a hard worker | She works hard.
+T: a late train | The train arrived late.
+## Hardly and lately
+Hardly is not the adverb of hard: hardly = almost not. Lately = recently. Hardly any = almost no; hardly ever = almost never.
+E: I hardly know her. (I know her very little.)
+E: I can hardly hear you. Speak up!
+E: There’s hardly any milk left.
+E: Have you seen Tom lately?
+
+### gap: Complete with good, well, fast, hard, hardly, late or lately.
+She plays the piano very ___. => well
+He’s a ___ cook. => good
+I’m tired. I worked very ___ today. => hard
+I ___ slept last night. I was awake almost all night. => hardly
+The bus came ___ again. => late
+Have you been to the cinema ___? => lately
+Don’t drive so ___! => fast
+There’s ___ any food in the house. => hardly
+“How are you?” “I’m not very ___, I’ve got a cold.” => well
+He’s a ___-known writer. => well
+
+### choice: Choose the correct option.
+She speaks French very ___. => good | *well | goodly | best
+I tried ___, but I couldn’t open it. => hardly | *hard | hardest | harder than
+I’ve been very busy ___. => late | *lately | latest | later on
+She ___ ever eats meat. => hard | *hardly | hardest | harder
+He often works ___ in the evening, so he’s always tired. => lately | *late | latest | lateness
+We ___ know each other. We’ve only met once. => hard | *hardly | harder | hardest
+
+### correct: Correct the mistake in each sentence.
+She dances very good. => She dances very well.
+He works very hardly. => He works very hard.
+I haven’t seen her late. => I haven’t seen her lately.
+I can hard hear you. => I can hardly hear you.
+He drives very fastly. => He drives very fast.
+
+### transform: Rewrite using the word in brackets.
+There is almost no money left. (hardly any) => There is hardly any money left. | There’s hardly any money left.
+She is a good tennis player. (She plays…) => She plays tennis well.
+He almost never goes out. (hardly ever) => He hardly ever goes out.
+She is a hard worker. (She works…) => She works hard.
+
+### order: Put the words in the correct order.
+I / can / hardly / believe / it.
+She / did / very / well / in the exam.
+Have / you / been / busy / lately?
+He / runs / really / fast.
+
+### match: Match the sentence halves.
+I could hardly => keep my eyes open.
+She’s a well-paid => lawyer.
+Our train arrived => two hours late.
+He studied hard => and passed easily.
+I haven’t been sleeping well => lately.
+
+@unit B 102
+@summary Use so + adjective/adverb and such (a/an) + adjective + noun to make a meaning stronger, often with that.
+## So and such
+So and such make the meaning of an adjective stronger. We use so + adjective or adverb (without a noun), and such + (a/an) + adjective + noun.
+T: so | such
+T: It was so hot. | It was such a hot day.
+T: She’s so kind. | She’s such a kind person.
+T: The food was so good. | It was such good food. (uncountable: no a)
+T: They’re so nice. | They’re such nice people. (plural: no a)
+E: I didn’t know it was such a long way.
+E: Why are you so angry?
+## So… that / such… that
+We often use so / such… that to give the result.
+E: The book was so good that I couldn’t put it down.
+E: It was such a good book that I couldn’t put it down.
+E: So much / so many / so little / so few + noun: There were so many people that we couldn’t get in.
+E: Such a lot of is also possible: There were such a lot of people.
+
+### gap: Complete with so, such or such a.
+The weather was ___ nice that we ate outside. => so
+It was ___ lovely day that we went to the beach. => such a
+They are ___ friendly people. => such
+I’m ___ tired. I need to sleep. => so
+It was ___ terrible film that we left. => such a
+She speaks ___ quickly that I can’t understand her. => so
+We had ___ good time at the party. => such a
+There were ___ many people that I couldn’t move. => so
+I’ve never had ___ delicious food. => such
+Don’t be ___ silly! => so
+
+### choice: Choose the correct option.
+The view was ___ beautiful. => such | *so | such a | so a
+It’s ___ long time since we met. => so | *such a | such | so a
+I’ve never seen ___ big dog. => so | *such a | such | so a
+They have ___ beautiful children. => so | *such | such a | so a
+There was ___ much traffic that we were late. => such | *so | such a | so a
+It was ___ awful weather. => so | *such | such an | so an
+
+### correct: Correct the mistake in each sentence.
+It was so a good film. => It was such a good film. | The film was so good.
+She is such kind. => She is so kind.
+They are such a nice people. => They are such nice people.
+There were such many cars on the road. => There were so many cars on the road.
+I had such an horrible day. => I had such a horrible day.
+
+### transform: Rewrite using such or so.
+The day was so hot. (It was such…) => It was such a hot day.
+She is such an interesting person. (She is so…) => She is so interesting.
+The questions were so easy. (They were such…) => They were such easy questions.
+It was such a cold night that we stayed in. (The night was so…) => The night was so cold that we stayed in.
+
+### order: Put the words in the correct order.
+It / was / such / a / beautiful / day.
+The / test / was / so / difficult.
+We / had / such / fun / at the party.
+I / was / so / tired / that / I fell asleep.
+
+### match: Match the sentence halves.
+The film was so funny => that we couldn’t stop laughing.
+It was such a long journey => that we stopped twice.
+He spoke so quietly => that nobody heard him.
+There was so much noise => that I couldn’t think.
+They’re such good friends => that they go everywhere together.
+
+@unit B 103
+@summary Use enough after adjectives and before nouns, and too + adjective/adverb, often with for somebody and to-infinitive.
+## Enough
+Enough goes after an adjective or adverb, but before a noun.
+T: adjective/adverb + enough | enough + noun
+T: He isn’t old enough to drive. | We don’t have enough money.
+T: You’re not walking fast enough. | Is there enough time?
+E: The water isn’t warm enough for swimming.
+E: I didn’t sleep enough last night. (enough alone, after a verb)
+## Too
+Too + adjective/adverb = more than is good or possible. Too much + uncountable noun, too many + plural noun. Compare too (= more than necessary) and very.
+E: This coffee is too hot to drink.
+E: You’re driving too fast.
+E: There’s too much salt in this soup.
+E: There were too many people.
+E: The bag was very heavy, but I carried it. / The bag was too heavy. I couldn’t carry it.
+## For somebody / to do something
+After enough and too we often use for + person and/or to + infinitive. We don’t repeat the object at the end.
+E: The box was too heavy for me to lift. (not to lift it)
+E: The film is too violent for children.
+E: Is the water clean enough to drink?
+
+### gap: Complete with too, too much, too many or enough.
+I can’t buy it. It’s ___ expensive. => too
+We haven’t got ___ chairs for everyone. => enough
+There’s ___ sugar in this tea. => too much
+He isn’t tall ___ to reach the shelf. => enough
+There are ___ cars in the city centre. => too many
+Are you warm ___? => enough
+She was ___ tired to go out. => too
+I didn’t have ___ time to finish the test. => enough
+You talk ___! Let other people speak. => too much
+The jacket wasn’t big ___ for me. => enough
+
+### choice: Choose the correct option.
+She isn’t ___ to vote. => enough old | *old enough | too old | very old enough
+There isn’t ___ for everyone. => food enough | *enough food | too food | food too
+The coffee is ___ to drink. => very hot | *too hot | hot enough | too much hot
+I’ve eaten ___. I feel sick. => too many | *too much | enough much | too
+The box was too heavy for me to ___. => lift it | *lift | lifting | lifted
+There were ___ people in the room. => too much | *too many | enough of | too
+
+### correct: Correct the mistake in each sentence.
+He isn’t enough old to drive. => He isn’t old enough to drive.
+There are too much cars in this street. => There are too many cars in this street.
+The water is too cold to swim in it. => The water is too cold to swim in.
+We don’t have money enough. => We don’t have enough money.
+This bag is too much heavy. => This bag is too heavy.
+
+### transform: Rewrite using too or enough.
+The shelf is too high. I can’t reach it. (I’m not tall…) => I’m not tall enough to reach it. | I’m not tall enough to reach the shelf.
+He is very young. He can’t drive. (He’s too…) => He’s too young to drive. | He is too young to drive.
+The room isn’t big. We can’t have a party there. (The room is too…) => The room is too small for a party. | The room is too small to have a party in.
+The tea is very hot. I can’t drink it. (The tea is too…) => The tea is too hot to drink. | The tea is too hot for me to drink.
+
+### order: Put the words in the correct order.
+I’m / not / hungry / enough / to eat that.
+It’s / too / cold / to / go swimming.
+There / aren’t / enough / seats / for us.
+She / spends / too / much / money.
+
+### match: Match the sentence halves.
+The shoes were too small => for me to wear.
+The water is warm enough => to swim in.
+We left early because there were => too many people.
+I didn’t study enough => and I failed the test.
+The music is too loud => for me to concentrate.
+
+@unit B 104
+@summary Use quite, pretty, rather and fairly to make adjectives and adverbs weaker or stronger; learn the two meanings of quite.
+## Quite and pretty
+Quite and pretty = less than very but more than a little. Pretty is informal. Quite goes before a/an: quite a nice day.
+E: It’s quite cold today. / It’s pretty cold today.
+E: She speaks English quite well.
+E: It was quite a good film. (not a quite good film)
+E: I quite like jazz. (quite + verb)
+## Rather and fairly
+Fairly is weaker than quite. Rather is similar to quite, but we often use it for negative ideas, or for surprise. Rather can go before or after a/an.
+T: Word | Typical use
+T: fairly | a little: The hotel was fairly clean.
+T: quite / pretty | moderately: The hotel was quite clean.
+T: rather | often negative / surprising: The hotel was rather expensive.
+E: It’s a rather long journey. / It’s rather a long journey.
+E: Rather + comparative: It was rather more difficult than I expected.
+## Quite = completely
+With some adjectives, quite means “completely”: quite sure, quite right, quite different, quite impossible, quite amazing, quite true, quite certain. Not quite = not completely.
+E: Are you quite sure? (= completely sure)
+E: You’re quite right.
+E: I haven’t quite finished.
+
+### gap: Complete with quite, pretty, rather or fairly.
+It was ___ a long walk, but we enjoyed it. => quite | rather
+I’m not ___ ready yet. Give me five minutes. => quite
+You’re ___ right. I agree completely. => quite
+The exam was ___ easy, so I finished early. => quite | fairly | pretty | rather
+It’s ___ cold today. Take a jacket. => quite | pretty | rather | fairly
+The film was ___ more boring than I expected. => rather
+She’s ___ good at tennis, but not excellent. => quite | fairly | pretty
+Are you ___ sure you locked the door? => quite
+That’s ___ impossible. It can’t happen. => quite
+The meal was ___ expensive, I’m afraid. => rather | quite | pretty
+
+### choice: Choose the correct option.
+It was ___ interesting book. => a quite | *quite an | quite a | an quite
+I ___ enjoyed the concert. => rather much | *quite | fairly | pretty
+That’s ___ different from what I thought. => fairly | *quite | pretty a | rather a
+I’m sorry, I haven’t ___ finished. => pretty | *quite | fairly | rather
+The weather was ___ worse than yesterday. => quite | *rather | fairly | pretty a
+She’s ___ intelligent, but not a genius. => quite a | *fairly | quite an | rather a
+
+### correct: Correct the mistake in each sentence.
+It’s a quite big house. => It’s quite a big house.
+You’re quite rightly. => You’re quite right.
+I haven’t finished quite. => I haven’t quite finished.
+It was a fairly a good meal. => It was a fairly good meal.
+It was rather more cheap than I expected. => It was rather cheaper than I expected.
+
+### transform: Rewrite using quite a / quite an.
+The house is rather big. (It’s quite…) => It’s quite a big house.
+The story was fairly interesting. (It was quite…) => It was quite an interesting story.
+The day was quite long. (It was quite…) => It was quite a long day.
+The trip was quite expensive. (It was quite…) => It was quite an expensive trip.
+
+### order: Put the words in the correct order.
+It’s / quite / a / long / way.
+I’m / not / quite / sure.
+The / food / was / pretty / good.
+It / was / rather / a / strange experience.
+
+### match: Match the sentence halves.
+I’m not quite => ready to leave.
+You’re quite => right about that.
+It was rather => colder than I expected.
+She speaks Italian fairly => well, but she makes mistakes.
+It’s pretty => hot today, isn’t it?

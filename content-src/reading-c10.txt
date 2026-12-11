@@ -1,0 +1,131 @@
+@file C/r11
+
+@reading C-the-wisdom-of-trees | The patience of foresters
+In 1827, according to a story often told in France, the French navy planted vast oak forests at Tronçais, in the centre of the country, so that, in the distant future, there would be timber for warships. By the time the trees reached maturity, more than a century and a half later, warships were made of steel. The anecdote — whose precise details historians dispute — is often recounted with gentle irony. Yet it also captures something admirable: the capacity to plan across timescales far longer than a human life.
+
+Few professions demand this capacity as starkly as forestry. An oak may take a hundred and fifty years or more to reach its full value as timber. The forester who plants it will not see it harvested; nor, in most cases, will their children. Decisions taken today will shape landscapes inhabited by people not yet born, under conditions that cannot be foreseen.
+
+Such long-term thinking sits uneasily with the rhythms of modern economic and political life. Companies report quarterly earnings; politicians face elections every few years; financial markets react to news within milliseconds. Economists have a precise term for our tendency to value the present more heavily than the future: discounting. Applied to policies with long-term consequences, such as climate change, the choice of discount rate can make an enormous difference. A high discount rate implies that harms occurring a century from now are almost negligible in present terms; a low one treats them as nearly as important as harms today.
+
+Philosophers have long debated what obligations we owe to future generations. Some argue that future people, though not yet existing, have interests that deserve the same moral consideration as ours. Others point out puzzles: future people cannot reciprocate, cannot express their preferences, and their very identities depend on choices we make now.
+
+Institutions have been devised to give the future a voice. Wales passed legislation in 2015 creating a Future Generations Commissioner, tasked with ensuring that public bodies consider the long-term impact of their decisions. Some indigenous traditions advocate considering the effects of decisions on the seventh generation to come. Japanese researchers have experimented with “future design” workshops, in which participants are asked to imagine themselves as residents of the year 2060 and to deliberate from that perspective; participants assuming this role tended to favour more sustainable policies.
+
+Foresters, meanwhile, face a new dilemma. Climate change means that the trees they plant today may face conditions very different from those of the past. Many now plant a mixture of species, including some from warmer regions, hedging their bets against an uncertain future.
+
+Perhaps the most valuable lesson of the oaks of Tronçais is not about prediction, which so often fails, but about responsibility: the willingness to act on behalf of a future we will never see.
+? What is ironic about the Tronçais oak story? => The oaks died | *By the time the oaks matured, warships were made of steel | The navy cut them too early | The forest burned
+? What does the anecdote also capture? => Poor planning | *The capacity to plan across timescales longer than a lifetime | Wasting money | The navy’s mistakes
+? What is “discounting” in economics? => Selling goods cheaply | *Valuing the present more heavily than the future | Reducing taxes | Ignoring the present
+? What does a high discount rate imply about harms a century away? => They are very important | *They are almost negligible in present terms | They are impossible | They double in value
+? What puzzle about future generations is mentioned? => They will be richer | *Their identities depend on choices we make now | They do not need resources | They have already been born
+? What did the Japanese “future design” workshops find? => Participants preferred short-term policies | *Participants imagining themselves in 2060 tended to favour more sustainable policies | Participants refused to participate | No effect
+? How are foresters responding to climate change? => Planting only oaks | *Planting a mixture of species, including some from warmer regions | Stopping planting | Moving forests north
+
+@reading C-the-mathematics-of-beauty | Is beauty in the numbers?
+For more than two millennia, the so-called golden ratio — approximately 1.618 — has been surrounded by an almost mystical aura. Defined mathematically as the ratio in which a line is divided so that the whole is to the longer part as the longer part is to the shorter, it has been claimed to underlie the proportions of the Parthenon, the pyramids of Giza, Leonardo da Vinci’s paintings, the human body and even the spirals of seashells. Countless books and websites assert that this “divine proportion” is the secret of beauty itself.
+
+Mathematicians are generally sceptical of these claims. The golden ratio is undeniably fascinating mathematically. It is intimately connected with the Fibonacci sequence, in which each number is the sum of the two preceding ones (1, 1, 2, 3, 5, 8, 13…); the ratio between successive numbers converges on approximately 1.618. It also appears genuinely in certain natural patterns, such as the arrangement of seeds in a sunflower head, where it reflects an efficient method of packing.
+
+However, many of the more extravagant claims do not survive scrutiny. The mathematician George Markowsky, in an influential paper published in 1992, examined numerous alleged examples and found them largely unconvincing. Measurements of buildings and artworks can usually be selected in many different ways, and with enough flexibility, a ratio close to 1.6 can be “found” almost anywhere. There is little documentary evidence that the architects of the Parthenon deliberately used the ratio. The famous nautilus shell, often cited as a golden spiral, actually follows a different proportion.
+
+Psychological experiments have also cast doubt on the idea that people find golden rectangles uniquely pleasing. Studies dating back to the nineteenth century, when the psychologist Gustav Fechner asked participants to choose their preferred rectangles, initially seemed supportive. But later research found that preferences varied considerably and were strongly influenced by how the options were presented.
+
+Why, then, has the myth proved so durable? Part of the appeal lies in a deep human desire to find hidden order beneath apparent complexity — to believe that beauty, so elusive and subjective, might be captured in a single elegant number. The idea also connects art, nature and mathematics in a satisfying narrative.
+
+None of this means that mathematics has nothing to say about aesthetics. Symmetry, proportion and pattern undoubtedly influence what we find pleasing, and researchers continue to investigate, for instance, the statistical properties of landscapes and paintings that people find attractive. Some studies suggest that we respond positively to particular kinds of fractal patterns, which repeat at different scales and are common in nature.
+
+But beauty, it seems, resists reduction to a single formula — which may be part of what makes it beautiful.
+? What has the golden ratio been claimed to underlie? => Only music | *Architecture, art, the human body and natural forms | Modern technology | Nothing
+? How is the golden ratio connected to the Fibonacci sequence? => They are unrelated | *Ratios between successive Fibonacci numbers converge on about 1.618 | The sequence ends at 1.618 | Fibonacci invented the ratio
+? Where does the golden ratio genuinely appear? => In all shells | *In the arrangement of seeds in a sunflower head | In the Parthenon | In every painting
+? What did Markowsky’s 1992 paper find? => The ratio is everywhere | *Many alleged examples were largely unconvincing | The Parthenon used it deliberately | Shells follow it exactly
+? Why can the ratio be “found” almost anywhere? => It is a very common number | *Measurements can be selected flexibly to fit | Everything is beautiful | Mathematicians agree
+? What did later research on rectangle preferences find? => Universal preference for golden rectangles | *Preferences varied and depended on presentation | No one preferred rectangles | Fechner was proven right
+? What does the final sentence suggest? => Beauty can be measured precisely | *Beauty resists reduction to a formula, which may be part of its appeal | Mathematics is useless | Beauty is only in nature
+
+@reading C-the-return | The return
+The village had not changed, which was in itself a kind of shock. Amira had expected — had braced herself for — the usual transformations: a supermarket on the outskirts, holiday homes with tinted windows, the old café turned into something with a pun for a name. Instead, as the bus wheezed to a halt by the fountain, she saw the same uneven square, the same plane trees, the same pharmacy with its flickering green cross. Only she was different. She had left at nineteen, furious and certain. She was returning at forty-six, with a suitcase, a divorce and no certainty about anything.
+
+Her aunt’s house stood at the end of a lane too narrow for cars. The key was where it had always been, under a cracked pot of geraniums that had somehow, against all probability, survived. Inside, the air smelled of dust and lavender and something else, harder to name — the smell, perhaps, of time standing still.
+
+Her aunt had died in January. Amira had not come to the funeral. There had been reasons — a court date, a work deadline, a plane ticket she could not afford at short notice — and each of them was true, and none of them was the real reason, which was that she had not been able to face the village, or the person she had been when she left it.
+
+She spent the first week cleaning, opening shutters, carrying boxes of yellowed newspapers to the recycling bins. Neighbours stopped her in the lane with condolences and questions. An old man she did not recognise told her, with great seriousness, that her aunt had made the best fig jam in the province. A woman her own age, whom she slowly identified as a girl she had once fought with over a boy whose name neither could now remember, brought her a dish of stuffed peppers and stayed for two hours.
+
+In a drawer in her aunt’s bedroom, she found a bundle of letters. They were her own: every letter she had written in the first years after leaving, angry and boastful and lonely, describing the city, her studies, her plans. She had forgotten most of them. Her aunt had kept them all, tied with a faded ribbon, and in the margins, in a small careful hand, had pencilled notes. Beside a furious passage about the narrowness of village life: “She is right, of course.” Beside a description of her first, disastrous job: “She will find her way.” And beside the last letter, written twenty-five years ago: “She will come back when she is ready.”
+
+Amira sat on the bed for a long time, holding the letters. Outside, the bells of the church were ringing for evening mass, exactly as they had rung when she was a child.
+
+In the morning, she went to the market and bought figs.
+? What surprised Amira when she arrived? => The village had changed completely | *The village had not changed | Her aunt was waiting | The bus was late
+? Why had Amira left the village originally? => For a job | *She was furious and certain at nineteen | Her family moved | She married
+? What was the real reason Amira missed the funeral? => A court date | *She could not face the village or her former self | She was ill | Nobody told her
+? What did the old man tell her about her aunt? => She was strict | *She made the best fig jam in the province | She had many enemies | She wanted to sell the house
+? What did Amira find in the drawer? => Her aunt’s diary | *The letters she had written after leaving, with her aunt’s notes | Money | A will
+? What did her aunt write beside the last letter? => “She will never return.” | *“She will come back when she is ready.” | “She is wrong.” | “Sell the house.”
+? What does buying figs at the end suggest? => Amira is hungry | *She is beginning to reconnect with her aunt’s legacy and the village | She is leaving | She dislikes figs
+
+@reading C-the-quantified-self | The quantified self
+Steps walked, hours slept, heart rate, calories consumed, minutes of “deep work”, even mood rated on a scale of one to ten: an expanding array of wearable devices and smartphone apps now allows people to measure aspects of their lives with a precision that would once have been unimaginable. The movement known as the “quantified self”, which emerged in California in the late 2000s, adopted the motto “self-knowledge through numbers”.
+
+For enthusiasts, self-tracking offers genuine benefits. Data can reveal patterns invisible to casual introspection: that poor sleep follows late-evening coffee, that mood dips on days without exercise, that a particular food triggers digestive problems. Measuring behaviour often changes it; numerous studies indicate that simply monitoring physical activity tends to increase it, at least in the short term. For people managing chronic conditions such as diabetes, continuous monitoring can be transformative, enabling finer control and earlier detection of problems.
+
+Yet critics have raised a range of concerns. One is the question of accuracy. Consumer devices vary considerably in their reliability; sleep trackers, for instance, often estimate sleep stages using movement and heart rate rather than the brain activity measured in clinical laboratories, and their readings can be misleading. Some sleep researchers have identified a phenomenon they call “orthosomnia”: an unhealthy preoccupation with achieving perfect sleep data, which can itself cause anxiety and worsen sleep.
+
+A deeper critique concerns what is lost when experience is translated into numbers. The sociologist Deborah Lupton has argued that self-tracking can encourage people to view their bodies as projects to be optimised, reflecting broader cultural pressures towards productivity and self-improvement. Activities undertaken for their own sake — a leisurely walk, a meal with friends — may become transformed into opportunities to accumulate metrics. Some users report that tracking diminished their enjoyment: once steps were counted, walking felt like an obligation.
+
+Researchers have also documented what is sometimes called the “overjustification effect”: when an intrinsically enjoyable activity becomes associated with external rewards or measurement, intrinsic motivation can decline. One study found that people who tracked their walking walked more but reported enjoying it less, and that their enjoyment of the activity remained lower even after tracking ceased.
+
+Questions of privacy and data ownership loom large as well. Health data collected by apps may be shared with advertisers, insurers or employers, sometimes in ways users scarcely understand. Some employers offer incentives for staff to wear fitness trackers, raising concerns about surveillance.
+
+Self-tracking, then, is neither simply empowering nor simply oppressive. Its value seems to depend on how and why it is used — whether numbers serve as tools for understanding, or become ends in themselves.
+? What was the motto of the quantified self movement? => Health above all | *Self-knowledge through numbers | Measure everything | Less is more
+? Which benefit of self-tracking is mentioned? => It guarantees good health | *It can reveal patterns invisible to introspection | It replaces doctors | It improves sleep in all cases
+? What is “orthosomnia”? => A sleep disorder caused by noise | *An unhealthy preoccupation with perfect sleep data | A type of tracker | Sleeping too much
+? What does Deborah Lupton argue? => Tracking is always healthy | *Tracking can encourage viewing the body as a project to optimise | Tracking reduces productivity | Tracking is too expensive
+? What is the “overjustification effect”? => Exercising too much | *Intrinsic motivation declining when an enjoyable activity is measured or rewarded | Justifying bad habits | Overestimating one’s abilities
+? What did the walking study find? => People walked less | *People walked more but enjoyed it less, even after tracking stopped | People enjoyed it more | No effect
+? What is the writer’s conclusion? => Self-tracking should be banned | *Its value depends on how and why it is used | It is always empowering | It is always oppressive
+
+@reading C-the-pandemic-of-misinformation | Why falsehoods spread
+In 2018, researchers at the Massachusetts Institute of Technology published one of the largest studies ever conducted of how news spreads online. Analysing around 126,000 stories shared on Twitter by some three million people over more than a decade, they reached a stark conclusion: false news spread significantly farther, faster, deeper and more broadly than the truth. Falsehoods were around seventy per cent more likely to be retweeted than accurate stories, and true stories took about six times as long to reach 1,500 people.
+
+Strikingly, the researchers found that automated accounts, or “bots”, spread true and false news at roughly equal rates. The disparity was driven by humans. Why might people be more inclined to share falsehoods? One explanation is novelty. False stories tended to be more surprising than true ones, and novel information attracts attention and confers status on those who share it, as they appear to be in the know. False stories also tended to evoke stronger emotional reactions, notably surprise and disgust, whereas true stories more often inspired sadness, anticipation or trust.
+
+Psychological research helps explain why misinformation, once encountered, is difficult to dislodge. The “illusory truth effect” describes the tendency to rate statements as more credible simply because they have been encountered repeatedly; familiarity is mistaken for accuracy. Corrections may not fully undo the influence of false information, a phenomenon called the “continued influence effect”. People also engage in motivated reasoning, scrutinising information that contradicts their beliefs more harshly than information that confirms them.
+
+Nonetheless, some popular assumptions have been challenged. The concern that correcting misinformation might “backfire”, strengthening false beliefs, appears to have been overstated; more recent studies suggest that corrections generally do reduce belief in falsehoods, even if they do not eliminate it. Research by psychologists Gordon Pennycook and David Rand has suggested that many people share misinformation not because they believe it, or because of partisan motivation, but because they fail to consider accuracy at all when deciding what to share. Simply prompting users to think about the accuracy of a headline reduced their willingness to share false news.
+
+Various interventions have been proposed. “Prebunking”, or inoculation, involves exposing people to weakened forms of manipulative techniques — such as emotional language, false dichotomies or scapegoating — so that they can recognise them later. Short online games and videos based on this approach have shown promising results in experiments. Platforms have experimented with labels, reduced visibility for disputed content and friction, such as prompts asking users whether they wish to read an article before sharing it.
+
+None of these measures is a panacea, and each raises questions about who decides what counts as misinformation. But the research suggests that, while falsehood may have structural advantages, they are not insurmountable.
+? What did the MIT study conclude about false news? => It spread more slowly | *It spread farther, faster, deeper and more broadly than truth | It was mainly spread by bots | It was rare
+? What role did bots play? => They spread mostly false news | *They spread true and false news at roughly equal rates | They spread only true news | They stopped false news
+? Why might people share falsehoods more? => They are paid to | *False stories are more novel and evoke strong emotions | They always believe them | Platforms require it
+? What is the “illusory truth effect”? => Believing nothing | *Rating statements as more credible because they are repeated | Remembering facts accurately | Disbelieving corrections
+? What has recent research suggested about the “backfire” effect? => It is very common | *It appears to have been overstated | It is the main problem | It has been proven universal
+? What did Pennycook and Rand find? => People share misinformation because of partisanship | *Many fail to consider accuracy when sharing; prompting them reduces sharing of false news | People always check accuracy | Prompts increased sharing
+? What is “prebunking”? => Deleting false posts | *Exposing people to weakened manipulative techniques so they can recognise them | Fact-checking after publication | Banning social media
+
+@reading C-the-unfinished-symphony | Unfinished works
+Franz Schubert’s Symphony No. 8 in B minor consists of just two complete movements, together with fragments of a third. Schubert, who died at thirty-one, lived for six more years after composing them and never returned to the work. Why he abandoned it remains a mystery; the manuscript lay forgotten for over four decades before its first performance in 1865. Today, the “Unfinished Symphony” is among the most beloved works in the orchestral repertoire, and many listeners find its incompleteness inseparable from its haunting power.
+
+History is littered with unfinished works. Mozart died while composing his Requiem, which was completed by his student Franz Xaver Süssmayr, whose contributions have been debated ever since. Antoni Gaudí’s basilica of the Sagrada Família in Barcelona, begun in 1882, remains under construction more than a century after the architect’s death. Charles Dickens died midway through writing “The Mystery of Edwin Drood”, leaving readers to speculate endlessly about the identity of the murderer — if, indeed, there was a murder at all.
+
+Such works raise intriguing questions about authorship and artistic integrity. Should others attempt to complete them? Some completions have been widely accepted, while others have been dismissed as presumptuous. Musicologists who reconstruct unfinished symphonies from sketches must decide how far to rely on the composer’s documented intentions and how far to exercise their own judgement. Purists sometimes argue that a fragment should be presented as such, its incompleteness honestly acknowledged, rather than smoothed over by another hand.
+
+The question has acquired new dimensions with the advent of artificial intelligence. In 2021, a team of musicologists and computer scientists used AI trained on Beethoven’s works to complete his unfinished Tenth Symphony, of which only scattered sketches survive. The project attracted both enthusiasm and scepticism. Critics questioned whether a machine extrapolating patterns from a composer’s past works could capture the creative leaps that characterised his genius; Beethoven, after all, repeatedly surprised his contemporaries by doing what no one expected.
+
+Some theorists have argued that incompleteness itself can be aesthetically meaningful. The German Romantics, for instance, prized the fragment as a form that pointed beyond itself towards the infinite, inviting the imagination to participate. Michelangelo’s unfinished sculptures of slaves, which appear to be struggling to emerge from blocks of rough marble, are often regarded as more powerful than they might have been if polished to completion.
+
+Perhaps unfinished works fascinate us because they reveal the process behind the product — the hesitations, revisions and possibilities that finished works conceal. They remind us that every completed masterpiece was once merely a set of choices, any of which might have gone differently.
+
+They may also remind us of something more personal: that every life, however accomplished, ends with something left undone.
+? What is notable about Schubert’s Symphony No. 8? => It has ten movements | *It consists of two complete movements and fragments of a third | It was performed in his lifetime | It was completed by Mozart
+? Who completed Mozart’s Requiem? => Schubert | *His student Süssmayr | Beethoven | It remains unfinished
+? What is the status of the Sagrada Família? => Finished in 1926 | *Still under construction more than a century after Gaudí’s death | Demolished | Abandoned
+? What do purists sometimes argue? => All works should be completed | *Fragments should be presented honestly as incomplete | AI should complete works | Unfinished works should be destroyed
+? What criticism was made of the AI completion of Beethoven’s Tenth? => It was too short | *A machine extrapolating patterns may not capture creative leaps | It was too expensive | It used the wrong instruments
+? How did the German Romantics view the fragment? => As a failure | *As pointing beyond itself towards the infinite | As unimportant | As something to be completed
+? What personal reflection does the conclusion offer? => Artists are lazy | *Every life ends with something left undone | Unfinished works are worthless | We should finish everything

@@ -1,0 +1,158 @@
+@file B/r08
+
+@reading B-the-penguin-post-office | The penguin post office
+Every year, thousands of people apply for what might be the most unusual summer job in the world: running a tiny post office in Antarctica. The post office is at Port Lockroy, a former British research station on a small island off the Antarctic Peninsula. Only four people are chosen.
+
+The team spends about five months there during the Antarctic summer, from November to March. They live in a small hut with no running water, and electricity comes from solar panels and a generator. Showers are only possible when a visiting cruise ship offers them one.
+
+Their main job is to look after the historic buildings, which are now a museum, and to run the post office. Around eighteen thousand tourists visit each season on cruise ships, and many of them send postcards home with a special Antarctic stamp. In a busy season, the team may process up to eighty thousand cards. The post takes several weeks to arrive, since it first has to travel by ship to the Falkland Islands.
+
+The team also has a scientific task: counting penguins. About a thousand gentoo penguins breed on the island, and the team records how many nests and chicks there are. Interestingly, the part of the island where visitors are allowed and the part where they are not are used to compare whether tourism disturbs the birds. So far, there is little evidence that it does.
+
+Living with penguins is not always romantic. They are noisy, and the smell of their droppings is very strong. But most team members say the experience is unforgettable. “Waking up to icebergs outside your window,” one former postmaster wrote, “is something you never get used to.”
+? Where is the penguin post office? => In the Arctic | *At Port Lockroy, Antarctica | In the Falkland Islands | In Scotland
+? How many people are chosen to work there? => Two | *Four | Forty | Eighteen
+? Why can the team only shower occasionally? => It is too cold | *There is no running water, so they rely on cruise ships | They are not allowed to | The penguins use the water
+? How does the post leave Antarctica? => By plane | *By ship to the Falkland Islands | By helicopter | By penguin
+? What scientific task does the team do? => Measuring ice | *Counting penguins | Studying whales | Recording earthquakes
+? What has the penguin count suggested so far? => Tourism kills penguins | *There is little evidence that tourism disturbs them | Penguins are leaving the island | Penguins prefer tourists
+? Which is NOT mentioned as a downside of living with penguins? => Noise | Strong smell | *Penguins attacking people
+
+@reading B-buying-experiences | Experiences or possessions?
+If you had some extra money, would you spend it on a new phone or on a weekend trip? Many psychologists believe the trip would make you happier — and for longer.
+
+In a series of studies, researchers asked people to think about purchases they had made, some material (clothes, gadgets, furniture) and some experiential (concerts, holidays, meals out). On average, people said the experiences had brought them more lasting happiness. Several reasons have been suggested.
+
+First, we get used to possessions quickly. A new phone is exciting for a few weeks, but soon it becomes just a normal part of life. Experiences, by contrast, are over quickly, so we cannot get used to them in the same way. Instead, they live on in our memories — and memories often improve over time. We forget the rain and the delayed flight and remember the beautiful sunset.
+
+Second, experiences are often shared with other people. Going to a concert with friends strengthens relationships, and social connection is one of the strongest predictors of happiness. Even when we travel alone, we tell stories about our experiences afterwards.
+
+Third, experiences become part of who we are. People are more likely to describe themselves through what they have done than through what they own. We also compare possessions more: if a friend buys a better phone, ours suddenly seems less satisfying. Experiences are harder to compare directly.
+
+This doesn’t mean that possessions never matter. A comfortable bed or a reliable bicycle can improve daily life for years. And some researchers point out that for people with little money, buying essential items brings more happiness than expensive experiences. But for those who can choose, spending on doing rather than having might be a good investment in happiness.
+? What did researchers find about experiences? => They bring less happiness | *They bring more lasting happiness on average | They are too expensive | People forget them quickly
+? Why do possessions bring less lasting happiness? => They break easily | *We get used to them quickly | They are expensive | We lose them
+? What happens to memories of experiences over time? => They disappear | *They often improve | They become negative | They stay exactly the same
+? Why are shared experiences important? => They are cheaper | *Social connection strongly predicts happiness | They last longer | They are easier to plan
+? Why are experiences harder to compare than possessions? => They cost the same | *Each experience is different and personal | Nobody talks about them | They are all similar
+? What exception does the text mention? => Rich people prefer possessions | *For people with little money, essential items bring more happiness | Children prefer toys | Old people prefer furniture
+? What is the main idea of the text? => Never buy possessions | *Spending on experiences tends to bring more happiness | Holidays are always better than phones | Money cannot buy happiness
+
+@reading B-the-wrong-number | The wrong number
+It was a rainy Tuesday evening when Grace’s phone buzzed with a message from an unknown number. “Hi Grandma! Hope you’re feeling better. I’ll come and visit on Saturday with the cake you like. Love, Josh.”
+
+Grace was thirty-four and had no grandchildren. She was about to reply explaining the mistake when she hesitated. Something about the message made her smile. She wrote back: “Hi Josh, I think you have the wrong number — I’m not your grandma! But I hope she’s feeling better.”
+
+A few minutes later came the reply. “Oh no, I’m so sorry! She got a new phone last week and I must have copied the number wrong.” Then a moment later: “She’s been in hospital, but she’s home now.”
+
+Grace wished him well and thought that was the end of it. But the next morning there was another message — a photo of an elderly woman holding a cup of tea and smiling. “Grandma says hello to the stranger who was nice to me,” Josh wrote.
+
+Over the next few months, they kept in touch. Josh was a nineteen-year-old student, and his grandmother, Ruth, lived alone in a town about forty kilometres from Grace. When Josh mentioned that his grandmother was lonely during the week while he was at university, Grace offered to visit her.
+
+The first visit was a little awkward. But Ruth turned out to be funny, sharp and full of stories about her years as a jazz singer. Grace started visiting every Sunday. They did crosswords together, and Ruth taught Grace to make her famous lemon cake.
+
+Two years later, when Ruth celebrated her ninetieth birthday, there was a speech by her grandson. “Grandma has four grandchildren,” Josh said, raising his glass. “Three of them are related to her.”
+? Why did Grace receive the message? => Josh was her friend | *Josh had copied his grandmother’s new number wrong | Grace was Josh’s aunt | It was spam
+? What did Grace do when she received the message? => She ignored it | *She replied kindly explaining the mistake | She called the police | She blocked the number
+? Why had Ruth been unwell? => She had fallen | *She had been in hospital | She had a cold | She was very old
+? Why did Grace offer to visit Ruth? => Josh asked her to | *Ruth was lonely while Josh was at university | She needed help with cooking | She lived next door
+? What had Ruth’s job been? => A teacher | *A jazz singer | A cook | A nurse
+? What did Ruth teach Grace? => To sing | *To make her lemon cake | To do crosswords | To play the piano
+? What did Josh mean in his speech? => Ruth has three grandchildren | *Grace had become like a grandchild to Ruth | Grace is Ruth’s real granddaughter | He was joking about his cousins
+
+@reading B-the-mediterranean-diet | What can we learn from the Mediterranean diet?
+In the 1950s, an American scientist named Ancel Keys noticed something surprising. Poor farmers in southern Italy and on the Greek island of Crete seemed to have much lower rates of heart disease than wealthy businessmen in the United States. He began to wonder whether their diet could explain the difference.
+
+The traditional diet of these regions was based on vegetables, fruit, beans, whole grains, nuts and large amounts of olive oil. People ate fish fairly often, but red meat only occasionally. Sweets were reserved for special occasions, and wine was usually drunk in moderation with meals. Food was mostly fresh, seasonal and cooked at home.
+
+Since then, hundreds of studies have linked this “Mediterranean diet” to better health. People who follow it tend to have lower rates of heart disease, stroke and type 2 diabetes. Some research also suggests a lower risk of memory problems in old age. A large Spanish study published in 2013 found that people who followed the diet with extra olive oil or nuts had around thirty per cent fewer heart attacks and strokes than those on a low-fat diet.
+
+However, experts point out that diet is only part of the story. Traditional Mediterranean life also involved a lot of physical activity, strong family connections and long, relaxed meals shared with others. These factors may also contribute to good health.
+
+Ironically, many people in Mediterranean countries no longer follow the traditional diet. Fast food, processed snacks and sugary drinks have become common, and obesity rates in some southern European countries are now among the highest in Europe.
+
+Nutritionists say the good news is that the diet is easy to adopt anywhere. It doesn’t require expensive ingredients — just more plants, less processed food and, perhaps, more time at the table with friends and family.
+? What did Ancel Keys notice? => Americans were healthier | *Poor farmers in Italy and Crete had less heart disease | Italians ate more meat | Greek food was expensive
+? Which food was eaten only occasionally in the traditional diet? => Vegetables | *Red meat | Olive oil | Beans
+? What did the 2013 Spanish study find? => The diet had no effect | *About thirty per cent fewer heart attacks and strokes | Olive oil was harmful | Low-fat diets were better
+? According to experts, what else may have contributed to good health? => Expensive medicine | *Physical activity, family connections and shared meals | Hot weather | Drinking more wine
+? What is ironic about the Mediterranean diet today? => It is now very expensive | *Many people in Mediterranean countries no longer follow it | Americans invented it | It is only eaten in restaurants
+? What do nutritionists say about adopting the diet? => It needs special ingredients | *It can be adopted anywhere and is not expensive | It only works in Italy | It is too difficult
+
+@reading B-the-climbing-wall | Fear at the top
+Tom had always been afraid of heights. As a child, he refused to climb trees, and as an adult, he avoided balconies and glass lifts. So when his teenage daughter, Lily, asked him to try indoor climbing with her, his first instinct was to say no.
+
+But Lily had been going through a difficult time. She had moved to a new school and found it hard to make friends. Climbing was the first thing she had been enthusiastic about in months. “Please, Dad,” she said. “Just once.” Tom agreed.
+
+The climbing centre was a huge converted warehouse with colourful walls up to fifteen metres high. An instructor showed them how to put on harnesses and tie the special knot that attached them to the rope. Lily climbed first. She moved quickly and confidently, reaching the top in less than a minute.
+
+Then it was Tom’s turn. The first few metres were fine. But at around six metres, he made the mistake of looking down. His legs began to shake, and he couldn’t move. “I can’t,” he called. “I need to come down.”
+
+Lily, who was holding the rope, looked up at him. “Dad, you’re safe,” she said calmly. “I’ve got you. Just put your right foot on the yellow hold.” Step by step, she talked him up the wall. When he finally touched the top, the people below clapped.
+
+On the way home, Tom realised that something had changed between them. For the first time in a long time, his daughter had been the one helping him, and she was clearly proud.
+
+They now go climbing every Thursday evening. Tom still doesn’t like heights, but he has reached the top of the fifteen-metre wall. And Lily has made two new friends at the climbing centre.
+? Why did Tom agree to try climbing? => He loved heights | *His daughter asked him and it meant a lot to her | His doctor suggested it | He wanted to lose weight
+? Why had Lily been having a difficult time? => She was ill | *She had moved to a new school and had few friends | She had failed exams | Her parents had separated
+? What happened when Tom looked down? => He fell | *His legs began to shake and he couldn’t move | He laughed | He climbed faster
+? How did Lily help her father? => She climbed next to him | *She calmly talked him up the wall step by step | She called the instructor | She lowered him down
+? What did Tom realise on the way home? => He hated climbing | *Something had changed in their relationship | He needed new shoes | Lily was tired
+? What is true now? => Tom no longer fears heights at all | *They climb every Thursday and Lily has made new friends | Lily has stopped climbing | Tom climbs alone
+
+@reading B-the-hidden-cost-of-fast-fashion | The true cost of a cheap T-shirt
+A T-shirt that costs five euros seems like a bargain. But according to many campaigners, the true cost of fast fashion is much higher — it is simply paid by someone else.
+
+Fast fashion refers to clothing that is produced quickly and cheaply to follow the latest trends. Some brands now release new designs every week. As a result, people buy far more clothes than they used to. Since 2000, global clothing production has roughly doubled, while the average number of times each item is worn before being thrown away has fallen sharply.
+
+The environmental impact is enormous. Producing a single cotton T-shirt can require around 2,700 litres of water — what one person drinks in about two and a half years. Many clothes are made from polyester, a plastic made from oil, which releases microplastics when washed. The fashion industry is responsible for a significant share of global carbon emissions, and huge quantities of unwanted clothes end up in landfill or are shipped to countries such as Ghana and Chile, where they pile up in markets and deserts.
+
+There is also a human cost. Many garment workers, mostly women, work long hours for very low wages in countries such as Bangladesh and Cambodia. In 2013, more than 1,100 people died when the Rana Plaza factory building in Bangladesh collapsed. The disaster led to new safety agreements, but campaigners say conditions remain poor in many factories.
+
+What can consumers do? Experts suggest buying fewer, better-quality clothes, choosing second-hand items, repairing clothes instead of replacing them and supporting brands that are transparent about their supply chains. Some people try challenges such as not buying any new clothes for a year.
+
+As one campaigner puts it: “The most sustainable piece of clothing is the one already in your wardrobe.”
+? What is fast fashion? => Expensive designer clothing | *Clothing produced quickly and cheaply to follow trends | Sports clothing | Second-hand clothing
+? What has happened since 2000? => Clothing production has halved | *Production has roughly doubled and items are worn fewer times | People buy fewer clothes | Clothes last longer
+? How much water can a single cotton T-shirt require? => 27 litres | *Around 2,700 litres | 270,000 litres | No water
+? What happens to many unwanted clothes? => They are recycled into new clothes | *They end up in landfill or are shipped abroad | They are given to factory workers | They are burned safely
+? What happened at Rana Plaza in 2013? => Workers went on strike | *A factory building collapsed, killing over 1,100 people | A new brand was launched | Wages were increased
+? Which action is suggested for consumers? => Buy more cheap clothes | *Buy fewer, better-quality clothes and repair them | Only buy polyester | Throw clothes away more often
+? What does the final quotation mean? => Buy new sustainable clothes | *Using what you already own is the most sustainable choice | Wardrobes are bad for the environment | Never wear old clothes
+
+@reading B-the-dabbawalas | Mumbai’s lunchbox delivery men
+Every working day in Mumbai, around two hundred thousand home-cooked lunches travel from kitchens across the city to the desks of office workers — and then the empty boxes travel back again. The system is run by about five thousand men known as dabbawalas, and it has been operating for more than 130 years.
+
+The idea is simple. Many people in Mumbai prefer home-cooked food to restaurant meals, but they leave for work early, before lunch is ready. So, in the late morning, a dabbawala collects a metal lunchbox, or dabba, from each home. The boxes are taken to the nearest train station, sorted, and loaded onto trains heading into the city centre. At the other end, other dabbawalas sort them again and deliver them by bicycle or handcart to offices. In the afternoon, the process happens in reverse.
+
+What makes the system remarkable is its accuracy. Most dabbawalas have had little formal education, and the boxes are marked not with addresses but with a simple code of colours, numbers and letters. Yet studies have suggested that only around one box in several million is delivered to the wrong place. Business schools around the world have studied the dabbawalas as an example of efficient organisation.
+
+The dabbawalas work as a cooperative: every member is a shareholder, and they all receive similar pay. They wear white caps, and punctuality is taken extremely seriously — even during the monsoon rains.
+
+In recent years, the dabbawalas have faced new challenges, including food delivery apps and the rise of working from home. Some have adapted by using mobile phones for bookings. But their system continues, carried by trains, bicycles and a deep sense of pride.
+? How many lunches do the dabbawalas deliver each day? => Two thousand | *About two hundred thousand | Two million | Five thousand
+? Why do many workers use the service? => They cannot cook | *They prefer home-cooked food but leave before it’s ready | Restaurants are closed | Their companies pay for it
+? How are lunchboxes moved into the city centre? => By car | *By train | By plane | On foot only
+? How are the boxes marked? => With full addresses | *With a code of colours, numbers and letters | With names only | They are not marked
+? Why have business schools studied the dabbawalas? => Because they are rich | *As an example of efficient organisation | Because they use advanced technology | Because they make mistakes
+? How is the cooperative organised? => One owner makes all the money | *Every member is a shareholder with similar pay | It is run by the government | It is run by a delivery app
+? Which new challenge is mentioned? => Too many customers | *Food delivery apps and working from home | Trains have stopped | The monsoon has ended
+
+@reading B-graffiti-art-or-vandalism | Graffiti: art or vandalism?
+In 2018, a painting by the anonymous street artist Banksy was sold at auction in London for over one million pounds. Seconds after the hammer fell, the painting began to shred itself, sliding through a hidden shredder in the frame. The stunt made headlines around the world, and the half-destroyed work later sold for more than eighteen times its earlier price. It was a striking example of how street art, once considered vandalism, has entered the world of high art.
+
+Graffiti has a long history. Messages and drawings have been found on the walls of ancient Pompeii. Modern graffiti began in New York in the late 1960s and 1970s, when young people started writing their names, or “tags”, on walls and subway trains. For many, it was a way of claiming a presence in a city that ignored them.
+
+Today, opinions remain deeply divided. Critics argue that graffiti is a crime: it damages property, costs cities millions to clean and can make neighbourhoods feel neglected and unsafe. A wall covered in hasty tags is very different, they say, from a carefully painted mural.
+
+Supporters argue that street art brings colour and life to grey urban spaces and gives a voice to people who are excluded from traditional galleries. Many cities now commission murals, and some neighbourhoods — such as Shoreditch in London and Wynwood in Miami — have become tourist attractions thanks to their street art.
+
+Ironically, this success has created new tensions. When street art makes an area fashionable, property prices often rise, and the original residents and artists may be forced to leave.
+
+Perhaps the line between art and vandalism depends less on the image itself than on permission. The same painting can be a crime on one wall and a celebrated artwork on another.
+? What happened when the Banksy painting was sold in 2018? => It was stolen | *It began to shred itself | It was found to be fake | The buyer refused it
+? Where did modern graffiti begin? => In London | *In New York | In Pompeii | In Miami
+? What were “tags”? => Price labels | *Young people’s names written on walls and trains | Police warnings | Gallery tickets
+? What is one argument against graffiti? => It is too colourful | *It damages property and costs cities money to clean | It is too expensive to buy | It attracts tourists
+? What new tension has the success of street art created? => Artists earn too much | *Areas become fashionable and residents may be forced out | Galleries close | Tourists damage murals
+? According to the final paragraph, what may decide whether something is art or vandalism? => Its colour | *Whether permission was given | Its price | Who painted it

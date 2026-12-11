@@ -1,0 +1,221 @@
+@file A/r02
+
+@reading A-my-family | My family | Ma famille
+My name is Lucas and I’m fourteen. I live in a small house in Lyon with my parents, my sister and our dog, Max.
+
+My father is a bus driver. He gets up very early, at five o’clock, and he comes home at three. My mother is a doctor. She works at a big hospital and she is often very tired in the evening.
+
+My sister, Emma, is nineteen. She studies music at university in Paris, so she only comes home at the weekend. She plays the piano and the guitar, and she sings very well.
+
+Max is our dog. He’s brown and white and he’s very funny. He loves the park and he hates the rain.
+
+On Sundays, we have a big lunch together. My grandmother often comes too. I love Sundays!
+= bus driver => chauffeur de bus
+= to get up => se lever
+= tired => fatigué(e)
+= to study => étudier
+= weekend => week-end
+= to hate => détester
+= together => ensemble
+? How old is Lucas? => twelve | *fourteen | nineteen
+? What is his father’s job? => doctor | *bus driver | teacher
+? Where does Emma study? => In Lyon | *In Paris | At home
+? What does Max hate? => The park | *The rain | Sundays
+? Who often comes for lunch on Sundays? => His uncle | *His grandmother | His teacher
+
+@reading A-a-day-at-school | A day at school | Une journée à l’école
+Amira is eleven and she goes to a secondary school near her home. Every morning she walks to school with her friend Chloé. The first lesson starts at half past eight.
+
+On Mondays, Amira has maths, English, history and art. Her favourite subject is art because she loves drawing. She doesn’t like maths very much, but her teacher, Mr Brown, is kind and patient.
+
+At twelve o’clock, the students have lunch in the canteen. Today there is chicken with rice and an apple. After lunch, Amira and Chloé play basketball in the playground.
+
+In the afternoon, there is a science lesson in the lab. The students look at small insects with a microscope. School finishes at four o’clock. Amira goes home, has a snack and does her homework before dinner.
+= secondary school => collège
+= lesson => cours
+= subject => matière
+= drawing => le dessin
+= canteen => cantine
+= playground => cour de récréation
+= homework => devoirs
+? How does Amira go to school? => By bus | *On foot | By car
+? What is her favourite subject? => Maths | *Art | Science
+? What is Mr Brown like? => Strict and loud | *Kind and patient | Young and funny
+? What do the students look at in science? => Plants | *Insects | Stars
+? What time does school finish? => At three o’clock | *At four o’clock | At five o’clock
+
+@reading A-at-the-market | At the market | Au marché
+Every Saturday morning, Paolo goes to the market in his town. He likes it because the fruit and vegetables are fresh and not very expensive.
+
+First, he goes to the fruit stall. He buys a kilo of apples, some bananas and a big melon. The woman at the stall is very friendly. She always gives him a free orange.
+
+Then he buys tomatoes, carrots and potatoes. He wants to make a soup on Sunday. He also buys some cheese and a fresh loaf of bread.
+
+Paolo doesn’t use plastic bags. He brings two big bags from home. At the end, he has a coffee at a small café next to the market. He sits outside, reads the newspaper and watches the people. For Paolo, it’s the best part of the week.
+= market => marché
+= fresh => frais
+= expensive => cher
+= stall => étal, stand
+= free => gratuit
+= loaf of bread => pain (miche)
+= to watch => regarder, observer
+? When does Paolo go to the market? => On Sunday afternoon | *On Saturday morning | Every day
+? What does the woman give him? => A free banana | *A free orange | A discount
+? Why does he buy vegetables? => To make a salad | *To make a soup | For his neighbour
+? What does Paolo not use? => Money | *Plastic bags | A car
+? What does he do at the café? => He works | *He reads the newspaper | He meets his sister
+
+@reading A-my-favourite-hobby | My favourite hobby | Mon passe-temps préféré
+Hello! I’m Yuki and I’m from Osaka, in Japan. My favourite hobby is cooking. I started when I was eight years old. My grandmother taught me to make rice balls and miso soup.
+
+Now I’m sixteen and I cook dinner for my family twice a week. I like Japanese food, of course, but I also love Italian and Mexican dishes. My speciality is spaghetti with tomato sauce and fresh basil.
+
+On the internet, I watch videos of famous chefs. I write the recipes in a notebook. I have more than one hundred recipes now!
+
+Sometimes my food isn’t very good. Last week my cake was too dry and nobody wanted to eat it. But that’s OK. I learn from my mistakes. One day, I want to open a small restaurant in my city.
+= hobby => passe-temps
+= to teach (taught) => apprendre à quelqu’un
+= dish => plat
+= recipe => recette
+= notebook => carnet
+= dry => sec
+= mistake => erreur
+? Who taught Yuki to cook? => Her mother | *Her grandmother | A chef
+? How often does she cook dinner? => Every day | *Twice a week | On Sundays
+? What is her speciality? => Miso soup | *Spaghetti with tomato sauce | Mexican tacos
+? What was the problem with the cake? => It was too sweet | *It was too dry | It was burnt
+? What is her dream? => To be on TV | *To open a restaurant | To live in Italy
+
+@reading A-the-new-neighbour | The new neighbour | Le nouveau voisin
+Last week, a new family moved into the house next to ours. On Saturday morning, I saw a big lorry outside their house. Two men carried boxes, chairs and a sofa into the house.
+
+In the afternoon, my mother made a cake and we went to say hello. A woman opened the door. Her name was Fatima. She was very friendly and she invited us in. The house was full of boxes!
+
+Fatima has two children, a boy called Omar and a girl called Leila. Omar is twelve, like me. He likes football and video games. Leila is six and she has a white rabbit.
+
+Omar is going to start at my school on Monday. I’m happy because now I have a new friend in my street. Tomorrow we are going to play football in the park.
+= to move into => emménager
+= lorry => camion
+= to carry => porter
+= box => carton, boîte
+= to invite in => inviter à entrer
+= rabbit => lapin
+= street => rue
+? What did the narrator see on Saturday morning? => A taxi | *A big lorry | A police car
+? What did his mother make? => Some biscuits | *A cake | Some tea
+? How old is Omar? => Six | *Twelve | Fourteen
+? What pet does Leila have? => A cat | *A rabbit | A dog
+? What are the boys going to do tomorrow? => Watch a film | *Play football | Do homework
+
+@reading A-a-trip-to-london | A trip to London | Un voyage à Londres
+Last summer, Inès went to London with her parents. They took the train from Paris. The journey was only two and a half hours.
+
+On the first day, they visited the Tower of London and saw the famous crown jewels. Then they walked across Tower Bridge. In the evening, they ate fish and chips in a small restaurant.
+
+On the second day, it rained a lot. They went to the British Museum because it was free and dry. Inès loved the Egyptian mummies.
+
+On the last day, the sun came out. They had a picnic in Hyde Park and took a boat on the river. Inès practised her English in the shops. She bought a red bus keyring for her best friend.
+
+She wants to go back to London next year.
+= journey => trajet
+= crown jewels => joyaux de la couronne
+= to walk across => traverser à pied
+= free => gratuit
+= mummy => momie
+= keyring => porte-clés
+= to go back => retourner
+? How did Inès travel to London? => By plane | *By train | By car
+? What did they eat on the first evening? => Pizza | *Fish and chips | Sandwiches
+? Why did they go to the British Museum? => It was near the hotel | *It was free and dry | Her father works there
+? What did Inès buy? => A T-shirt | *A keyring | A book
+? What was the weather like on the last day? => Rainy | *Sunny | Snowy
+
+@reading A-my-morning-routine | My morning routine | Ma routine du matin
+I’m Daniel and I work in an office in the city centre. My morning is always the same.
+
+My alarm rings at half past six. I don’t get up immediately — I stay in bed for five more minutes. Then I take a shower and get dressed. I usually wear a shirt and dark trousers.
+
+For breakfast I have toast with butter and jam, and a big cup of black coffee. I never eat eggs in the morning. While I eat, I listen to the news on the radio.
+
+At quarter past seven, I leave home and walk to the station. The train is often full, so I usually stand. I read a book on my phone during the journey.
+
+I arrive at the office at eight o’clock. The first thing I do is check my emails. Then my working day really starts.
+= alarm => réveil
+= immediately => immédiatement
+= to get dressed => s’habiller
+= jam => confiture
+= news => informations
+= full => plein
+= to check => vérifier
+? What time does Daniel’s alarm ring? => At 6:00 | *At 6:30 | At 7:15
+? What does he never eat in the morning? => Toast | *Eggs | Jam
+? What does he do during breakfast? => He reads emails | *He listens to the radio | He watches TV
+? Why does he usually stand on the train? => He likes standing | *It is often full | It is a short journey
+? What is the first thing he does at work? => He has a coffee | *He checks his emails | He calls his boss
+
+@reading A-the-lost-cat | The lost cat | Le chat perdu
+On Tuesday evening, Sofia’s cat, Pepper, didn’t come home for dinner. Pepper is a small grey cat with green eyes. She usually comes home at seven o’clock every evening.
+
+Sofia was very worried. She looked in the garden, under the cars and in the park, but she didn’t find Pepper. She went to bed very sad.
+
+The next day, Sofia made some posters with a photo of Pepper and her phone number. She put them on trees and in the shops in her street.
+
+On Thursday afternoon, her phone rang. It was an old man called Mr Green. “I think your cat is in my garage,” he said. Sofia ran to his house. Pepper was there, asleep on an old jumper!
+
+Sofia was so happy. She gave Mr Green a box of chocolates to say thank you.
+= worried => inquiet
+= to look for => chercher
+= sad => triste
+= poster => affiche
+= to ring => sonner
+= asleep => endormi
+= jumper => pull
+? What colour is Pepper? => Black | *Grey | White
+? When does Pepper usually come home? => At six o’clock | *At seven o’clock | At nine o’clock
+? Where did Sofia put the posters? => On cars | *On trees and in shops | At school
+? Where was Pepper? => In the park | *In a garage | Under a car
+? What did Sofia give Mr Green? => Some flowers | *Some chocolates | Some money
+
+@reading A-a-birthday-party | A birthday party | Une fête d’anniversaire
+Next Saturday is Tom’s tenth birthday. He is going to have a party at his house. He invited eight friends from his class.
+
+His mother is going to make a big chocolate cake with ten candles. His father is going to cook pizzas and burgers. There will also be crisps, fruit juice and ice cream.
+
+The party starts at three o’clock. First, the children are going to play games in the garden. Tom wants to play hide and seek and football. If it rains, they will watch a film in the living room.
+
+At five o’clock, everyone is going to sing “Happy Birthday” and Tom will blow out the candles. Then he will open his presents.
+
+Tom hopes to get a new bike. His old bike is too small for him now.
+= to invite => inviter
+= candle => bougie
+= crisps => chips
+= hide and seek => cache-cache
+= to blow out => souffler
+= present => cadeau
+= to hope => espérer
+? How old will Tom be? => Eight | *Ten | Twelve
+? Who is going to cook pizzas? => His mother | *His father | His friends
+? What will they do if it rains? => Go to the cinema | *Watch a film | Stop the party
+? What happens at five o’clock? => The friends go home | *They sing Happy Birthday | They play football
+? What present does Tom hope to get? => A video game | *A new bike | A football
+
+@reading A-my-town | My town | Ma ville
+I live in a small town called Hollybrook. About ten thousand people live here. It’s near the sea and the mountains, so it’s very beautiful.
+
+In the town centre there is a square with a big old church and a fountain. Around the square there are cafés, a bakery, a bookshop and a small supermarket. There isn’t a cinema, unfortunately. We have to take the bus to the next city to see a film.
+
+My favourite place is the beach. In summer I swim every day, and in winter I walk there with my dog. There is also a lovely park with a lake and lots of ducks.
+
+People in Hollybrook are friendly and everyone knows everyone. Sometimes this is nice, but sometimes it’s a bit boring. One day I want to live in a big city, but now I’m happy here.
+= town => petite ville
+= square => place
+= fountain => fontaine
+= bakery => boulangerie
+= unfortunately => malheureusement
+= duck => canard
+= boring => ennuyeux
+? How many people live in Hollybrook? => About one thousand | *About ten thousand | About a hundred thousand
+? What is there in the square? => A cinema | *A church and a fountain | A museum
+? What is missing in the town? => A bakery | *A cinema | A supermarket
+? What does the writer do at the beach in winter? => Swims | *Walks with the dog | Plays football
+? What does the writer want to do one day? => Stay in Hollybrook | *Live in a big city | Buy a boat

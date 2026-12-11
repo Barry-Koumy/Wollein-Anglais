@@ -1,0 +1,157 @@
+@file B/r04
+
+@reading B-the-silent-reading-room | Why we read aloud less than we used to
+Today, when we think of reading, we imagine someone sitting quietly with a book, their lips not moving. But for much of history, this was unusual. In ancient Greece and Rome, texts were normally read aloud, even by people who were alone. Writing was seen as a record of speech, and reading meant bringing that speech back to life.
+
+One famous description comes from the fourth century. Augustine, a scholar who later became a saint, was astonished to see his teacher Ambrose reading in silence. “His eyes scanned the page,” he wrote, “but his voice and tongue were still.” Augustine found it strange enough to write about.
+
+Several factors made silent reading more common. Early texts were written without spaces between words, which made them difficult to read without sounding them out. When medieval monks began adding spaces, punctuation and paragraphs, the eye could move more quickly across the page. Later, the invention of printing in the fifteenth century made books cheaper, so more people owned their own copies and read privately.
+
+Silent reading changed how people thought. A reader alone with a book could explore ideas that might be considered dangerous or improper, without anyone else hearing. Some historians argue that this private space helped encourage independent thinking.
+
+Yet reading aloud has never disappeared completely. Parents read bedtime stories, actors perform plays, and audiobooks have become enormously popular. Research suggests that reading aloud can help us remember information better, because we both see and hear the words. Teachers often encourage children to read aloud to develop fluency.
+
+So the next time you find yourself muttering over a difficult paragraph, don’t feel embarrassed. You are simply returning to a very old habit.
+? How were texts normally read in ancient Greece and Rome? => Silently | *Aloud | Only by priests | In groups only
+? Why did Augustine write about Ambrose? => Ambrose couldn’t read | *He was surprised to see him reading silently | Ambrose read very fast | Ambrose read in Greek
+? How did spaces between words help? => They saved paper | *They made it easier to read without sounding out | They looked beautiful | They were required by law
+? How did printing contribute to silent reading? => Books became longer | *Books became cheaper, so people read privately | Books became illegal | Libraries closed
+? What effect of silent reading do some historians mention? => People became lazier | *It encouraged independent thinking | It reduced literacy | It made reading slower
+? According to research, why can reading aloud help memory? => It takes longer | *We both see and hear the words | It is more relaxing | It uses fewer words
+? What does “muttering” mean in the last paragraph? => shouting | *speaking quietly to yourself | singing | writing quickly
+
+@reading B-dogs-at-work | Dogs that go to the office
+When Sarah Lewis started her new job at a software company in Manchester, she was surprised to find a golden retriever asleep under her desk on the first morning. The dog, Maple, belonged to her manager. “Don’t worry,” he said. “She’s the most popular member of the team.”
+
+An increasing number of companies now allow employees to bring their dogs to work. Supporters say it reduces stress, encourages people to take breaks and makes the office feel friendlier. Some research supports this: one study found that employees who brought their dogs had lower stress levels by the end of the day than those who didn’t.
+
+Dogs also seem to improve communication. Colleagues who rarely speak to each other stop to pat a dog and end up having a conversation. Dog owners must take their pets for walks, which forces them to leave their desks and get some fresh air. Some companies even use the policy to attract new staff, especially young professionals who don’t want to leave their pets alone all day.
+
+However, the policy is not without problems. Some people are allergic to dogs, and others are afraid of them. Barking can be distracting during meetings, and not every dog is calm in a busy environment. There have also been occasional accidents involving chewed cables and stolen sandwiches.
+
+Companies that have successful dog-friendly offices usually have clear rules. Dogs must be vaccinated and well-trained, and there are often dog-free areas for colleagues with allergies. Owners are responsible for cleaning up and must take their dog home if it causes problems.
+
+Sarah, who was nervous of dogs as a child, has changed her mind. “Maple has made me braver,” she laughs. “Now I’m thinking of getting a dog myself.”
+? What surprised Sarah on her first morning? => Her desk was missing | *A dog was asleep under her desk | Her manager was absent | The office was empty
+? According to one study, what effect did bringing dogs have? => More mistakes | *Lower stress levels | Longer working hours | Fewer breaks
+? How do dogs improve communication? => They make noise | *Colleagues stop to pat them and start talking | They carry messages | They attend meetings
+? Why do some companies use the policy? => To save money | *To attract new staff | To reduce office space | To sell pet food
+? Which problem is mentioned? => Dogs eat too much | *Some people are allergic or afraid | Dogs need beds | Dogs are expensive
+? Which rule is typical in successful dog-friendly offices? => Dogs can go anywhere | *Dogs must be vaccinated and well-trained | Only small dogs are allowed | Dogs must stay outside
+? How has Sarah’s attitude changed? => She now dislikes dogs | *She is thinking of getting a dog | She wants Maple to leave | She has changed jobs
+
+@reading B-the-unusual-hotel | A night in an ice hotel
+Every winter, about two hundred kilometres north of the Arctic Circle in Sweden, a group of artists and builders create a hotel made entirely of ice and snow. Every spring, it melts back into the river it came from. The Icehotel, which first opened in 1989, has become one of the most unusual places to stay in the world.
+
+The idea began almost by accident. A local businessman organised an art exhibition inside an igloo. When some visitors asked if they could sleep there, he agreed — and they loved it. Today, the hotel is rebuilt every year using blocks of ice cut from the frozen Torne River. Each room is designed by a different artist, so no two rooms are the same, and the design changes completely every year.
+
+Inside, the temperature stays between minus five and minus eight degrees, even when it is minus thirty outside. Guests sleep on beds made of ice covered with reindeer skins, inside thick sleeping bags designed for polar expeditions. Staff advise them to wear a hat and to put tomorrow’s clothes inside the sleeping bag so they aren’t freezing in the morning.
+
+Most guests only stay one night in the “cold rooms”. The rest of their visit is spent in heated cabins nearby. During the day, they can go dog-sledding, take snowmobile tours or try ice sculpting. At night, if they are lucky, they can see the Northern Lights dancing across the sky.
+
+Not everyone enjoys the experience. Some guests find it impossible to sleep and give up at two in the morning. But many describe it as unforgettable. “It was the quietest place I’ve ever been,” wrote one visitor. “Just ice, darkness and silence.”
+
+In recent years, the hotel has also opened a permanent building that stays cold all year using solar power, so visitors can experience the ice even in summer.
+? Where is the Icehotel? => In Norway | *In Sweden, north of the Arctic Circle | In Canada | In Iceland
+? How did the idea begin? => As a business plan | *Visitors to an igloo exhibition asked to sleep there | The government suggested it | A film was made there
+? Where does the ice come from? => From a factory | *From the frozen Torne River | From the mountains | From the sea
+? What is unusual about the rooms? => They are very large | *Each is designed by a different artist | They have no beds | They are heated
+? What is the temperature inside? => Zero degrees | *Between minus five and minus eight | Minus thirty | Ten degrees
+? Why should guests put their clothes inside the sleeping bag? => To keep them clean | *So they are not freezing in the morning | To make the bed softer | Because there are no cupboards
+? How does the permanent building stay cold in summer? => With ice from the river | *Using solar power | It is underground | It is not cold in summer
+
+@reading B-the-power-of-habits | How habits are formed
+Every morning, you probably follow the same routine without thinking: you turn off the alarm, go to the bathroom, brush your teeth and make coffee. Researchers estimate that around forty per cent of our daily actions are not real decisions but habits. Understanding how they work can help us build good ones and break bad ones.
+
+According to many psychologists, every habit follows a simple loop with three parts. First, there is a cue — a trigger that tells your brain to start the behaviour. It could be a time of day, a place, an emotion or the people around you. Second, there is the routine — the behaviour itself. Third, there is the reward, which makes your brain want to repeat the loop in future.
+
+Imagine you check your phone every time you feel bored. Boredom is the cue, checking the phone is the routine, and the small pleasure of seeing something new is the reward. After enough repetitions, the behaviour becomes automatic.
+
+To build a new habit, experts recommend making the cue obvious and the routine easy. If you want to go running in the morning, put your running shoes next to your bed. If you want to read more, leave a book on your pillow. Starting very small also helps: doing two push-ups a day is more likely to become a habit than an ambitious plan to do a hundred.
+
+Breaking a bad habit is harder, because the old loop never completely disappears. The most effective strategy is often to keep the same cue and reward but change the routine. Someone who eats biscuits when stressed might go for a short walk instead, which also provides relief.
+
+How long does it take to form a habit? A popular myth says twenty-one days, but one study found the average was sixty-six days — and it varied hugely between people.
+? About what percentage of our daily actions are habits? => Ten per cent | *Forty per cent | Ninety per cent | Twenty-one per cent
+? What are the three parts of the habit loop? => Start, middle, end | *Cue, routine, reward | Idea, plan, action | Morning, afternoon, evening
+? In the phone example, what is the cue? => The phone | *Boredom | Seeing something new | Pleasure
+? Why put running shoes next to your bed? => To save space | *To make the cue obvious | To remember to buy new ones | To keep them clean
+? What is the best way to break a bad habit, according to the text? => Remove the reward | *Keep the cue and reward but change the routine | Ignore it | Stop all habits
+? How long did one study find it takes on average to form a habit? => Twenty-one days | *Sixty-six days | One year | Seven days
+? What does the text say about starting small? => It doesn’t work | *It makes a habit more likely to stick | It takes longer | It is only for children
+
+@reading B-the-volunteer-tourist | Holidays that help?
+Each year, hundreds of thousands of young people from wealthy countries spend part of their holidays volunteering abroad. They teach English in Cambodia, build schools in Kenya or look after animals in South Africa. These “voluntourism” trips are often expensive, costing several thousand euros for a few weeks, and are marketed as a way to see the world while making a difference.
+
+For many participants, the experience is life-changing. They learn about other cultures, develop new skills and return home with a better understanding of global inequality. Some go on to choose careers in international development.
+
+However, critics argue that some voluntourism does more harm than good. One concern is that volunteers often lack the skills for the work they do. A teenager with no training may build a wall that local builders have to rebuild later, taking work away from people in the community who need it. Teaching English for two weeks, critics say, achieves little when teachers change constantly.
+
+The most serious criticism concerns orphanages. In some countries, the demand from foreign volunteers has led to the creation of “orphanages” where many children actually have living parents. Families are persuaded to send their children there because they are promised an education. Child protection experts warn that the constant arrival and departure of volunteers can damage children’s emotional development.
+
+Organisations that work responsibly have made changes. They match volunteers with tasks that suit their skills, ask for longer commitments and work closely with local communities, who decide what help is needed. Many now ban short-term volunteering with children completely.
+
+The advice for anyone considering such a trip is to ask difficult questions. Who benefits from this project? Would local people be paid to do this work otherwise? And who decided it was needed?
+? What is “voluntourism”? => Working in a hotel | *Combining travel with volunteering abroad | Studying abroad | Holiday jobs at home
+? Which is a benefit for participants? => They earn money | *They learn about other cultures | They get free holidays | They become teachers
+? Why might an unskilled volunteer building a wall be a problem? => It costs nothing | *Local builders may need to redo it and lose work | The wall is too strong | Volunteers get injured
+? What is the most serious criticism concerning orphanages? => They are too expensive | *Some children have parents and volunteers can harm their development | They don’t accept volunteers | They are too far away
+? What have responsible organisations done? => Stopped all volunteering | *Matched tasks to skills and asked for longer commitments | Raised their prices | Only accepted teachers
+? What does the text advise people to do? => Avoid all travel | *Ask difficult questions before going | Only go to Europe | Volunteer at home
+? What is the writer’s overall attitude? => Completely positive | *Balanced but cautious | Completely negative | Uninterested
+
+@reading B-the-quiet-hero | The man who saved a village
+On a stormy night in December 1999, a river in the Spanish village of Montbrió burst its banks. Water rushed through the narrow streets, rising more than a metre in less than an hour. Most residents were asleep. Many of them might have been trapped if it hadn’t been for Josep Ferrer, a 61-year-old retired postman.
+
+Josep had lived by the river all his life, and he knew its moods. That evening, he noticed that the water was rising unusually fast. Instead of going to bed, he put on his boots and walked through the village knocking on doors. He woke up more than forty families and helped elderly neighbours climb to upper floors. When the electricity failed, he carried a torch and guided people to the church, which stood on higher ground.
+
+By morning, the lower part of the village was badly damaged. Cars had been swept away and several houses had collapsed. But not a single person had died. Emergency workers who arrived the next day said that without Josep’s warning, the result could have been very different.
+
+What made the story remarkable was Josep’s reaction. When journalists arrived to interview him, he refused to talk to them. “I just did what anyone would have done,” he said to a neighbour. He declined a medal from the regional government and asked instead that the money be spent on improving the river’s flood defences.
+
+The village took him at his word. A stone wall was built along the riverbank, paid for partly by local donations. A small plaque on it reads simply: “For Josep, who knocked on our doors.”
+
+Josep died in 2015. At his funeral, the church — the same one where people had sheltered that night — was so full that people stood outside in the rain.
+? What was Josep’s job before he retired? => A firefighter | *A postman | A builder | A priest
+? Why did Josep notice the danger? => He heard it on the radio | *He knew the river well and saw it rising fast | A neighbour called him | He was fishing
+? Where did he guide people? => To the school | *To the church on higher ground | To the next village | To his house
+? What was the result of the flood? => Several people died | *Houses were damaged but nobody died | The village was completely destroyed | Nothing was damaged
+? How did Josep react to the journalists? => He gave many interviews | *He refused to talk to them | He asked for money | He wrote a book
+? What did he ask for instead of a medal? => A new house | *Better flood defences | A party | A statue
+? What does the plaque say? => Thank you, firefighters | *For Josep, who knocked on our doors | Never forget the flood | Montbrió 1999
+
+@reading B-learning-to-code | Is coding the new literacy?
+In 2014, England became one of the first countries in the world to make computer programming a compulsory subject for children from the age of five. Since then, many other countries have followed. Supporters claim that coding is the literacy of the twenty-first century: just as everyone learns to read and write, everyone should understand how computers work.
+
+The arguments in favour are strong. Technology plays a central role in almost every job, from farming to medicine. Learning to code teaches children to break big problems into smaller steps, to test ideas and to fix mistakes — skills that are useful in any subject. Coding can also be creative. Children design games, animate stories and build simple robots.
+
+There are economic arguments too. Many countries report a shortage of people with technical skills, and programming jobs are often well paid. Introducing coding early, some argue, could also help to attract more girls into technology, where women remain underrepresented.
+
+However, not everyone is convinced. Some teachers point out that the school timetable is already full, and adding coding means less time for other subjects such as art or music. Others note that programming languages change quickly; what children learn at seven may be out of date by the time they start work. And with artificial intelligence now able to write code, some question whether humans will need to program at all in the future.
+
+Supporters respond that the aim is not to train every child to be a programmer. Rather, it is to help them understand the digital world they live in, so that they are not just users of technology but able to question and shape it. “We teach children science,” one educator says, “not because they will all become scientists, but because they need to understand the world.”
+? When did England make coding compulsory? => In 2004 | *In 2014 | In 2020 | It hasn’t
+? What skill does coding teach, according to supporters? => Speaking in public | *Breaking big problems into smaller steps | Remembering facts | Drawing
+? What economic argument is mentioned? => Computers are cheap | *There is a shortage of people with technical skills | Coding saves schools money | Teachers are paid more
+? Why are some teachers not convinced? => Children don’t like computers | *The timetable is already full | Coding is too easy | Computers are dangerous
+? Why might AI affect the debate? => AI can teach children | *AI can now write code | AI makes computers cheaper | AI is banned in schools
+? According to supporters, what is the main aim? => To train every child as a programmer | *To help children understand and shape the digital world | To replace maths | To sell computers
+? What comparison does the educator make? => Coding and art | *Coding and science | Coding and sport | Coding and music
+
+@reading B-the-world-of-street-food | The world on a plate
+In Bangkok, a woman has been making the same crab omelette on the same street corner for more than forty years. In 2017, she received a Michelin star — one of the highest honours in the restaurant world — even though her “restaurant” has only a few tables and she cooks over charcoal wearing ski goggles to protect her eyes from the smoke.
+
+Street food is one of the oldest forms of eating out. In ancient Rome, poor people who had no kitchens bought food from street stalls. Today, the United Nations estimates that around two and a half billion people eat street food every day. In many cities in Asia, Africa and Latin America, it is not a snack but a central part of daily life.
+
+The appeal is easy to understand. Street food is usually cheap and quick, and it is often cooked in front of you with fresh ingredients. It also reflects local culture: tacos in Mexico City, falafel in Cairo, bánh mì in Hanoi. For many travellers, eating at a street stall is the best way to discover a place.
+
+Street food also provides a living for millions of people, many of them women and migrants who would find it difficult to get other jobs. However, vendors often work long hours in difficult conditions. In some cities, authorities have tried to remove street stalls, saying they block pavements and cause hygiene problems. Vendors argue that they are being pushed out to make space for expensive shops and restaurants.
+
+Some cities have found a balance. Singapore moved its street vendors into covered “hawker centres” with running water and regular inspections. The food remained cheap and delicious, and in 2020 Singapore’s hawker culture was added to UNESCO’s list of the world’s cultural heritage.
+? What is surprising about the Bangkok cook’s Michelin star? => She is very young | *Her place is a small street stall | She doesn’t cook crab | She cooks with electricity
+? Why does she wear ski goggles? => For fashion | *To protect her eyes from smoke | Because it is cold | To see better at night
+? Who bought street food in ancient Rome? => Rich people | *Poor people without kitchens | Soldiers only | Tourists
+? How many people eat street food every day, according to the UN? => Two million | *About two and a half billion | Half a billion | Ten billion
+? Which group is mentioned as depending on street food for a living? => Students | *Women and migrants | Doctors | Retired people
+? Why have some authorities tried to remove stalls? => They are too cheap | *They block pavements and raise hygiene concerns | They sell illegal food | They are too noisy
+? What did Singapore do? => Banned street food | *Moved vendors into covered hawker centres | Gave vendors restaurants | Raised prices

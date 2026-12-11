@@ -1,0 +1,135 @@
+@file C/r09
+
+@reading C-the-meritocracy-trap | The trouble with meritocracy
+The word “meritocracy” was coined in 1958 by the British sociologist Michael Young, in a satirical novel imagining a future Britain in which social position was determined entirely by intelligence and effort. Young intended the term as a warning. In his dystopia, the meritocratic elite, convinced that they deserved their privileges, became arrogant, while those at the bottom, deprived of any excuse for their position, were demoralised. The novel ends with a violent revolt. To Young’s dismay, politicians across the spectrum subsequently adopted “meritocracy” as an aspiration rather than a cautionary tale.
+
+At first glance, the meritocratic ideal seems unimpeachable. Surely positions should be allocated according to talent and effort rather than inheritance, connections or prejudice? Compared with aristocratic societies in which birth determined destiny, meritocracy represents genuine moral progress.
+
+In recent years, however, a growing number of thinkers have articulated critiques echoing Young’s concerns. The philosopher Michael Sandel argues that meritocracy fosters hubris among the successful, who come to believe that they owe their success entirely to their own efforts, overlooking the role of luck, family background and the communities that supported them. Conversely, it can inflict humiliation on those who fall behind, who are implicitly told that their struggles reflect their own deficiencies.
+
+A further critique concerns whether existing systems are meritocratic at all. The legal scholar Daniel Markovits contends that elite education has become a mechanism through which wealthy families transmit advantage across generations. Affluent parents invest heavily in private schooling, tutoring and extracurricular activities, so that their children arrive at university admissions with impressive credentials. In some elite American universities, more students come from the top one per cent of the income distribution than from the bottom sixty per cent. What appears as merit may thus be, in substantial part, inherited privilege in a more respectable form.
+
+Markovits argues, moreover, that meritocracy harms even its winners, who are subjected to relentless competition from childhood onwards and to punishing working hours in high-status professions.
+
+Defenders of meritocracy respond that the problem lies not with the ideal itself but with its imperfect realisation. The remedy, they suggest, is to expand genuine equality of opportunity through early childhood education, fairer admissions and support for disadvantaged students. They also caution that abandoning merit as a criterion would risk reintroducing favouritism or reducing competence in crucial roles; few people would choose to be operated on by a surgeon selected by lottery.
+
+Sandel proposes a different emphasis: rather than merely refining the competition, societies should restore dignity to work that does not require a university degree and cultivate a sense of humility about the role of fortune in success. The debate, ultimately, concerns not only how rewards should be distributed, but how those who receive them ought to regard themselves.
+? How did Michael Young intend the term “meritocracy”? => As an ideal to strive for | *As a satirical warning | As a scientific term | As a political slogan
+? What happens to the elite in Young’s dystopia? => They lose power | *They become arrogant, believing they deserve their privileges | They share their wealth | They emigrate
+? What is Sandel’s criticism of meritocracy? => It is too expensive | *It fosters hubris among winners and humiliation among others | It ignores intelligence | It favours the poor
+? What does Markovits argue about elite education? => It is perfectly fair | *It transmits advantage from wealthy families across generations | It is too easy | It helps the poorest most
+? How can meritocracy harm its winners, according to Markovits? => They earn too little | *Through relentless competition and punishing working hours | They are unpopular | They lose their jobs
+? What does the surgeon example illustrate? => Surgeons are overpaid | *Abandoning merit could reduce competence in crucial roles | Lotteries are fair | Surgeons should be elected
+? What does Sandel propose? => Abolishing universities | *Restoring dignity to non-degree work and cultivating humility about fortune | Choosing leaders by lottery | Increasing competition
+
+@reading C-the-weight-of-clouds | How much does a cloud weigh?
+Look up at a fluffy white cumulus cloud drifting across a summer sky and it seems the very image of weightlessness. Yet the answer to the deceptively childlike question of how much it weighs is startling. Meteorologists estimate that a typical cumulus cloud, perhaps a kilometre across, contains around five hundred tonnes of water — roughly the weight of a hundred elephants. Larger storm clouds can hold hundreds of thousands, even millions, of tonnes.
+
+How, then, does a cloud float? The answer lies in the minute size of its droplets. Cloud droplets are typically around a hundredth of a millimetre across, so small that millions of them would be required to form a single raindrop. At such sizes, the upward movement of air and the resistance it provides are sufficient to counteract gravity. The droplets do fall, but extremely slowly, and rising currents of warm air continually replenish them. Moreover, the total mass of water is distributed over an enormous volume; the air within the cloud, though it contains water, is still far heavier in aggregate than the droplets suspended in it.
+
+Clouds form when moist air rises and cools. Cooler air can hold less water vapour, so as the air ascends, the vapour condenses onto tiny particles suspended in the atmosphere — specks of dust, sea salt, pollen or pollution — known as condensation nuclei. Without these particles, clouds would form far less readily. This has intriguing implications: emissions from ships, for example, have been observed to create long, bright “ship tracks” in clouds over the ocean, as particles in exhaust fumes seed additional droplets.
+
+For rain to fall, droplets must grow large enough to overcome the rising air. In warmer clouds, this occurs as droplets collide and merge. In colder clouds, ice crystals grow at the expense of surrounding water droplets, eventually becoming heavy enough to fall, melting into rain if they pass through warmer air on the way down.
+
+Clouds play a crucial and complex role in regulating the Earth’s climate. Low, thick clouds tend to cool the planet by reflecting sunlight back into space, whereas high, thin clouds tend to warm it by trapping outgoing heat. How cloud cover will change as the climate warms remains one of the largest sources of uncertainty in climate projections. Small changes in cloudiness could significantly amplify or dampen global warming.
+
+Some scientists have even proposed deliberately brightening clouds over the oceans by spraying fine sea-salt particles into the air, increasing their reflectivity to counteract warming. Such proposals remain highly controversial, given the risks of unforeseen consequences.
+
+The next time you watch a cloud drift lazily past, it may be worth remembering the immense weight it carries — and the extraordinary physics that keeps it aloft.
+? How much water does a typical cumulus cloud contain, according to estimates? => Five tonnes | *Around five hundred tonnes | Five million tonnes | Almost none
+? Why can clouds float despite their weight? => Clouds contain helium | *Their droplets are tiny and rising air counteracts their fall | Gravity doesn’t affect water vapour | They are attached to mountains
+? What are condensation nuclei? => Large raindrops | *Tiny particles onto which water vapour condenses | Ice crystals | Electrical charges
+? What are “ship tracks”? => Ocean currents | *Bright lines in clouds created by particles from ship exhaust | Routes on maps | Wave patterns
+? How do low, thick clouds affect climate? => They warm the planet | *They tend to cool it by reflecting sunlight | They have no effect | They cause rain only
+? Why are clouds a source of uncertainty in climate projections? => They are hard to photograph | *How cloud cover will change with warming is uncertain and could amplify or dampen it | They are too heavy | They don’t affect climate
+? How are cloud-brightening proposals described? => Already in use | *Highly controversial | Universally supported | Impossible
+
+@reading C-the-bilingual-brain | The bilingual advantage — real or imagined?
+For much of the twentieth century, bilingualism in children was often viewed with suspicion. Some educators and psychologists warned that exposing young children to two languages would confuse them, delay their linguistic development and even impair their intelligence. Immigrant parents were frequently advised to speak only the majority language at home.
+
+These fears turned out to be largely unfounded. Early studies that appeared to show cognitive deficits among bilingual children had typically failed to control for socio-economic background or proficiency in the language of testing. A landmark study conducted in Montreal in 1962 by Elizabeth Peal and Wallace Lambert, which carefully matched bilingual and monolingual children, found that the bilinguals actually outperformed their peers on a range of measures.
+
+Over subsequent decades, a substantial body of research appeared to identify a “bilingual advantage” in executive function — the set of mental skills, including attention control, inhibition and task switching, that allow us to manage our thoughts and actions. The theory was intuitively appealing. Because both languages remain active in a bilingual’s mind, speakers must constantly suppress the language not in use. This continual mental exercise, researchers proposed, might strengthen general cognitive control. Some studies further suggested that lifelong bilingualism could delay the onset of dementia symptoms by several years.
+
+In the past decade, however, the bilingual advantage has become one of the most contested topics in cognitive psychology. Large-scale studies involving thousands of participants have frequently failed to detect any executive function advantage. Critics have argued that the positive findings may reflect small sample sizes, inconsistent methods and publication bias, as studies finding an advantage were more likely to be published than those finding none. Disentangling the effects of bilingualism from related factors such as immigration status, education and culture has also proved difficult.
+
+Defenders of the hypothesis respond that bilingualism is not a single uniform experience. The age of acquisition, the degree of proficiency, the frequency of switching between languages and the social contexts in which they are used may all matter, and studies that treat bilinguals as a homogeneous group may obscure genuine effects.
+
+What is not in dispute is that bilingualism carries no cognitive cost and brings substantial benefits of other kinds: the ability to communicate with more people, access to different cultures and literatures, and often enhanced career opportunities. Whether it also sharpens the mind’s general control mechanisms remains an open question.
+
+Perhaps the most significant lesson of this debate concerns science itself. An attractive hypothesis, supported by early evidence, can gain widespread acceptance in popular culture long before it has been rigorously tested.
+? What were early fears about bilingual children? => They would become too intelligent | *They would be confused and their development delayed | They would forget both languages | They would prefer one parent
+? Why were early studies showing deficits flawed? => They used too many children | *They failed to control for socio-economic background and proficiency | They were conducted in Montreal | They were never published
+? What did Peal and Lambert find in 1962? => Bilinguals performed worse | *Bilinguals outperformed carefully matched monolinguals | There was no difference | Bilinguals were confused
+? What is executive function? => The ability to speak many languages | *Mental skills such as attention control, inhibition and task switching | A type of memory | Leadership ability
+? What explanation was proposed for the bilingual advantage? => Bilinguals sleep more | *Constantly suppressing one language may strengthen cognitive control | Bilinguals read more | Bilinguals have bigger brains
+? What have large-scale studies frequently found? => Huge advantages | *No executive function advantage | Disadvantages | Advantages only in children
+? What lesson about science does the writer draw? => Science is always right | *Attractive hypotheses can be widely accepted before being rigorously tested | Psychology is useless | Bilingualism should be avoided
+
+@reading C-the-anatomy-of-a-scam | Anatomy of a scam
+The email arrived on a Tuesday afternoon, apparently from Margaret’s bank. There had been suspicious activity on her account, it said; to protect her savings, she should call the fraud team immediately on the number provided. The logo was correct, the language professional. When Margaret phoned, a calm, courteous man confirmed that criminals had gained access to her account and explained that, for her safety, she needed to transfer her money to a “secure holding account” while the bank investigated. By evening, she had lost forty thousand pounds — most of her life savings.
+
+Margaret was not naive. She was a retired headteacher, alert and well informed, who had read newspaper articles about precisely this kind of fraud. Her experience illustrates a crucial point emphasised by researchers: successful scams exploit not stupidity but universal features of human psychology.
+
+The first is authority. Scammers routinely impersonate banks, police officers, tax authorities and other institutions whose instructions we are accustomed to following. The second is urgency. By insisting that action must be taken immediately — before the account is emptied, before an arrest warrant is issued — fraudsters prevent victims from pausing to reflect or consult others. Under time pressure, people rely more heavily on quick, intuitive judgements and less on careful analysis.
+
+Fear and other strong emotions further impair critical thinking. So, in a different way, does hope: investment and romance scams exploit the desire for financial security or companionship. Romance fraudsters may spend months cultivating an online relationship before requesting money for a medical emergency or a travel visa, by which point the victim’s emotional investment makes refusal painful.
+
+Scammers also make use of “foot-in-the-door” techniques, beginning with small requests that seem harmless and gradually escalating. Having already complied once, victims feel committed to continuing. Many schemes exploit isolation, discouraging victims from talking to family members, who might recognise the deception.
+
+The scale of fraud has expanded dramatically with digital technology. Criminals can now contact millions of potential victims at negligible cost, spoof phone numbers so that calls appear to come from legitimate organisations, and increasingly use artificial intelligence to generate convincing messages or even clone the voices of victims’ relatives.
+
+Prevention efforts focus partly on technology, such as systems to block spoofed calls, and partly on education. Experts emphasise simple rules: genuine banks will never ask customers to move money to a “safe account”; any unexpected request for urgent payment should prompt suspicion; and it is always acceptable to hang up and call back using an independently verified number. Many also stress the importance of reducing the shame that prevents victims from reporting fraud. As Margaret later reflected, “I thought it couldn’t happen to someone like me. That was exactly the problem.”
+? How did the scammer persuade Margaret to transfer her money? => By threatening her | *By claiming it needed to go to a secure holding account | By offering a reward | By pretending to be her son
+? What point do researchers emphasise about successful scams? => Only foolish people are victims | *They exploit universal features of human psychology | They target only the elderly | They are easy to spot
+? Why do scammers create a sense of urgency? => To save time | *To prevent victims from reflecting or consulting others | Because banks close early | To sound professional
+? What do romance scams exploit? => Fear of the police | *The desire for companionship | Greed for investment returns | Authority
+? What is the “foot-in-the-door” technique? => Visiting victims’ homes | *Starting with small requests and gradually escalating | Breaking into accounts | Using authority figures
+? How has AI changed fraud? => It has stopped it | *It can generate convincing messages and clone voices | It only helps banks | It has no effect
+? What does Margaret’s final reflection suggest? => She was careless | *Believing oneself immune increases vulnerability | Banks are to blame | Scams are rare
+
+@reading C-the-orchard | The orchard
+My grandmother planted the orchard in the spring of 1962, the year she and my grandfather bought the farmhouse with money borrowed from nearly everyone they knew. There were twenty-four trees, mostly apples, a few pears and a single, temperamental quince that bore fruit perhaps one year in three. She chose the varieties carefully, consulting catalogues and old neighbours, favouring names that sounded to her like characters in a novel: Ashmead’s Kernel, Beauty of Bath, Pitmaston Pineapple.
+
+I spent every summer of my childhood among those trees. In my memory they are enormous, though photographs suggest they were scarcely taller than the house. My grandmother taught me to graft, to prune in winter, to recognise canker and scab, to tell by a gentle twist whether an apple was ready to leave the branch. She talked to the trees as she worked, scolding the lazy ones and praising the generous, and I assumed, as children do, that this was normal.
+
+When she died, the farm passed to my uncle, who had no interest in fruit. He let the grass grow long and the branches tangle. For fifteen years, the orchard was left largely to itself. I visited rarely; I had moved to the city, built a career, acquired the vague, permanent busyness of adult life. When I did go, I avoided looking too closely at the trees.
+
+Last year, my uncle decided to sell. The estate agent, a cheerful young man in a quilted jacket, described the orchard as “a mature garden feature with development potential”, and I understood that the trees would not survive the sale.
+
+I went down one weekend in October, ostensibly to help clear the house. Instead, I found myself walking among the trees for most of the afternoon. Many were dying, hollowed by rot. But others, astonishingly, were laden with fruit: small, misshapen, blemished apples that nobody had tended or expected. I picked one from the Ashmead’s Kernel, gave it the twist she had taught me, and it came away cleanly in my hand.
+
+It tasted exactly as I remembered: sharp, then sweet, faintly of pear.
+
+I did not buy the farm; I could not have afforded it. But before the sale went through, I took cuttings from every tree that still lived, as she had shown me, and grafted them onto rootstock in the corner of a rented allotment on the edge of the city. Eleven of them took. They are small still, barely waist-high, and it will be years before they fruit properly.
+
+Sometimes, when no one else is around, I find myself talking to them.
+? Why did the grandmother choose particular apple varieties? => They were cheapest | *She liked names that sounded like characters in a novel | They grew fastest | Her husband chose them
+? How does the narrator’s memory of the trees compare with photographs? => The trees were bigger in photos | *The narrator remembers them as enormous, but photos show they were modest | Photos show no trees | They match exactly
+? What happened to the orchard after the grandmother’s death? => It was carefully maintained | *It was left largely untended for fifteen years | It was sold immediately | It was cut down
+? What does the estate agent’s description imply? => The orchard would be protected | *The trees would likely be destroyed for development | The orchard was valuable for fruit | The house would be demolished
+? What surprised the narrator in October? => All the trees had died | *Some neglected trees were laden with fruit | The house was sold | The uncle had replanted the orchard
+? What did the narrator do before the sale? => Bought the farm | *Took cuttings and grafted them onto rootstock in an allotment | Sold the apples | Planted new trees on the farm
+? What does the final sentence suggest? => The narrator is lonely | *The narrator has inherited the grandmother’s relationship with the trees | The narrator dislikes gardening | The trees are dying
+
+@reading C-the-myth-of-the-lone-genius | The myth of the lone genius
+Popular history is populated by solitary geniuses: Newton under his apple tree, Edison in his laboratory, Einstein in the Swiss patent office conceiving the theory of relativity in a burst of inspiration. These stories are compelling, and they are not entirely false. But historians of science and technology have increasingly argued that they obscure the collaborative, cumulative and often contingent nature of innovation.
+
+One striking piece of evidence is the phenomenon of “multiple discovery”: the same invention or scientific breakthrough made independently by different people at roughly the same time. Calculus was developed by both Isaac Newton and Gottfried Leibniz, sparking a bitter priority dispute. The theory of evolution by natural selection was formulated simultaneously by Charles Darwin and Alfred Russel Wallace. The telephone, the light bulb, the jet engine and photography all had several independent inventors. In 1922, two sociologists compiled a list of nearly 150 such cases.
+
+Such coincidences suggest that discoveries become possible — perhaps even likely — once the necessary conditions are in place. The writer Steven Johnson has popularised the biologist Stuart Kauffman’s concept of the “adjacent possible”: at any given moment, only certain innovations are achievable, given existing knowledge, tools and materials. The light bulb could not have been invented before electricity was harnessed; the smartphone required decades of advances in batteries, screens and wireless networks.
+
+The lone genius narrative also overlooks the role of collaboration. Edison’s laboratory at Menlo Park employed dozens of skilled workers, whose contributions were largely subsumed under his name. Einstein relied on the mathematician Marcel Grossmann to master the geometry needed for general relativity. Today, major scientific papers frequently list hundreds or even thousands of authors.
+
+Furthermore, credit is often unevenly distributed. Women and members of marginalised groups have frequently seen their contributions overlooked or attributed to others — a pattern sometimes called the “Matilda effect”, after the nineteenth-century suffragist Matilda Joslyn Gage, who first described it.
+
+None of this means that individual talent is irrelevant. Newton, Darwin and Einstein possessed extraordinary abilities and made contributions that profoundly shaped their fields. But the myth of the lone genius has consequences. It can discourage people who do not see themselves as exceptional from pursuing creative work, foster unhealthy competition over credit and lead institutions to undervalue teamwork, infrastructure and the sharing of knowledge.
+
+A more accurate picture might see great innovators less as isolated heroes than as particularly brilliant participants in a vast, ongoing conversation — one that began long before them and continued long after.
+? What do historians argue the lone genius stories obscure? => The importance of luck | *The collaborative and cumulative nature of innovation | The role of governments | The failures of geniuses
+? What is “multiple discovery”? => One person making many discoveries | *Independent people making the same breakthrough at about the same time | A discovery made in stages | A forgotten discovery
+? Which pair is given as an example of multiple discovery? => Edison and Tesla | *Darwin and Wallace | Einstein and Grossmann | Newton and Edison
+? What does the “adjacent possible” refer to? => A neighbour’s laboratory | *The innovations achievable given existing knowledge and tools | Impossible inventions | A type of patent
+? What is the “Matilda effect”? => Women receiving too much credit | *Women’s contributions being overlooked or attributed to others | A scientific law | A type of collaboration
+? What consequence of the myth is mentioned? => It encourages teamwork | *It may discourage people who don’t see themselves as exceptional | It increases funding | It improves education
+? How does the writer suggest we see great innovators? => As isolated heroes | *As brilliant participants in an ongoing conversation | As overrated | As lucky individuals

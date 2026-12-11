@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Aucune permission particulière : l'app fonctionne hors ligne avec le stockage local.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

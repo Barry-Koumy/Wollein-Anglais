@@ -1,0 +1,231 @@
+@file A/r05
+
+@reading A-a-train-journey | A long train journey | Un long voyage en train
+Last month, Olga travelled from Berlin to Budapest by train. The journey took twelve hours, but she didn’t mind. She likes trains more than planes because she can look at the countryside.
+
+She left Berlin at seven in the morning. She had a seat next to the window. Opposite her sat an old man with a small dog. The man told her stories about his life as a sailor. The dog slept on his feet.
+
+At lunchtime, Olga went to the restaurant car and had soup and a sandwich. The food was quite expensive, but it was good.
+
+In the afternoon, the train passed through Prague. Olga saw the river and the old bridges from her window. She read a book and listened to music.
+
+The train arrived in Budapest at seven in the evening. Olga was tired, but she thought it was a wonderful trip.
+= journey => trajet, voyage
+= to mind => déranger, gêner
+= seat => siège, place
+= opposite => en face de
+= sailor => marin
+= restaurant car => wagon-restaurant
+= bridge => pont
+? How long was the journey? => Seven hours | *Twelve hours | Two days
+? Why does Olga prefer trains? => They are cheaper | *She can see the countryside | They are faster
+? What was the old man’s job? => A driver | *A sailor | A teacher
+? What did Olga have for lunch? => Pasta | *Soup and a sandwich | Nothing
+? Which city did the train pass through? => Vienna | *Prague | Warsaw
+
+@reading A-the-football-match | The football match | Le match de foot
+On Saturday afternoon, the school football team played against Greenfield School. It was the last match of the season and it was very important. If they won, they were the champions!
+
+Lots of parents and students came to watch. It was cold and windy. After ten minutes, Greenfield scored a goal. Our team was sad, but the coach shouted, “Come on! You can do it!”
+
+Just before half-time, our captain, Ali, scored a fantastic goal from far away. One-one!
+
+In the second half, both teams played very well. Then, in the last minute, our goalkeeper, Ruby, caught the ball and threw it to Ali. Ali ran down the pitch and passed to Tom. Tom kicked the ball… and it went into the net! Two-one!
+
+Everybody screamed and jumped. We were the champions! In the evening, there was a party at school with pizza and music.
+= match => match
+= season => saison
+= to score => marquer
+= coach => entraîneur
+= half-time => mi-temps
+= goalkeeper => gardien de but
+= pitch => terrain
+? Why was the match important? => It was on TV | *The winner was champion | It was the first match
+? Who scored first? => Ali | *Greenfield | Tom
+? Who scored the first goal for our team? => Tom | *Ali | Ruby
+? What was the final score? => One-one | *Two-one | Two-two
+? What happened in the evening? => The team trained | *There was a party | They watched the match on TV
+
+@reading A-a-surprise-for-mum | A surprise for Mum | Une surprise pour maman
+Sunday was Mother’s Day, and Leo and his sister Julia wanted to surprise their mum. On Saturday, while she was at work, they made a plan.
+
+First, they went to the flower shop and bought some pink roses with their pocket money. Then Julia made a card with drawings of hearts and flowers. Leo wrote a poem inside.
+
+On Sunday morning, they got up very early, at seven o’clock, and went quietly to the kitchen. They made pancakes, orange juice and tea. Leo burned the first pancake, but the others were fine.
+
+They put everything on a tray with the roses and the card, and took it to their mum’s bedroom. “Happy Mother’s Day!” they shouted.
+
+Their mum was very surprised and very happy. She read the poem and cried a little. Then she said, “But who is going to clean the kitchen?”
+= surprise => surprise
+= pocket money => argent de poche
+= heart => cœur
+= poem => poème
+= quietly => sans bruit
+= to burn => brûler
+= tray => plateau
+? When did the children make their plan? => On Sunday | *On Saturday | On Friday
+? What did they buy? => Chocolates | *Pink roses | A book
+? Who wrote the poem? => Julia | *Leo | Their dad
+? What happened to the first pancake? => Leo dropped it | *Leo burned it | The dog ate it
+? What did Mum ask at the end? => Where is the tea? | *Who will clean the kitchen? | What time is it?
+
+@reading A-life-in-a-big-city | Life in a big city | La vie dans une grande ville
+Priya lives in Mumbai, one of the biggest cities in the world. More than twenty million people live there.
+
+Priya loves her city. There is always something to do. There are hundreds of restaurants, cinemas, markets and parks. The food is cheap and delicious. Her favourite street food is pav bhaji, a spicy vegetable dish with bread.
+
+But life in a big city is not always easy. The streets are very crowded and noisy, and there is a lot of traffic. Priya goes to work by train, and the trains are always full. Sometimes she can’t get on!
+
+The weather is hot all year, and from June to September there is the monsoon. It rains very heavily and sometimes the streets are flooded.
+
+At the weekend, Priya likes walking by the sea in the evening. It’s cooler there, and she can watch the sunset.
+= crowded => bondé
+= noisy => bruyant
+= traffic => circulation
+= full => plein
+= monsoon => mousson
+= flooded => inondé
+= sunset => coucher de soleil
+? How many people live in Mumbai? => Two million | *More than twenty million | Two hundred million
+? What is pav bhaji? => A drink | *A spicy dish with bread | A sweet cake
+? How does Priya go to work? => By car | *By train | On foot
+? When is the monsoon? => December to March | *June to September | All year
+? Where does Priya like walking at the weekend? => In the park | *By the sea | In the market
+
+@reading A-my-pet-parrot | My pet parrot | Mon perroquet
+I have a very unusual pet. It’s a parrot called Captain. He’s green and red, with a yellow head. He’s twelve years old, but parrots can live for more than fifty years!
+
+Captain is very clever. He can say twenty words in English and five in Spanish. When somebody rings the doorbell, he shouts, “Come in! Come in!” When the phone rings, he says “Hello?” in my mother’s voice. It’s very funny.
+
+He eats seeds, fruit and vegetables. His favourite food is grapes. He doesn’t like bananas.
+
+Every day, I open his cage and he flies around the living room for an hour. Sometimes he sits on my shoulder while I do my homework.
+
+Captain is noisy in the morning. He starts singing at six o’clock and wakes up the whole family. My dad isn’t very happy about that!
+= parrot => perroquet
+= unusual => inhabituel
+= clever => intelligent
+= doorbell => sonnette
+= seed => graine
+= cage => cage
+= shoulder => épaule
+? How old is Captain? => Five | *Twelve | Fifty
+? How many words can he say in Spanish? => Twenty | *Five | None
+? What does he say when the phone rings? => Come in! | *Hello? | Goodbye!
+? What is his favourite food? => Bananas | *Grapes | Seeds
+? Why isn’t the dad happy? => Captain bites him | *Captain wakes everyone up early | Captain eats his food
+
+@reading A-a-camping-weekend | A camping weekend | Un week-end en camping
+Last weekend, Sara and her friends went camping in the forest. There were four of them: Sara, Ben, Kim and Theo. They took two tents, sleeping bags, a small cooker and lots of food.
+
+They arrived on Friday evening. It was getting dark, so it was difficult to put up the tents. Ben forgot the instructions, but Kim knew what to do. After an hour, the tents were ready.
+
+They made a fire and cooked sausages. Then they told scary stories. Theo’s story was so scary that Kim couldn’t sleep!
+
+On Saturday, they walked to a lake and swam in the cold water. They saw a deer drinking at the edge of the lake.
+
+On Saturday night, it rained a lot and water came into Ben and Theo’s tent. They slept in the car. On Sunday they went home, wet but happy.
+= to go camping => faire du camping
+= tent => tente
+= sleeping bag => sac de couchage
+= cooker => réchaud
+= to put up => monter (une tente)
+= scary => qui fait peur
+= deer => cerf, biche
+? How many friends went camping? => Three | *Four | Five
+? Who knew how to put up the tents? => Ben | *Kim | Theo
+? Why couldn’t Kim sleep? => It was cold | *Theo’s story was scary | It was noisy
+? What animal did they see at the lake? => A bear | *A deer | A fox
+? Where did Ben and Theo sleep on Saturday night? => In the tent | *In the car | Under a tree
+
+@reading A-the-new-phone | The new phone | Le nouveau téléphone
+For his sixteenth birthday, Mateo got a new phone from his parents. It was the phone he wanted for a long time. It had a big screen and a very good camera.
+
+Mateo was very excited. He took photos of everything: his family, his dog, his breakfast. He downloaded new games and music. He spent all day on his phone.
+
+But after a week, there was a problem. Mateo was always tired at school because he played games late at night. He didn’t do his homework, and his marks were bad. His mother was angry.
+
+They made a rule together. Mateo can use his phone for two hours a day, and at nine o’clock in the evening, he gives it to his parents.
+
+At first, Mateo didn’t like the rule. But now he sleeps better and he has more time for football and his friends. And his marks are better too.
+= screen => écran
+= to download => télécharger
+= late at night => tard le soir
+= mark => note
+= angry => en colère
+= rule => règle
+= at first => au début
+? Why did Mateo get a new phone? => He broke his old one | *For his birthday | He won it
+? What was special about the phone? => It was cheap | *It had a good camera | It was small
+? Why was Mateo tired at school? => He was ill | *He played games late at night | He walked to school
+? What time does he give his phone to his parents? => At eight | *At nine | At ten
+? What is true now? => His marks are worse | *He sleeps better | He has no friends
+
+@reading A-cooking-class | A cooking class | Un cours de cuisine
+Every Thursday evening, Grace goes to a cooking class at the community centre. There are ten students in the class, and the teacher is a chef called Pierre. He is from Lyon and he has a funny moustache.
+
+Each week, they learn to cook a different dish. Last week they made French onion soup. This week they are making chicken curry. Next week they are going to make chocolate mousse.
+
+The students work in pairs. Grace’s partner is an old man called Harold. He is eighty-two and he never cooked before his wife died. Now he loves cooking and he is very good at it.
+
+At the end of the class, they all sit at a big table and eat what they cooked. They talk and laugh a lot. Grace says she learns about cooking, but she also makes new friends.
+= community centre => maison de quartier
+= dish => plat
+= onion => oignon
+= moustache => moustache
+= in pairs => par deux
+= partner => partenaire
+= to laugh => rire
+? When does Grace go to the cooking class? => Tuesday | *Thursday | Saturday
+? Where is Pierre from? => Paris | *Lyon | Marseille
+? What are they going to make next week? => Onion soup | *Chocolate mousse | Chicken curry
+? How old is Harold? => Sixty-two | *Eighty-two | Ninety
+? What do they do at the end of the class? => They clean the kitchen | *They eat together | They go home immediately
+
+@reading A-the-museum-of-science | The science museum | Le musée des sciences
+On Wednesday, Theo visited the science museum with his class. It’s a very big museum with five floors.
+
+On the ground floor, there was a huge dinosaur skeleton. It was twenty-five metres long! The guide told them that this dinosaur only ate plants.
+
+On the first floor, they learned about the human body. There was a giant model of a heart and you could walk inside it. Theo could hear the sound of a heartbeat.
+
+On the second floor, there were space rockets and a real piece of rock from the Moon. The children could touch it. It was smaller than Theo’s hand.
+
+The best part was the planetarium on the top floor. They lay in comfortable seats and watched the stars and planets on the ceiling. Theo almost fell asleep!
+
+Before they left, Theo bought a small model of a rocket in the gift shop.
+= floor => étage
+= skeleton => squelette
+= guide => guide
+= heartbeat => battement de cœur
+= rocket => fusée
+= ceiling => plafond
+= gift shop => boutique de souvenirs
+? How many floors does the museum have? => Three | *Five | Ten
+? What did the dinosaur eat? => Meat | *Plants | Fish
+? What could they walk inside on the first floor? => A rocket | *A model of a heart | A dinosaur
+? What was smaller than Theo’s hand? => A model rocket | *A piece of the Moon | A dinosaur bone
+? Where was the planetarium? => On the ground floor | *On the top floor | Outside
+
+@reading A-a-kind-stranger | A kind stranger | Un inconnu bienveillant
+Last Friday, Anna had a very bad morning. She was late for work, so she ran to the bus stop. When she got on the bus, she looked in her bag. Her purse wasn’t there!
+
+She had no money and no card. She didn’t know what to do. The bus driver said, “Sorry, you have to pay or get off.”
+
+Then a young man stood up. “Don’t worry,” he said. “I’ll pay for you.” He gave the driver two euros. Anna thanked him many times. She wanted his phone number to give the money back, but he said, “It’s fine. Just help somebody else one day.”
+
+In the evening, Anna found her purse at home, on the kitchen table.
+
+The next week, an old woman in a shop didn’t have enough money for her shopping. Anna paid the extra five euros. She smiled and thought of the young man on the bus.
+= purse => porte-monnaie
+= to get off => descendre
+= to stand up => se lever
+= to thank => remercier
+= to give back => rendre
+= enough => assez
+= extra => supplémentaire
+? Why did Anna run to the bus stop? => It was raining | *She was late | She saw a friend
+? What did she lose? => Her phone | *Her purse | Her keys
+? How much did the young man pay? => One euro | *Two euros | Five euros
+? Where did Anna find her purse? => On the bus | *On the kitchen table | At work
+? How did Anna help the old woman? => She carried her bags | *She paid five euros | She gave her a lift

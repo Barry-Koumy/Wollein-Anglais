@@ -1,0 +1,510 @@
+@unit B 53
+@summary Some verbs are followed by -ing: enjoy, mind, finish, avoid, suggest, stop, keep, consider, deny, imagine…
+## Verb + -ing
+After certain verbs we use the -ing form (not the to-infinitive). The negative is not + -ing.
+T: Common verbs + -ing
+T: enjoy, mind, finish, stop, suggest, avoid, consider, admit, deny, imagine
+T: miss, practise, risk, delay, postpone, put off, give up, keep (on), carry on, go on
+E: I enjoy cooking for friends.
+E: Would you mind closing the window?
+E: She suggested taking a taxi.
+E: Have you considered not going?
+E: He kept interrupting me.
+## Points to note
+After some of these verbs we can also use a that-clause (suggest, admit, deny). We can use a perfect -ing form (having done) for a past action, but the simple -ing form is also fine.
+E: He admitted stealing the money. / He admitted that he had stolen the money.
+E: She denied having seen him. / She denied seeing him.
+E: Stop doing = no longer do. Keep doing = continue or repeat.
+E: I can’t imagine living without music.
+
+### gap: Complete with the -ing form of the verb in brackets.
+I really enjoy ___ (walk) in the mountains. => walking
+Would you mind ___ (wait) a moment? => waiting
+Have you finished ___ (read) that book? => reading
+He suggested ___ (go) to the cinema. => going
+Try to avoid ___ (eat) late at night. => eating
+She keeps ___ (forget) my name. => forgetting
+I’m thinking of ___ (move) to Spain. => moving
+He denied ___ (break) the window. => breaking | having broken
+I miss ___ (live) near the sea. => living
+She gave up ___ (smoke) last year. => smoking
+
+### choice: Choose the correct option.
+I don’t mind ___ the washing-up. => to do | *doing | do | done
+They postponed ___ the meeting. => to have | *having | have | had
+Can you imagine ___ on Mars? => to live | *living | live | lived
+He admitted ___ the money. => to take | *taking | take | to taking
+Have you considered ___ a new job? => to find | *finding | find | found
+Stop ___ so much noise! => to make | *making | make | made
+
+### correct: Correct the mistake in each sentence.
+I enjoy to swim in the sea. => I enjoy swimming in the sea.
+She suggested to go for a walk. => She suggested going for a walk.
+Would you mind to help me? => Would you mind helping me?
+He avoided to answer the question. => He avoided answering the question.
+They finished to eat at nine. => They finished eating at nine.
+
+### transform: Rewrite using the verb in brackets + -ing.
+He said, “I didn’t steal it.” (deny) => He denied stealing it. | He denied having stolen it.
+She doesn’t smoke any more. (give up) => She has given up smoking. | She gave up smoking. | She’s given up smoking.
+He continued talking. (keep) => He kept talking. | He kept on talking.
+“Let’s eat out,” said Tom. (suggest) => Tom suggested eating out.
+
+### order: Put the words in the correct order.
+I / don’t / mind / working / late.
+She / keeps / losing / her keys.
+Have / you / finished / cleaning / your room?
+He / suggested / meeting / at the café.
+
+### match: Match the sentence halves.
+I can’t stand => waiting in queues.
+She practises => playing the violin every day.
+He risked => losing everything.
+We put off => making a decision.
+They carried on => working after midnight.
+
+@unit B 54
+@summary Some verbs are followed by to + infinitive: decide, agree, plan, refuse, promise, offer, hope, manage, forget…
+## Verb + to-infinitive
+After certain verbs we use to + base verb. The negative is not to + verb.
+T: Common verbs + to-infinitive
+T: agree, refuse, promise, threaten, offer, decide, plan, arrange, hope
+T: manage, fail, deserve, afford, forget, learn, tend, seem, appear, pretend
+E: We decided to take the train.
+E: She refused to answer.
+E: I can’t afford to buy a new car.
+E: He promised not to be late.
+## Seem, appear, pretend and question words
+Seem, appear, pretend and claim can be followed by a continuous or perfect infinitive. After ask, decide, know, remember, forget, explain, learn, understand, wonder we can use a question word + to-infinitive.
+E: He seems to be enjoying himself.
+E: She pretended to have forgotten.
+E: Do you know how to use this machine?
+E: I can’t decide what to wear.
+E: Can you show me where to park?
+
+### gap: Complete with the to-infinitive of the verb in brackets.
+We’ve decided ___ (sell) the house. => to sell
+She agreed ___ (help) me with my homework. => to help
+I hope ___ (see) you again soon. => to see
+They can’t afford ___ (go) on holiday. => to go
+He promised ___ (not / tell) anyone. => not to tell
+I managed ___ (finish) the report on time. => to finish
+She pretended ___ (be) asleep. => to be
+He seems ___ (know) a lot about cars. => to know
+Do you know how ___ (change) a tyre? => to change
+I forgot ___ (lock) the door. => to lock
+
+### choice: Choose the correct option.
+She offered ___ me to the airport. => driving | *to drive | drive | drove
+I don’t know what ___. => do | *to do | doing | done
+He refused ___ the bill. => paying | *to pay | pay | to paying
+They seem ___ a good time. => to have had fun | *to be having | being having | having
+We’re planning ___ a party. => having | *to have | have | had
+He failed ___ the exam. => passing | *to pass | pass | to passing
+
+### correct: Correct the mistake in each sentence.
+I decided going home early. => I decided to go home early.
+She agreed helping me. => She agreed to help me.
+He promised to not be late. => He promised not to be late.
+I can’t afford buying a new phone. => I can’t afford to buy a new phone.
+Do you know where go? => Do you know where to go?
+
+### transform: Rewrite using the verb in brackets + to-infinitive.
+“I won’t do it,” she said. (refuse) => She refused to do it.
+“I’ll call you tomorrow,” he said. (promise) => He promised to call me tomorrow.
+“Shall I carry your bag?” he said. (offer) => He offered to carry my bag.
+It looks as if she is tired. (seem) => She seems to be tired.
+
+### order: Put the words in the correct order.
+We / can’t / afford / to / eat out.
+He / pretended / not / to / see me.
+I / didn’t / know / what / to say.
+They / agreed / to / meet / on Friday.
+
+### match: Match the sentence halves.
+I can’t decide => what to wear tonight.
+She threatened => to call the police.
+He tends => to exaggerate.
+We arranged => to meet at the station.
+They hope => to finish by June.
+
+@unit B 55
+@summary Use verb + object + to-infinitive after want, ask, tell, advise, expect, allow, persuade, would like, and make/let + object + base verb.
+## Verb + object + to…
+With want, would like, ask, tell, advise, expect, allow, encourage, persuade, remind, warn, invite, teach, help we can use object + to-infinitive.
+T: Verb | Example
+T: want | I want you to listen.
+T: tell | She told me to wait.
+T: advise | The doctor advised him to rest.
+T: persuade | We persuaded her to stay.
+T: remind | Remind me to call Sam.
+E: I’d like you to meet my parents.
+E: Do you want me to help you? (not Do you want that I help you)
+E: My parents didn’t allow me to go out.
+## Make and let
+Make and let are followed by object + base verb (no to). In the passive, make takes to: He was made to wait.
+E: The film made me cry.
+E: They let us stay up late.
+E: Help can be followed by the infinitive with or without to: She helped me (to) move the sofa.
+
+### gap: Complete with the correct form of the verb in brackets.
+I want you ___ (be) honest with me. => to be
+The teacher told us ___ (open) our books. => to open
+My parents let me ___ (stay) at a friend’s house. => stay
+She made him ___ (apologise). => apologise | apologize
+They persuaded me ___ (join) the club. => to join
+Remind me ___ (buy) some milk. => to buy
+Do you want me ___ (come) with you? => to come
+The doctor advised her ___ (not / work) so hard. => not to work
+He helped me ___ (carry) the boxes. => carry | to carry
+We were made ___ (wait) for two hours. => to wait
+
+### choice: Choose the correct option.
+I’d like you ___ me. => help | *to help | helping | that you help
+Don’t make me ___. => to laugh | *laugh | laughing | laughed
+They didn’t let us ___ photos. => to take | *take | taking | took
+He warned me ___ the water. => not drink | *not to drink | don’t drink | not drinking
+What do you want ___? => that I do | *me to do | me do | I do
+She encouraged me ___ for the job. => apply | *to apply | applying | applied
+
+### correct: Correct the mistake in each sentence.
+I want that you come with me. => I want you to come with me.
+She let me to use her laptop. => She let me use her laptop.
+They made us to wait outside. => They made us wait outside.
+He told me don’t worry. => He told me not to worry.
+My boss asked me finishing the report. => My boss asked me to finish the report.
+
+### transform: Rewrite using the verb in brackets + object + to-infinitive.
+“Please sit down,” she said to me. (ask) => She asked me to sit down.
+“You should see a doctor,” he said to Ann. (advise) => He advised Ann to see a doctor.
+“Don’t forget your keys,” Mum said to me. (remind) => Mum reminded me not to forget my keys. | Mum reminded me to take my keys.
+“You can use my car,” she said to Tom. (allow) => She allowed Tom to use her car.
+
+### order: Put the words in the correct order.
+I / want / you / to / be / happy.
+They / let / us / go / home early.
+She / persuaded / me / to / change my mind.
+What / made / you / decide / that?
+
+### match: Match the sentence halves.
+My parents want me => to study medicine.
+The film made everyone => cry.
+The guide warned us => not to swim there.
+She taught her son => to ride a bike.
+Will you let me => explain?
+
+@unit B 56
+@summary Some verbs (remember, forget, regret, stop, go on) can be followed by -ing or to-infinitive with a different meaning.
+## Remember, forget, regret
+Remember / forget + -ing = a memory of something done before. Remember / forget + to-infinitive = an action you need to do. Regret + -ing = be sorry about something done; regret + to (say/tell/inform) = be sorry to give bad news.
+T: + -ing (before) | + to-infinitive (after / necessary)
+T: I remember locking the door. (I locked it — I remember it.) | Remember to lock the door. (Don’t forget to do it.)
+T: I’ll never forget meeting her. | Don’t forget to call me.
+T: I regret saying that. | We regret to inform you that the flight is cancelled.
+## Stop, go on, try
+Stop + -ing = no longer do something. Stop + to = stop in order to do something. Go on + -ing = continue the same action; go on + to = do something new next.
+E: He stopped smoking. (He doesn’t smoke now.)
+E: He stopped to smoke. (He stopped walking so that he could smoke.)
+E: She went on talking for an hour.
+E: After university, she went on to become a lawyer.
+
+### gap: Complete with the -ing form or the to-infinitive.
+Did you remember ___ (post) the letter? => to post
+I remember ___ (go) to the zoo when I was little. => going
+I’ll never forget ___ (see) the sea for the first time. => seeing
+Don’t forget ___ (feed) the cat. => to feed
+I regret ___ (not / study) harder at school. => not studying | not having studied
+We regret ___ (tell) you that the course is full. => to tell
+He stopped ___ (drink) coffee because it kept him awake. => drinking
+On the way home we stopped ___ (buy) some bread. => to buy
+She went on ___ (talk) even though nobody was listening. => talking
+After the introduction, the speaker went on ___ (explain) the plan. => to explain
+
+### choice: Choose the correct option.
+I remember ___ her at a party years ago. => to meet | *meeting | meet | met
+Please remember ___ the windows before you leave. => closing | *to close | close | closed
+We stopped ___ a photo of the view. => taking | *to take | take | took
+I regret ___ him my password. => to give | *giving | give | gave
+He forgot ___ the tickets, so we couldn’t get in. => bringing | *to bring | bring | brought
+After leaving school, she went on ___ a famous writer. => becoming | *to become | become | became
+
+### correct: Correct the mistake in each sentence.
+I remember to visit this place as a child. => I remember visiting this place as a child.
+Don’t forget locking the door. => Don’t forget to lock the door.
+She stopped to eat meat ten years ago. => She stopped eating meat ten years ago.
+I regret to lie to you yesterday. => I regret lying to you yesterday. | I regret having lied to you yesterday.
+He went on to work until midnight. (= continued) => He went on working until midnight.
+
+### transform: Rewrite using the verb in brackets.
+I locked the door. I can remember it. (remember) => I remember locking the door.
+I must buy milk. I mustn’t forget. (forget) => I mustn’t forget to buy milk. | Don’t forget to buy milk.
+I’m sorry I sold my old car. (regret) => I regret selling my old car. | I regret having sold my old car.
+He doesn’t eat sweets any more. (stop) => He has stopped eating sweets. | He stopped eating sweets. | He’s stopped eating sweets.
+
+### order: Put the words in the correct order.
+I / don’t / remember / saying / that.
+Remember / to / switch off / the lights.
+We / stopped / to / ask / for directions.
+She / went / on / to / win the final.
+
+### match: Match the sentences with their meanings.
+I stopped smoking. => I don’t smoke any more.
+I stopped to smoke. => I paused in order to smoke.
+I remember phoning her. => I phoned her and I recall it.
+I remembered to phone her. => I didn’t forget to phone her.
+I regret to tell you this. => I’m sorry, but I have bad news.
+
+@unit B 57
+@summary Understand the difference between try + -ing and try + to, need + -ing and need + to, and help + (to) do / can’t help doing.
+## Try
+Try to do = make an effort to do something difficult. Try doing = do something as an experiment to see if it works.
+T: try to do | try doing
+T: I tried to move the piano, but it was too heavy. | “The room is hot.” “Try opening the window.”
+T: Please try to be quiet. | If you can’t sleep, try drinking warm milk.
+## Need
+Need to do = it is necessary for someone to do it. Need + -ing (= need to be done) means something requires an action; it has a passive meaning.
+E: I need to buy a new phone.
+E: The car needs washing. (= The car needs to be washed.)
+E: Your hair needs cutting.
+## Help and can’t help
+Help can be followed by the infinitive with or without to. Can’t help doing = can’t stop yourself doing something.
+E: Can you help me (to) find my keys?
+E: I couldn’t help laughing when he fell over.
+E: She’s so nice. You can’t help liking her.
+
+### gap: Complete with the -ing form or the to-infinitive.
+I tried ___ (open) the jar, but the lid was stuck. => to open
+If your computer is slow, try ___ (restart) it. => restarting
+The grass is very long. It needs ___ (cut). => cutting | to be cut
+I need ___ (finish) this essay by Friday. => to finish
+I couldn’t help ___ (smile) when I saw the photo. => smiling
+Can you help me ___ (choose) a present? => choose | to choose
+These shoes need ___ (clean). => cleaning | to be cleaned
+Try ___ (not / worry) too much. => not to worry
+“I can’t find the station.” “Try ___ (ask) that police officer.” => asking
+She can’t help ___ (feel) nervous before exams. => feeling
+
+### choice: Choose the correct option.
+I tried ___ him, but his phone was off. => calling to | *to call | call | called
+“My headache won’t go.” “Try ___ some water.” => to drink fast | *drinking | drink | drank
+The windows need ___. => to clean | *cleaning | clean | cleaned
+I couldn’t help ___ their conversation. => to overhear | *overhearing | overhear | overheard
+Do you need ___ a break? => taking | *to take | take | took
+She helped me ___ the problem. => solving | *solve | solved | to solving
+
+### correct: Correct the mistake in each sentence.
+The room needs to clean. => The room needs cleaning. | The room needs to be cleaned.
+I couldn’t help to laugh. => I couldn’t help laughing.
+I need finishing this today. => I need to finish this today.
+Try to put some salt on it — maybe it will taste better. (experiment) => Try putting some salt on it — maybe it will taste better.
+She tried hard passing the exam. => She tried hard to pass the exam.
+
+### transform: Rewrite using need + -ing.
+The car must be repaired. => The car needs repairing. | The car needs to be repaired.
+Your shirt must be ironed. => Your shirt needs ironing. | Your shirt needs to be ironed.
+The plants must be watered. => The plants need watering. | The plants need to be watered.
+This room must be painted. => This room needs painting. | This room needs to be painted.
+
+### order: Put the words in the correct order.
+I / tried / to / stay / awake.
+The fridge / needs / cleaning.
+I / can’t / help / thinking / about it.
+Try / turning / it / off and on again.
+
+### match: Match the problems with the suggestions.
+I can’t sleep. => Try reading before bed.
+My phone keeps freezing. => Try restarting it.
+The soup is bland. => Try adding some pepper.
+I can’t reach the shelf. => Try standing on a chair.
+I keep forgetting words. => Try writing them down.
+
+@unit B 58
+@summary Use -ing or to-infinitive after like, love, hate, prefer, and to-infinitive after would like / would love / would prefer.
+## Like, love, hate, can’t stand
+After like, love, hate, prefer we can use -ing or to with little difference in meaning. -ing is more common for enjoying an activity in general. To is common for choices and habits (I like to… = I think it’s a good idea). After enjoy, mind and can’t stand we use only -ing.
+E: I love swimming / I love to swim in the sea.
+E: I like to pay my bills on time. (I think it’s right to do this.)
+E: I can’t stand waiting. (not can’t stand to wait)
+E: She doesn’t mind working at weekends.
+## Would like, would love, would prefer, would hate
+After would like / would love / would prefer / would hate we use the to-infinitive (for a particular situation). Would like to have done = something we didn’t do but are sorry about.
+T: General | Particular situation
+T: Do you like dancing? | Would you like to dance?
+T: I love travelling. | I’d love to travel to Japan next year.
+E: I’d like to have seen that film. (I didn’t see it.)
+E: Would you prefer to eat now or later?
+
+### gap: Complete with the -ing form or the to-infinitive (sometimes both are possible).
+I enjoy ___ (dance). => dancing
+Would you like ___ (come) with us? => to come
+I can’t stand ___ (get) up early. => getting
+I’d love ___ (visit) Canada one day. => to visit
+She doesn’t mind ___ (do) the cooking. => doing
+Do you like ___ (watch) horror films? => watching | to watch
+I’d prefer ___ (stay) at home tonight. => to stay
+He hates ___ (lose) at cards. => losing | to lose
+I would like ___ (see) the concert, but the tickets sold out. => to have seen | to see
+I like ___ (go) to the dentist twice a year. It’s sensible. => to go | going
+
+### choice: Choose the correct option.
+Would you like ___ something to eat? => having | *to have | have | had
+I really enjoy ___ new people. => to meet | *meeting | meet | met
+She can’t stand ___ in traffic. => to sit for | *sitting | sit | sat
+I’d love ___ you again. => seeing | *to see | see | saw
+Do you mind ___ the door? => to close | *closing | close | closed
+I would prefer ___ by train. => travelling to | *to travel | travel | travelled
+
+### correct: Correct the mistake in each sentence.
+I would like going to the party. => I would like to go to the party. | I’d like to go to the party.
+She enjoys to read in bed. => She enjoys reading in bed.
+I can’t stand to listen to that music. => I can’t stand listening to that music.
+Would you love come to dinner? => Would you like to come to dinner? | Would you love to come to dinner?
+Do you mind to wait here? => Do you mind waiting here?
+
+### transform: Make an invitation or a preference with would.
+Do you want to dance? (Would you like…) => Would you like to dance?
+I want to go home now. (I’d prefer…) => I’d prefer to go home now. | I would prefer to go home now.
+I really want to visit Peru. (I’d love…) => I’d love to visit Peru. | I would love to visit Peru.
+I didn’t meet your parents and I’m sorry. (I’d like…) => I’d like to have met your parents. | I would like to have met your parents.
+
+### order: Put the words in the correct order.
+Would / you / like / to / join us?
+I / don’t / mind / waiting.
+I’d / love / to / see / your new flat.
+She / hates / being / late.
+
+### match: Match the questions and answers.
+Would you like a drink? => Yes, please. Some water.
+Do you like cooking? => Yes, I love it.
+Would you like to come with us? => I’d love to, thanks.
+Do you mind waiting? => No, not at all.
+Would you prefer tea or coffee? => Tea, please.
+
+@unit B 59
+@summary Use prefer to compare things in general, and would rather / would prefer for a particular situation.
+## Prefer
+Prefer + noun / -ing / to-infinitive is used for general preferences. Note the patterns: prefer A to B; prefer doing A to doing B; prefer to do A rather than (do) B.
+E: I prefer tea to coffee.
+E: She prefers walking to cycling.
+E: I prefer to live in the country rather than in a city.
+## Would prefer and would rather
+For a particular situation, use would prefer + to-infinitive, or would rather + base verb (no to). The negative is would rather not.
+T: would prefer | would rather
+T: I’d prefer to stay in tonight. | I’d rather stay in tonight.
+T: I’d prefer to walk than take the bus. | I’d rather walk than take the bus.
+T: I’d prefer not to go. | I’d rather not go.
+## Would rather somebody did
+When we want another person to do something, we use would rather + subject + past simple (with present or future meaning).
+E: I’d rather you didn’t smoke in here.
+E: Would you rather I called you later?
+E: I’d rather you told me the truth.
+
+### gap: Complete with the correct form of the verb in brackets.
+I’d rather ___ (stay) at home tonight. => stay
+I’d prefer ___ (eat) out this evening. => to eat
+I prefer swimming ___ running. => to
+I’d rather you ___ (not / tell) anyone. => didn’t tell | did not tell | didn't tell
+She prefers ___ (read) to ___ (watch) TV. => reading ; watching
+I’d rather walk ___ take the bus. => than
+Would you rather I ___ (come) tomorrow? => came
+I’d rather ___ (not / talk) about it. => not talk
+I’d prefer ___ (not / go) to the party. => not to go
+I prefer to cook at home rather ___ eat out. => than
+
+### choice: Choose the correct option.
+I’d rather ___ by train. => to travel | *travel | travelling | travelled
+I prefer tea ___ coffee. => than | *to | that | from
+I’d prefer ___ now. => leave | *to leave | leaving | left
+I’d rather you ___ late again. => won’t be | *weren’t | aren’t | not be
+Would you rather ___ out or stay in? => to go | *go | going | went
+I prefer ___ to driving. => to cycle | *cycling | cycle | cycled
+
+### correct: Correct the mistake in each sentence.
+I’d rather to go home. => I’d rather go home. | I would rather go home.
+I prefer coffee than tea. => I prefer coffee to tea.
+I’d rather you don’t say that. => I’d rather you didn’t say that.
+I’d prefer staying here tonight. => I’d prefer to stay here tonight. | I would prefer to stay here tonight.
+I’d rather not to answer that. => I’d rather not answer that.
+
+### transform: Rewrite with would rather.
+I’d prefer to eat now. => I’d rather eat now. | I would rather eat now.
+I’d prefer not to go out. => I’d rather not go out. | I would rather not go out.
+I’d prefer you to pay in cash. => I’d rather you paid in cash. | I would rather you paid in cash.
+I’d prefer to walk than drive. => I’d rather walk than drive. | I would rather walk than drive.
+
+### order: Put the words in the correct order.
+I’d / rather / not / go / out tonight.
+She / prefers / dogs / to / cats.
+I’d / rather / you / didn’t / call / so late.
+Would / you / prefer / to / sit / outside?
+
+### match: Match the sentence halves.
+I prefer summer => to winter.
+I’d rather stay in => than go to the cinema.
+I’d rather you => came a bit earlier.
+I’d prefer => not to talk about it.
+She prefers to work alone => rather than in a team.
+
+@unit B 60
+@summary After a preposition (in, on, for, about, without, before, after, instead of…) we use the -ing form of a verb.
+## Preposition + -ing
+If a verb follows a preposition, it is in the -ing form. This includes before, after, without, instead of, besides, in spite of, as well as prepositions after adjectives and nouns (interested in, good at, the idea of).
+T: Preposition | Example
+T: interested in | Are you interested in learning Spanish?
+T: good at | She’s good at solving problems.
+T: instead of | Why don’t you walk instead of taking the car?
+T: without | He left without saying goodbye.
+T: before / after | Wash your hands before eating.
+E: I’m thinking of buying a bike.
+E: Thank you for helping me.
+## By -ing; to as a preposition
+By + -ing says how something is done. In some expressions to is a preposition, not part of the infinitive, so it is followed by -ing: look forward to, be used to, object to, prefer… to.
+E: You can improve your English by reading every day.
+E: I’m looking forward to seeing you. (not to see you)
+E: She’s used to working at night.
+
+### gap: Complete with a preposition + -ing form of the verb in brackets.
+She left ___ ___ (say) goodbye. => without ; saying
+Thanks ___ ___ (invite) me. => for ; inviting
+I’m interested ___ ___ (learn) to dive. => in ; learning
+He’s very good ___ ___ (fix) things. => at ; fixing
+You can save money ___ ___ (cook) at home. => by ; cooking
+___ ___ (go) to bed, she read a book. => Before ; going
+I’m looking forward to ___ (meet) you. => meeting
+We took the stairs instead ___ ___ (use) the lift. => of ; using
+I’m tired ___ ___ (wait). => of ; waiting
+___ ___ (finish) her degree, she travelled for a year. => After ; finishing
+
+### choice: Choose the correct option.
+How about ___ for a walk? => go | *going | to go | went
+He apologised for ___ late. => to be | *being | be | was
+I’m looking forward to ___ my family. => see | *seeing | to see | saw
+She is afraid of ___ alone. => be | *being | to being | been
+You can’t get fit without ___ exercise. => to do | *doing | do | did
+Instead of ___, why don’t you help me? => to complain | *complaining | complain | complained
+
+### correct: Correct the mistake in each sentence.
+I’m interested in learn Chinese. => I’m interested in learning Chinese. | I am interested in learning Chinese.
+He went out without to lock the door. => He went out without locking the door.
+I look forward to hear from you. => I look forward to hearing from you.
+Thank you for help me. => Thank you for helping me.
+She is good at to draw. => She is good at drawing. | She’s good at drawing.
+
+### transform: Rewrite using the word in brackets + -ing.
+He didn’t say anything and he left. (without) => He left without saying anything.
+She read the instructions and then she started. (after) => After reading the instructions, she started. | She started after reading the instructions.
+I learned French. I lived in Paris. (by) => I learned French by living in Paris. | I learnt French by living in Paris.
+I won’t go by car. I’ll walk. (instead of) => I’ll walk instead of going by car. | I will walk instead of going by car.
+
+### order: Put the words in the correct order.
+She’s / good / at / remembering / names.
+I’m / looking / forward / to / the holidays.
+He / left / without / paying / the bill.
+What / about / having / a break?
+
+### match: Match the sentence halves.
+I’m tired of => doing the same thing every day.
+He’s worried about => losing his job.
+She succeeded in => passing the exam.
+We’re thinking of => moving to the coast.
+They insisted on => paying for dinner.

@@ -1,0 +1,137 @@
+@file C/r07
+
+@reading C-the-flaneur | The art of aimless walking
+In nineteenth-century Paris, a peculiar urban figure emerged: the flâneur. Elegantly dressed, unhurried and apparently purposeless, he strolled through the city’s arcades and boulevards, observing the crowds, the shop windows and the spectacle of modern life. The poet Charles Baudelaire celebrated him as a “passionate spectator” who sets up house “in the heart of the multitude”, at once immersed in the crowd and detached from it.
+
+The flâneur was a product of specific historical conditions. The covered shopping arcades of early nineteenth-century Paris offered sheltered spaces for leisurely wandering, while Baron Haussmann’s later reconstruction of the city replaced many narrow medieval streets with broad, straight boulevards lined with cafés. The rapid growth of the metropolis produced a new kind of anonymity: for the first time, it was possible to spend an entire day among thousands of strangers without being recognised.
+
+In the twentieth century, the German critic Walter Benjamin made the flâneur a central figure in his vast, unfinished study of Parisian arcades. For Benjamin, the flâneur was an ambiguous character: a detached observer who read the city like a text, but also a figure whose leisure depended on privilege and who was increasingly absorbed into the commercial spectacle he claimed merely to watch. The arcades, after all, were temples of consumption.
+
+Feminist scholars have pointed out a conspicuous absence. In the nineteenth century, a woman wandering alone and aimlessly through city streets would have been regarded with suspicion, her respectability called into question. The freedom of the flâneur was thus a distinctly masculine one. Writers such as Lauren Elkin have since sought to reclaim the figure of the “flâneuse”, tracing a history of women — from Virginia Woolf in London to the artist Sophie Calle in Paris — who have walked the city on their own terms, often in defiance of social expectations.
+
+Why should this historical figure matter today? Some argue that flânerie offers an antidote to contemporary habits of movement. Navigating by smartphone, we tend to travel efficiently from point to point, our eyes fixed on a screen, seldom deviating from the optimal route. The flâneur, by contrast, wanders without destination, attentive to chance encounters, overlooked details and the texture of urban life. In this sense, aimless walking becomes a form of resistance to the relentless demands of productivity.
+
+The Situationists, a group of radical artists in 1950s Paris, developed a related practice known as the “dérive”, or drift, in which participants allowed themselves to be guided by the attractions of the terrain rather than by a planned route. Their aim was to reveal the hidden emotional geography of the city.
+
+One need not be a poet or a radical to benefit from such practices. Simply taking an unfamiliar street on the way home may be enough to see one’s city anew.
+? How did Baudelaire describe the flâneur? => A busy worker | *A passionate spectator at home in the crowd | A tourist | A criminal
+? Which historical condition contributed to the flâneur’s emergence? => The invention of cars | *Covered arcades and urban anonymity | Rural migration | The decline of Paris
+? Why did Benjamin see the flâneur as ambiguous? => He was both rich and poor | *He was a detached observer yet absorbed into commercial spectacle | He was both a poet and a critic | He walked both day and night
+? What absence have feminist scholars pointed out? => The absence of arcades | *Women could not freely wander the city in the same way | The absence of crowds | Men did not walk
+? Who is mentioned as an example of a “flâneuse”? => Charles Baudelaire | *Virginia Woolf | Walter Benjamin | Baron Haussmann
+? How can aimless walking be seen as resistance today? => It is illegal | *It resists the demands of efficiency and productivity | It avoids paying for transport | It protests against cars
+? What was the Situationists’ “dérive”? => A political march | *Drifting through the city guided by the terrain rather than a planned route | A type of map | A guided tour
+
+@reading C-the-trolley-problem | The trolley problem and its discontents
+A runaway trolley is hurtling down a track towards five workers who will certainly be killed. You are standing beside a lever. If you pull it, the trolley will be diverted onto a side track, where it will kill one worker instead. Should you pull the lever?
+
+This scenario, introduced by the philosopher Philippa Foot in 1967 and later elaborated by Judith Jarvis Thomson, has become perhaps the most famous thought experiment in moral philosophy. Most people asked say that they would pull the lever: sacrificing one life to save five seems the lesser evil.
+
+Thomson then introduced a variation. This time you are standing on a footbridge above the track, next to a large stranger. The only way to stop the trolley is to push him off the bridge into its path; his body will halt it, saving the five. The arithmetic is identical — one death instead of five — yet the overwhelming majority of people say that pushing the man would be wrong.
+
+The puzzle lies in explaining why. One influential answer draws on the “doctrine of double effect”, which distinguishes between harm that is intended as a means to an end and harm that is merely foreseen as a side effect. In the lever case, the death of the one worker is a regrettable consequence of diverting the trolley; in the footbridge case, the man’s death is the very means by which the five are saved. Others emphasise the distinction between redirecting an existing threat and introducing a new one, or between personal physical force and impersonal action.
+
+Psychologists have approached the problem empirically. The neuroscientist Joshua Greene used brain imaging to show that personal dilemmas like the footbridge case activate regions associated with emotion more strongly than impersonal ones like the lever case. He proposed a “dual-process” theory: our moral judgements emerge from a competition between fast, intuitive emotional responses and slower, deliberative reasoning.
+
+The trolley problem has also acquired practical relevance in debates about autonomous vehicles. Should a self-driving car be programmed to swerve and kill its passenger rather than five pedestrians? A large online experiment called the Moral Machine gathered millions of responses from around the world and found notable cultural variations in people’s preferences.
+
+Critics, however, have questioned the value of such scenarios. Real moral dilemmas rarely involve perfect certainty, isolated choices and clearly defined outcomes. Some argue that focusing on artificial puzzles distracts from more pressing ethical questions, such as the distribution of risk in society. Others reply that, precisely by stripping away complicating details, thought experiments help to isolate the principles that underlie our moral intuitions.
+
+Whatever its limitations, the trolley problem endures because it captures a profound tension: between counting consequences and respecting constraints on what may be done to individuals.
+? What do most people say they would do in the original lever case? => Do nothing | *Pull the lever | Shout a warning | Jump on the track
+? What makes the footbridge case different for most people? => More people die | *Pushing the man feels wrong despite the same arithmetic | The trolley is faster | Nobody is saved
+? What does the doctrine of double effect distinguish? => Fast and slow decisions | *Harm intended as a means and harm foreseen as a side effect | Emotion and reason | Personal and legal duties
+? What did Greene’s brain imaging show? => Both cases activate the same regions | *Personal dilemmas activate emotional regions more strongly | Nobody uses emotion in moral decisions | The lever case is more emotional
+? What did the Moral Machine experiment find? => Everyone agrees worldwide | *Notable cultural variations in preferences | Self-driving cars are safe | People refuse to answer
+? What criticism is made of trolley scenarios? => They are too realistic | *Real dilemmas rarely involve certainty and isolated choices | They involve too many people | They are too recent
+? What tension does the trolley problem capture? => Between law and religion | *Between counting consequences and respecting constraints on actions | Between science and art | Between drivers and pedestrians
+
+@reading C-the-silk-road | The Silk Road: more than silk
+The term “Silk Road” conjures romantic images of camel caravans laden with luxurious fabrics crossing the deserts of Central Asia. Yet the name itself is relatively modern, coined in 1877 by the German geographer Ferdinand von Richthofen, and it obscures as much as it reveals. There was no single road, and silk was only one of countless commodities that travelled along it.
+
+In reality, the Silk Road was a vast, shifting network of overland and maritime routes linking China with Central Asia, India, Persia, the Arabian Peninsula, East Africa and the Mediterranean world. It flourished intermittently from around the second century BCE until the fifteenth century CE. Few merchants ever travelled its entire length; goods typically passed through many hands, changing ownership at oasis towns and trading cities such as Samarkand, Kashgar and Bukhara.
+
+Chinese silk was indeed highly prized in Rome, where some moralists denounced it as decadent and condemned the outflow of gold to pay for it. But trade flowed in all directions. China imported horses from Central Asia, glassware from the Mediterranean, and spices and gems from South Asia. Paper, gunpowder and the compass travelled westwards; grapes, alfalfa and new metalworking techniques travelled east.
+
+Arguably more significant than material goods, however, were the ideas, beliefs and technologies that circulated along these routes. Buddhism spread from India into China and beyond, leaving a legacy of cave temples and monasteries along the way. Christianity, Manichaeism and later Islam also travelled the routes, as did artistic styles, musical instruments, mathematical knowledge and medical practices. The Silk Road was, in a meaningful sense, a channel of cultural exchange on a continental scale.
+
+Not all that travelled was beneficial. Historians widely believe that the Black Death, which killed perhaps a third of Europe’s population in the fourteenth century, spread westwards from Central Asia along trade routes, carried by fleas on rats and perhaps by human travellers.
+
+The decline of the overland routes resulted from several factors, including the fragmentation of the Mongol Empire, which had for a time provided relative security for travellers, and the rise of European maritime trade following voyages around Africa to India.
+
+In recent years, the Silk Road has acquired renewed political significance. China’s Belt and Road Initiative, launched in 2013, explicitly invokes this heritage as it finances infrastructure projects across Asia, Africa and Europe. Critics and supporters alike debate whether it represents a revival of mutually beneficial exchange or an instrument of geopolitical influence. Either way, the ancient routes continue to shape how we imagine connections between East and West.
+? Why does the writer say the name “Silk Road” obscures as much as it reveals? => Silk was not traded | *There was no single road and silk was only one of many goods | It was invented in China | It refers only to the sea
+? How did most goods travel along the network? => Carried by one merchant the whole way | *Through many hands, changing ownership at trading cities | Only by sea | By Roman soldiers
+? Why did some Roman moralists denounce silk? => It was low quality | *They saw it as decadent and objected to gold leaving Rome | It was dangerous | It came from India
+? Which item travelled westwards from China? => Glassware | *Paper | Horses | Grapes
+? What does the writer consider arguably more significant than material goods? => Gold | *Ideas, beliefs and technologies | Animals | Weapons
+? What contributed to the decline of the overland routes? => The invention of trains | *Fragmentation of the Mongol Empire and rise of European maritime trade | The Black Death only | Chinese bans
+? How is the Belt and Road Initiative described? => Universally praised | *Debated as either mutually beneficial or an instrument of geopolitical influence | A failure | Unrelated to the Silk Road
+
+@reading C-the-impostor | The impostor phenomenon
+Sarah had just been promoted to head of her department at a prestigious engineering firm. Colleagues congratulated her warmly; her performance reviews had been exemplary for years. Yet that evening, rather than celebrating, she lay awake convinced that her success was a mistake. Sooner or later, she was certain, someone would realise that she was not nearly as competent as everyone believed.
+
+Sarah was experiencing what psychologists Pauline Clance and Suzanne Imes termed the “impostor phenomenon” in 1978. Their research, initially conducted among high-achieving women, described individuals who, despite objective evidence of their abilities, persistently attributed their accomplishments to luck, timing or the ability to deceive others, and lived in fear of being exposed as frauds.
+
+Subsequent research has found that such feelings are remarkably widespread, affecting men as well as women, across professions and cultures. Some estimates suggest that a majority of people experience impostor feelings at some point in their lives, particularly during transitions such as starting a new job, entering university or receiving a promotion. Accomplished figures, from Nobel laureates to celebrated actors, have described similar anxieties.
+
+Clance identified a characteristic cycle. Faced with a task, the person experiences anxiety and responds either by over-preparing or by procrastinating and then working frantically at the last minute. When the task is successfully completed, they experience brief relief but attribute the success to excessive effort or luck rather than ability. The success therefore fails to bolster their confidence, and the cycle begins again with the next challenge.
+
+Certain factors appear to increase vulnerability. Perfectionism is closely associated with impostor feelings, as is growing up in families that placed great emphasis on achievement. Members of groups that are underrepresented in a particular field — women in engineering, for instance, or first-generation university students — may be especially susceptible, partly because they receive implicit or explicit messages that they do not belong.
+
+This last point has prompted some critics to question the framing of the concept. Describing the experience as a “syndrome”, they argue, implies that the problem lies within the individual, when in many cases it reflects genuinely unwelcoming environments. Telling a woman to overcome her self-doubt, they suggest, may be less useful than addressing the biases that fuel it.
+
+Nonetheless, practical strategies can help. Talking openly about impostor feelings often reveals how common they are, reducing their power. Keeping a record of achievements and positive feedback provides evidence to counter distorted beliefs. Mentors can play a valuable role by normalising doubt and offering perspective.
+
+Sarah eventually confided in a senior colleague, expecting reassurance at best. Instead, he laughed. “I’ve felt like that every day for twenty years,” he said. “The trick is to do the job anyway.”
+? What is the impostor phenomenon? => Pretending to be someone else | *Feeling like a fraud despite evidence of competence | A type of fraud at work | Lying on a CV
+? To what do people with impostor feelings attribute their success? => Their ability | *Luck, timing or deceiving others | Hard work only | Their parents
+? What did later research find about the phenomenon? => It only affects women | *It is widespread across genders, professions and cultures | It is very rare | It disappears with age
+? What happens in Clance’s cycle after a successful task? => Confidence grows permanently | *Brief relief, but success is attributed to effort or luck | The person seeks promotion | The person stops working
+? Which group may be especially susceptible? => Senior managers | *Members of underrepresented groups in a field | People without ambition | Retired people
+? What is the critics’ objection to calling it a “syndrome”? => It is too rare | *It implies the problem lies in the individual rather than the environment | It is a medical term | It is too positive
+? What did the senior colleague’s response suggest? => Sarah should resign | *Impostor feelings are common and one can still do the job | He was also a fraud | Sarah should see a doctor
+
+@reading C-the-quiet-revolution-of-containers | The box that changed the world
+In April 1956, a converted oil tanker named the Ideal X left a port in New Jersey bound for Houston, carrying fifty-eight large metal boxes on its deck. The voyage attracted little attention at the time. Yet it marked the beginning of a transformation in global trade arguably as significant as any technological innovation of the twentieth century: the shipping container.
+
+The man behind it was Malcom McLean, a trucking entrepreneur frustrated by the inefficiency of loading and unloading ships. Before containers, cargo was handled as “break-bulk”: sacks, barrels, crates and bales were loaded individually by teams of dockworkers, a process that could take days or even weeks. Ships often spent more time in port than at sea. Theft was rife, and the cost of handling cargo could account for a large proportion of the total cost of shipping.
+
+McLean’s insight was not technical brilliance — metal boxes were hardly a new idea — but the recognition that the entire transport system should be organised around a standard unit that could be moved seamlessly between ships, trains and lorries without being unpacked. This required not merely new boxes, but new ships, cranes, ports and, crucially, international agreement on standard dimensions, which was achieved during the 1960s.
+
+The economic consequences were profound. Loading costs fell dramatically, and the time ships spent in port shrank from days to hours. As the economist Marc Levinson has argued, cheap and reliable shipping made it feasible for manufacturers to spread production across continents, sourcing components from wherever they were cheapest. The globalised supply chains on which modern economies depend — in which a smartphone might contain parts from a dozen countries — would scarcely be imaginable without containers.
+
+The social consequences were also significant, and in many places painful. Traditional ports in city centres, unable to accommodate the vast container terminals, declined, while new facilities sprang up in previously obscure locations. Dockworker employment collapsed; communities built around waterfront labour, from London’s East End to New York’s Brooklyn, were transformed. Industrial jobs in wealthy countries moved overseas, contributing to tensions that continue to shape politics today.
+
+The vulnerabilities of this system have become increasingly apparent. When the container ship Ever Given became stuck in the Suez Canal in 2021, blocking one of the world’s busiest trade routes for six days, the disruption rippled through supply chains worldwide.
+
+It is a curious feature of modern life that one of its foundational technologies remains largely invisible to most people. The humble steel box rarely features in histories of innovation, yet it has reshaped the geography of production, the fortunes of cities and the contents of almost every home.
+? What was significant about the Ideal X voyage? => It was the first oil tanker | *It marked the beginning of container shipping | It sank | It carried cars
+? What was “break-bulk” cargo handling? => Using containers | *Loading items individually by dockworkers | Shipping by air | Breaking goods into pieces
+? What was McLean’s key insight? => Inventing metal boxes | *Organising the transport system around a standard unit moved without unpacking | Building faster ships | Hiring more dockworkers
+? What did containers make feasible for manufacturers? => Producing everything in one factory | *Spreading production across continents | Avoiding ships | Reducing product variety
+? What happened to traditional city-centre ports? => They expanded | *Many declined, unable to accommodate container terminals | They became more profitable | They were unaffected
+? What did the Ever Given incident reveal? => Ships are too small | *The vulnerability of global supply chains | The Suez Canal is unnecessary | Containers are unsafe
+? What “curious feature” does the final paragraph highlight? => Containers are expensive | *A foundational technology remains largely invisible to most people | Containers are disappearing | McLean is very famous
+
+@reading C-the-ghost-in-the-library | The library at night
+Every evening at nine o’clock, after the last readers had drifted out into the rain, Tomasz locked the heavy oak doors of the municipal library and began his rounds. He had been the night caretaker for eleven years, and he knew the building the way one knows an elderly relative: its creaks and sighs, the radiator in the reading room that knocked like an impatient visitor, the third stair from the top that complained whenever it was stepped on.
+
+He was not, by temperament, a fanciful man. He had trained as an electrician, and he regarded the stories the daytime staff told about the library — a woman in grey seen in the map room, books found inexplicably reshelved overnight — with the tolerant scepticism of someone who understood wiring and damp. Old buildings made noises. People misremembered where they had left things.
+
+It was in November, during the week the library was preparing to close for good, that the first book appeared on his desk. A slim volume of poems, its cloth cover faded to the colour of weak tea, lay open at a page on which someone had underlined a single line in pencil: “Nothing that is loved is ever truly lost.”
+
+He assumed that one of the librarians had left it there, perhaps as a joke about the closure, and returned it to the poetry shelves. The following night, a different book lay on the desk: an atlas, open at a map of the small Polish town where he had been born. The night after that, a cookery book, open at a recipe for the poppy-seed cake his mother used to make at Christmas.
+
+Tomasz checked the doors and windows. He examined the security footage, which showed nothing but empty corridors. He questioned the staff, who denied all knowledge with such evident bafflement that he believed them.
+
+On the final night before the library closed, he sat at his desk until dawn, determined to stay awake. Somewhere around four in the morning, he must have dozed. When he opened his eyes, there was a letter on the desk, written in an old-fashioned, careful hand. It was addressed to him, and it was signed by Mrs Halina Nowak — the elderly woman who, for years, had come in every afternoon to read in the map room, and who, he later learned, had died the previous spring.
+
+He never told anyone what the letter said. But when the building was converted into apartments the following year, Tomasz used his savings to buy the small flat that had once been the map room. On the shelf by the window, he keeps a slim volume of poems, its cloth cover faded to the colour of weak tea.
+? How does Tomasz feel about the old library building? => He fears it | *He knows it intimately, like an elderly relative | He finds it boring | He dislikes it
+? What was Tomasz’s attitude to the staff’s ghost stories? => He believed them | *Tolerant scepticism | Fear | Excitement
+? What was underlined in the first book? => A recipe | *“Nothing that is loved is ever truly lost.” | A map reference | His name
+? What did the atlas show? => A map of London | *A map of the town where Tomasz was born | The library’s floor plan | Nothing
+? What did the security footage reveal? => A woman in grey | *Nothing but empty corridors | A librarian placing books | Tomasz sleeping
+? Who signed the letter? => The head librarian | *Mrs Halina Nowak, a deceased regular reader | Tomasz’s mother | An anonymous writer
+? What does the ending suggest about Tomasz? => He sold the poetry book | *He was deeply affected and chose to stay connected to the place and the memory | He left the town | He became a librarian
